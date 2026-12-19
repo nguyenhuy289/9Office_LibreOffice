@@ -87,6 +87,14 @@ Giao diện tiếng Việt của LibreOffice 26.8 mới dịch khoảng **62%** 
 
 Sau hai bước này giao diện đạt khoảng **70%** tiếng Việt; còn ~12.000 chuỗi (phần lớn là hộp thoại ít dùng) cần dịch tiếp.
 
+**Dịch thêm sau khi đã build:** không cần build lại từ đầu. Kéo bản dịch mới về (`git pull`) rồi chạy:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\build-windows.ps1 -Steps brand,make,package
+```
+
+Bước `brand` gộp bản dịch mới và xóa các file `.mo` tiếng Việt cũ; `make` chỉ dịch lại các file đó cùng phần menu (officecfg) rồi đóng gói lại MSI. Máy đã cài 9Office chỉ cần chạy bộ cài mới — bộ cài tự gỡ bản cũ cùng phiên bản rồi cài đè.
+
 Xuất các chuỗi còn thiếu để dịch tiếp:
 
 ```bash

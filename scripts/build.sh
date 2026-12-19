@@ -90,6 +90,14 @@ if want brand; then
     if ! ( cd "$REPO" && run wsl.exe -d "$DISTRO" -- python3 scripts/merge_po.py --src ../core ); then
         die "gop ban dich tieng Viet that bai"
     fi
+    # LibreOffice khong tu dich lai file .mo khi .po doi (MoTarget khong phu thuoc .po) -> neu ban dich
+    # moi hon lan build truoc thi xoa .mo tieng Viet cu de make dich lai (vai giay), roi dong goi lai.
+    mo_dir="$CORE/workdir/MoTarget"
+    newest_mo="$(ls -t "$mo_dir"/*"$UILANGS".mo 2>/dev/null | head -n 1)"
+    if [ -n "$newest_mo" ] && [ -n "$(find "$CORE/translations/source/$UILANGS" -name '*.po' -newer "$newest_mo" -print -quit)" ]; then
+        rm -f "$mo_dir"/*"$UILANGS".mo
+        say "Ban dich da thay doi -> se dich lai cac file .mo tieng Viet khi make"
+    fi
     # apply_branding.py luon sua tu ban goc trong git (khong sua chong), chi ghi file thuc su thay doi
     ( cd "$REPO" && run wsl.exe -d "$DISTRO" -- python3 scripts/apply_branding.py --src ../core ) \
         || die "khong ap duoc thuong hieu (xem dong [LOI] o tren)"
