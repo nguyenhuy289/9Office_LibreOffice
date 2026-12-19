@@ -34,9 +34,18 @@ VENDOR="$(cfg product.vendor)"
 UILANGS="$(cfg libreoffice.ui_langs)"
 SETUPNAME="$(cfg product.installer_name)"
 
-# PATH sach: chi cong cu build + Git Bash + Windows. Tranh dung nham perl/python/make/pkg-config
-# khac dang co tren may (Strawberry Perl he thong, Python 3.14, Cygwin...).
-export PATH="$WORK/tools/bin:/mingw64/bin:/usr/local/bin:/usr/bin:/bin:/c/Windows/system32:/c/Windows:/c/Windows/System32/Wbem:/c/Windows/System32/WindowsPowerShell/v1.0"
+# PATH sach: chi cong cu build + cac thu muc cua Git for Windows + Windows. Tranh dung nham
+# perl/python/make/pkg-config khac dang co tren may (Strawberry Perl he thong, Python 3.14, Cygwin...).
+GIT_EXE="$(command -v git || true)"
+newpath="$WORK/tools/bin"
+IFS=: read -ra _parts <<< "$PATH"
+for p in "${_parts[@]}"; do
+    case "$p" in
+        /usr/*|/bin|/mingw*|/clang*|/ucrt*|/cmd|/[a-zA-Z]/[Ww][Ii][Nn][Dd][Oo][Ww][Ss]*) newpath="$newpath:$p" ;;
+    esac
+done
+[ -n "$GIT_EXE" ] && case ":$newpath:" in *":$(dirname "$GIT_EXE"):"*) ;; *) newpath="$newpath:$(dirname "$GIT_EXE")" ;; esac
+export PATH="$newpath"
 # git: khong doi xuong dong (CRLF lam hong script), cho phep duong dan dai
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=core.autocrlf GIT_CONFIG_VALUE_0=false \
        GIT_CONFIG_KEY_1=core.longpaths GIT_CONFIG_VALUE_1=true
@@ -47,6 +56,12 @@ want() { [ "$STEPS" = "all" ] || [[ ",$STEPS," == *",$1,"* ]]; }
 run()  { "$@" 2>&1 | tee -a "$LOG"; return "${PIPESTATUS[0]}"; }
 
 say "9Office $VER  |  WORK=$WORK_M  |  buoc: $STEPS"
+echo "git: ${GIT_EXE:-KHONG THAY}  |  $(git --version 2>/dev/null)" | tee -a "$LOG"
+echo "PATH: $PATH" >> "$LOG"
+case ":$PATH:" in
+    *mingw64*|*clangarm64*) ;;
+    *) echo "[!] PATH khong co thu muc mingw64 cua Git for Windows -- configure cua LibreOffice can no de nhan che do WSL helper" | tee -a "$LOG" ;;
+esac
 
 # ------------------------------------------------------------------ 1. lay ma nguon
 if want fetch; then
