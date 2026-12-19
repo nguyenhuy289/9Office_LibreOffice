@@ -1,0 +1,46 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "documents.ulf\ndrawing\nLngText.text"
+msgid "OpenOffice.org 1.0 Drawing"
+msgstr "Bản vẽ OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\ndrawing-template\nLngText.text"
+msgid "OpenOffice.org 1.0 Drawing Template"
+msgstr "Mẫu bản vẽ OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\nformula\nLngText.text"
+msgid "OpenOffice.org 1.0 Formula"
+msgstr "Công thức OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\nmaster-document\nLngText.text"
+msgid "OpenOffice.org 1.0 Master Document"
+msgstr "Tài liệu chủ OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\npresentation\nLngText.text"
+msgid "OpenOffice.org 1.0 Presentation"
+msgstr "Trình chiếu OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\npresentation-template\nLngText.text"
+msgid "OpenOffice.org 1.0 Presentation Template"
+msgstr "Mẫu trình chiếu OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\nspreadsheet\nLngText.text"
+msgid "OpenOffice.org 1.0 Spreadsheet"
+msgstr "Bảng tính OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\nspreadsheet-template\nLngText.text"
+msgid "OpenOffice.org 1.0 Spreadsheet Template"
+msgstr "Mẫu bảng tính OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\ntext\nLngText.text"
+msgid "OpenOffice.org 1.0 Text Document"
+msgstr "Tài liệu văn bản OpenOffice.org 1.0"
+
+msgctxt "documents.ulf\ntext-template\nLngText.text"
+msgid "OpenOffice.org 1.0 Text Document Template"
+msgstr "Mẫu tài liệu văn bản OpenOffice.org 1.0"
+

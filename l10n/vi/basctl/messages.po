@@ -1,0 +1,34 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_STR_OBJECT_BROWSER"
+msgid "Object Browser"
+msgstr "Trình duyệt đối tượng"
+
+msgctxt "RID_STR_OB_DOCUMENT"
+msgid "Document: "
+msgstr "Tài liệu: "
+
+msgctxt "RID_STR_OB_GROUP_METHODS"
+msgid "Methods"
+msgstr "Phương thức"
+
+msgctxt "RID_STR_OB_TYPE_METHOD"
+msgid "Method"
+msgstr "Phương thức"
+
+msgctxt "RID_STR_OB_TYPE_MODULE"
+msgid "Module"
+msgstr "Mô-đun"
+
+msgctxt "RID_STR_OB_TYPE_SERVICE"
+msgid "Service"
+msgstr "Dịch vụ"
+
+msgctxt "objectbrowser|ScopeSelectorLabel"
+msgid "Scope:"
+msgstr "Phạm vi áp dụng:"
+

@@ -1,0 +1,18 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "functionpage|category"
+msgid "Favorites"
+msgstr "Yêu thích"
+
+msgctxt "functionpage|help|tooltip_text"
+msgid "Go to Function's Help Page"
+msgstr "Tới trang trợ giúp của hàm"
+
+msgctxt "functionpage|similaritysearch"
+msgid "Similar"
+msgstr "Tương tự"
+

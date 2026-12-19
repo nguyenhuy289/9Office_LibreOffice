@@ -1,0 +1,34 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_Conf_Footer\nLngText.text"
+msgid "This content is marked Confidential. Do not distribute it externally without business approval."
+msgstr "Nội dung này được đánh dấu Mật. Không phát tán ra ngoài khi chưa được duyệt."
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_Conf_Header\nLngText.text"
+msgid "Classification: Confidential"
+msgstr "Phân loại: Mật"
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_GB_Header\nLngText.text"
+msgid "Classification: General Business"
+msgstr "Phân loại: Kinh doanh chung"
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_IO_Footer\nLngText.text"
+msgid "This content is marked Internal Only. Do not distribute it outside of the business."
+msgstr "Nội dung này được đánh dấu Chỉ dùng nội bộ. Không phát tán ra ngoài doanh nghiệp."
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_IO_Header\nLngText.text"
+msgid "Classification: Internal Only"
+msgstr "Phân loại: Chỉ dùng nội bộ"
+
+msgctxt "example.ulf\nBAC_VisualMarkingPart_IO_Watermark\nLngText.text"
+msgid "This content is marked Internal Only. Do not distribute it outside of the business."
+msgstr "Nội dung này được đánh dấu Chỉ dùng nội bộ. Không phát tán ra ngoài doanh nghiệp."
+
+msgctxt "example.ulf\nBusinessAuthorizationCategory_IO\nLngText.text"
+msgid "Internal Only"
+msgstr "Chỉ dùng nội bộ"
+

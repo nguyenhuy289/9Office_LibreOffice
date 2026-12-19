@@ -1,0 +1,74 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "STR_CHANGE_PASSWORD"
+msgid "Change Password"
+msgstr "Đổi mật khẩu"
+
+msgctxt "autocharsetpage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "collectionviewdialog|columntitle"
+msgid "Folder Name"
+msgstr "Tên thư mục"
+
+msgctxt "dbaseindexdialog|label1"
+msgid "_Table:"
+msgstr "_Bảng:"
+
+msgctxt "dbasepage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "generalpagewizard|docListLabelDatasourceType"
+msgid "_Database:"
+msgstr "_Cơ sở dữ liệu:"
+
+msgctxt "generalspecialjdbcdetailspage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "indexdesigndialog|FIELDS_LABEL"
+msgid "Fields:"
+msgstr "Trường:"
+
+msgctxt "mysqlnativepage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "odbcpage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "password|PasswordDialog"
+msgid "Change Password"
+msgstr "Đổi mật khẩu"
+
+msgctxt "querypropertiesdialog|QueryPropertiesDialog"
+msgid "Query Properties"
+msgstr "Thuộc tính truy vấn"
+
+msgctxt "templatedlg|action_menu|label"
+msgid "_Manage"
+msgstr "_Quản lý"
+
+msgctxt "textpage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+
+msgctxt "typeselectpage|autobutton"
+msgid "_Auto"
+msgstr "_Tự động"
+
+msgctxt "useradminpage|label3"
+msgid "Us_er:"
+msgstr "_Người dùng:"
+
+msgctxt "userdetailspage|charsetlabel"
+msgid "_Character set:"
+msgstr "_Bộ ký tự:"
+

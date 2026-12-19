@@ -1,0 +1,1314 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "BMP_BRICK_WALL"
+msgid "Brick Wall"
+msgstr "Tường gạch"
+
+msgctxt "BMP_CARDBOARD"
+msgid "Cardboard"
+msgstr "Bìa các-tông"
+
+msgctxt "BMP_CIRCUIT_BOARD"
+msgid "Circuit Board"
+msgstr "Bảng mạch"
+
+msgctxt "BMP_COFFEE"
+msgid "Coffee"
+msgstr "Cà phê"
+
+msgctxt "BMP_COLOR_STRIPES"
+msgid "Color Stripes"
+msgstr "Sọc màu"
+
+msgctxt "BMP_CONCRETE"
+msgid "Concrete"
+msgstr "Bê tông"
+
+msgctxt "BMP_CRUMPLED_PAPER"
+msgid "Crumpled Paper"
+msgstr "Giấy nhàu"
+
+msgctxt "BMP_FUZZY_DARKGREY"
+msgid "Fuzzy Darkgrey"
+msgstr "Xám đậm mờ"
+
+msgctxt "BMP_FUZZY_GREY"
+msgid "Fuzzy Grey"
+msgstr "Xám mờ"
+
+msgctxt "BMP_FUZZY_LIGHTGREY"
+msgid "Fuzzy Lightgrey"
+msgstr "Xám nhạt mờ"
+
+msgctxt "BMP_GIRAFFE"
+msgid "Giraffe"
+msgstr "Hươu cao cổ"
+
+msgctxt "BMP_GRAPH_PAPER"
+msgid "Graph Paper"
+msgstr "Giấy kẻ ô"
+
+msgctxt "BMP_ICE_LIGHT"
+msgid "Ice Light"
+msgstr "Băng nhạt"
+
+msgctxt "BMP_INVOICE_PAPER"
+msgid "Invoice Paper"
+msgstr "Giấy hóa đơn"
+
+msgctxt "BMP_LEAF"
+msgid "Leaf"
+msgstr "Lá cây"
+
+msgctxt "BMP_PAINTED_WOOD"
+msgid "Painted Wood"
+msgstr "Gỗ sơn"
+
+msgctxt "BMP_PEBBLE_LIGHT"
+msgid "Pebble Light"
+msgstr "Sỏi nhạt"
+
+msgctxt "BMP_ROCK_WALL"
+msgid "Rock Wall"
+msgstr "Tường đá"
+
+msgctxt "BMP_SAND"
+msgid "Sand"
+msgstr "Cát"
+
+msgctxt "BMP_SAND_LIGHT"
+msgid "Sand Light"
+msgstr "Cát nhạt"
+
+msgctxt "BMP_STONES"
+msgid "Stones"
+msgstr "Đá cuội"
+
+msgctxt "BMP_STONE_GRAY"
+msgid "Stone Gray"
+msgstr "Xám đá"
+
+msgctxt "BMP_SURFACE_BLACK"
+msgid "Surface Black"
+msgstr "Mặt đen"
+
+msgctxt "BMP_TEXTURE_PAPER"
+msgid "Texture Paper"
+msgstr "Giấy vân"
+
+msgctxt "BMP_TIGER"
+msgid "Tiger"
+msgstr "Hổ"
+
+msgctxt "BMP_TILES"
+msgid "Tiles"
+msgstr "Ô lát"
+
+msgctxt "BMP_WOODEN_FENCE"
+msgid "Wooden Fence"
+msgstr "Hàng rào gỗ"
+
+msgctxt "FileExtCheck|Checkbox_Tooltip"
+msgid "Enable the dialog again at Tools - Options - %PRODUCTNAME - General"
+msgstr "Bật lại hộp thoại ở Công cụ - Tùy chọn - %PRODUCTNAME - Chung"
+
+msgctxt "REG_ACCENTCOLOR"
+msgid "Accent color"
+msgstr "Màu nhấn"
+
+msgctxt "REG_ACTIVEBORDERCOLOR"
+msgid "Active border color"
+msgstr "Màu viền khi hoạt động"
+
+msgctxt "REG_ACTIVECOLOR"
+msgid "Active color"
+msgstr "Màu khi hoạt động"
+
+msgctxt "REG_ACTIVETEXTCOLOR"
+msgid "Active text color"
+msgstr "Màu chữ khi hoạt động"
+
+msgctxt "REG_APPBACKGROUND"
+msgid "Application background"
+msgstr "Nền ứng dụng"
+
+msgctxt "REG_AUTHOR1"
+msgid "Author1"
+msgstr "Tác giả 1"
+
+msgctxt "REG_AUTHOR2"
+msgid "Author2"
+msgstr "Tác giả 2"
+
+msgctxt "REG_AUTHOR3"
+msgid "Author3"
+msgstr "Tác giả 3"
+
+msgctxt "REG_AUTHOR4"
+msgid "Author4"
+msgstr "Tác giả 4"
+
+msgctxt "REG_AUTHOR5"
+msgid "Author5"
+msgstr "Tác giả 5"
+
+msgctxt "REG_AUTHOR6"
+msgid "Author6"
+msgstr "Tác giả 6"
+
+msgctxt "REG_AUTHOR7"
+msgid "Author7"
+msgstr "Tác giả 7"
+
+msgctxt "REG_AUTHOR8"
+msgid "Author8"
+msgstr "Tác giả 8"
+
+msgctxt "REG_AUTHOR9"
+msgid "Author9"
+msgstr "Tác giả 9"
+
+msgctxt "REG_BASECOLOR"
+msgid "Base color"
+msgstr "Màu gốc"
+
+msgctxt "REG_BASICCOMMENT"
+msgid "BASIC Comment"
+msgstr "Chú thích BASIC"
+
+msgctxt "REG_BASICEDITOR"
+msgid "BASIC Editor"
+msgstr "Trình soạn BASIC"
+
+msgctxt "REG_BASICERROR"
+msgid "BASIC Error"
+msgstr "Lỗi BASIC"
+
+msgctxt "REG_BASICIDENTIFIER"
+msgid "BASIC Identifier"
+msgstr "Định danh BASIC"
+
+msgctxt "REG_BASICKEYWORD"
+msgid "BASIC Keyword"
+msgstr "Từ khóa BASIC"
+
+msgctxt "REG_BASICNUMBER"
+msgid "BASIC Number"
+msgstr "Số BASIC"
+
+msgctxt "REG_BASICOPERATOR"
+msgid "BASIC Operator"
+msgstr "Toán tử BASIC"
+
+msgctxt "REG_BASICSTRING"
+msgid "BASIC String"
+msgstr "Chuỗi BASIC"
+
+msgctxt "REG_BUTTONCOLOR"
+msgid "Button color"
+msgstr "Màu nút"
+
+msgctxt "REG_BUTTONTEXTCOLOR"
+msgid "Button text color"
+msgstr "Màu chữ trên nút"
+
+msgctxt "REG_CALCCELLFOCUS"
+msgid "Cell focus"
+msgstr "Ô đang chọn"
+
+msgctxt "REG_CALCDBFOCUS"
+msgid "Table Style focus"
+msgstr "Ô đang chọn của kiểu bảng"
+
+msgctxt "REG_CALCDETECTIVEERROR"
+msgid "Detective error"
+msgstr "Lỗi dò tìm"
+
+msgctxt "REG_CALCGRID"
+msgid "Calc Grid"
+msgstr "Lưới Calc"
+
+msgctxt "REG_CALCHIDDENCOLROW"
+msgid "Hidden column/row"
+msgstr "Cột/hàng ẩn"
+
+msgctxt "REG_CALCNOTEBOOKBARCOLOR"
+msgid "Calc Notebookbar color"
+msgstr "Màu thanh tab của Calc"
+
+msgctxt "REG_CALCNOTESBACKGROUND"
+msgid "Notes background"
+msgstr "Nền ghi chú"
+
+msgctxt "REG_CALCPAGEBREAKAUTOMATIC"
+msgid "Automatic page breaks"
+msgstr "Ngắt trang tự động"
+
+msgctxt "REG_CALCPAGEBREAKMANUAL"
+msgid "Manual page breaks"
+msgstr "Ngắt trang thủ công"
+
+msgctxt "REG_CALCPROTECTEDBACKGROUND"
+msgid "Protected cells background"
+msgstr "Nền ô được bảo vệ"
+
+msgctxt "REG_CALCTEXT"
+msgid "Calc Text"
+msgstr "Chữ Calc"
+
+msgctxt "REG_CALCTEXTOVERFLOW"
+msgid "Text overflow indicator"
+msgstr "Dấu hiệu chữ bị tràn"
+
+msgctxt "REG_DISABLEDCOLOR"
+msgid "Disabled color"
+msgstr "Màu khi bị tắt"
+
+msgctxt "REG_DISABLEDTEXTCOLOR"
+msgid "Disabled text color"
+msgstr "Màu chữ khi bị tắt"
+
+msgctxt "REG_DOCBOUNDARIES"
+msgid "Document boundaries"
+msgstr "Đường biên tài liệu"
+
+msgctxt "REG_DOCCOLOR"
+msgid "Document background"
+msgstr "Nền tài liệu"
+
+msgctxt "REG_DRAWGRID"
+msgid "Draw Grid"
+msgstr "Lưới Draw"
+
+msgctxt "REG_DRAWNOTEBOOKBARCOLOR"
+msgid "Draw Notebookbar color"
+msgstr "Màu thanh tab của Draw"
+
+msgctxt "REG_FACECOLOR"
+msgid "Face color"
+msgstr "Màu bề mặt"
+
+msgctxt "REG_FIELDCOLOR"
+msgid "Field color"
+msgstr "Màu trường"
+
+msgctxt "REG_HTMLCOMMENT"
+msgid "Comment highlighting"
+msgstr "Tô sáng ghi chú"
+
+msgctxt "REG_HTMLKEYWORD"
+msgid "Keyword highlighting"
+msgstr "Tô sáng từ khóa"
+
+msgctxt "REG_HTMLSGML"
+msgid "SGML syntax highlighting"
+msgstr "Tô sáng cú pháp SGML"
+
+msgctxt "REG_HTMLUNKNOWN"
+msgid "Text Highlighting"
+msgstr "Tô sáng chữ"
+
+msgctxt "REG_IMPRESSNOTEBOOKBARCOLOR"
+msgid "Impress Notebookbar color"
+msgstr "Màu thanh tab của Impress"
+
+msgctxt "REG_INACTIVEBORDERCOLOR"
+msgid "Inactive border color"
+msgstr "Màu viền khi không hoạt động"
+
+msgctxt "REG_INACTIVECOLOR"
+msgid "Inactive color"
+msgstr "Màu khi không hoạt động"
+
+msgctxt "REG_INACTIVETEXTCOLOR"
+msgid "Inactive text color"
+msgstr "Màu chữ khi không hoạt động"
+
+msgctxt "REG_LINKS"
+msgid "Unvisited links"
+msgstr "Liên kết chưa xem"
+
+msgctxt "REG_LINKSVISITED"
+msgid "Visited links"
+msgstr "Liên kết đã xem"
+
+msgctxt "REG_MENUBARCOLOR"
+msgid "Menu bar color"
+msgstr "Màu thanh menu"
+
+msgctxt "REG_MENUBARHIGHLIGHTCOLOR"
+msgid "Menu bar highlight color"
+msgstr "Màu tô sáng thanh menu"
+
+msgctxt "REG_MENUBARHIGHLIGHTTEXTCOLOR"
+msgid "Menu bar highlight text color"
+msgstr "Màu chữ tô sáng thanh menu"
+
+msgctxt "REG_MENUBARTEXTCOLOR"
+msgid "Menu bar text color"
+msgstr "Màu chữ thanh menu"
+
+msgctxt "REG_MENUBORDERCOLOR"
+msgid "Menu border color"
+msgstr "Màu viền menu"
+
+msgctxt "REG_MENUCOLOR"
+msgid "Menu color"
+msgstr "Màu menu"
+
+msgctxt "REG_MENUHIGHLIGHTCOLOR"
+msgid "Menu highlight color"
+msgstr "Màu tô sáng menu"
+
+msgctxt "REG_MENUHIGHLIGHTTEXTCOLOR"
+msgid "Menu highlight text color"
+msgstr "Màu chữ tô sáng menu"
+
+msgctxt "REG_MENUTEXTCOLOR"
+msgid "Menu text color"
+msgstr "Màu chữ menu"
+
+msgctxt "REG_SEPARATORCOLOR"
+msgid "Separator color"
+msgstr "Màu đường phân cách"
+
+msgctxt "REG_SHADOW"
+msgid "Shadows"
+msgstr "Bóng"
+
+msgctxt "REG_SMARTTAGS"
+msgid "Smart tags"
+msgstr "Thẻ thông minh"
+
+msgctxt "REG_SPELL"
+msgid "Spelling mistakes"
+msgstr "Lỗi chính tả"
+
+msgctxt "REG_SQLCOMMENT"
+msgid "SQL Comment"
+msgstr "Chú thích SQL"
+
+msgctxt "REG_SQLIDENTIFIER"
+msgid "SQL Identifier"
+msgstr "Định danh SQL"
+
+msgctxt "REG_SQLKEYWORD"
+msgid "SQL Keyword"
+msgstr "Từ khóa SQL"
+
+msgctxt "REG_SQLNUMBER"
+msgid "SQL Number"
+msgstr "Số SQL"
+
+msgctxt "REG_SQLOPERATOR"
+msgid "SQL Operator"
+msgstr "Toán tử SQL"
+
+msgctxt "REG_SQLPARAMETER"
+msgid "SQL Parameter"
+msgstr "Tham số SQL"
+
+msgctxt "REG_SQLSTRING"
+msgid "SQL String"
+msgstr "Chuỗi SQL"
+
+msgctxt "REG_TABLEBOUNDARIES"
+msgid "Table boundaries"
+msgstr "Đường biên bảng"
+
+msgctxt "REG_WINDOWCOLOR"
+msgid "Window color"
+msgstr "Màu cửa sổ"
+
+msgctxt "REG_WINDOWTEXTCOLOR"
+msgid "Window text color"
+msgstr "Màu chữ cửa sổ"
+
+msgctxt "REG_WRITERBASELINEGRID"
+msgid "Baseline grid"
+msgstr "Lưới đường cơ sở"
+
+msgctxt "REG_WRITERFIELDSHADINGS"
+msgid "Field shadings"
+msgstr "Tô nền trường"
+
+msgctxt "REG_WRITERHEADERFOOTERMARK"
+msgid "Header and footer delimiter"
+msgstr "Dấu phân cách đầu và chân trang"
+
+msgctxt "REG_WRITERIDXSHADINGS"
+msgid "Index and table shadings"
+msgstr "Tô nền chỉ mục và bảng"
+
+msgctxt "REG_WRITERNONPRINTCHARS"
+msgid "Non-printable characters"
+msgstr "Ký tự không in"
+
+msgctxt "REG_WRITERNOTEBOOKBARCOLOR"
+msgid "Writer Notebookbar color"
+msgstr "Màu thanh tab của Writer"
+
+msgctxt "REG_WRITERPAGEBREAKS"
+msgid "Page and column breaks"
+msgstr "Ngắt trang và ngắt cột"
+
+msgctxt "REG_WRITERSECTIONBOUNDARIES"
+msgid "Section boundaries"
+msgstr "Đường biên vùng"
+
+msgctxt "REG_WRITERTEXTGRID"
+msgid "Text grid"
+msgstr "Lưới chữ"
+
+msgctxt "RID_CUISTR_ESPERANTO_HATS"
+msgid "Replace x’s with circumflexes in Esperanto text"
+msgstr "Thay x bằng dấu mũ trong văn bản tiếng Esperanto"
+
+msgctxt "RID_CUISTR_KEY_DOCUMENT_THEME_PATH"
+msgid "Document Theme"
+msgstr "Chủ đề tài liệu"
+
+msgctxt "RID_CUISTR_ROTATION_SCALING"
+msgid "Rotation / Scaling"
+msgstr "Xoay / Co giãn"
+
+msgctxt "RID_CUISTR_SCALING"
+msgid "Scaling"
+msgstr "Co giãn"
+
+msgctxt "RID_CUI_UIMODES"
+msgid "Standard user interface but with single-line toolbar. Intended for use on small screens."
+msgstr "Giao diện chuẩn nhưng thanh công cụ một dòng. Dành cho màn hình nhỏ."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "Standard user interface with expanded sidebar. Expert users who want to quickly change many different properties are advised to use this UI."
+msgstr "Giao diện chuẩn với thanh bên mở rộng. Dành cho người dùng thành thạo muốn đổi nhanh nhiều thuộc tính."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "Standard user interface with menu, toolbar, and collapsed sidebar. Intended for users who are familiar with the classic interface."
+msgstr "Giao diện chuẩn với menu, thanh công cụ và thanh bên thu gọn. Dành cho người quen giao diện cổ điển."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Contextual Groups interface focuses on beginners. It exposes the most frequently used functions on groups with the core action as large icon and a couple of small additional features. All functions have a label. Depending on the context, an additional section provides access to those functions."
+msgstr "Giao diện Nhóm theo ngữ cảnh dành cho người mới. Các chức năng hay dùng được xếp thành nhóm, với thao tác chính là biểu tượng lớn kèm vài tính năng phụ nhỏ. Mọi chức năng đều có nhãn. Tùy ngữ cảnh, sẽ có thêm một phần để dùng các chức năng đó."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Contextual Single interface shows functions in a single-line toolbar with context-dependent content."
+msgstr "Giao diện Đơn theo ngữ cảnh hiện các chức năng trên thanh công cụ một dòng, nội dung thay đổi theo ngữ cảnh."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Groupedbar interface provides access to functions in groups, with icons for most-frequently used features, and dropdown menus for others. This compact variant favors vertical space."
+msgstr "Giao diện Thanh nhóm đưa chức năng vào các nhóm, có biểu tượng cho tính năng hay dùng và menu thả xuống cho phần còn lại. Bản gọn này tiết kiệm chiều dọc."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Groupedbar interface provides access to functions in groups, with icons for most-frequently used features, and dropdown menus for others. This full variant favors functions and is slightly larger than others."
+msgstr "Giao diện Thanh nhóm đưa chức năng vào các nhóm, có biểu tượng cho tính năng hay dùng và menu thả xuống cho phần còn lại. Bản đầy đủ này ưu tiên chức năng và lớn hơn các bản khác một chút."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Tabbed Compact variant aims to be familiar with the Microsoft Office interface, yet occupying less space for smaller screens."
+msgstr "Bản Tab gọn giống giao diện Microsoft Office nhưng chiếm ít chỗ hơn, hợp với màn hình nhỏ."
+
+msgctxt "RID_CUI_UIMODES"
+msgid "The Tabbed user interface is the most similar to the Ribbons used in Microsoft Office. It organizes functions in tabs and makes the main menu obsolete."
+msgstr "Giao diện Tab giống nhất với Ribbon của Microsoft Office. Chức năng được xếp vào các thẻ, không cần menu chính."
+
+msgctxt "RID_SVXSTR_CHG_PDF"
+msgid "PDF to %PRODUCTNAME Draw"
+msgstr "PDF sang %PRODUCTNAME Draw"
+
+msgctxt "RID_SVXSTR_CHG_SMARTART"
+msgid "SmartArt to %PRODUCTNAME shapes"
+msgstr "SmartArt sang hình %PRODUCTNAME"
+
+msgctxt "RID_SVXSTR_CHG_VISIO"
+msgid "Visio to %PRODUCTNAME Draw"
+msgstr "Visio sang %PRODUCTNAME Draw"
+
+msgctxt "RID_SVXSTR_OPT_DICT_SEARCH_PLACEHOLDER"
+msgid "Type to search..."
+msgstr "Gõ để tìm..."
+
+msgctxt "RID_SVXSTR_UI_APPLY"
+msgid "Apply to %MODULE"
+msgstr "Áp dụng cho %MODULE"
+
+msgctxt "STR_AVOID_BACKGROUND_IMAGES"
+msgid "Check if the document contains background images."
+msgstr "Kiểm tra tài liệu có ảnh nền không."
+
+msgctxt "STR_AVOID_EMPTY_NUM_PARA"
+msgid "Check if document contains new empty lines between numbered paragraphs."
+msgstr "Kiểm tra tài liệu có dòng trống chen giữa các đoạn đánh số không."
+
+msgctxt "STR_AVOID_ENDNOTES"
+msgid "Check if the document contains endnotes."
+msgstr "Kiểm tra tài liệu có chú thích cuối không."
+
+msgctxt "STR_AVOID_FAKE_CAPTIONS"
+msgid "Check if the document contains simulated captions."
+msgstr "Kiểm tra tài liệu có chú thích ảnh giả lập không."
+
+msgctxt "STR_AVOID_FAKE_FOOTNOTES"
+msgid "Check if the document contains simulated footnotes."
+msgstr "Kiểm tra tài liệu có cước chú giả lập không."
+
+msgctxt "STR_AVOID_FOOTNOTES"
+msgid "Check if the document contains footnotes."
+msgstr "Kiểm tra tài liệu có cước chú không."
+
+msgctxt "STR_AVOID_NEWLINES_SPACE"
+msgid "Check if document contains new lines to create space."
+msgstr "Kiểm tra tài liệu có dùng dòng trống để tạo khoảng cách không."
+
+msgctxt "STR_AVOID_SPACES_SPACE"
+msgid "Check if document contains repeated spaces."
+msgstr "Kiểm tra tài liệu có nhiều dấu cách liên tiếp không."
+
+msgctxt "STR_AVOID_TABS_FORMATTING"
+msgid "Check if document contains tabs for formatting."
+msgstr "Kiểm tra tài liệu có dùng tab để định dạng không."
+
+msgctxt "STR_CONTENT_CONTROL_IN_HEADER"
+msgid "Check if the document contains content controls in header or footer."
+msgstr "Kiểm tra tài liệu có điều khiển nội dung trong đầu/chân trang không."
+
+msgctxt "STR_CTRL_MAC"
+msgid "⌃ Ctrl"
+msgstr "⌃ Ctrl"
+
+msgctxt "STR_DOCUMENT_DEFAULT_LANGUAGE"
+msgid "Check if a default language is set for the document."
+msgstr "Kiểm tra tài liệu đã đặt ngôn ngữ mặc định chưa."
+
+msgctxt "STR_DOCUMENT_TITLE"
+msgid "Check if the document title is set."
+msgstr "Kiểm tra tài liệu đã đặt tựa đề chưa."
+
+msgctxt "STR_FAKE_NUMBERING"
+msgid "Check if the document contains simulated numbering."
+msgstr "Kiểm tra tài liệu có đánh số giả lập không."
+
+msgctxt "STR_FLOATING_TEXT"
+msgid "Check if all Frames/Text boxes are anchored “As Character”."
+msgstr "Kiểm tra mọi khung/hộp văn bản đã neo “Như ký tự” chưa."
+
+msgctxt "STR_FONTWORKS"
+msgid "Check if the document contains fontwork objects."
+msgstr "Kiểm tra tài liệu có đối tượng chữ nghệ thuật không."
+
+msgctxt "STR_HEADINGS_NOT_IN_ORDER"
+msgid "Check if the outline levels of all headings are in sequential order."
+msgstr "Kiểm tra cấp dàn ý của mọi tiêu đề có tuần tự không."
+
+msgctxt "STR_HEADING_IN_TABLE"
+msgid "Check if all tables contain headings."
+msgstr "Kiểm tra mọi bảng có tiêu đề chưa."
+
+msgctxt "STR_HEADING_ORDER"
+msgid "Check if the headings are in correct order."
+msgstr "Kiểm tra các tiêu đề có đúng thứ tự không."
+
+msgctxt "STR_HEADING_START"
+msgid "Check if heading order starts with level 1."
+msgstr "Kiểm tra thứ tự tiêu đề có bắt đầu từ cấp 1 không."
+
+msgctxt "STR_HYPERLINK_NO_NAME"
+msgid "Check if the hyperlink has an alternative name set."
+msgstr "Kiểm tra siêu liên kết đã đặt tên thay thế chưa."
+
+msgctxt "STR_HYPERLINK_TEXT_IS_LINK"
+msgid "Check if the hyperlink text is the same as the link address."
+msgstr "Kiểm tra chữ của siêu liên kết có trùng với địa chỉ liên kết không."
+
+msgctxt "STR_HYPERLINK_TEXT_IS_SHORT"
+msgid "Check if the hyperlink text is too short."
+msgstr "Kiểm tra chữ của siêu liên kết có quá ngắn không."
+
+msgctxt "STR_INPUTDIALOG_NEWDIALOGLABEL"
+msgid "Please enter a name for the new dialog:"
+msgstr "Hãy nhập tên cho hộp thoại mới:"
+
+msgctxt "STR_INPUTDIALOG_NEWLIBRARYLABEL"
+msgid "Please enter a name for the new library:"
+msgstr "Hãy nhập tên cho thư viện mới:"
+
+msgctxt "STR_INPUTDIALOG_NEWMACROLABEL"
+msgid "Please enter a name for the new macro:"
+msgstr "Hãy nhập tên cho vĩ lệnh mới:"
+
+msgctxt "STR_INPUTDIALOG_NEWMACROTITLE"
+msgid "New Macro"
+msgstr "Vĩ lệnh mới"
+
+msgctxt "STR_INPUTDIALOG_NEWMODULELABEL"
+msgid "Please enter a name for the new module:"
+msgstr "Hãy nhập tên cho mô-đun mới:"
+
+msgctxt "STR_INPUTDIALOG_RENAMEDIALOGLABEL"
+msgid "Please enter a name to rename the dialog:"
+msgstr "Hãy nhập tên mới cho hộp thoại:"
+
+msgctxt "STR_INPUTDIALOG_RENAMEDIALOGTITLE"
+msgid "Rename Dialog"
+msgstr "Đổi tên hộp thoại"
+
+msgctxt "STR_INPUTDIALOG_RENAMELIBRARYLABEL"
+msgid "Please enter a name to rename the library:"
+msgstr "Hãy nhập tên mới cho thư viện:"
+
+msgctxt "STR_INPUTDIALOG_RENAMELIBRARYTITLE"
+msgid "Rename Library"
+msgstr "Đổi tên thư viện"
+
+msgctxt "STR_INPUTDIALOG_RENAMEMACROLABEL"
+msgid "Please enter a name to rename the macro:"
+msgstr "Hãy nhập tên mới cho vĩ lệnh:"
+
+msgctxt "STR_INPUTDIALOG_RENAMEMACROTITLE"
+msgid "Rename Macro"
+msgstr "Đổi tên vĩ lệnh"
+
+msgctxt "STR_INPUTDIALOG_RENAMEMODULELABEL"
+msgid "Please enter a name to rename the module:"
+msgstr "Hãy nhập tên mới cho mô-đun:"
+
+msgctxt "STR_INPUTDIALOG_RENAMEMODULETITLE"
+msgid "Rename Module"
+msgstr "Đổi tên mô-đun"
+
+msgctxt "STR_LINKED_GRAPHIC"
+msgid "Check if the Graphic object is referenced as “LINK”."
+msgstr "Kiểm tra đối tượng ảnh có được tham chiếu dạng “LINK” không."
+
+msgctxt "STR_LINK_TEXT_IS_NOT_NESTED"
+msgid "Check if links and reference fields are used in the header or footer."
+msgstr "Kiểm tra có dùng liên kết và trường tham chiếu trong đầu/chân trang không."
+
+msgctxt "STR_MODULE"
+msgid "Module"
+msgstr "Mô-đun"
+
+msgctxt "STR_NON_INTERACTIVE_FORMS"
+msgid "Check if the document contains interactive input fields."
+msgstr "Kiểm tra tài liệu có trường nhập tương tác không."
+
+msgctxt "STR_NO_ALT_GRAPHIC"
+msgid "Check if the Graphic Object has an alternative name or description."
+msgstr "Kiểm tra đối tượng ảnh có tên hoặc mô tả thay thế không."
+
+msgctxt "STR_NO_ALT_OLE"
+msgid "Check if the OLE object has an alternative name or description."
+msgstr "Kiểm tra đối tượng OLE có tên hoặc mô tả thay thế không."
+
+msgctxt "STR_NO_ALT_SHAPE"
+msgid "Check if the Shape Object has an alternative name or description."
+msgstr "Kiểm tra đối tượng hình có tên hoặc mô tả thay thế không."
+
+msgctxt "STR_SELECTEDENTRYNOTFOUND"
+msgid "The selected entry doesn't exist. It will be removed from the list."
+msgstr "Mục đã chọn không tồn tại. Nó sẽ bị gỡ khỏi danh sách."
+
+msgctxt "STR_SHIFT"
+msgid "⇧ Shift"
+msgstr "⇧ Shift"
+
+msgctxt "STR_STYLE_NO_LANGUAGE"
+msgid "Check if styles have a language set."
+msgstr "Kiểm tra các kiểu đã đặt ngôn ngữ chưa."
+
+msgctxt "STR_TABLE_FORMATTING"
+msgid "Check if document contains empty table cells for formatting."
+msgstr "Kiểm tra tài liệu có ô bảng trống dùng để định dạng không."
+
+msgctxt "STR_TABLE_MERGE_SPLIT"
+msgid "Check if the Table object contains merges or splits."
+msgstr "Kiểm tra bảng có ô gộp hoặc tách không."
+
+msgctxt "STR_TEXT_BLINKING"
+msgid "Check if the document contains blinking text."
+msgstr "Kiểm tra tài liệu có chữ nhấp nháy không."
+
+msgctxt "STR_TEXT_CONTRAST"
+msgid "Check if text contrast is high enough."
+msgstr "Kiểm tra độ tương phản của chữ có đủ cao không."
+
+msgctxt "STR_TEXT_FORMATTING_CONVEYS_MEANING"
+msgid "Check if the document contains direct formatting."
+msgstr "Kiểm tra tài liệu có định dạng trực tiếp không."
+
+msgctxt "TipOfTheDay|Checkbox_Tooltip"
+msgid "Enable the dialog again at Tools - Options - %PRODUCTNAME - General, or Help - Show Tip of the Day"
+msgstr "Bật lại hộp thoại ở Công cụ - Tùy chọn - %PRODUCTNAME - Chung, hoặc Trợ giúp - Hiện mẹo trong ngày"
+
+msgctxt "UITabPage|radiobutton3"
+msgid "Single Toolbar"
+msgstr "Thanh công cụ đơn"
+
+msgctxt "UITabPage|radiobutton9"
+msgid "Contextual Groups"
+msgstr "Nhóm theo ngữ cảnh"
+
+msgctxt "aboutconfigdialog|modifiedButton"
+msgid "Show only modified preferences"
+msgstr "Chỉ hiện các thiết lập đã sửa"
+
+msgctxt "additionsEntry|ratingLabel"
+msgid "Rating:"
+msgstr "Đánh giá:"
+
+msgctxt "appearancetabpage|customizationslb"
+msgid "Customizations"
+msgstr "Tùy biến"
+
+msgctxt "appearancetabpage|libreofficethemeslb"
+msgid "%PRODUCTNAME Themes"
+msgstr "Chủ đề %PRODUCTNAME"
+
+msgctxt "appearancetabpage|registrycolorslist"
+msgid "Items"
+msgstr "Mục"
+
+msgctxt "appearancetabpage|resetallbtn"
+msgid "Reset All"
+msgstr "Đặt lại tất cả"
+
+msgctxt "appearancetabpage|showindocumentchkbtn"
+msgid "Show in Document"
+msgstr "Hiện trong tài liệu"
+
+msgctxt "appearance|enableapptheming"
+msgid "Enable application theming"
+msgstr "Bật chủ đề cho ứng dụng"
+
+msgctxt "appearance|enableapptheming"
+msgid "Use bitmap for application background"
+msgstr "Dùng ảnh làm nền ứng dụng"
+
+msgctxt "appearance|enableapptheming"
+msgid "Use white document background"
+msgstr "Dùng nền tài liệu màu trắng"
+
+msgctxt "appearance|iconsdropdown"
+msgid "Breeze"
+msgstr "Breeze"
+
+msgctxt "appearance|iconsdropdown"
+msgid "Sifr"
+msgstr "Sifr"
+
+msgctxt "appearance|lbTabPosition"
+msgid "Tab position:"
+msgstr "Vị trí tab:"
+
+msgctxt "appearance|notebookbariconsizelbl"
+msgid "Notebookbar"
+msgstr "Thanh tab"
+
+msgctxt "appearance|rbHorizontal"
+msgid "Horizontal on top"
+msgstr "Nằm ngang ở trên"
+
+msgctxt "appearance|rbVertical"
+msgid "Vertical at the side"
+msgstr "Nằm dọc ở cạnh"
+
+msgctxt "appearance|toolbariconsizelbl"
+msgid "Toolbar"
+msgstr "Thanh công cụ"
+
+msgctxt "borderpage|label16"
+msgid "_Thickness:"
+msgstr "Độ dày (_T):"
+
+msgctxt "croppage|uncrop"
+msgid "Reset Crop"
+msgstr "Đặt lại cắt xén"
+
+msgctxt "cuiimapdlg|label4"
+msgid "Alt _Text:"
+msgstr "_Văn bản thay thế:"
+
+msgctxt "dbregisterpage|removeembedded"
+msgid "_Remove Embedded Database"
+msgstr "_Gỡ cơ sở dữ liệu nhúng"
+
+msgctxt "hyperlinkinternetpage|label2"
+msgid "Hyperlink Settings"
+msgstr "Thiết lập siêu liên kết"
+
+msgctxt "hyperlinkinternetpage|removequerystring"
+msgid "Remove _query string"
+msgstr "_Bỏ chuỗi truy vấn"
+
+msgctxt "hyperlinkinternetpage|target_label"
+msgid "Link:"
+msgstr "Liên kết:"
+
+msgctxt "imagetabpage|scaletsb"
+msgid "As percentage of the parent"
+msgstr "Theo phần trăm của mục cha"
+
+msgctxt "imagetabpage|tileofflb"
+msgid "Tiling Offset Type"
+msgstr "Kiểu dịch ô lát"
+
+msgctxt "imagetabpage|tileoffmtr"
+msgid "Tiling Offset Value"
+msgstr "Giá trị dịch ô lát"
+
+msgctxt "linestyletabpage|CBX_SYNCHRONIZE"
+msgid "_Fit to line thickness"
+msgstr "_Vừa độ dày đường"
+
+msgctxt "listdialog|ListDialog"
+msgid "Edit List"
+msgstr "Sửa danh sách"
+
+msgctxt "macromanagerdialog|MacroManagerDialog"
+msgid "Macro Manager"
+msgstr "Quản lý vĩ lệnh"
+
+msgctxt "macromanagerdialog|newdialog"
+msgid "New Dialog..."
+msgstr "Hộp thoại mới..."
+
+msgctxt "macromanagerdialog|newlibrary"
+msgid "New Library..."
+msgstr "Thư viện mới..."
+
+msgctxt "macromanagerdialog|newmodule"
+msgid "New Module..."
+msgstr "Mô-đun mới..."
+
+msgctxt "macromanagerdialog|scriptcontainerlistboxlabel"
+msgid "Libraries/Modules/Dialogs"
+msgstr "Thư viện/Mô-đun/Hộp thoại"
+
+msgctxt "macromanagerdialog|scriptslistboxlabel"
+msgid "Existing macros in:"
+msgstr "Vĩ lệnh có trong:"
+
+msgctxt "numberdialog|NumberDialog"
+msgid "Enter Number"
+msgstr "Nhập số"
+
+msgctxt "numberingformatpage|localeft"
+msgid "_Locale"
+msgstr "_Vùng miền"
+
+msgctxt "numberingoptionspage|islegal"
+msgid "All sublevels Arabic"
+msgstr "Mọi cấp con dùng số Ả Rập"
+
+msgctxt "objecttitledescdialog|ObjectTitleDescDialog"
+msgid "Alt Text"
+msgstr "Văn bản thay thế"
+
+msgctxt "objecttitledescdialog|desc_label"
+msgid "_Alt Text:"
+msgstr "_Văn bản thay thế:"
+
+msgctxt "objecttitledescdialog|desc_label|tooltip_text"
+msgid "Give longer explanation of non-text content that is too complex to be described briefly in “Text”"
+msgstr "Giải thích dài hơn cho nội dung không phải văn bản quá phức tạp để mô tả ngắn trong “Văn bản”"
+
+msgctxt "odfversion"
+msgid "Some companies or organizations may require ODF documents in the ODF 1.0/1.1/1.2 or ODF 1.3 format. You can select these format to save in the listbox. These older formats cannot store all new features, so the new format ODF 1.4 (Extended) is recommended where possible."
+msgstr "Một số công ty hoặc tổ chức có thể yêu cầu tài liệu ODF ở định dạng ODF 1.0/1.1/1.2 hoặc ODF 1.3. Bạn có thể chọn các định dạng này để lưu trong danh sách. Các định dạng cũ không lưu được mọi tính năng mới, vì vậy nên dùng định dạng mới ODF 1.4 (mở rộng) khi có thể."
+
+msgctxt "optaccessibilitypage|animatedgraphiclabel"
+msgid "Allow animated images:"
+msgstr "Cho phép ảnh động:"
+
+msgctxt "optaccessibilitypage|animatedotherslabel"
+msgid "Allow other animations:"
+msgstr "Cho phép các hoạt hình khác:"
+
+msgctxt "optaccessibilitypage|animatedtextlabel"
+msgid "Allow animated text:"
+msgstr "Cho phép chữ chuyển động:"
+
+msgctxt "optaccessibilitypage|label11"
+msgid "Accessibility Check Options"
+msgstr "Tùy chọn kiểm tra trợ năng"
+
+msgctxt "optappearancepage|moreicons"
+msgid "Add more icons."
+msgstr "Thêm biểu tượng."
+
+msgctxt "optappearancepage|morethemes"
+msgid "Add more themes."
+msgstr "Thêm chủ đề."
+
+msgctxt "optcompatpage|default"
+msgid "Enable _all"
+msgstr "_Bật tất cả"
+
+msgctxt "optgeneralpage|filedlg"
+msgid "U_se %PRODUCTNAME color dialog"
+msgstr "Dùng hộp thoại màu của %PRODUCTNAME"
+
+msgctxt "optgeneralpage|filedlg"
+msgid "_Use %PRODUCTNAME open/save dialogs"
+msgstr "_Dùng hộp thoại mở/lưu của %PRODUCTNAME"
+
+msgctxt "optlanguagespage|asian"
+msgid "Asian:"
+msgstr "Á Đông:"
+
+msgctxt "optlanguagespage|complex"
+msgid "Complex text layout:"
+msgstr "Bố trí văn bản phức tạp:"
+
+msgctxt "optlanguagespage|useinputlanguage"
+msgid "Apply s_ystem input language to new text"
+msgstr "Áp dụng ngôn ngữ nhập của hệ thống cho văn bản mới (_Y)"
+
+msgctxt "optonlineupdatepage|enableMar"
+msgid "Enable au_tomatic update"
+msgstr "_Bật tự động cập nhật"
+
+msgctxt "optonlineupdatepage|labelMar"
+msgid "Automatic Update"
+msgstr "Tự động cập nhật"
+
+msgctxt "optsavepage|backupintodocumentfolder"
+msgid "Place backup in same folder as document"
+msgstr "Lưu bản sao dự phòng cùng thư mục với tài liệu"
+
+msgctxt "optsavepage|odfversion"
+msgid "1.3 Extended"
+msgstr "1.3 mở rộng"
+
+msgctxt "optsavepage|odfversion"
+msgid "1.4 Extended (recommended)"
+msgstr "1.4 mở rộng (nên dùng)"
+
+msgctxt "optsavepage|odfwarning_label"
+msgid "Not using ODF 1.4 Extended may cause information to be lost."
+msgstr "Không dùng ODF 1.4 mở rộng có thể làm mất thông tin."
+
+msgctxt "optsavepage|userautosave"
+msgid "Automatically save the document instead"
+msgstr "Tự động lưu tài liệu thay vào đó"
+
+msgctxt "optsecuritypage|label11"
+msgid "Select custom certificate manager executable. Note that %PRODUCTNAME tries to locate installed ones automatically."
+msgstr "Chọn chương trình quản lý chứng nhận tùy chỉnh. Lưu ý %PRODUCTNAME sẽ tự tìm các chương trình đã cài."
+
+msgctxt "optuserpage|contact_informationlabel"
+msgid "Contact Information"
+msgstr "Thông tin liên hệ"
+
+msgctxt "optuserpage|cryptographylabel"
+msgid "ODF Cryptography"
+msgstr "Mật mã ODF"
+
+msgctxt "optuserpage|encryptionkey"
+msgid "No key"
+msgstr "Không có khóa"
+
+msgctxt "optuserpage|encryptionkeylabel"
+msgid "OpenPGP encryption _key:"
+msgstr "_Khóa mã hóa OpenPGP:"
+
+msgctxt "optuserpage|encrypttoself"
+msgid "When _encrypting documents, always encrypt to self"
+msgstr "_Khi mã hóa tài liệu, luôn mã hóa cho chính mình"
+
+msgctxt "optuserpage|identificationlabel"
+msgid "Identification"
+msgstr "Nhận dạng"
+
+msgctxt "optuserpage|removeencryptionkey"
+msgid "Clear Encryption Key"
+msgstr "Xóa khóa mã hóa"
+
+msgctxt "optuserpage|removesigningkey"
+msgid "Clear Signing Key"
+msgstr "Xóa khóa ký"
+
+msgctxt "optuserpage|signingkey"
+msgid "No key"
+msgstr "Không có khóa"
+
+msgctxt "optuserpage|signingkeylabel"
+msgid "_Signing key:"
+msgstr "_Khóa ký:"
+
+msgctxt "optuserpage|usefordocprop"
+msgid "_Use data for document properties"
+msgstr "_Dùng dữ liệu cho thuộc tính tài liệu"
+
+msgctxt "optviewpage|forceskiagpu"
+msgid "Force Skia hardware acceleration"
+msgstr "Bắt buộc tăng tốc phần cứng Skia"
+
+msgctxt "optviewpage|forceskia|tooltip_text"
+msgid "Requires restart. Enabling this will enable the use of Skia hardware acceleration."
+msgstr "Cần khởi động lại. Bật mục này sẽ dùng tăng tốc phần cứng Skia."
+
+msgctxt "pageformatpage|checkResizeAllPages"
+msgid "Resize all pages"
+msgstr "Đổi cỡ mọi trang"
+
+msgctxt "pageformatpage|drawingareaPageDirection-atkobject"
+msgid "Page Direction"
+msgstr "Hướng trang"
+
+msgctxt "paragalignpage|checkCB_AUTOTEXTDIRECTION"
+msgid "Automatically set direction"
+msgstr "Tự đặt hướng"
+
+msgctxt "paragalignpage|labelDesired"
+msgid "Desired"
+msgstr "Mong muốn"
+
+msgctxt "paragalignpage|labelFL_JUSTIFICATION"
+msgid "Justification"
+msgstr "Căn đều"
+
+msgctxt "paragalignpage|labelGlyphScaling"
+msgid "_Glyph scaling:"
+msgstr "_Co giãn nét chữ:"
+
+msgctxt "paragalignpage|labelLetterSpacing"
+msgid "_Letter spacing:"
+msgstr "_Giãn cách chữ:"
+
+msgctxt "paragalignpage|labelST_LEFTALIGN_ASIAN"
+msgid "Force _Left/Top"
+msgstr "Ép trái/trên (_L)"
+
+msgctxt "paragalignpage|labelST_RIGHTALIGN_ASIAN"
+msgid "Force R_ight/Bottom"
+msgstr "Ép phải/dưới"
+
+msgctxt "paragalignpage|labelWordSpacing"
+msgid "_Word spacing:"
+msgstr "_Giãn cách từ:"
+
+msgctxt "paragalignpage|radioBTN_LEFTALIGN"
+msgid "Force _Left"
+msgstr "Ép trái (_L)"
+
+msgctxt "paragalignpage|radioBTN_RIGHTALIGN"
+msgid "Force R_ight"
+msgstr "Ép phải"
+
+msgctxt "paraindentspacing|comboLB_LINEDIST"
+msgid "Line Spacing Type"
+msgstr "Kiểu giãn dòng"
+
+msgctxt "paraindentspacing|spinED_BLANK"
+msgid "Line Spacing Value"
+msgstr "Giá trị giãn dòng"
+
+msgctxt "paraindentspacing|spinED_LINEDISTMETRIC"
+msgid "Line Spacing Value"
+msgstr "Giá trị giãn dòng"
+
+msgctxt "paraindentspacing|spinED_LINEDISTPERCENT"
+msgid "Line Spacing Value"
+msgstr "Giá trị giãn dòng"
+
+msgctxt "paralignpage|checkParaComposer"
+msgid "Paragraph Composer"
+msgstr "Bộ soạn đoạn văn"
+
+msgctxt "paratabspage|drawingareaWIN_TABCENTER-atkobject"
+msgid "Center tab preview"
+msgstr "Xem trước tab giữa"
+
+msgctxt "paratabspage|drawingareaWIN_TABDECIMAL-atkobject"
+msgid "Decimal tab preview"
+msgstr "Xem trước tab thập phân"
+
+msgctxt "paratabspage|drawingareaWIN_TABLEFT-atkobject"
+msgid "Left tab preview"
+msgstr "Xem trước tab trái"
+
+msgctxt "paratabspage|drawingareaWIN_TABRIGHT-atkobject"
+msgid "Right tab preview"
+msgstr "Xem trước tab phải"
+
+msgctxt "password|passlevelbar-atkobject"
+msgid "Password Level Bar"
+msgstr "Thanh mức độ mật khẩu"
+
+msgctxt "password|ropasslevelbar-atkobject"
+msgid "Password Level Bar"
+msgstr "Thanh mức độ mật khẩu"
+
+msgctxt "password|togglebt1-atkobject"
+msgid "Show characters"
+msgstr "Hiện ký tự"
+
+msgctxt "password|togglebt2-atkobject"
+msgid "Show characters"
+msgstr "Hiện ký tự"
+
+msgctxt "password|togglebt3-atkobject"
+msgid "Show characters"
+msgstr "Hiện ký tự"
+
+msgctxt "password|togglebt4-atkobject"
+msgid "Show characters"
+msgstr "Hiện ký tự"
+
+msgctxt "pickbulletpage|changeBulletBtn"
+msgid "Change Bullet"
+msgstr "Đổi dấu đầu dòng"
+
+msgctxt "positionpage|label25"
+msgid "Optical Font Sizing"
+msgstr "Cỡ chữ quang học"
+
+msgctxt "positionpage|nohyphenation"
+msgid "Exclude from hyphenation"
+msgstr "Không gạch nối từ"
+
+msgctxt "positionpage|opticalsizing"
+msgid "Auto"
+msgstr "Tự động"
+
+msgctxt "positionpage|opticalsizing"
+msgid "Enable optical font sizing based on font's point size for fonts that support it"
+msgstr "Bật cỡ chữ quang học theo cỡ điểm (với phông hỗ trợ)"
+
+msgctxt "rotationtabpage|pivot_location_label"
+msgid "Pivot Location"
+msgstr "Vị trí bảng tổng hợp"
+
+msgctxt "rotationtabpage|wheel_frame"
+msgid "Rotation Wheel"
+msgstr "Bánh xoay"
+
+msgctxt "screenshotannotationdialog|copy"
+msgid "C_opy Image"
+msgstr "Sao chép ảnh"
+
+msgctxt "securityoptionsdialog|blockuntrusted"
+msgid "Disable active contents for OLE Objects, DDE and OLE Automation."
+msgstr "Tắt nội dung chủ động cho đối tượng OLE, DDE và OLE Automation."
+
+msgctxt "securityoptionsdialog|docproperties"
+msgid "Keep document user information"
+msgstr "Giữ thông tin người dùng của tài liệu"
+
+msgctxt "securityoptionsdialog|documentversion"
+msgid "Keep document version information"
+msgstr "Giữ thông tin phiên bản của tài liệu"
+
+msgctxt "securityoptionsdialog|label3"
+msgid "Warn if document contains recorded changes, versions or notes:"
+msgstr "Cảnh báo nếu tài liệu có thay đổi đã ghi, phiên bản hoặc ghi chú:"
+
+msgctxt "securityoptionsdialog|noteauthor"
+msgid "Keep author name and date of notes"
+msgstr "Giữ tên tác giả và ngày của ghi chú"
+
+msgctxt "securityoptionsdialog|printersettings"
+msgid "Keep printer settings"
+msgstr "Giữ thiết lập máy in"
+
+msgctxt "securityoptionsdialog|redlineinfo"
+msgid "Keep track changes information"
+msgstr "Giữ thông tin theo dõi thay đổi"
+
+msgctxt "textflowpage|checkAcrossParagraph"
+msgid "Last full line of paragraph"
+msgstr "Dòng đầy đủ cuối cùng của đoạn"
+
+msgctxt "textflowpage|checkAcrossSpread"
+msgid "Spread"
+msgstr "Trang đôi"
+
+msgctxt "textflowpage|checkMoveLine"
+msgid "Move Line"
+msgstr "Di chuyển dòng"
+
+msgctxt "textflowpage|checkNoCaps"
+msgid "Hyphenate words in _CAPS"
+msgstr "_Gạch nối từ VIẾT HOA"
+
+msgctxt "textflowpage|checkNoLastWord"
+msgid "Hyphenate last word"
+msgstr "Gạch nối từ cuối"
+
+msgctxt "textflowpage|checkOrphan"
+msgid "Minimum number of lines in a paragraph before a page break."
+msgstr "Số dòng tối thiểu của đoạn trước khi ngắt trang."
+
+msgctxt "textflowpage|checkSplitPara"
+msgid "_Allow to split paragraph"
+msgstr "_Cho phép tách đoạn"
+
+msgctxt "textflowpage|checkWidow"
+msgid "Minimum number of lines in a paragraph in the first page after the break."
+msgstr "Số dòng tối thiểu của đoạn ở trang đầu sau khi ngắt."
+
+msgctxt "textflowpage|labelColumnEndZone"
+msgid "Column end _zone:"
+msgstr "_Vùng cuối cột:"
+
+msgctxt "textflowpage|labelCompoundLineBegin"
+msgid "C_ompound characters at line begin"
+msgstr "Ký tự ghép ở đầu dòng"
+
+msgctxt "textflowpage|labelCompoundLineEnd"
+msgid "C_ompound characters at line end"
+msgstr "Ký tự ghép ở cuối dòng"
+
+msgctxt "textflowpage|labelHyphenAcross"
+msgid "Hyphenation across"
+msgstr "Gạch nối qua"
+
+msgctxt "textflowpage|labelOptions"
+msgid "Split Options"
+msgstr "Tùy chọn tách"
+
+msgctxt "textflowpage|labelPageEndZone"
+msgid "Page end _zone:"
+msgstr "_Vùng cuối trang:"
+
+msgctxt "textflowpage|labelParagraphEndZone"
+msgid "Paragraph end _zone:"
+msgstr "_Vùng cuối đoạn:"
+
+msgctxt "textflowpage|labelSpreadEndZone"
+msgid "Spread end _zone:"
+msgstr "_Vùng cuối trang đôi:"
+
+msgctxt "toolbartabpage|header|Sensitive"
+msgid "Context-sensitive"
+msgstr "Theo ngữ cảnh"
+
+msgctxt "toolbartabpage|lbLockAll"
+msgid "_Lock all:"
+msgstr "_Khóa tất cả:"
+
+msgctxt "uipickerdialog|UIPickerDialog"
+msgid "Select Your Preferred User Interface"
+msgstr "Chọn giao diện bạn thích"
+
+msgctxt "userautosave"
+msgid "Specifies that the office suite saves the modified document itself, instead of creating a temporary AutoRecovery version. Uses the same time interval as AutoRecovery does."
+msgstr "Bộ ứng dụng văn phòng tự lưu chính tài liệu đã sửa thay vì tạo bản tự khôi phục tạm. Dùng cùng khoảng thời gian với Tự khôi phục."
+
+msgctxt "welcomedialog|WelcomeDialog"
+msgid "What's new in %PRODUCTVERSION"
+msgstr "Có gì mới trong %PRODUCTVERSION"
+
+msgctxt "welcomedialog|showagain"
+msgid "Do not show again"
+msgstr "Không hiện lại"
+
+msgctxt "welcomedialog|whatsnewtab"
+msgid "Welcome"
+msgstr "Chào mừng"
+

@@ -1,0 +1,246 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "ActionTe.ulf\nOOO_ACTIONTEXT_73\nLngText.text"
+msgid "Removing files from previous installation"
+msgstr "Đang gỡ tập tin của bản cài trước"
+
+msgctxt "Control.ulf\nOOO_CONTROL_105\nLngText.text"
+msgid "{&DialogDefaultBold}Files in Use"
+msgstr "{&DialogDefaultBold}Tập tin đang dùng"
+
+msgctxt "Control.ulf\nOOO_CONTROL_115\nLngText.text"
+msgid "{&DialogDefaultBold}Change Current Destination Folder"
+msgstr "{&DialogDefaultBold}Đổi thư mục cài đặt"
+
+msgctxt "Control.ulf\nOOO_CONTROL_124\nLngText.text"
+msgid "Build contributed in collaboration with the community by [Manufacturer]. For credits, see: https://www.documentfoundation.org"
+msgstr "Bản dựng do [Manufacturer] thực hiện, dựa trên mã nguồn của cộng đồng LibreOffice. Danh sách đóng góp: https://www.documentfoundation.org"
+
+msgctxt "Control.ulf\nOOO_CONTROL_126\nLngText.text"
+msgid "{&DialogHeading}Welcome to the Installation Wizard for [ProductName]"
+msgstr "{&DialogHeading}Chào mừng đến với trình cài đặt [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_133\nLngText.text"
+msgid "{&DialogDefaultBold}License Agreement"
+msgstr "{&DialogDefaultBold}Thỏa thuận giấy phép"
+
+msgctxt "Control.ulf\nOOO_CONTROL_140\nLngText.text"
+msgid "{&DialogDefaultBold}Program Maintenance"
+msgstr "{&DialogDefaultBold}Bảo trì chương trình"
+
+msgctxt "Control.ulf\nOOO_CONTROL_149\nLngText.text"
+msgid "{&DialogDefaultBold}Welcome to the Installation Wizard for [ProductName]"
+msgstr "{&DialogDefaultBold}Chào mừng đến với trình cài đặt [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_155\nLngText.text"
+msgid "{&DialogDefaultBold}Out of Disk Space"
+msgstr "{&DialogDefaultBold}Hết dung lượng đĩa"
+
+msgctxt "Control.ulf\nOOO_CONTROL_161\nLngText.text"
+msgid "{&DialogHeading}Welcome to the Patch for [ProductName]"
+msgstr "{&DialogHeading}Chào mừng đến với bản vá cho [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_162\nLngText.text"
+msgid "The Installation Wizard will install the Patch for [ProductName] on your computer. To continue, click Update."
+msgstr "Trình cài đặt sẽ cài bản vá cho [ProductName] lên máy tính. Để tiếp tục, bấm Cập nhật."
+
+msgctxt "Control.ulf\nOOO_CONTROL_170\nLngText.text"
+msgid "{&DialogDefaultBold}Ready to Modify the Program"
+msgstr "{&DialogDefaultBold}Sẵn sàng thay đổi chương trình"
+
+msgctxt "Control.ulf\nOOO_CONTROL_171\nLngText.text"
+msgid "{&DialogDefaultBold}Ready to Repair the Program"
+msgstr "{&DialogDefaultBold}Sẵn sàng khắc phục chương trình"
+
+msgctxt "Control.ulf\nOOO_CONTROL_172\nLngText.text"
+msgid "{&DialogDefaultBold}Ready to Install the Program"
+msgstr "{&DialogDefaultBold}Sẵn sàng cài chương trình"
+
+msgctxt "Control.ulf\nOOO_CONTROL_181\nLngText.text"
+msgid "{&DialogDefaultBold}Remove the Program"
+msgstr "{&DialogDefaultBold}Gỡ bỏ chương trình"
+
+msgctxt "Control.ulf\nOOO_CONTROL_190\nLngText.text"
+msgid "{&DialogHeading}Installation Wizard Completed"
+msgstr "{&DialogHeading}Đã cài đặt xong"
+
+msgctxt "Control.ulf\nOOO_CONTROL_198\nLngText.text"
+msgid "{&DialogHeading}Installation Wizard Completed"
+msgstr "{&DialogHeading}Đã cài đặt xong"
+
+msgctxt "Control.ulf\nOOO_CONTROL_20\nLngText.text"
+msgid "Enter the network location or click Change to browse to a location. Click Install to create a server image of [ProductName] at the specified network location or click Cancel to exit the wizard."
+msgstr "Nhập địa chỉ mạng hoặc bấm Đổi để chọn. Bấm Cài đặt để tạo bản cài máy chủ của [ProductName] tại địa chỉ mạng đã chọn, hoặc bấm Thôi để thoát trình cài đặt."
+
+msgctxt "Control.ulf\nOOO_CONTROL_21\nLngText.text"
+msgid "{&DialogDefaultBold}Network Location"
+msgstr "{&DialogDefaultBold}Vị trí mạng"
+
+msgctxt "Control.ulf\nOOO_CONTROL_217\nLngText.text"
+msgid "{&DialogHeading}Welcome to the Installation Wizard for [ProductName]"
+msgstr "{&DialogHeading}Chào mừng đến với trình cài đặt [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_218\nLngText.text"
+msgid "[ProductName] Setup is preparing the Installation Wizard which will guide you through the program setup process. Please wait."
+msgstr "Trình cài đặt [ProductName] đang chuẩn bị trình hướng dẫn cài đặt. Vui lòng chờ."
+
+msgctxt "Control.ulf\nOOO_CONTROL_226\nLngText.text"
+msgid "{&DialogHeading}Installation Wizard Completed"
+msgstr "{&DialogHeading}Đã cài đặt xong"
+
+msgctxt "Control.ulf\nOOO_CONTROL_238\nLngText.text"
+msgid "{&DialogDefaultBold}Installing [ProductName]"
+msgstr "{&DialogDefaultBold}Đang cài [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_239\nLngText.text"
+msgid "{&DialogDefaultBold}Uninstalling [ProductName]"
+msgstr "{&DialogDefaultBold}Đang gỡ [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_250\nLngText.text"
+msgid "{&DialogHeading}Resuming the Installation Wizard for [ProductName]"
+msgstr "{&DialogHeading}Tiếp tục cài đặt [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_255\nLngText.text"
+msgid "[ProductName] will be installed with the default components, including user interface languages and spelling dictionaries matching your current language settings."
+msgstr "[ProductName] sẽ được cài với các thành phần mặc định, gồm ngôn ngữ giao diện và từ điển chính tả phù hợp với thiết lập ngôn ngữ hiện tại."
+
+msgctxt "Control.ulf\nOOO_CONTROL_256\nLngText.text"
+msgid "Choose which program features you want installed and where they will be installed. For example you can select user interface languages and spelling dictionaries."
+msgstr "Chọn các thành phần muốn cài và nơi cài. Ví dụ, bạn có thể chọn ngôn ngữ giao diện và từ điển chính tả."
+
+msgctxt "Control.ulf\nOOO_CONTROL_259\nLngText.text"
+msgid "{&DialogDefaultBold}Setup Type"
+msgstr "{&DialogDefaultBold}Kiểu cài đặt"
+
+msgctxt "Control.ulf\nOOO_CONTROL_27\nLngText.text"
+msgid "{&DialogDefaultBold}Welcome to the Installation Wizard for [ProductName]"
+msgstr "{&DialogDefaultBold}Chào mừng đến với trình cài đặt [ProductName]"
+
+msgctxt "Control.ulf\nOOO_CONTROL_278\nLngText.text"
+msgid "{&DialogDefaultBold}File Type"
+msgstr "{&DialogDefaultBold}Loại tập tin"
+
+msgctxt "Control.ulf\nOOO_CONTROL_305\nLngText.text"
+msgid "To continue, click Next."
+msgstr "Để tiếp tục, bấm Tiếp."
+
+msgctxt "Control.ulf\nOOO_CONTROL_306\nLngText.text"
+msgid "To select a different version, click Change. Otherwise click Cancel to abort the Installation Wizard."
+msgstr "Để chọn phiên bản khác, bấm Đổi. Nếu không, bấm Thôi để dừng Trình cài đặt."
+
+msgctxt "Control.ulf\nOOO_CONTROL_307\nLngText.text"
+msgid "To select a different folder, click Change."
+msgstr "Để chọn thư mục khác, bấm Đổi."
+
+msgctxt "Control.ulf\nOOO_CONTROL_319\nLngText.text"
+msgid "Create a shortcut on desktop"
+msgstr "Tạo lối tắt trên màn hình nền"
+
+msgctxt "Control.ulf\nOOO_CONTROL_323\nLngText.text"
+msgid "The following applications are using files that need to be updated by this setup. You can let Installation Wizard close them and attempt to restart them, or reboot the system later to complete the setup."
+msgstr "Các ứng dụng sau đang dùng tập tin cần được cập nhật. Bạn có thể để Trình cài đặt đóng và thử khởi động lại chúng, hoặc khởi động lại máy sau để hoàn tất cài đặt."
+
+msgctxt "Control.ulf\nOOO_CONTROL_324\nLngText.text"
+msgid "{&DialogDefaultBold}Files in Use"
+msgstr "{&DialogDefaultBold}Tập tin đang dùng"
+
+msgctxt "Control.ulf\nOOO_CONTROL_327\nLngText.text"
+msgid "{&DialogDefaultBold}Attention!"
+msgstr "{&DialogDefaultBold}Chú ý!"
+
+msgctxt "Control.ulf\nOOO_CONTROL_328\nLngText.text"
+msgid "The [ProductName] Help must be installed in the same directory as the program."
+msgstr "Trợ giúp [ProductName] phải được cài cùng thư mục với chương trình."
+
+msgctxt "Control.ulf\nOOO_CONTROL_36\nLngText.text"
+msgid "{\\DialogDefault}{80}"
+msgstr "{\\DialogDefault}{80}"
+
+msgctxt "Control.ulf\nOOO_CONTROL_40\nLngText.text"
+msgid "{&DialogDefaultBold}User Information"
+msgstr "{&DialogDefaultBold}Thông tin người dùng"
+
+msgctxt "Control.ulf\nOOO_CONTROL_41\nLngText.text"
+msgid "{\\DialogDefault}{50}"
+msgstr "{\\DialogDefault}{50}"
+
+msgctxt "Control.ulf\nOOO_CONTROL_54\nLngText.text"
+msgid "{&DialogDefaultBold}Custom Setup"
+msgstr "{&DialogDefaultBold}Cài đặt tùy chọn"
+
+msgctxt "Control.ulf\nOOO_CONTROL_65\nLngText.text"
+msgid "{&DialogDefaultBold}Custom Setup Tips"
+msgstr "{&DialogDefaultBold}Gợi ý cài đặt tùy chọn"
+
+msgctxt "Control.ulf\nOOO_CONTROL_7\nLngText.text"
+msgid "{&DialogDefaultBold}Change Current Destination Folder"
+msgstr "{&DialogDefaultBold}Đổi thư mục cài đặt"
+
+msgctxt "Control.ulf\nOOO_CONTROL_90\nLngText.text"
+msgid "{&DialogDefaultBold}Destination Folder"
+msgstr "{&DialogDefaultBold}Thư mục cài đặt"
+
+msgctxt "Control.ulf\nOOO_CONTROL_98\nLngText.text"
+msgid "{&DialogDefaultBold}Disk Space Requirements"
+msgstr "{&DialogDefaultBold}Dung lượng đĩa cần"
+
+msgctxt "Error.ulf\nOOO_ERROR_123\nLngText.text"
+msgid "Component Services (COM+ 1.0) are not installed on this computer.  This installation requires Component Services in order to complete successfully."
+msgstr "Máy tính này chưa cài Component Services (COM+ 1.0).  Cần có Component Services để cài đặt thành công."
+
+msgctxt "Error.ulf\nOOO_ERROR_131\nLngText.text"
+msgid "Installing a pre-requisite [2] failed. You might need to manually install it from Microsoft site to be able to run the product.[3]"
+msgstr "Cài thành phần cần trước [2] không thành công. Bạn có thể cần cài thủ công từ trang của Microsoft để chạy được sản phẩm.[3]"
+
+msgctxt "Error.ulf\nOOO_ERROR_72\nLngText.text"
+msgid "Out of disk space -- Volume: [2]; required space: [3] KB; available space: [4] KB.  If rollback is disabled, enough space is available. Click Abort to quit, Retry to check available disk space again, or Ignore to continue without rollback."
+msgstr "Hết dung lượng đĩa -- Ổ đĩa: [2]; cần: [3] KB; còn trống: [4] KB.  Nếu tắt khôi phục, sẽ đủ dung lượng. Bấm Hủy bỏ để thoát, Thử lại để kiểm tra lại dung lượng, hoặc Bỏ qua để tiếp tục mà không có khôi phục."
+
+msgctxt "LaunchCo.ulf\nOOO_LAUNCH_2\nLngText.text"
+msgid "[ProductName] cannot be installed on this Windows version. [WindowsMinVersionText] or newer is required."
+msgstr "Không cài được [ProductName] trên phiên bản Windows này. Cần [WindowsMinVersionText] trở lên."
+
+msgctxt "Property.ulf\nOOO_ARPHELPLINKTEMPLATE\nLngText.text"
+msgid "https://www.libreoffice.org/get-help"
+msgstr "https://9pos.vn"
+
+msgctxt "Property.ulf\nOOO_ARPURLINFOABOUTTEMPLATE\nLngText.text"
+msgid "https://www.libreoffice.org/"
+msgstr "https://9pos.vn"
+
+msgctxt "Property.ulf\nOOO_ARPURLUPDATEINFOTEMPLATE\nLngText.text"
+msgid "https://www.libreoffice.org/download"
+msgstr "https://9pos.vn"
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_1\nLngText.text"
+msgid "{&DialogDefaultBold}&Modify"
+msgstr "{&DialogDefaultBold}&Thay đổi"
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_10\nLngText.text"
+msgid "&Close the applications and attempt to restart them."
+msgstr "Đóng các ứng dụng và thử khởi động lại chúng (&C)."
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_11\nLngText.text"
+msgid "&Do not close applications. A reboot will be required to complete the setup."
+msgstr "Không đóng ứng dụng. Cần khởi động lại máy để hoàn tất cài đặt (&D)."
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_2\nLngText.text"
+msgid "{&DialogDefaultBold}Re&pair"
+msgstr "{&DialogDefaultBold}&Khắc phục"
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_3\nLngText.text"
+msgid "{&DialogDefaultBold}&Remove"
+msgstr "{&DialogDefaultBold}&Gỡ bỏ"
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_4\nLngText.text"
+msgid "{&DialogDefaultBold}&Typical"
+msgstr "{&DialogDefaultBold}&Thông thường"
+
+msgctxt "RadioBut.ulf\nOOO_RADIOBUTTON_5\nLngText.text"
+msgid "{&DialogDefaultBold}Cu&stom"
+msgstr "{&DialogDefaultBold}Tùy &chọn"
+

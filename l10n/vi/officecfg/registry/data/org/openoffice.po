@@ -1,0 +1,38 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.report.ReportDefinition\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Report Builder"
+msgstr "Base: Trình tạo báo cáo"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.DataSourceBrowser\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Data View"
+msgstr "Base: Xem dữ liệu"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.QueryDesign\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Query Design"
+msgstr "Base: Thiết kế truy vấn"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.RelationDesign\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Relation Design"
+msgstr "Base: Thiết kế quan hệ"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.TableDataView\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Table Data View"
+msgstr "Base: Xem dữ liệu bảng"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.TableDesign\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Table Design"
+msgstr "Base: Thiết kế bảng"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.TextReportDesign\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: Report Design"
+msgstr "Base: Thiết kế báo cáo"
+
+msgctxt "Setup.xcu\n..Setup.Office.Factories.com.sun.star.sdb.ViewDesign\nooSetupFactoryUIName\nvalue.text"
+msgid "Base: View Design"
+msgstr "Base: Thiết kế khung nhìn"
+

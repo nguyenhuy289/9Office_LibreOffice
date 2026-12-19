@@ -1,0 +1,18 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "registryitem_impress.ulf\nSTR_REG_VAL_COMPUTER_GRAPHICS_METAFILE\nLngText.text"
+msgid "Computer Graphics Metafile"
+msgstr "Computer Graphics Metafile"
+
+msgctxt "registryitem_impress.ulf\nSTR_REG_VAL_KEYNOTE_PRESENTATION\nLngText.text"
+msgid "Apple Keynote"
+msgstr "Apple Keynote"
+
+msgctxt "registryitem_impress.ulf\nSTR_REG_VAL_UNIFORM_OFFICE_FORMAT_PRESENTATION\nLngText.text"
+msgid "Uniform Office Format Presentation"
+msgstr "Trình chiếu Uniform Office Format"
+

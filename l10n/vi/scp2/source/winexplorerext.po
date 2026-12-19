@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "module_winexplorerext.ulf\nSTR_DESC_MODULE_OPTIONAL_WINDOWS_EXPLORER_EXTENSIONS\nLngText.text"
+msgid "Enables the Microsoft File Explorer to show information about %PRODUCTNAME documents, such as thumbnail previews, and perform full-text search."
+msgstr "Cho phép Microsoft File Explorer hiện thông tin về tài liệu %PRODUCTNAME, như ảnh xem trước thu nhỏ, và tìm kiếm toàn văn."
+

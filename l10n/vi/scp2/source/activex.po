@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "module_activex.ulf\nSTR_DESC_MODULE_OPTIONAL_ACTIVEXCONTROL\nLngText.text"
+msgid "Deprecated Component (see release notes) to enable Microsoft Internet Explorer to display %PRODUCTNAME documents."
+msgstr "Thành phần đã lỗi thời (xem ghi chú phát hành) giúp Microsoft Internet Explorer hiển thị tài liệu %PRODUCTNAME."
+

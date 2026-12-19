@@ -4,6 +4,782 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "RID_SVXSTR_XMLSEC_QUERY_LOSINGSCRIPTINGSIGNATURE"
+msgid "Saving with password will remove all existing scripting signatures, and (depending on macro security settings) macros in the document may no longer be runnable.\nDo you want to continue saving the document with password?"
+msgstr "Lưu kèm mật khẩu sẽ gỡ mọi chữ ký script hiện có, và (tùy thiết lập bảo mật vĩ lệnh) các vĩ lệnh trong tài liệu có thể không chạy được nữa.\nBạn có muốn tiếp tục lưu tài liệu kèm mật khẩu không?"
+
+msgctxt "STR_AUTOCORR_LEADTRAIL"
+msgid "Autocorrection has removed a leading or trailing character."
+msgstr "Tự sửa đã bỏ một ký tự ở đầu hoặc cuối."
+
+msgctxt "STR_BLUETOOTH_ERROR_MACOS"
+msgid "Failed to open %TOOL."
+msgstr "Không mở được %TOOL."
+
+msgctxt "STR_BLUETOOTH_PACKAGE_ERROR"
+msgid "The Bluetooth transfer tool '%TOOL' could not be found on the system.\nPlease install the '%PKG' package for your distribution."
+msgstr "Không tìm thấy công cụ truyền Bluetooth '%TOOL' trên hệ thống.\nHãy cài gói '%PKG' cho bản phân phối của bạn."
+
+msgctxt "STR_BLUETOOTH_SEND_ERROR"
+msgid "Sending document via Bluetooth failed."
+msgstr "Gửi tài liệu qua Bluetooth không thành công."
+
+msgctxt "STR_CHANGEOPTIONS"
+msgid "Change options"
+msgstr "Đổi tùy chọn"
+
+msgctxt "STR_CHECKOUT"
+msgid "Check Out"
+msgstr "Lấy ra"
+
+msgctxt "STR_DONATE_TEXT"
+msgid "Support the development of %PRODUCTNAME."
+msgstr "Ủng hộ việc phát triển %PRODUCTNAME."
+
+msgctxt "STR_ERROR_NOMATCHINGDEFUALTCERT"
+msgid "Couldn't find a matching signing key. The document won't be signed.\nPlease update the signing key in Options."
+msgstr "Không tìm thấy khóa ký phù hợp. Tài liệu sẽ không được ký.\nHãy cập nhật khóa ký trong Tùy chọn."
+
+msgctxt "STR_HIDDENINFO_CONTAINS"
+msgid "The document contains the following potentially sensitive elements:"
+msgstr "Tài liệu có các thành phần có thể nhạy cảm sau:"
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING"
+msgid "Allow updating"
+msgstr "Cho phép cập nhật"
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING_TOOLTIP"
+msgid "Only allow updating if you trust this document."
+msgstr "Chỉ cho phép cập nhật nếu bạn tin cậy tài liệu này."
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING_TOOLTIP_DISABLED"
+msgid "Active content is disabled in the security settings. It is not possible to allow updating."
+msgstr "Nội dung chủ động đã bị tắt trong thiết lập bảo mật. Không thể cho phép cập nhật."
+
+msgctxt "STR_INFOBAR_LINKS_DISABLED"
+msgid "Automatic update of external links has been disabled."
+msgstr "Đã tắt tự cập nhật liên kết ngoài."
+
+msgctxt "STR_MACROS"
+msgid "Show Security Options"
+msgstr "Hiện tùy chọn bảo mật"
+
+msgctxt "STR_MACROS_DISABLED_SIGNATURE_INVALID"
+msgid "Macros are signed, but at least one signature has problems."
+msgstr "Vĩ lệnh đã được ký nhưng có ít nhất một chữ ký gặp vấn đề."
+
+msgctxt "STR_NEW_FROM_TEMPLATE"
+msgid "New From Template"
+msgstr "Tạo mới từ mẫu"
+
+msgctxt "STR_NOSHOWAGAIN"
+msgid "Don't show again"
+msgstr "Không hiện lại"
+
+msgctxt "STR_NO_MODIFIED_PROPERTIES"
+msgid "All properties are inherited from parent style."
+msgstr "Mọi thuộc tính được kế thừa từ kiểu cha."
+
+msgctxt "STR_PB_COMPAREDOC"
+msgid "Compare with"
+msgstr "So sánh với"
+
+msgctxt "STR_PROPERTY_VALUE_OBJECT"
+msgid "<Object@%1>"
+msgstr "<Object@%1>"
+
+msgctxt "STR_PROPERTY_VALUE_SEQUENCE"
+msgid "<Sequence [%1]>"
+msgstr "<Sequence [%1]>"
+
+msgctxt "STR_PROPERTY_VALUE_STRUCT"
+msgid "<Struct>"
+msgstr "<Struct>"
+
+msgctxt "STR_QUERY_ALIENFORMAT_No"
+msgid "Use %DEFAULTEXTENSION Format"
+msgstr "Dùng định dạng %DEFAULTEXTENSION"
+
+msgctxt "STR_QUERY_ALIENFORMAT_QUESTION"
+msgid "Use the default ODF file format (*.%EXTENSION) to be sure that the document is saved correctly."
+msgstr "Dùng định dạng ODF mặc định (*.%EXTENSION) để chắc chắn tài liệu được lưu đúng."
+
+msgctxt "STR_QUERY_ALIENFORMAT_TEXT"
+msgid "This document may contain formatting or content that cannot be saved in the currently selected file format “%FORMATNAME (*.%EXTENSION)”."
+msgstr "Tài liệu này có thể chứa định dạng hoặc nội dung không lưu được ở định dạng đang chọn “%FORMATNAME (*.%EXTENSION)”."
+
+msgctxt "STR_QUERY_ALIENFORMAT_TITLE"
+msgid "Non-standard file format"
+msgstr "Định dạng tập tin không chuẩn"
+
+msgctxt "STR_QUERY_ALIENFORMAT_YES"
+msgid "Use %FORMATNAME Format"
+msgstr "Dùng định dạng %FORMATNAME"
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_QUESTION"
+msgid "Do you want to clear all unavailable Documents?"
+msgstr "Bạn có muốn xóa mọi tài liệu không còn truy cập được không?"
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TEXT"
+msgid "This action is irreversible."
+msgstr "Thao tác này không thể hoàn tác."
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TITLE"
+msgid "Clear Unavailable Documents"
+msgstr "Xóa tài liệu không còn truy cập được"
+
+msgctxt "STR_QUERY_REMEMBERSIGNATURE"
+msgid "Do you want to remember that signature for each save?"
+msgstr "Bạn có muốn nhớ chữ ký đó cho mỗi lần lưu không?"
+
+msgctxt "STR_REDACTION_MULTI_IMAGE_TARGETS"
+msgid "An 'Image' target already exists, which redacts all the images in the document."
+msgstr "Đã có mục tiêu 'Ảnh', sẽ che mọi ảnh trong tài liệu."
+
+msgctxt "STR_RESET_PROPERTY_TOOLTIP"
+msgid "Reset this property to inherit from parent style"
+msgstr "Đặt lại thuộc tính này để kế thừa từ kiểu cha"
+
+msgctxt "STR_SID_QUICKFIND"
+msgid "Quick Find"
+msgstr "Tìm nhanh"
+
+msgctxt "STR_TEMPLATE_NAME34"
+msgid "Japanese Normal"
+msgstr "Thường tiếng Nhật"
+
+msgctxt "STR_VCLGEN_TEXT"
+msgid "Look for a desktop environment integration package offered by your distribution."
+msgstr "Hãy tìm gói tích hợp môi trường máy tính do bản phân phối của bạn cung cấp."
+
+msgctxt "STR_VCLGEN_TITLE"
+msgid "Fallback UI controls in use"
+msgstr "Đang dùng điều khiển giao diện dự phòng"
+
+msgctxt "STR_WELCOME_LINE1"
+msgid "Welcome to %PRODUCTNAME!"
+msgstr "Chào mừng đến với %PRODUCTNAME!"
+
+msgctxt "STR_WELCOME_TEXT"
+msgid "You are running %PRODUCTNAME for the first time.\n\nPlease take a moment to personalize your settings."
+msgstr "Bạn đang chạy %PRODUCTNAME lần đầu.\n\nHãy dành chút thời gian để cá nhân hóa thiết lập."
+
+msgctxt "STR_WHATSNEW_TEXT"
+msgid "You are running version %PRODUCTVERSION of %PRODUCTNAME for the first time. \n\nDo you want to learn what's new?"
+msgstr "Bạn đang chạy %PRODUCTNAME phiên bản %PRODUCTVERSION lần đầu. \n\nBạn có muốn xem có gì mới không?"
+
+msgctxt "addtargetdialog|AddTargetDialog"
+msgid "Add Target"
+msgstr "Thêm mục tiêu"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Credit card numbers"
+msgstr "Số thẻ tín dụng"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Dates (Numerical)"
+msgstr "Ngày tháng (dạng số)"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Email addresses"
+msgstr "Địa chỉ email"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "IP addresses"
+msgstr "Địa chỉ IP"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "National Insurance Number (UK)"
+msgstr "Số bảo hiểm quốc gia (Anh)"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Social Security Number (US)"
+msgstr "Số an sinh xã hội (Mỹ)"
+
+msgctxt "addtargetdialog|type"
+msgid "All Images"
+msgstr "Mọi ảnh"
+
+msgctxt "autoredactdialog|AutoRedactDialog"
+msgid "Automatic Redaction"
+msgstr "Che thông tin tự động"
+
+msgctxt "autoredactdialog|add"
+msgid "Add Target"
+msgstr "Thêm mục tiêu"
+
+msgctxt "autoredactdialog|delete"
+msgid "Delete Target"
+msgstr "Xóa mục tiêu"
+
+msgctxt "autoredactdialog|target"
+msgid "Target Name"
+msgstr "Tên mục tiêu"
+
+msgctxt "autoredactdialog|target"
+msgid "Whole words"
+msgstr "Nguyên từ"
+
+msgctxt "bookmarkdialog|BookmarkDialog"
+msgid "Add to Bookmarks"
+msgstr "Thêm vào dấu trang"
+
+msgctxt "bookmarkdialog|alttitle"
+msgid "Rename Bookmark"
+msgstr "Đổi tên dấu trang"
+
+msgctxt "bookmarkdialog|label2"
+msgid "Bookmark:"
+msgstr "Dấu trang:"
+
+msgctxt "charmapcontrol|label1"
+msgid "Favorites"
+msgstr "Yêu thích"
+
+msgctxt "charmapcontrol|label2"
+msgid "Recent"
+msgstr "Gần đây"
+
+msgctxt "charmapcontrol|specialchardlg"
+msgid "More Characters…"
+msgstr "Ký tự khác…"
+
+msgctxt "checkin|CheckinDialog"
+msgid "Check-In"
+msgstr "Trả vào"
+
+msgctxt "checkin|MajorVersion"
+msgid "New major version"
+msgstr "Phiên bản chính mới"
+
+msgctxt "checkin|label2"
+msgid "Version comment:"
+msgstr "Ghi chú phiên bản:"
+
+msgctxt "commandpopup|entry"
+msgid "Search command"
+msgstr "Tìm lệnh"
+
+msgctxt "commontemplate|STR_SPOTLIGHT_CHECKBOX"
+msgid "Spotlight"
+msgstr "Làm nổi"
+
+msgctxt "custominfopage|add"
+msgid "Add _Property"
+msgstr "_Thêm thuộc tính"
+
+msgctxt "descriptioninfopage|label31"
+msgid "Co_ntributor:"
+msgstr "_Người đóng góp:"
+
+msgctxt "descriptioninfopage|label32"
+msgid "Co_verage:"
+msgstr "_Phạm vi:"
+
+msgctxt "descriptioninfopage|label37"
+msgid "_Identifier:"
+msgstr "Định danh (_I):"
+
+msgctxt "descriptioninfopage|label40"
+msgid "R_elation:"
+msgstr "Quan hệ:"
+
+msgctxt "descriptioninfopage|label41"
+msgid "Ri_ghts:"
+msgstr "_Quyền:"
+
+msgctxt "developmenttool|classname"
+msgid "Class name:"
+msgstr "Tên lớp:"
+
+msgctxt "developmenttool|dom_current_selection_toggle"
+msgid "Current Selection"
+msgstr "Vùng chọn hiện tại"
+
+msgctxt "developmenttool|dom_current_selection_toggle-tooltip"
+msgid "Current Selection In Document"
+msgstr "Vùng chọn hiện tại trong tài liệu"
+
+msgctxt "developmenttool|dom_refresh_button-tooltip"
+msgid "Refresh Document Model Tree View"
+msgstr "Làm mới cây mô hình tài liệu"
+
+msgctxt "developmenttool|implementation_class"
+msgid "Implementation Class"
+msgstr "Lớp hiện thực"
+
+msgctxt "developmenttool|inspect"
+msgid "Inspect"
+msgstr "Kiểm tra"
+
+msgctxt "developmenttool|interfaces"
+msgid "Interfaces"
+msgstr "Giao diện lập trình"
+
+msgctxt "developmenttool|method"
+msgid "Method"
+msgstr "Phương thức"
+
+msgctxt "developmenttool|methods"
+msgid "Methods"
+msgstr "Phương thức"
+
+msgctxt "developmenttool|returntype"
+msgid "Return Type"
+msgstr "Kiểu trả về"
+
+msgctxt "developmenttool|tooltip-inspect"
+msgid "Inspect"
+msgstr "Kiểm tra"
+
+msgctxt "devtoolsmenu|inspect"
+msgid "Inspect"
+msgstr "Kiểm tra"
+
+msgctxt "documentfontspage|embedAsianScriptFonts"
+msgid "_Asian fonts"
+msgstr "_Phông Á Đông"
+
+msgctxt "documentfontspage|embedComplexScriptFonts"
+msgid "_Complex fonts"
+msgstr "_Phông chữ phức tạp"
+
+msgctxt "documentfontspage|embedFonts"
+msgid "_Embed fonts in the document"
+msgstr "_Nhúng phông vào tài liệu"
+
+msgctxt "documentfontspage|embedLatinScriptFonts"
+msgid "_Latin fonts"
+msgstr "_Phông La-tinh"
+
+msgctxt "documentfontspage|embedUsedFonts"
+msgid "_Only embed fonts that are used in documents"
+msgstr "_Chỉ nhúng phông được dùng trong tài liệu"
+
+msgctxt "documentfontspage|fontEmbeddingLabel"
+msgid "Font Embedding"
+msgstr "Nhúng phông"
+
+msgctxt "documentfontspage|fontScriptFrameLabel"
+msgid "Font scripts to embed"
+msgstr "Hệ chữ của phông cần nhúng"
+
+msgctxt "documentinfopage|changepass"
+msgid "Change _Password"
+msgstr "Đổi mật khẩu (_P)"
+
+msgctxt "documentinfopage|image-preferred-dpi-checkbutton"
+msgid "Preferred resolution for images:"
+msgstr "Độ phân giải ưu tiên cho ảnh:"
+
+msgctxt "documentinfopage|image-preferred-ppi-unit"
+msgid "ppi"
+msgstr "ppi"
+
+msgctxt "documentinfopage|label13"
+msgid "_Created:"
+msgstr "_Ngày tạo:"
+
+msgctxt "documentinfopage|label15"
+msgid "_Digitally signed:"
+msgstr "Đã ký số (_D):"
+
+msgctxt "documentinfopage|label16"
+msgid "Last pri_nted:"
+msgstr "_In lần cuối:"
+
+msgctxt "documentinfopage|reset"
+msgid "Reset Properties"
+msgstr "Đặt lại thuộc tính"
+
+msgctxt "documentinfopage|thumbnailsavecb"
+msgid "Save preview image with this document"
+msgstr "Lưu ảnh xem trước cùng tài liệu này"
+
+msgctxt "documentpropertiesdialog|DocumentPropertiesDialog"
+msgid "Properties of “%1”"
+msgstr "Thuộc tính của “%1”"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid "Are you sure you want to edit the document?"
+msgstr "Bạn có chắc muốn sửa tài liệu không?"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid "Confirm editing of document"
+msgstr "Xác nhận sửa tài liệu"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid "The original file can be signed without editing the document. Existing signatures on the document will be lost in case of saving an edited version."
+msgstr "Có thể ký tập tin gốc mà không cần sửa tài liệu. Chữ ký hiện có trên tài liệu sẽ mất nếu lưu bản đã sửa."
+
+msgctxt "editdurationdialog|EditDurationDialog"
+msgid "Edit Duration"
+msgstr "Sửa thời lượng"
+
+msgctxt "editdurationdialog|label"
+msgid "_Months:"
+msgstr "_Tháng:"
+
+msgctxt "editdurationdialog|label1"
+msgid "_Years:"
+msgstr "_Năm:"
+
+msgctxt "editdurationdialog|label3"
+msgid "_Days:"
+msgstr "_Ngày:"
+
+msgctxt "editdurationdialog|label4"
+msgid "H_ours:"
+msgstr "Giờ:"
+
+msgctxt "editdurationdialog|label5"
+msgid "Min_utes:"
+msgstr "_Phút:"
+
+msgctxt "editdurationdialog|label6"
+msgid "_Seconds:"
+msgstr "_Giây:"
+
+msgctxt "editdurationdialog|label7"
+msgid "Millise_conds:"
+msgstr "_Mili giây:"
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid "%PRODUCTNAME was unable to find a working email configuration."
+msgstr "%PRODUCTNAME không tìm thấy cấu hình email dùng được."
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid "No email configuration"
+msgstr "Không có cấu hình email"
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid "Please save this document locally instead and attach it from within your email client."
+msgstr "Hãy lưu tài liệu này vào máy rồi đính kèm từ chương trình email của bạn."
+
+msgctxt "helpindexpage|label1"
+msgid "_Search Term"
+msgstr "_Từ cần tìm"
+
+msgctxt "helpmanual|builtin"
+msgid "Learn more about installing the built-in help"
+msgstr "Tìm hiểu cách cài trợ giúp tích hợp"
+
+msgctxt "helpmanual|hidedialog"
+msgid "Do not show this dialog again"
+msgstr "Không hiện lại hộp thoại này"
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid "%PRODUCTNAME Help Not Installed"
+msgstr "Chưa cài trợ giúp %PRODUCTNAME"
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid "The %PRODUCTNAME built-in help for current UI language ($UILOCALE) is not installed on your computer."
+msgstr "Máy tính chưa cài trợ giúp tích hợp %PRODUCTNAME cho ngôn ngữ giao diện hiện tại ($UILOCALE)."
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid "You may either install it from our website or your system’s repositories, or read an online version."
+msgstr "Bạn có thể cài từ trang web của chúng tôi hoặc kho phần mềm của hệ thống, hoặc đọc bản trực tuyến."
+
+msgctxt "helpmanual|website"
+msgid "Read Help Online"
+msgstr "Đọc trợ giúp trực tuyến"
+
+msgctxt "helpsearchpage|completewords"
+msgid "_Complete words only"
+msgstr "_Chỉ nguyên từ"
+
+msgctxt "helpsearchpage|headings"
+msgid "Find in _headings only"
+msgstr "_Chỉ tìm trong tiêu đề"
+
+msgctxt "helpsearchpage|label1"
+msgid "_Search term"
+msgstr "_Từ cần tìm"
+
+msgctxt "helpwindow|bookmarks|tooltip_text"
+msgid "Add to Bookmarks"
+msgstr "Thêm vào dấu trang"
+
+msgctxt "helpwindow|searchdialog|tooltip_text"
+msgid "Find on this Page"
+msgstr "Tìm trên trang này"
+
+msgctxt "infobar|close|tooltip_text"
+msgid "Close Infobar"
+msgstr "Đóng thanh thông tin"
+
+msgctxt "licensedialog|label"
+msgid "%PRODUCTNAME is made available subject to the terms of the Mozilla Public License, v. 2.0. A copy of the MPL can be obtained at http://mozilla.org/MPL/2.0/.\n\nThird Party Code Additional copyright notices and license terms applicable to portions of the Software are set forth in the LICENSE.html file; choose Show License to see exact details in English.\n\nAll trademarks and registered trademarks mentioned herein are the property of their respective owners.\n\nCopyright © 2000–2026 LibreOffice contributors. All rights reserved.\n\nThis product was created by %OOOVENDOR, based on OpenOffice.org, which is Copyright 2000, 2011 Oracle and/or its affiliates. %OOOVENDOR acknowledges all community members, please see http://www.libreoffice.org/ for more details."
+msgstr "%PRODUCTNAME được phát hành theo các điều khoản của Giấy phép Công cộng Mozilla, phiên bản 2.0. Có thể xem bản MPL tại http://mozilla.org/MPL/2.0/.\n\nMã của bên thứ ba: Các thông báo bản quyền và điều khoản giấy phép bổ sung áp dụng cho một số phần của phần mềm được nêu trong tập tin LICENSE.html; chọn Hiện giấy phép để xem chi tiết bằng tiếng Anh.\n\nMọi nhãn hiệu và nhãn hiệu đã đăng ký nêu ở đây thuộc về chủ sở hữu tương ứng.\n\nBản quyền © 2000–2026 những người đóng góp cho LibreOffice. Mọi quyền được bảo lưu.\n\nSản phẩm này do %OOOVENDOR tạo ra, dựa trên OpenOffice.org, bản quyền 2000, 2011 Oracle và/hoặc các công ty liên kết. %OOOVENDOR ghi nhận mọi thành viên cộng đồng, xem chi tiết tại http://www.libreoffice.org/."
+
+msgctxt "linefragment|STR_SFX_REMOVE_PROPERTY"
+msgid "Remove Property"
+msgstr "Gỡ thuộc tính"
+
+msgctxt "linkeditdialog|label1"
+msgid "Modify Link"
+msgstr "Sửa liên kết"
+
+msgctxt "linkeditdialog|label2"
+msgid "_Application:"
+msgstr "Ứng dụng (_A):"
+
+msgctxt "linkeditdialog|title"
+msgid "Modify DDE Link"
+msgstr "Sửa liên kết DDE"
+
+msgctxt "loadtemplatedialog|alttitle"
+msgid "Load Styles from Template"
+msgstr "Nạp kiểu từ mẫu"
+
+msgctxt "loadtemplatedialog|frame|tooltip_text"
+msgid "Copy frame styles to current document."
+msgstr "Sao chép kiểu khung vào tài liệu hiện tại."
+
+msgctxt "loadtemplatedialog|fromfile"
+msgid "From File..."
+msgstr "Từ tập tin..."
+
+msgctxt "loadtemplatedialog|fromfile|tooltip_text"
+msgid "Copy styles from selected external document to current document."
+msgstr "Sao chép kiểu từ tài liệu bên ngoài đã chọn vào tài liệu hiện tại."
+
+msgctxt "loadtemplatedialog|label2|tooltip_text"
+msgid "Templates in the selected category"
+msgstr "Mẫu trong loại đã chọn"
+
+msgctxt "loadtemplatedialog|numbering|tooltip_text"
+msgid "Copy list styles to current document."
+msgstr "Sao chép kiểu danh sách vào tài liệu hiện tại."
+
+msgctxt "loadtemplatedialog|overwrite|tooltip_text"
+msgid "Overwrite styles with same name"
+msgstr "Ghi đè kiểu cùng tên"
+
+msgctxt "loadtemplatedialog|pages|tooltip_text"
+msgid "Copy page styles to current document."
+msgstr "Sao chép kiểu trang vào tài liệu hiện tại."
+
+msgctxt "loadtemplatedialog|text"
+msgid "_Paragraph and Character"
+msgstr "Đoạn văn và ký tự (_P)"
+
+msgctxt "loadtemplatedialog|text|tooltip_text"
+msgid "Copy paragraph and character styles to current document."
+msgstr "Sao chép kiểu đoạn văn và kiểu ký tự vào tài liệu hiện tại."
+
+msgctxt "managestylepage|autoupdate"
+msgid "_Automatic update from document"
+msgstr "_Tự cập nhật từ tài liệu"
+
+msgctxt "managestylepage|autoupdate|tooltip_text"
+msgid "Any paragraph formatting changes in the document to a paragraph with this style are applied automatically to modify the paragraph style."
+msgstr "Mọi thay đổi định dạng đoạn trong tài liệu với đoạn dùng kiểu này sẽ tự động cập nhật vào kiểu đoạn văn."
+
+msgctxt "managestylepage|editlinkstyle"
+msgid "Edit Style"
+msgstr "Sửa kiểu"
+
+msgctxt "managestylepage|editprops"
+msgid "Edit style properties as interactive chips"
+msgstr "Sửa thuộc tính kiểu dạng nhãn tương tác"
+
+msgctxt "managestylepage|editstyle"
+msgid "Edit Style"
+msgstr "Sửa kiểu"
+
+msgctxt "managestylepage|linkedwithft"
+msgid "Inherit from:"
+msgstr "Kế thừa từ:"
+
+msgctxt "managestylepage|nextstyleft"
+msgid "Ne_xt style:"
+msgstr "_Kiểu tiếp theo:"
+
+msgctxt "managestylepage|viewprops"
+msgid "View style properties as description text"
+msgstr "Xem thuộc tính kiểu dạng văn bản mô tả"
+
+msgctxt "menuassignpage|contentslabel"
+msgid "_Redaction Targets"
+msgstr "_Mục tiêu che thông tin"
+
+msgctxt "newstyle|CreateStyleDialog"
+msgid "New Style from Selection"
+msgstr "Kiểu mới từ vùng chọn"
+
+msgctxt "newstyle|categorylabel"
+msgid "Custom styles for current document"
+msgstr "Kiểu tự tạo cho tài liệu hiện tại"
+
+msgctxt "newstyle|label1"
+msgid "Enter new style name:"
+msgstr "Nhập tên kiểu mới:"
+
+msgctxt "newstyle|stylename-atkobject"
+msgid "Style name"
+msgstr "Tên kiểu"
+
+msgctxt "newstyle|styles-atkobject"
+msgid "Custom styles for selected category"
+msgstr "Kiểu tự tạo cho loại đã chọn"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Bitmaps"
+msgstr "Giảm ảnh bitmap"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Gradient"
+msgstr "Giảm chuyển sắc"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Transparency"
+msgstr "Giảm độ trong suốt"
+
+msgctxt "optprintpage|label2"
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+msgctxt "optprintpage|label4"
+msgid "Settings for"
+msgstr "Thiết lập cho"
+
+msgctxt "optprintpage|reducebitmaptrans"
+msgid "Include transparent objects"
+msgstr "Gồm đối tượng trong suốt"
+
+msgctxt "optprintpage|reducegrad"
+msgid "Reduce _gradient"
+msgstr "_Giảm chuyển sắc"
+
+msgctxt "optprintpage|reducegradstripes"
+msgid "Gradient _stripes:"
+msgstr "_Số dải chuyển sắc:"
+
+msgctxt "panel|SFX_STR_SIDEBAR_MORE_OPTIONS"
+msgid "More Options"
+msgstr "Thêm tùy chọn"
+
+msgctxt "password|confirm1ft"
+msgid "Confirm:"
+msgstr "Xác nhận:"
+
+msgctxt "password|confirm2ft"
+msgid "Confirm:"
+msgstr "Xác nhận:"
+
+msgctxt "password|label2"
+msgid "Second Password"
+msgstr "Mật khẩu thứ hai"
+
+msgctxt "password|onlyascii"
+msgid "Only Unicode 'Basic Latin' characters can be entered"
+msgstr "Chỉ được nhập ký tự Unicode 'Basic Latin'"
+
+msgctxt "password|onlyascii|tooltip_text"
+msgid "Characters in the Unicode 'Basic Latin' block (also known as ASCII) including the letters A-Z, a-z, numbers 0-9 and the most common punctuation marks."
+msgstr "Các ký tự trong khối Unicode 'Basic Latin' (còn gọi là ASCII), gồm chữ A-Z, a-z, số 0-9 và các dấu câu thông dụng."
+
+msgctxt "password|togglebt1-atkobject"
+msgid "Show characters"
+msgstr "Hiện ký tự"
+
+msgctxt "password|userft"
+msgid "User:"
+msgstr "Người dùng:"
+
+msgctxt "propertycategoryrow|label"
+msgid "Property category name"
+msgstr "Tên nhóm thuộc tính"
+
+msgctxt "propertychip|remove"
+msgid "Reset this property to inherit from parent style"
+msgstr "Đặt lại thuộc tính này để kế thừa từ kiểu cha"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Save Document?"
+msgstr "Lưu tài liệu?"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Save changes to document “$(DOC)” before closing?"
+msgstr "Lưu thay đổi của tài liệu “$(DOC)” trước khi đóng?"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Your changes will be lost if you don’t save them."
+msgstr "Nếu không lưu, các thay đổi của bạn sẽ mất."
+
+msgctxt "querysavedialog|discard"
+msgid "Do_n’t Save"
+msgstr "_Không lưu"
+
+msgctxt "safemodequerydialog|SafeModeQueryDialog"
+msgid "Enter Troubleshoot Mode"
+msgstr "Vào chế độ khắc phục sự cố"
+
+msgctxt "safemodequerydialog|label"
+msgid "Are you sure you want to restart %PRODUCTNAME and enter troubleshoot mode?"
+msgstr "Bạn có chắc muốn khởi động lại %PRODUCTNAME và vào chế độ khắc phục sự cố không?"
+
+msgctxt "safemodequerydialog|restart"
+msgid "_Restart"
+msgstr "_Khởi động lại"
+
+msgctxt "saveastemplatedlg|SaveAsTemplateDialog"
+msgid "Save As Template"
+msgstr "Lưu thành mẫu"
+
+msgctxt "saveastemplatedlg|create_label"
+msgid "Enter Template _Name:"
+msgstr "_Nhập tên mẫu:"
+
+msgctxt "saveastemplatedlg|create_label"
+msgid "Enter a name for the template."
+msgstr "Nhập tên cho mẫu."
+
+msgctxt "saveastemplatedlg|defaultcb"
+msgid "_Set as default template"
+msgstr "Đặt làm mẫu mặc định (_S)"
+
+msgctxt "saveastemplatedlg|extended_tip|name_entry"
+msgid "Enter a name for the template."
+msgstr "Nhập tên cho mẫu."
+
+msgctxt "saveastemplatedlg|select_label"
+msgid "Save template in selected category."
+msgstr "Lưu mẫu vào loại đã chọn."
+
+msgctxt "saveastemplatedlg|select_label"
+msgid "Select Template _Category:"
+msgstr "_Chọn loại mẫu:"
+
+msgctxt "searchdialog|SearchDialog"
+msgid "Find on this Page"
+msgstr "Tìm trên trang này"
+
+msgctxt "searchdialog|label1"
+msgid "_Search for:"
+msgstr "_Tìm:"
+
+msgctxt "searchdialog|wrap"
+msgid "Wrap _around"
+msgstr "_Quay vòng"
+
+msgctxt "securityinfopage|label47"
+msgid "File Sharing Options"
+msgstr "Tùy chọn chia sẻ tập tin"
+
+msgctxt "securityinfopage|protect"
+msgid "Protect..."
+msgstr "Bảo vệ..."
+
+msgctxt "startcenter|all_recent_label"
+msgid "Recent Files List"
+msgstr "Danh sách tập tin gần đây"
+
+msgctxt "startcenter|calc_all"
+msgid "_Calc Spreadsheet"
+msgstr "_Bảng tính Calc"
+
 msgctxt "startcenter|clear_all"
 msgid "Clear Recent Documents"
 msgstr "Xóa danh sách tài liệu gần đây"
@@ -12,41 +788,29 @@ msgctxt "startcenter|clear_unavailable"
 msgid "Clear Unavailable Files"
 msgstr "Xóa các tập tin không còn"
 
-msgctxt "startcenter|open_remote"
-msgid "Remote File_s"
-msgstr "Tập tin _từ xa"
-
 msgctxt "startcenter|create_label"
 msgid "Create:"
 msgstr "Tạo mới:"
-
-msgctxt "startcenter|calc_all"
-msgid "_Calc Spreadsheet"
-msgstr "_Bảng tính Calc"
-
-msgctxt "startcenter|impress_all"
-msgid "_Impress Presentation"
-msgstr "Trình _chiếu Impress"
-
-msgctxt "startcenter|draw_all"
-msgid "_Draw Drawing"
-msgstr "Bản _vẽ Draw"
-
-msgctxt "startcenter|math_all"
-msgid "_Math Formula"
-msgstr "Công thức _Math"
 
 msgctxt "startcenter|database_all"
 msgid "_Base Database"
 msgstr "Cơ sở _dữ liệu Base"
 
-msgctxt "startcenter|all_recent_label"
-msgid "Recent Files List"
-msgstr "Danh sách tập tin gần đây"
+msgctxt "startcenter|donatelink"
+msgid "Click here to donate"
+msgstr "Bấm vào đây để đóng góp"
 
-msgctxt "startcenter|local_view_label"
-msgid "Templates List"
-msgstr "Danh sách mẫu"
+msgctxt "startcenter|donatetext"
+msgid "Please support the community that makes it!"
+msgstr "Hãy ủng hộ cộng đồng đã làm ra nó!"
+
+msgctxt "startcenter|donatetitle"
+msgid "%PRODUCTNAME is free software."
+msgstr "%PRODUCTNAME là phần mềm miễn phí."
+
+msgctxt "startcenter|draw_all"
+msgid "_Draw Drawing"
+msgstr "Bản _vẽ Draw"
 
 msgctxt "startcenter|filter_label"
 msgid "Filter:"
@@ -60,15 +824,187 @@ msgctxt "startcenter|filter_writer"
 msgid "Text Documents"
 msgstr "Tài liệu văn bản"
 
-msgctxt "startcenter|donatetitle"
-msgid "%PRODUCTNAME is free software."
-msgstr "%PRODUCTNAME là phần mềm miễn phí."
+msgctxt "startcenter|impress_all"
+msgid "_Impress Presentation"
+msgstr "Trình _chiếu Impress"
 
-msgctxt "startcenter|donatetext"
-msgid "Please support the community that makes it!"
-msgstr "Hãy ủng hộ cộng đồng đã làm ra nó!"
+msgctxt "startcenter|local_view_label"
+msgid "Templates List"
+msgstr "Danh sách mẫu"
 
-msgctxt "startcenter|donatelink"
-msgid "Click here to donate"
-msgstr "Bấm vào đây để đóng góp"
+msgctxt "startcenter|math_all"
+msgid "_Math Formula"
+msgstr "Công thức _Math"
+
+msgctxt "startcenter|open_remote"
+msgid "Remote File_s"
+msgstr "Tập tin _từ xa"
+
+msgctxt "stylecontextmenu|edit"
+msgid "Edit Style..."
+msgstr "Sửa kiểu..."
+
+msgctxt "tabbar|customization"
+msgid "Customization"
+msgstr "Tùy biến"
+
+msgctxt "tabbar|locktaskpanel"
+msgid "Dock"
+msgstr "Neo"
+
+msgctxt "tabbar|unlocktaskpanel"
+msgid "Undock"
+msgstr "Thả nổi"
+
+msgctxt "templatecategorydlg|TemplatesCategoryDialog"
+msgid "Select Category"
+msgstr "Chọn loại"
+
+msgctxt "templatecategorydlg|create_label"
+msgid "or Create a New Category"
+msgstr "hoặc tạo loại mới"
+
+msgctxt "templatecategorydlg|select_label"
+msgid "Select from Existing Category"
+msgstr "Chọn từ loại có sẵn"
+
+msgctxt "templatedlg|action_menu|label"
+msgid "_Manage"
+msgstr "_Quản lý"
+
+msgctxt "templatedlg|applist"
+msgid "All Applications"
+msgstr "Mọi ứng dụng"
+
+msgctxt "templatedlg|filter_application|tooltip_text"
+msgid "Filter by Application"
+msgstr "Lọc theo ứng dụng"
+
+msgctxt "templatedlg|filter_folder|tooltip_text"
+msgid "Filter by Category"
+msgstr "Lọc theo loại"
+
+msgctxt "templatedlg|folderlist"
+msgid "All Categories"
+msgstr "Mọi loại"
+
+msgctxt "templatedlg|hidedialogcb"
+msgid "Show this dialog at startup"
+msgstr "Hiện hộp thoại này khi khởi động"
+
+msgctxt "templatedlg|list_view_btn|tooltip_text"
+msgid "List View"
+msgstr "Xem dạng danh sách"
+
+msgctxt "templatedlg|thumbnail_view_btn|tooltip_text"
+msgid "Thumbnail View"
+msgstr "Xem dạng ảnh thu nhỏ"
+
+msgctxt "templatedlg|thumbnailviewlabel"
+msgid "Template List"
+msgstr "Danh sách mẫu"
+
+msgctxt "templatepanel|STR_STYLE_ELEMTLIST"
+msgid "Style List"
+msgstr "Danh sách kiểu"
+
+msgctxt "templatepanel|STR_STYLE_FILL_FORMAT_MODE"
+msgid "Fill Format Mode"
+msgstr "Chế độ tô định dạng"
+
+msgctxt "templatepanel|STR_STYLE_FILTERS_MENU_TOOLTIP"
+msgid "Style Filters"
+msgstr "Bộ lọc kiểu"
+
+msgctxt "templatepanel|STR_STYLE_NEW_STYLE_ACTION"
+msgid "Styles actions"
+msgstr "Thao tác với kiểu"
+
+msgctxt "templatepanel|STR_STYLE_NEW_STYLE_FROM_SELECTION"
+msgid "New Style from Selection"
+msgstr "Kiểu mới từ vùng chọn"
+
+msgctxt "templatepanel|STR_STYLE_UPDATE_STYLE"
+msgid "Update Style"
+msgstr "Cập nhật kiểu"
+
+msgctxt "templatepanel|accessible_name|new"
+msgid "New Style from Selection"
+msgstr "Kiểu mới từ vùng chọn"
+
+msgctxt "templatepanel|accessible_name|newmenu"
+msgid "Styles actions"
+msgstr "Thao tác với kiểu"
+
+msgctxt "templatepanel|accessible_name|stylefiltersmenutoolbutton"
+msgid "Style Filters"
+msgstr "Bộ lọc kiểu"
+
+msgctxt "templatepanel|accessible_name|update"
+msgid "Update Style"
+msgstr "Cập nhật kiểu"
+
+msgctxt "templatepanel|accessible_name|watercan"
+msgid "Fill Format Mode"
+msgstr "Chế độ tô định dạng"
+
+msgctxt "versioncommentdialog|VersionCommentDialog"
+msgid "Insert Version Comment"
+msgstr "Chèn ghi chú phiên bản"
+
+msgctxt "versioncommentdialog|author"
+msgid "Saved by: "
+msgstr "Người lưu: "
+
+msgctxt "versioncommentdialog|timestamp"
+msgid "Date and time: "
+msgstr "Ngày giờ: "
+
+msgctxt "versionscmis|compare"
+msgid "_Compare"
+msgstr "_So sánh"
+
+msgctxt "versionscmis|label2"
+msgid "Existing Versions"
+msgstr "Phiên bản hiện có"
+
+msgctxt "versionscmis|savedby"
+msgid "Saved by"
+msgstr "Người lưu"
+
+msgctxt "versionscmis|show"
+msgid "_Show..."
+msgstr "_Hiện..."
+
+msgctxt "versionsofdialog|always"
+msgid "_Always save a new version on closing"
+msgstr "_Luôn lưu phiên bản mới khi đóng"
+
+msgctxt "versionsofdialog|cmis"
+msgid "CMIS"
+msgstr "CMIS"
+
+msgctxt "versionsofdialog|compare"
+msgid "_Compare"
+msgstr "_So sánh"
+
+msgctxt "versionsofdialog|label1"
+msgid "New Versions"
+msgstr "Phiên bản mới"
+
+msgctxt "versionsofdialog|label2"
+msgid "Existing Versions"
+msgstr "Phiên bản hiện có"
+
+msgctxt "versionsofdialog|save"
+msgid "Save _New Version"
+msgstr "_Lưu phiên bản mới"
+
+msgctxt "versionsofdialog|savedby"
+msgid "Saved by"
+msgstr "Người lưu"
+
+msgctxt "versionsofdialog|show"
+msgid "_Show..."
+msgstr "_Hiện..."
 

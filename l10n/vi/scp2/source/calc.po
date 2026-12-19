@@ -1,0 +1,26 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "registryitem_calc.ulf\nSTR_REG_VAL_MS_EXCEL_WEBQUERY\nLngText.text"
+msgid "Microsoft Excel Web Query File"
+msgstr "Tập tin truy vấn web Microsoft Excel"
+
+msgctxt "registryitem_calc.ulf\nSTR_REG_VAL_MS_WORKS\nLngText.text"
+msgid "Microsoft Works Spreadsheet with Excel format"
+msgstr "Bảng tính Microsoft Works định dạng Excel"
+
+msgctxt "registryitem_calc.ulf\nSTR_REG_VAL_NUMBERS_SPREADSHEET\nLngText.text"
+msgid "Apple Numbers"
+msgstr "Apple Numbers"
+
+msgctxt "registryitem_calc.ulf\nSTR_REG_VAL_QUATTROPRO_SPREADSHEET\nLngText.text"
+msgid "Lotus Quattro Pro Spreadsheet"
+msgstr "Bảng tính Lotus Quattro Pro"
+
+msgctxt "registryitem_calc.ulf\nSTR_REG_VAL_UNIFORM_OFFICE_FORMAT_SPREADSHEET\nLngText.text"
+msgid "Uniform Office Format Spreadsheet"
+msgstr "Bảng tính Uniform Office Format"
+

@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "module_onlineupdate.ulf\nSTR_DESC_MODULE_OPT_ONLINEUPDATE\nLngText.text"
+msgid "Get automatically notified when a new update for %PRODUCTNAME or any installed extensions becomes available."
+msgstr "Tự nhận thông báo khi có bản cập nhật mới cho %PRODUCTNAME hoặc tiện ích mở rộng đã cài."
+

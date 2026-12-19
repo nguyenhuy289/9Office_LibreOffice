@@ -1,0 +1,30 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "folderitem_writer.ulf\nSTR_FI_TOOLTIP_WRITER\nLngText.text"
+msgid "Create and edit text and images in letters, reports, documents and Web pages by using Writer."
+msgstr "Tạo và sửa văn bản, hình ảnh trong thư, báo cáo, tài liệu và trang web bằng Writer."
+
+msgctxt "module_writer.ulf\nSTR_DESC_MODULE_PRG_WRT\nLngText.text"
+msgid "Create and edit text and images in letters, reports, documents and Web pages by using %PRODUCTNAME Writer."
+msgstr "Tạo và sửa văn bản, hình ảnh trong thư, báo cáo, tài liệu và trang web bằng %PRODUCTNAME Writer."
+
+msgctxt "registryitem_writer.ulf\nSTR_REG_VAL_PAGES_DOCUMENT\nLngText.text"
+msgid "Apple Pages"
+msgstr "Apple Pages"
+
+msgctxt "registryitem_writer.ulf\nSTR_REG_VAL_T602_TEXT_FILE\nLngText.text"
+msgid "T602 Text File"
+msgstr "Tập tin văn bản T602"
+
+msgctxt "registryitem_writer.ulf\nSTR_REG_VAL_UNIFORM_OFFICE_FORMAT_TEXT\nLngText.text"
+msgid "Uniform Office Format Text Document"
+msgstr "Tài liệu văn bản Uniform Office Format"
+
+msgctxt "registryitem_writer.ulf\nSTR_REG_VAL_WORDPRO_DOCUMENT\nLngText.text"
+msgid "Lotus Word Pro Document"
+msgstr "Tài liệu Lotus Word Pro"
+

@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "STR_BOOTSTRAP_ERR_2NDOFFICE_WITHCAT"
+msgid "There is already another %PRODUCTNAME instance running.  Please close all %PRODUCTNAME processes before running with the '--cat' or '--script-cat' option."
+msgstr "Đang có một phiên %PRODUCTNAME khác chạy.  Hãy đóng mọi tiến trình %PRODUCTNAME trước khi chạy với tùy chọn '--cat' hoặc '--script-cat'."
+

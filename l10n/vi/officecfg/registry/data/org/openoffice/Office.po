@@ -1,0 +1,146 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m02\nTitle\nvalue.text"
+msgid "BACK 10"
+msgstr "BACK 10"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m03\nTitle\nvalue.text"
+msgid "LEFT 15°"
+msgstr "LEFT 15°"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m04\nTitle\nvalue.text"
+msgid "RIGHT 15°"
+msgstr "RIGHT 15°"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m05\nTitle\nvalue.text"
+msgid "Start Logo program (text or selected text of the documents) or an example (in empty documents)"
+msgstr "Chạy chương trình Logo (văn bản hoặc phần chọn trong tài liệu) hoặc một ví dụ (trong tài liệu trống)"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m06\nTitle\nvalue.text"
+msgid "STOP"
+msgstr "STOP"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m07\nTitle\nvalue.text"
+msgid "HOME"
+msgstr "HOME"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m08\nTitle\nvalue.text"
+msgid "CLEARSCREEN"
+msgstr "CLEARSCREEN"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m09\nTitle\nvalue.text"
+msgid "Set editing layout, format program or translate it into the language of the document"
+msgstr "Đặt bố cục soạn thảo, định dạng chương trình hoặc dịch sang ngôn ngữ của tài liệu"
+
+msgctxt "Addons.xcu\n.Addons.AddonUI.OfficeToolBar.LibreLogo.OfficeToolBar.m10\nTitle\nvalue.text"
+msgid "Logo command line (press Enter for command execution or F1 for help)"
+msgstr "Dòng lệnh Logo (nhấn Enter để chạy lệnh hoặc F1 để xem trợ giúp)"
+
+msgctxt "Common.xcu\n..Common.Menus.New.m11\nTitle\nvalue.text"
+msgid "B~usiness Cards"
+msgstr "~Danh thiếp"
+
+msgctxt "Common.xcu\n..Common.Menus.New.m13\nTitle\nvalue.text"
+msgid "M~aster Document"
+msgstr "~Tài liệu chủ"
+
+msgctxt "Common.xcu\n..Common.Menus.New.m14\nTitle\nvalue.text"
+msgid "Templates..."
+msgstr "Mẫu..."
+
+msgctxt "ExtendedColorScheme.xcu\n.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.ColumnFooter\nDisplayName\nvalue.text"
+msgid "Column Footer"
+msgstr "Chân cột"
+
+msgctxt "ExtendedColorScheme.xcu\n.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.ColumnHeader\nDisplayName\nvalue.text"
+msgid "Column Header"
+msgstr "Đầu cột"
+
+msgctxt "ExtendedColorScheme.xcu\n.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.OverlappedControl\nDisplayName\nvalue.text"
+msgid "Overlapped Control"
+msgstr "Điều khiển chồng lấp"
+
+msgctxt "ExtendedColorScheme.xcu\n.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.TextBoxBoundContent\nDisplayName\nvalue.text"
+msgid "Text Box Bound Content"
+msgstr "Nội dung gắn với hộp văn bản"
+
+msgctxt "PresentationMinimizer.xcu\n..PresentationMinimizer.LastUsedSettings\nName\nvalue.text"
+msgid "Projector optimized"
+msgstr "Tối ưu cho máy chiếu"
+
+msgctxt "PresentationMinimizer.xcu\n..PresentationMinimizer.Settings.Templates.template1\nName\nvalue.text"
+msgid "Email (96 DPI): minimize document size for sharing"
+msgstr "Email (96 DPI): giảm dung lượng tài liệu để chia sẻ"
+
+msgctxt "PresentationMinimizer.xcu\n..PresentationMinimizer.Settings.Templates.template2\nName\nvalue.text"
+msgid "Web (150 DPI): good for web pages and projectors"
+msgstr "Web (150 DPI): tốt cho trang web và máy chiếu"
+
+msgctxt "PresentationMinimizer.xcu\n..PresentationMinimizer.Settings.Templates.template3\nName\nvalue.text"
+msgid "Print (300 DPI): excellent quality on most printers and screens"
+msgstr "In (300 DPI): chất lượng rất tốt trên hầu hết máy in và màn hình"
+
+msgctxt "PresentationMinimizer.xcu\n..PresentationMinimizer.Settings.Templates.template4\nName\nvalue.text"
+msgid "High fidelity: preserves quality of the original picture"
+msgstr "Độ trung thực cao: giữ chất lượng ảnh gốc"
+
+msgctxt "PresenterScreen.xcu\n..PresenterScreen.Presenter.Views.CurrentSlidePreview\nAccessibleTitle\nvalue.text"
+msgid "Current Slide (%CURRENT_SLIDE_NUMBER% of %SLIDE_COUNT%), %CURRENT_SLIDE_NAME%"
+msgstr "Trang chiếu hiện tại (%CURRENT_SLIDE_NUMBER% trên %SLIDE_COUNT%), %CURRENT_SLIDE_NAME%"
+
+msgctxt "PresenterScreen.xcu\n..PresenterScreen.Presenter.Views.CurrentSlidePreview\nTitle\nvalue.text"
+msgid "Current Slide (%CURRENT_SLIDE_NUMBER% of %SLIDE_COUNT%)"
+msgstr "Trang chiếu hiện tại (%CURRENT_SLIDE_NUMBER% trên %SLIDE_COUNT%)"
+
+msgctxt "PresenterScreen.xcu\n..PresenterScreen.Presenter.Views.SlideSorter\nAccessibleTitle\nvalue.text"
+msgid "Slide Overview, %CURRENT_SLIDE_NAME%, %CURRENT_SLIDE_NUMBER% of %SLIDE_COUNT%"
+msgstr "Tổng quan trang chiếu, %CURRENT_SLIDE_NAME%, %CURRENT_SLIDE_NUMBER% trên %SLIDE_COUNT%"
+
+msgctxt "PresenterScreen.xcu\n..PresenterScreen.PresenterScreenSettings.ToolBars.ToolBar.Entries.l.Normal\nText\nvalue.text"
+msgid "Restart"
+msgstr "Khởi động lại"
+
+msgctxt "PresenterScreen.xcu\n..PresenterScreen.PresenterScreenSettings.ToolBars.ToolBar.Entries.n.Normal\nText\nvalue.text"
+msgid "Exchange"
+msgstr "Trao đổi"
+
+msgctxt "TableWizard.xcu\n..TableWizard.TableWizard.private.Tables.recipes.Fields.instructions\nShortName\nvalue.text"
+msgid "Instruction"
+msgstr "Hướng dẫn"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.drawing.DrawingDocument\nDisplayName\nvalue.text"
+msgid "Drawings (Draw)"
+msgstr "Bản vẽ (Draw)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.formula.FormulaProperties\nDisplayName\nvalue.text"
+msgid "Formulas (Math)"
+msgstr "Công thức (Math)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.presentation.PresentationDocument\nDisplayName\nvalue.text"
+msgid "Presentations (Impress)"
+msgstr "Trình chiếu (Impress)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.sdb.OfficeDatabaseDocument\nDisplayName\nvalue.text"
+msgid "Database documents (Base)"
+msgstr "Tài liệu cơ sở dữ liệu (Base)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.sheet.SpreadsheetDocument\nDisplayName\nvalue.text"
+msgid "Spreadsheets (Calc)"
+msgstr "Bảng tính (Calc)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.text.GlobalDocument\nDisplayName\nvalue.text"
+msgid "Master documents (Writer)"
+msgstr "Tài liệu chủ (Writer)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.text.TextDocument\nDisplayName\nvalue.text"
+msgid "Text documents (Writer)"
+msgstr "Tài liệu văn bản (Writer)"
+
+msgctxt "UI.xcu\n..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.text.WebDocument\nDisplayName\nvalue.text"
+msgid "Web pages (Writer)"
+msgstr "Trang web (Writer)"
+

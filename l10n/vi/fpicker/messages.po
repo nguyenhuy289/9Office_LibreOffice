@@ -1,0 +1,178 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_FILEOPEN_NOTEXISTENTFILE"
+msgid "The file $(ARG1) does not exist.\nMake sure you have entered the correct file name."
+msgstr "Tập tin $(ARG1) không tồn tại.\nHãy kiểm tra lại tên tập tin."
+
+msgctxt "STR_FILEDLG_LINK_CB"
+msgid "Inserts the selected graphic file as a link."
+msgstr "Chèn tập tin ảnh đã chọn dạng liên kết."
+
+msgctxt "STR_FILEDLG_PREVIEW_CB"
+msgid "Displays a preview of the selected graphic file."
+msgstr "Hiện bản xem trước của tập tin ảnh đã chọn."
+
+msgctxt "STR_FILEDLG_TYPE"
+msgid "File ~type"
+msgstr "~Loại tập tin"
+
+msgctxt "STR_FILEOPEN_IMAGE_ANCHOR"
+msgid "Select the frame style for the graphic."
+msgstr "Chọn kiểu khung cho ảnh."
+
+msgctxt "STR_FILEOPEN_IMAGE_TEMPLATE"
+msgid "Select the frame style for the graphic."
+msgstr "Chọn kiểu khung cho ảnh."
+
+msgctxt "STR_FILEOPEN_READONLY"
+msgid "Opens the file in read-only mode."
+msgstr "Mở tập tin ở chế độ chỉ đọc."
+
+msgctxt "STR_FILEOPEN_VERSION"
+msgid "If there are multiple versions of the selected file, select the version that you want to open."
+msgstr "Nếu tập tin đã chọn có nhiều phiên bản, hãy chọn phiên bản muốn mở."
+
+msgctxt "STR_FILESAVE_AUTOEXTENSION"
+msgid "Automatically adds the file extension to the end of the file name that corresponds to the selected file type."
+msgstr "Tự thêm phần mở rộng tương ứng với loại tập tin đã chọn vào cuối tên tập tin."
+
+msgctxt "STR_FILESAVE_CUSTOMIZEFILTER"
+msgid "Allows you to set the spreadsheet saving options for some types of data files."
+msgstr "Cho phép đặt tùy chọn lưu bảng tính cho một số loại tập tin dữ liệu."
+
+msgctxt "STR_FILESAVE_DOPLAY"
+msgid "Plays the selected sound file. Click again to stop playing the sound file."
+msgstr "Phát tập tin âm thanh đã chọn. Bấm lần nữa để dừng."
+
+msgctxt "STR_FILESAVE_SAVEWITHPASSWORD"
+msgid "Protects the file with a password that must be entered before a user can open the file."
+msgstr "Bảo vệ tập tin bằng mật khẩu, phải nhập đúng mới mở được tập tin."
+
+msgctxt "STR_FILESAVE_SELECTION"
+msgid "Exports only the selected graphic objects in %PRODUCTNAME Draw and Impress to another format. If this box is not checked, the entire document is exported."
+msgstr "Chỉ xuất các đối tượng ảnh đã chọn trong %PRODUCTNAME Draw và Impress sang định dạng khác. Nếu không đánh dấu ô này, toàn bộ tài liệu sẽ được xuất."
+
+msgctxt "STR_FILESAVE_TEMPLATE"
+msgid "Select the paragraph style or outline level that you want to use to separate the source document into sub-documents."
+msgstr "Chọn kiểu đoạn văn hoặc cấp dàn ý dùng để chia tài liệu nguồn thành các tài liệu con."
+
+msgctxt "STR_SVT_ALLFORMATS"
+msgid "All Formats"
+msgstr "Mọi định dạng"
+
+msgctxt "STR_SVT_ALREADYEXISTOVERWRITE_SECONDARY"
+msgid "The file already exists in \"$dirname$\". Replacing it will overwrite its contents."
+msgstr "Tập tin đã có trong \"$dirname$\". Thay thế sẽ ghi đè nội dung của nó."
+
+msgctxt "STR_SVT_DELETESERVICE"
+msgid "Are you sure you want to delete the service?\n\"$servicename$\""
+msgstr "Bạn có chắc muốn xóa dịch vụ này không?\n\"$servicename$\""
+
+msgctxt "STR_SVT_FILEPICKER_GPGENCRYPT"
+msgid "Encrypt with ~GPG key"
+msgstr "~Mã hóa bằng khóa GPG"
+
+msgctxt "STR_SVT_FILEPICKER_GPGSIGN"
+msgid "Sign with ~default certificate"
+msgstr "~Ký bằng chứng nhận mặc định"
+
+msgctxt "STR_SVT_FILEPICKER_IMAGE_ANCHOR"
+msgid "A~nchor:"
+msgstr "~Neo:"
+
+msgctxt "STR_SVT_ROOTLABEL"
+msgid "Root"
+msgstr "Gốc"
+
+msgctxt "explorerfiledialog|add"
+msgid "Add current folder to Places"
+msgstr "Thêm thư mục hiện tại vào Địa điểm"
+
+msgctxt "explorerfiledialog|connect_to_server"
+msgid "Servers..."
+msgstr "Máy chủ..."
+
+msgctxt "explorerfiledialog|connect_to_server-atkobject"
+msgid "Connect To Server"
+msgstr "Kết nối tới máy chủ"
+
+msgctxt "explorerfiledialog|connect_to_server|tooltip_text"
+msgid "Connect To Server"
+msgstr "Kết nối tới máy chủ"
+
+msgctxt "explorerfiledialog|date"
+msgid "Date modified"
+msgstr "Ngày sửa"
+
+msgctxt "explorerfiledialog|del"
+msgid "Remove selected folder from Places"
+msgstr "Gỡ thư mục đã chọn khỏi Địa điểm"
+
+msgctxt "explorerfiledialog|gpgencrypt"
+msgid "Encrypt with GPG key"
+msgstr "Mã hóa bằng khóa GPG"
+
+msgctxt "explorerfiledialog|gpgencrypt"
+msgid "Sign with default certificate"
+msgstr "Ký bằng chứng nhận mặc định"
+
+msgctxt "explorerfiledialog|new_folder-atkobject"
+msgid "Create New Folder"
+msgstr "Tạo thư mục mới"
+
+msgctxt "explorerfiledialog|new_folder|tooltip_text"
+msgid "Create New Folder"
+msgstr "Tạo thư mục mới"
+
+msgctxt "foldernamedialog|FolderNameDialog"
+msgid "Folder Name"
+msgstr "Tên thư mục"
+
+msgctxt "foldernamedialog|label1"
+msgid "Create New Folder"
+msgstr "Tạo thư mục mới"
+
+msgctxt "remotefilesdialog|add_service_btn"
+msgid "_Manage services"
+msgstr "_Quản lý dịch vụ"
+
+msgctxt "remotefilesdialog|change_password"
+msgid "_Change password"
+msgstr "Đổi mật khẩu (_C)"
+
+msgctxt "remotefilesdialog|date"
+msgid "Date modified"
+msgstr "Ngày sửa"
+
+msgctxt "remotefilesdialog|delete_service"
+msgid "_Delete service"
+msgstr "_Xóa dịch vụ"
+
+msgctxt "remotefilesdialog|edit_service"
+msgid "_Add service"
+msgstr "_Thêm dịch vụ"
+
+msgctxt "remotefilesdialog|edit_service"
+msgid "_Edit service"
+msgstr "_Sửa dịch vụ"
+
+msgctxt "remotefilesdialog|icon_view|tooltip_text"
+msgid "Icon view"
+msgstr "Xem dạng biểu tượng"
+
+msgctxt "remotefilesdialog|label1"
+msgid "Service:"
+msgstr "Dịch vụ:"
+
+msgctxt "remotefilesdialog|list_view|tooltip_text"
+msgid "List view"
+msgstr "Xem dạng danh sách"
+
+msgctxt "remotefilesdialog|new_folder|tooltip_text"
+msgid "Create New Folder"
+msgstr "Tạo thư mục mới"
+

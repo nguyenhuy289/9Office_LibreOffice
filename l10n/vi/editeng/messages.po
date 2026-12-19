@@ -1,0 +1,186 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_DASH_DOT"
+msgid "Single, dash-dot"
+msgstr "Đơn, gạch-chấm"
+
+msgctxt "RID_DASH_DOT_DOT"
+msgid "Single, dash-dot-dot"
+msgstr "Đơn, gạch-chấm-chấm"
+
+msgctxt "RID_DOUBLE_THIN"
+msgid "Double, fixed thin lines"
+msgstr "Đường đôi mảnh cố định"
+
+msgctxt "RID_FINE_DASHED"
+msgid "Single, fine dashed"
+msgstr "Đơn, gạch mảnh"
+
+msgctxt "RID_SVXITEMS_AUTOFRAMEDIRECTION_OFF"
+msgid "Text direction is not automatically updated"
+msgstr "Hướng văn bản không tự cập nhật"
+
+msgctxt "RID_SVXITEMS_AUTOFRAMEDIRECTION_ON"
+msgid "Text direction is automatically updated"
+msgstr "Hướng văn bản được tự cập nhật"
+
+msgctxt "RID_SVXITEMS_FORBIDDEN_RULE_OFF"
+msgid "Don't apply list of forbidden characters to beginning and end of lines"
+msgstr "Không áp dụng danh sách ký tự cấm cho đầu và cuối dòng"
+
+msgctxt "RID_SVXITEMS_FORBIDDEN_RULE_ON"
+msgid "Apply list of forbidden characters to beginning and end of lines"
+msgstr "Áp dụng danh sách ký tự cấm cho đầu và cuối dòng"
+
+msgctxt "RID_SVXITEMS_FRMDIR_VERT_BOT_LEFT"
+msgid "Text direction left-to-right (vertical from bottom)"
+msgstr "Hướng văn bản trái sang phải (dọc từ dưới lên)"
+
+msgctxt "RID_SVXITEMS_FRMDIR_Vert_TOP_RIGHT90"
+msgid "Text direction right-to-left (vertical, all characters rotated)"
+msgstr "Hướng văn bản phải sang trái (dọc, mọi ký tự xoay)"
+
+msgctxt "RID_SVXITEMS_HORJUST_BLOCK"
+msgid "Justify horizontally"
+msgstr "Căn đều theo chiều ngang"
+
+msgctxt "RID_SVXITEMS_HORJUST_BLOCK"
+msgid "Justify vertically"
+msgstr "Căn đều theo chiều dọc"
+
+msgctxt "RID_SVXITEMS_HYPHEN_COMPOUND_MINLEAD"
+msgid "%1 compound word characters at end of line"
+msgstr "%1 ký tự của từ ghép ở cuối dòng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_COMPOUND_MINTRAIL"
+msgid "%1 compound word characters at beginning of line"
+msgstr "%1 ký tự của từ ghép ở đầu dòng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_ALWAYS"
+msgid "Avoid hyphenation across last full paragraph line, column and page"
+msgstr "Tránh gạch nối qua dòng đầy đủ cuối của đoạn, qua cột và trang"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_AUTO"
+msgid "Hyphenation across page"
+msgstr "Gạch nối qua trang"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_COLUMN"
+msgid "Avoid hyphenation across column and page"
+msgstr "Tránh gạch nối qua cột và trang"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_FALSE"
+msgid "Hyphenation across page"
+msgstr "Gạch nối qua trang"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_LINE_FALSE"
+msgid "by shifting the last hyphenated line"
+msgstr "bằng cách dời dòng có gạch nối cuối cùng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_LINE_TRUE"
+msgid "by shifting the last hyphenated word"
+msgstr "bằng cách dời từ có gạch nối cuối cùng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_PAGE"
+msgid "Avoid hyphenation across page"
+msgstr "Tránh gạch nối qua trang"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_SPREAD"
+msgid "Avoid hyphenation across page when the next page is not visible to the reader at the same time"
+msgstr "Tránh gạch nối qua trang khi người đọc không nhìn thấy trang sau cùng lúc"
+
+msgctxt "RID_SVXITEMS_HYPHEN_KEEP_TRUE"
+msgid "No hyphenation across"
+msgstr "Không gạch nối qua"
+
+msgctxt "RID_SVXITEMS_HYPHEN_MAX"
+msgid "%1 hyphens"
+msgstr "%1 gạch nối"
+
+msgctxt "RID_SVXITEMS_HYPHEN_MINLEAD"
+msgid "%1 characters at end of line"
+msgstr "%1 ký tự ở cuối dòng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_MINTRAIL"
+msgid "%1 characters at beginning of line"
+msgstr "%1 ký tự ở đầu dòng"
+
+msgctxt "RID_SVXITEMS_HYPHEN_MINWORDLEN"
+msgid "%1 characters in words"
+msgstr "%1 ký tự trong từ"
+
+msgctxt "RID_SVXITEMS_HYPHEN_NO_CAPS_FALSE"
+msgid "Not hyphenated last word"
+msgstr "Không gạch nối từ cuối"
+
+msgctxt "RID_SVXITEMS_HYPHEN_NO_CAPS_TRUE"
+msgid "Not hyphenated CAPS"
+msgstr "Không gạch nối CHỮ HOA"
+
+msgctxt "RID_SVXITEMS_HYPHEN_ZONE"
+msgid "Hyphenation zone "
+msgstr "Vùng gạch nối "
+
+msgctxt "RID_SVXITEMS_HYPHEN_ZONE_ALWAYS"
+msgid "Paragraph end zone "
+msgstr "Vùng cuối đoạn "
+
+msgctxt "RID_SVXITEMS_HYPHEN_ZONE_COLUMN"
+msgid "Column end zone "
+msgstr "Vùng cuối cột "
+
+msgctxt "RID_SVXITEMS_HYPHEN_ZONE_PAGE"
+msgid "Page end zone "
+msgstr "Vùng cuối trang "
+
+msgctxt "RID_SVXITEMS_HYPHEN_ZONE_SPREAD"
+msgid "Spread end zone "
+msgstr "Vùng cuối trang đôi "
+
+msgctxt "RID_SVXITEMS_JUSTMETHOD_AUTO"
+msgid "Automatic Justify"
+msgstr "Căn đều tự động"
+
+msgctxt "RID_SVXITEMS_JUSTMETHOD_DISTRIBUTE"
+msgid "Distributed Justify"
+msgstr "Căn đều phân bố"
+
+msgctxt "RID_SVXITEMS_OPTICALSIZING_FALSE"
+msgid "No optical sizing"
+msgstr "Không cỡ chữ quang học"
+
+msgctxt "RID_SVXITEMS_OPTICALSIZING_TRUE"
+msgid "Optical Sizing"
+msgstr "Cỡ chữ quang học"
+
+msgctxt "RID_SVXITEMS_ORPHANS_COMPLETE"
+msgid "Don’t split at beginning of paragraph: %1 lines"
+msgstr "Không tách ở đầu đoạn: %1 dòng"
+
+msgctxt "RID_SVXITEMS_SCRIPTHINTVAL_LATIN"
+msgid "Latin"
+msgstr "La-tinh"
+
+msgctxt "RID_SVXITEMS_SCRPTSPC_ON"
+msgid "Automatic character spacing"
+msgstr "Giãn cách ký tự tự động"
+
+msgctxt "RID_SVXITEMS_TEXTROTATE"
+msgid "Text is rotated by $(ARG1)°"
+msgstr "Văn bản xoay $(ARG1)°"
+
+msgctxt "RID_SVXITEMS_TEXTROTATE_OFF"
+msgid "Text is not rotated"
+msgstr "Văn bản không xoay"
+
+msgctxt "RID_SVXITEMS_WIDOWS_COMPLETE"
+msgid "Don’t split at end of paragraph: %1 lines"
+msgstr "Không tách ở cuối đoạn: %1 dòng"
+
+msgctxt "spellmenu|autocorrect"
+msgid "AutoCorrect _To"
+msgstr "_Tự sửa thành"
+

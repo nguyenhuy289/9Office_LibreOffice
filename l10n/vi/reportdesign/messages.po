@@ -1,0 +1,26 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "conditionwin|opCombobox"
+msgid "greater than"
+msgstr "lớn hơn"
+
+msgctxt "conditionwin|opCombobox"
+msgid "greater than or equal to"
+msgstr "lớn hơn hoặc bằng"
+
+msgctxt "conditionwin|opCombobox"
+msgid "less than"
+msgstr "nhỏ hơn"
+
+msgctxt "floatingfield|FloatingField"
+msgid "Sorting and Grouping"
+msgstr "Sắp xếp và nhóm"
+
+msgctxt "floatingsort|FloatingSort"
+msgid "Sorting and Grouping"
+msgstr "Sắp xếp và nhóm"
+

@@ -1,0 +1,70 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "AppleKeynote.xcu\nApple Keynote\nUIName\nvalue.text"
+msgid "Apple Keynote"
+msgstr "Apple Keynote"
+
+msgctxt "AppleNumbers.xcu\nApple Numbers\nUIName\nvalue.text"
+msgid "Apple Numbers"
+msgstr "Apple Numbers"
+
+msgctxt "ApplePages.xcu\nApple Pages\nUIName\nvalue.text"
+msgid "Apple Pages"
+msgstr "Apple Pages"
+
+msgctxt "Rich_Text_Format.xcu\nRich Text Format\nUIName\nvalue.text"
+msgid "Rich Text"
+msgstr "Văn bản định dạng"
+
+msgctxt "StarOffice_XML__Calc_.xcu\nStarOffice XML (Calc)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Spreadsheet"
+msgstr "Bảng tính OpenOffice.org 1.0"
+
+msgctxt "StarOffice_XML__Chart_.xcu\nStarOffice XML (Chart)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Chart"
+msgstr "Đồ thị OpenOffice.org 1.0"
+
+msgctxt "StarOffice_XML__Draw_.xcu\nStarOffice XML (Draw)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Drawing"
+msgstr "Bản vẽ OpenOffice.org 1.0"
+
+msgctxt "StarOffice_XML__Impress_.xcu\nStarOffice XML (Impress)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Presentation"
+msgstr "Trình chiếu OpenOffice.org 1.0"
+
+msgctxt "StarOffice_XML__Math_.xcu\nStarOffice XML (Math)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Formula"
+msgstr "Công thức OpenOffice.org 1.0"
+
+msgctxt "StarOffice_XML__Writer_.xcu\nStarOffice XML (Writer)\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Text Document"
+msgstr "Tài liệu văn bản OpenOffice.org 1.0"
+
+msgctxt "calc_StarOffice_XML_Calc_Template.xcu\ncalc_StarOffice_XML_Calc_Template\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Spreadsheet Template"
+msgstr "Mẫu bảng tính OpenOffice.org 1.0"
+
+msgctxt "draw_StarOffice_XML_Draw_Template.xcu\ndraw_StarOffice_XML_Draw_Template\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Drawing Template"
+msgstr "Mẫu bản vẽ OpenOffice.org 1.0"
+
+msgctxt "impress_StarOffice_XML_Impress_Template.xcu\nimpress_StarOffice_XML_Impress_Template\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Presentation Template"
+msgstr "Mẫu trình chiếu OpenOffice.org 1.0"
+
+msgctxt "writer_StarOffice_XML_Writer_Template.xcu\nwriter_StarOffice_XML_Writer_Template\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Text Document Template"
+msgstr "Mẫu tài liệu văn bản OpenOffice.org 1.0"
+
+msgctxt "writer_globaldocument_StarOffice_XML_Writer.xcu\nwriter_globaldocument_StarOffice_XML_Writer\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Text Document"
+msgstr "Tài liệu văn bản OpenOffice.org 1.0"
+
+msgctxt "writer_globaldocument_StarOffice_XML_Writer_GlobalDocument.xcu\nwriter_globaldocument_StarOffice_XML_Writer_GlobalDocument\nUIName\nvalue.text"
+msgid "OpenOffice.org 1.0 Master Document"
+msgstr "Tài liệu chủ OpenOffice.org 1.0"
+

@@ -1,0 +1,58 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "STR_BAR_OF_PIE"
+msgid "Bar-of-pie Chart"
+msgstr "Đồ thị tròn kèm thanh"
+
+msgctxt "STR_HISTOGRAM"
+msgid "Histogram Chart"
+msgstr "Đồ thị biểu đồ tần suất"
+
+msgctxt "STR_PIE_OF_PIE"
+msgid "Pie-of-pie Chart"
+msgstr "Đồ thị tròn kèm tròn"
+
+msgctxt "STR_STATUS_OBJECT_MARKED"
+msgid "Selection: %OBJECTNAME"
+msgstr "Vùng chọn: %OBJECTNAME"
+
+msgctxt "STR_TYPE_HISTOGRAM"
+msgid "Histogram"
+msgstr "Biểu đồ tần suất"
+
+msgctxt "STR_TYPE_PIE"
+msgid "Of-Pie"
+msgstr "Tròn ghép"
+
+msgctxt "STR_UNSUPPORTED_CHART_TYPE"
+msgid "One or more chart types are unsupported in this version of %PRODUCTNAME"
+msgstr "Phiên bản %PRODUCTNAME này chưa hỗ trợ một hoặc nhiều loại đồ thị"
+
+msgctxt "chartcolorpalettepopup|monochromaticwin"
+msgid "Monochromatic"
+msgstr "Đơn sắc"
+
+msgctxt "sidebarcolors|bordertype|tooltip_text"
+msgid "Allow to select a color palette to apply to current chart data series."
+msgstr "Cho phép chọn bảng màu áp dụng cho chuỗi dữ liệu của đồ thị hiện tại."
+
+msgctxt "tp_3D_SceneIllumination|BTN_AMBIENT_COLOR|tooltip_text"
+msgid "Select a color using the Pick a Color dialog"
+msgstr "Chọn màu bằng hộp thoại Chọn màu"
+
+msgctxt "tp_3D_SceneIllumination|BTN_LIGHTSOURCE_COLOR|tooltip_text"
+msgid "Select a color using the Pick a Color dialog"
+msgstr "Chọn màu bằng hộp thoại Chọn màu"
+
+msgctxt "tp_ChartColorPalette|monochromaticwin"
+msgid "Monochromatic"
+msgstr "Đơn sắc"
+
+msgctxt "tp_ChartType|compositesizeft"
+msgid "_Size of composite wedge"
+msgstr "_Kích cỡ phần gộp"
+

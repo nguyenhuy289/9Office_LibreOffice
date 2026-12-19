@@ -1,0 +1,282 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "folderitem_ooo.ulf\nSTR_FI_NAME_SAFEMODE\nLngText.text"
+msgid "%PRODUCTNAME (Troubleshoot Mode)"
+msgstr "%PRODUCTNAME (chế độ khắc phục sự cố)"
+
+msgctxt "folderitem_ooo.ulf\nSTR_FI_TOOLTIP_SOFFICE\nLngText.text"
+msgid "LibreOffice, the office productivity suite provided by The Document Foundation. See https://www.documentfoundation.org"
+msgstr "9Office, bộ ứng dụng văn phòng dựa trên LibreOffice của The Document Foundation. Xem https://www.documentfoundation.org"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_EN_US\nLngText.text"
+msgid "Installs English (United States) help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Anh (Mỹ) cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_FA\nLngText.text"
+msgid "Installs Persian help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Ba Tư cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_GUG\nLngText.text"
+msgid "Installs Guarani help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Guarani cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_OR\nLngText.text"
+msgid "Installs Odia help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Odia cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_PT_BR\nLngText.text"
+msgid "Installs Portuguese (Brazil) help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Bồ Đào Nha (Brazil) cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_DESC_MODULE_HELPPACK_TL\nLngText.text"
+msgid "Installs Tagalog help in %PRODUCTNAME %PRODUCTVERSION"
+msgstr "Cài trợ giúp tiếng Tagalog cho %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_EN_US\nLngText.text"
+msgid "English (United States)"
+msgstr "Tiếng Anh (Mỹ)"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_FA\nLngText.text"
+msgid "Persian"
+msgstr "Tiếng Ba Tư"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_GUG\nLngText.text"
+msgid "Guarani"
+msgstr "Tiếng Guarani"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_OR\nLngText.text"
+msgid "Odia"
+msgstr "Tiếng Odia"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_SID\nLngText.text"
+msgid "Sidama"
+msgstr "Tiếng Sidama"
+
+msgctxt "module_helppack.ulf\nSTR_NAME_MODULE_HELPPACK_SR_LATN\nLngText.text"
+msgid "Serbian (Latin)"
+msgstr "Tiếng Serbia (La-tinh)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_AB\nLngText.text"
+msgid "Installs the Abkhazian user interface"
+msgstr "Cài giao diện tiếng Abkhaz"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_CA_VALENCIA\nLngText.text"
+msgid "Installs the Catalan (Valencian) user interface"
+msgstr "Cài giao diện tiếng Catalan (Valencia)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_CKB\nLngText.text"
+msgid "Installs the Central Kurdish user interface"
+msgstr "Cài giao diện tiếng Kurd miền Trung"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_DSB\nLngText.text"
+msgid "Installs the Lower Sorbian user interface"
+msgstr "Cài giao diện tiếng Hạ Sorbia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_EN_US\nLngText.text"
+msgid "Installs the English (United States) user interface"
+msgstr "Cài giao diện tiếng Anh (Mỹ)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_FA\nLngText.text"
+msgid "Installs the Persian user interface"
+msgstr "Cài giao diện tiếng Ba Tư"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_FUR\nLngText.text"
+msgid "Installs the Friulian user interface"
+msgstr "Cài giao diện tiếng Friuli"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_FY\nLngText.text"
+msgid "Installs the Frisian user interface"
+msgstr "Cài giao diện tiếng Frisia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_GUG\nLngText.text"
+msgid "Installs the Guarani user interface"
+msgstr "Cài giao diện tiếng Guarani"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_HSB\nLngText.text"
+msgid "Installs the Upper Sorbian user interface"
+msgstr "Cài giao diện tiếng Thượng Sorbia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_HY\nLngText.text"
+msgid "Installs the Armenian user interface"
+msgstr "Cài giao diện tiếng Armenia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_KAB\nLngText.text"
+msgid "Installs the Kabyle user interface"
+msgstr "Cài giao diện tiếng Kabyle"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_KMR_LATN\nLngText.text"
+msgid "Installs the Kurdish user interface"
+msgstr "Cài giao diện tiếng Kurd"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_OR\nLngText.text"
+msgid "Installs the Odia user interface"
+msgstr "Cài giao diện tiếng Odia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_PT_BR\nLngText.text"
+msgid "Installs the Brazilian Portuguese user interface"
+msgstr "Cài giao diện tiếng Bồ Đào Nha (Brazil)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_SAT_OLCK\nLngText.text"
+msgid "Installs the Santali (Ol-Chiki) user interface"
+msgstr "Cài giao diện tiếng Santali (Ol-Chiki)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_SR_LATN\nLngText.text"
+msgid "Installs the Serbian (Latin) user interface"
+msgstr "Cài giao diện tiếng Serbia (La-tinh)"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_SUN\nLngText.text"
+msgid "Installs the Sundanese user interface"
+msgstr "Cài giao diện tiếng Sunda"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_SZL\nLngText.text"
+msgid "Installs the Silesian user interface"
+msgstr "Cài giao diện tiếng Silesia"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_TL\nLngText.text"
+msgid "Installs the Tagalog user interface"
+msgstr "Cài giao diện tiếng Tagalog"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_LANGPACK_VEC\nLngText.text"
+msgid "Installs the Venetian user interface"
+msgstr "Cài giao diện tiếng Venice"
+
+msgctxt "module_langpack.ulf\nSTR_DESC_MODULE_ROOT_LANGPACK\nLngText.text"
+msgid "User interface languages"
+msgstr "Ngôn ngữ giao diện"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_AB\nLngText.text"
+msgid "Abkhaz"
+msgstr "Tiếng Abkhaz"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_CKB\nLngText.text"
+msgid "Central Kurdish"
+msgstr "Tiếng Kurd miền Trung"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_DSB\nLngText.text"
+msgid "Lower Sorbian"
+msgstr "Tiếng Hạ Sorbia"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_EN_US\nLngText.text"
+msgid "English (United States)"
+msgstr "Tiếng Anh (Mỹ)"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_FA\nLngText.text"
+msgid "Persian"
+msgstr "Tiếng Ba Tư"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_GUG\nLngText.text"
+msgid "Guarani"
+msgstr "Tiếng Guarani"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_HSB\nLngText.text"
+msgid "Upper Sorbian"
+msgstr "Tiếng Thượng Sorbia"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_KAB\nLngText.text"
+msgid "Kabyle"
+msgstr "Tiếng Kabyle"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_OR\nLngText.text"
+msgid "Odia"
+msgstr "Tiếng Odia"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_SAT_OLCK\nLngText.text"
+msgid "Santali (Ol-Chiki)"
+msgstr "Tiếng Santali (Ol-Chiki)"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_SID\nLngText.text"
+msgid "Sidama"
+msgstr "Tiếng Sidama"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_SR_LATN\nLngText.text"
+msgid "Serbian (Latin)"
+msgstr "Tiếng Serbia (La-tinh)"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_SUN\nLngText.text"
+msgid "Sundanese"
+msgstr "Tiếng Sunda"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_SZL\nLngText.text"
+msgid "Silesian"
+msgstr "Tiếng Silesia"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_LANGPACK_VEC\nLngText.text"
+msgid "Venetian"
+msgstr "Tiếng Venice"
+
+msgctxt "module_langpack.ulf\nSTR_NAME_MODULE_ROOT_LANGPACK\nLngText.text"
+msgid "User interface languages"
+msgstr "Ngôn ngữ giao diện"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_BO\nLngText.text"
+msgid "Classical Tibetan syllable spelling dictionary"
+msgstr "Từ điển chính tả âm tiết tiếng Tây Tạng cổ điển"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_CKB\nLngText.text"
+msgid "Central Kurdish spelling dictionary"
+msgstr "Từ điển chính tả tiếng Kurd miền Trung"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_EO\nLngText.text"
+msgid "Esperanto spelling dictionary, hyphenation rules, and thesaurus"
+msgstr "Từ điển chính tả, quy tắc gạch nối và từ điển đồng nghĩa tiếng Esperanto"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_FA\nLngText.text"
+msgid "Persian Spell Checking Dictionary"
+msgstr "Từ điển kiểm tra chính tả tiếng Ba Tư"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_IS\nLngText.text"
+msgid "Icelandic spelling dictionary and thesaurus"
+msgstr "Từ điển chính tả và từ điển đồng nghĩa tiếng Iceland"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_KMR_LATN\nLngText.text"
+msgid "Kurdish, Northern, Latin script spelling dictionary"
+msgstr "Từ điển chính tả tiếng Kurd miền Bắc, chữ La-tinh"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_KO\nLngText.text"
+msgid "Korean spelling dictionary"
+msgstr "Từ điển chính tả tiếng Hàn"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_MN\nLngText.text"
+msgid "Mongolian spelling dictionary, and hyphenation rules"
+msgstr "Từ điển chính tả và quy tắc gạch nối tiếng Mông Cổ"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_PT_BR\nLngText.text"
+msgid "Portuguese (Brazil) spelling Dictionary (1990 Spelling Agreement), and hyphenation rules"
+msgstr "Từ điển chính tả tiếng Bồ Đào Nha (Brazil) (Hiệp định chính tả 1990) và quy tắc gạch nối"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_SQ\nLngText.text"
+msgid "Albanian spelling dictionary"
+msgstr "Từ điển chính tả tiếng Albania"
+
+msgctxt "module_ooo.ulf\nSTR_DESC_MODULE_EXTENSION_DICTIONARY_TR\nLngText.text"
+msgid "Turkish spelling dictionary"
+msgstr "Từ điển chính tả tiếng Thổ Nhĩ Kỳ"
+
+msgctxt "module_ooo.ulf\nSTR_NAME_MODULE_EXTENSION_DICTIONARY_BO\nLngText.text"
+msgid "Classical Tibetan"
+msgstr "Tiếng Tây Tạng cổ điển"
+
+msgctxt "module_ooo.ulf\nSTR_NAME_MODULE_EXTENSION_DICTIONARY_CKB\nLngText.text"
+msgid "Central Kurdish"
+msgstr "Tiếng Kurd miền Trung"
+
+msgctxt "module_ooo.ulf\nSTR_NAME_MODULE_EXTENSION_DICTIONARY_FA\nLngText.text"
+msgid "Persian"
+msgstr "Tiếng Ba Tư"
+
+msgctxt "module_ooo.ulf\nSTR_NAME_MODULE_EXTENSION_DICTIONARY_KMR_LATN\nLngText.text"
+msgid "Kurdish, Northern, Latin script"
+msgstr "Tiếng Kurd miền Bắc, chữ La-tinh"
+
+msgctxt "module_reportbuilder.ulf\nSTR_DESC_MODULE_OPTIONAL_REPORTDESIGN\nLngText.text"
+msgid "Report Builder helps to design database reports. It requires Java."
+msgstr "Report Builder giúp thiết kế báo cáo cơ sở dữ liệu. Cần có Java."
+
+msgctxt "registryitem_ooo.ulf\nSTR_REG_VAL_SO60_CONFIGFILE\nLngText.text"
+msgid "%PRODUCTNAME Configuration File"
+msgstr "Tập tin cấu hình %PRODUCTNAME"
+

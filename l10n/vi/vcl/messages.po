@@ -1,0 +1,18 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "cupspassworddialog|label1"
+msgid "_User:"
+msgstr "_Người dùng:"
+
+msgctxt "editmenu|specialchar"
+msgid "_Special Character..."
+msgstr "_Ký tự đặc biệt..."
+
+msgctxt "printdialog|collate"
+msgid "_Collate"
+msgstr "_Xếp thứ tự bản in"
+

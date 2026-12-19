@@ -4,23 +4,271 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
-msgctxt "TabbedDraw|labelViewMode"
-msgid "View Mode"
-msgstr "Chế độ xem"
+msgctxt "STR_A11Y_PRESENTER_CONSOLE"
+msgid "Presenter Console"
+msgstr "Bảng điều khiển người trình bày"
 
-msgctxt "TabbedDraw|labelImageFillBorder"
-msgid "Fill & Border"
-msgstr "Nền & Viền"
+msgctxt "STR_A11Y_PRESENTER_NOTES"
+msgid "Presenter Notes"
+msgstr "Ghi chú người trình bày"
 
-msgctxt "TabbedDraw|labelDrawFillBorder"
-msgid "Fill & Border"
-msgstr "Nền & Viền"
+msgctxt "STR_A11Y_PRESENTER_PREVIEW"
+msgid "Current Slide Info"
+msgstr "Thông tin trang chiếu hiện tại"
 
-msgctxt "TabbedDraw|labelDrawCombination"
-msgid "Combination"
-msgstr "Kết hợp"
+msgctxt "STR_ADD_SLIDE_SECTION"
+msgid "Add Section"
+msgstr "Thêm phần"
 
-msgctxt "TabbedDraw|labelObjectFillBorder"
+msgctxt "STR_AL_TITLE_VERT_OUTLINE_CLIPART"
+msgid "Title, Two Vertical Boxes"
+msgstr "Tiêu đề, hai hộp dọc"
+
+msgctxt "STR_AUTOLAYOUT_2CONTENT"
+msgid "Two Boxes"
+msgstr "Hai hộp"
+
+msgctxt "STR_AUTOLAYOUT_2CONTENT_CONTENT"
+msgid "Three Boxes (2 Left, 1 Right)"
+msgstr "Ba hộp (2 trái, 1 phải)"
+
+msgctxt "STR_AUTOLAYOUT_2CONTENT_OVER_CONTENT"
+msgid "Three Boxes (2 on Top over 1)"
+msgstr "Ba hộp (2 trên, 1 dưới)"
+
+msgctxt "STR_AUTOLAYOUT_4CONTENT"
+msgid "Four Boxes"
+msgstr "Bốn hộp"
+
+msgctxt "STR_AUTOLAYOUT_6CONTENT"
+msgid "Six Boxes"
+msgstr "Sáu hộp"
+
+msgctxt "STR_AUTOLAYOUT_CONTENT"
+msgid "One Box"
+msgstr "Một hộp"
+
+msgctxt "STR_AUTOLAYOUT_CONTENT_2CONTENT"
+msgid "Three Boxes (1 Left, 2 Right)"
+msgstr "Ba hộp (1 trái, 2 phải)"
+
+msgctxt "STR_AUTOLAYOUT_CONTENT_OVER_CONTENT"
+msgid "Two Boxes (1 over 1)"
+msgstr "Hai hộp (1 trên 1)"
+
+msgctxt "STR_AUTOLAYOUT_TITLE"
+msgid "Title and Subtitle"
+msgstr "Tiêu đề và phụ đề"
+
+msgctxt "STR_CLICKTOEXITPRESENTATION_TITLE"
+msgid "Current Slide (end)"
+msgstr "Trang chiếu hiện tại (cuối)"
+
+msgctxt "STR_DEFAULT_SLIDE_SECTION_NAME"
+msgid "Untitled Section"
+msgstr "Phần không tên"
+
+msgctxt "STR_FULLSCREEN_CONSOLE"
+msgid "Console: %s"
+msgstr "Bảng điều khiển: %s"
+
+msgctxt "STR_GOTO_PAGE_DLG_TITLE"
+msgid "Go to Page"
+msgstr "Tới trang"
+
+msgctxt "STR_IMPRESS_PRINT_UI_LEFT_SCRIPT"
+msgid "Left-to-right script"
+msgstr "Chữ viết trái sang phải"
+
+msgctxt "STR_IMPRESS_PRINT_UI_RIGHT_SCRIPT"
+msgid "Right-to-left script"
+msgstr "Chữ viết phải sang trái"
+
+msgctxt "STR_LAYER_HIGHLIGHTING_DISABLED"
+msgid "Layer highlighting is disabled for this layer. The number of layer objects exceeds the number set for DisableLayerHighlighting (%1)."
+msgstr "Đã tắt tô sáng lớp cho lớp này. Số đối tượng của lớp vượt quá giá trị DisableLayerHighlighting (%1)."
+
+msgctxt "STR_LEFT_PANE_DRAW_TITLE_MASTER"
+msgid "Master Pages"
+msgstr "Trang cái"
+
+msgctxt "STR_MANY_MASTER_PAGES"
+msgid "%n Master Slides"
+msgstr "%n trang chiếu cái"
+
+msgctxt "STR_MANY_MASTER_PAGES_DETAIL"
+msgid "Large amounts of Master Slides degrade loading performance"
+msgstr "Quá nhiều trang chiếu cái làm chậm việc tải"
+
+msgctxt "STR_NAVIGATOR_CUSTOMSHAPE"
+msgid "Custom Shape"
+msgstr "Hình tùy biến"
+
+msgctxt "STR_PRESCONHTEXT_A_DESC"
+msgid "Next slide, or next effect"
+msgstr "Trang chiếu kế tiếp hoặc hiệu ứng kế tiếp"
+
+msgctxt "STR_PRESCONHTEXT_A_KEY"
+msgid "Left click, right or down arrow, spacebar, page down, enter, return"
+msgstr "Bấm chuột trái, mũi tên phải hoặc xuống, phím cách, Page Down, Enter, Return"
+
+msgctxt "STR_PRESCONHTEXT_B_DESC"
+msgid "Previous slide, or previous effect"
+msgstr "Trang chiếu trước hoặc hiệu ứng trước"
+
+msgctxt "STR_PRESCONHTEXT_B_KEY"
+msgid "Right click, left or up arrow, page up, backspace"
+msgstr "Bấm chuột phải, mũi tên trái hoặc lên, Page Up, Backspace"
+
+msgctxt "STR_PRESCONHTEXT_C_DESC"
+msgid "Use mouse pointer as pen"
+msgstr "Dùng con trỏ chuột làm bút"
+
+msgctxt "STR_PRESCONHTEXT_D_DESC"
+msgid "First slide"
+msgstr "Trang chiếu đầu"
+
+msgctxt "STR_PRESCONHTEXT_E_DESC"
+msgid "Last slide"
+msgstr "Trang chiếu cuối"
+
+msgctxt "STR_PRESCONHTEXT_F_DESC"
+msgid "Erase all ink on slide"
+msgstr "Xóa hết nét vẽ trên trang chiếu"
+
+msgctxt "STR_PRESCONHTEXT_G_DESC"
+msgid "Previous slide without effects"
+msgstr "Trang chiếu trước không hiệu ứng"
+
+msgctxt "STR_PRESCONHTEXT_G_KEY"
+msgid "Alt-Page Up"
+msgstr "Alt-Page Up"
+
+msgctxt "STR_PRESCONHTEXT_H_DESC"
+msgid "Next slide without effects"
+msgstr "Trang chiếu kế tiếp không hiệu ứng"
+
+msgctxt "STR_PRESCONHTEXT_H_KEY"
+msgid "Alt-Page Down"
+msgstr "Alt-Page Down"
+
+msgctxt "STR_PRESCONHTEXT_J_DESC"
+msgid "Blacks/Unblacks the screen"
+msgstr "Làm đen/bỏ đen màn hình"
+
+msgctxt "STR_PRESCONHTEXT_K_DESC"
+msgid "Whites/Unwhites the screen"
+msgstr "Làm trắng/bỏ trắng màn hình"
+
+msgctxt "STR_PRESCONHTEXT_M_DESC"
+msgid "End slide show"
+msgstr "Kết thúc trình chiếu"
+
+msgctxt "STR_PRESCONHTEXT_M_KEY"
+msgid "Esc, '-'"
+msgstr "Esc, '-'"
+
+msgctxt "STR_PRESCONHTEXT_O_DESC"
+msgid "Go to that slide"
+msgstr "Tới trang chiếu đó"
+
+msgctxt "STR_PRESCONHTEXT_O_KEY"
+msgid "Number followed by Enter"
+msgstr "Số rồi nhấn Enter"
+
+msgctxt "STR_PRESCONHTEXT_Q_DESC"
+msgid "Grow/Shrink size of notes font"
+msgstr "Tăng/giảm cỡ chữ ghi chú"
+
+msgctxt "STR_PRESCONHTEXT_R_DESC"
+msgid "Scroll notes up/down"
+msgstr "Cuộn ghi chú lên/xuống"
+
+msgctxt "STR_PRESCONHTEXT_S_DESC"
+msgid "Move caret in notes view backward/forward"
+msgstr "Di chuyển con trỏ trong khung xem ghi chú lùi/tiến"
+
+msgctxt "STR_PRESCONHTEXT_U_DESC"
+msgid "Shows the Presenter Console"
+msgstr "Hiện bảng điều khiển người trình bày"
+
+msgctxt "STR_PRESCONHTEXT_U_KEY"
+msgid "Ctrl-'1'"
+msgstr "Ctrl-'1'"
+
+msgctxt "STR_PRESCONHTEXT_V_DESC"
+msgid "Shows the Presentation Notes"
+msgstr "Hiện ghi chú trình chiếu"
+
+msgctxt "STR_PRESCONHTEXT_V_KEY"
+msgid "Ctrl-'2'"
+msgstr "Ctrl-'2'"
+
+msgctxt "STR_PRESCONHTEXT_W_DESC"
+msgid "Shows the Slides Overview"
+msgstr "Hiện tổng quan trang chiếu"
+
+msgctxt "STR_PRESCONHTEXT_W_KEY"
+msgid "Ctrl-'3'"
+msgstr "Ctrl-'3'"
+
+msgctxt "STR_PRESCONHTEXT_X_DESC"
+msgid "Switches monitors"
+msgstr "Đổi màn hình"
+
+msgctxt "STR_PRESCONHTEXT_X_KEY"
+msgid "Ctrl-'4'"
+msgstr "Ctrl-'4'"
+
+msgctxt "STR_PRESCONHTEXT_Z_DESC"
+msgid "Turn off pointer as pen mode"
+msgstr "Tắt chế độ dùng con trỏ làm bút"
+
+msgctxt "STR_PRESCONHTEXT_Z_KEY"
+msgid "Ctrl-'A'"
+msgstr "Ctrl-'A'"
+
+msgctxt "STR_PRESOBJ_NOTESTEXT_MISSING"
+msgid "Notes placeholder object is missing for the current slide."
+msgstr "Trang chiếu hiện tại thiếu đối tượng giữ chỗ ghi chú."
+
+msgctxt "STR_PREVIOUS_SLIDE"
+msgid "Previous Slide"
+msgstr "Trang chiếu trước"
+
+msgctxt "STR_REMOVE_SLIDE_SECTION"
+msgid "Remove Section"
+msgstr "Gỡ phần"
+
+msgctxt "STR_RENAME_SLIDE_SECTION"
+msgid "Rename Section"
+msgstr "Đổi tên phần"
+
+msgctxt "STR_UNDO_ADD_SLIDE_SECTION"
+msgid "Add section"
+msgstr "Thêm phần"
+
+msgctxt "STR_UNDO_HIDE_SLIDE"
+msgid "Hide slide"
+msgstr "Ẩn trang chiếu"
+
+msgctxt "STR_UNDO_MOVE_SLIDE_SECTION"
+msgid "Move section"
+msgstr "Di chuyển phần"
+
+msgctxt "STR_UNDO_REMOVE_SLIDE_SECTION"
+msgid "Remove section"
+msgstr "Gỡ phần"
+
+msgctxt "STR_UNDO_RENAME_SLIDE_SECTION"
+msgid "Rename section"
+msgstr "Đổi tên phần"
+
+msgctxt "STR_UNDO_SHOW_SLIDE"
+msgid "Show slide"
+msgstr "Hiện trang chiếu"
+
+msgctxt "TabbedDraw|label3DFillBorder"
 msgid "Fill & Border"
 msgstr "Nền & Viền"
 
@@ -28,7 +276,27 @@ msgctxt "TabbedDraw|label3DObject"
 msgid "3D Object"
 msgstr "Đối tượng 3D"
 
-msgctxt "TabbedDraw|label3DFillBorder"
+msgctxt "TabbedDraw|labelDrawCombination"
+msgid "Combination"
+msgstr "Kết hợp"
+
+msgctxt "TabbedDraw|labelDrawFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|labelObjectFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|labelViewMode"
+msgid "View Mode"
+msgstr "Chế độ xem"
+
+msgctxt "TabbedImpress|label3DFillBorder"
 msgid "Fill & Border"
 msgstr "Nền & Viền"
 
@@ -36,21 +304,17 @@ msgctxt "TabbedImpress|labelDesignTheme"
 msgid "Color Theme"
 msgstr "Chủ đề màu"
 
-msgctxt "TabbedImpress|labelViewMode"
-msgid "View Mode"
-msgstr "Chế độ xem"
-
-msgctxt "TabbedImpress|labelImageFillBorder"
-msgid "Fill & Border"
-msgstr "Nền & Viền"
+msgctxt "TabbedImpress|labelDrawCombination"
+msgid "Combination"
+msgstr "Kết hợp"
 
 msgctxt "TabbedImpress|labelDrawFillBorder"
 msgid "Fill & Border"
 msgstr "Nền & Viền"
 
-msgctxt "TabbedImpress|labelDrawCombination"
-msgid "Combination"
-msgstr "Kết hợp"
+msgctxt "TabbedImpress|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
 
 msgctxt "TabbedImpress|labelObjectFillBorder"
 msgid "Fill & Border"
@@ -60,7 +324,107 @@ msgctxt "TabbedImpress|labelOutlineMode"
 msgid "View Mode"
 msgstr "Chế độ xem"
 
-msgctxt "TabbedImpress|label3DFillBorder"
-msgid "Fill & Border"
-msgstr "Nền & Viền"
+msgctxt "TabbedImpress|labelViewMode"
+msgid "View Mode"
+msgstr "Chế độ xem"
+
+msgctxt "dlgsnap|SnapObjectDialog"
+msgid "New Snap Guide"
+msgstr "Đường dẫn bắt dính mới"
+
+msgctxt "navigatorpanel|documents|tooltip_text"
+msgid "Open Documents"
+msgstr "Tài liệu đang mở"
+
+msgctxt "presentationdialog|alwaysontop"
+msgid "Keep Presentation always _on top"
+msgstr "_Luôn giữ trình chiếu ở trên cùng"
+
+msgctxt "presentationdialog|animationsallowed"
+msgid "Enable _animated images"
+msgstr "_Bật ảnh động"
+
+msgctxt "presentationdialog|console_cb"
+msgid "Disabled"
+msgstr "Đã tắt"
+
+msgctxt "presentationdialog|console_cb"
+msgid "Windowed"
+msgstr "Dạng cửa sổ"
+
+msgctxt "presentationdialog|console_label"
+msgid "Presenter console:"
+msgstr "Bảng điều khiển người trình bày:"
+
+msgctxt "presentationdialog|enableinteractivemode"
+msgid "Live-mode slideshow editing"
+msgstr "Sửa trình chiếu khi đang chạy"
+
+msgctxt "presentationdialog|enableremote"
+msgid "Enable remote control"
+msgstr "Bật điều khiển từ xa"
+
+msgctxt "presentationdialog|enableremoteinsecure"
+msgid "Enable insecure WiFi connections"
+msgstr "Bật kết nối WiFi không an toàn"
+
+msgctxt "presentationdialog|enableremoteinsecure|tooltip_text"
+msgid "In addition to Bluetooth connections, enable insecure and unencrypted connections via IP on all network interfaces. Not recommended in public settings."
+msgstr "Ngoài kết nối Bluetooth, bật cả kết nối không an toàn và không mã hóa qua IP trên mọi giao diện mạng. Không nên dùng ở nơi công cộng."
+
+msgctxt "presentationdialog|label3"
+msgid "Remote control"
+msgstr "Điều khiển từ xa"
+
+msgctxt "presentationdialog|learnmore"
+msgid "Download App ..."
+msgstr "Tải ứng dụng..."
+
+msgctxt "presentationdialog|learnmore|tooltip_text"
+msgid "Download LibreOffice Impress Remote to remotely control the presentation from your smartphone or smartwatch."
+msgstr "Tải LibreOffice Impress Remote để điều khiển trình chiếu từ xa bằng điện thoại hoặc đồng hồ thông minh."
+
+msgctxt "presentationdialog|manualslides"
+msgid "Disable auto_matic change of slides"
+msgstr "_Tắt tự chuyển trang chiếu"
+
+msgctxt "presentationdialog|navbar_btn_size_label"
+msgid "Buttons size:"
+msgstr "Cỡ nút:"
+
+msgctxt "presentationdialog|showlogo"
+msgid "Show _logo during pause"
+msgstr "_Hiện logo khi tạm dừng"
+
+msgctxt "presentationdialog|shownavigationbutton"
+msgid "Show navigation bar"
+msgstr "Hiện thanh điều hướng"
+
+msgctxt "presentationdialog|shownavigationbutton|tooltip_text"
+msgid "Show navigation bar at the bottom of the presentation"
+msgstr "Hiện thanh điều hướng ở dưới trình chiếu"
+
+msgctxt "sdviewpage|zoomwithwheel"
+msgid "_Swap mouse wheel zoom and scroll"
+msgstr "_Hoán đổi thu phóng và cuộn của con lăn chuột"
+
+msgctxt "selectlayerdialog|SelectLayerDialog"
+msgid "Select Layer"
+msgstr "Chọn lớp"
+
+msgctxt "slidecontextmenu|width"
+msgid "_Pen Thickness"
+msgstr "Độ dày bút (_P)"
+
+msgctxt "slidetransitionspanel|rb_auto_repeat"
+msgid "After :"
+msgstr "Sau :"
+
+msgctxt "slidetransitionspanel|rb_auto_repeat"
+msgid "Repeat Slideshow"
+msgstr "Lặp lại trình chiếu"
+
+msgctxt "slidetransitionspanel|rb_disabled"
+msgid "Disabled"
+msgstr "Đã tắt"
 

@@ -1,0 +1,114 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_AUTOCAD_DRAWING_INTERCHANGE_FORMAT\nLngText.text"
+msgid "AutoCAD File"
+msgstr "Tập tin AutoCAD"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_CORELDRAW_FILE_FORMAT\nLngText.text"
+msgid "CorelDraw File"
+msgstr "Tập tin CorelDraw"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_COREL_PRESENTATION_EXCHANGE\nLngText.text"
+msgid "Corel Presentation Exchange File"
+msgstr "Tập tin Corel Presentation Exchange"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_ENCAPSULATED_POSTSCRIPT\nLngText.text"
+msgid "Encapsulated PostScript File"
+msgstr "Tập tin Encapsulated PostScript"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_GRAPHICS_INTERCHANGE_FORMAT\nLngText.text"
+msgid "Graphics Interchange Format File"
+msgstr "Tập tin Graphics Interchange Format"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_JOINT_PHOTOGRAPHIC_EXPERTS_GROUP\nLngText.text"
+msgid "Joint Photographic Experts Group File"
+msgstr "Tập tin Joint Photographic Experts Group"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_KODAK_PHOTO_CD_IMAGE\nLngText.text"
+msgid "Kodak Photo CD Image File"
+msgstr "Tập tin ảnh Kodak Photo CD"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_MACINTOSH_PICTURE_METAFILE\nLngText.text"
+msgid "Macintosh Picture Metafile"
+msgstr "Tập tin Macintosh Picture Metafile"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_MS_ENHANCED_METAFILE\nLngText.text"
+msgid "Microsoft Enhanced Metafile"
+msgstr "Tập tin Microsoft Enhanced Metafile"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_MS_PUBLISHER_DOCUMENT\nLngText.text"
+msgid "Microsoft Publisher Document"
+msgstr "Tài liệu Microsoft Publisher"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_MS_WINDOWS_BITMAP\nLngText.text"
+msgid "Microsoft Windows Bitmap File"
+msgstr "Tập tin ảnh bitmap Microsoft Windows"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_MS_WINDOWS_METAFILE\nLngText.text"
+msgid "Microsoft Windows Metafile"
+msgstr "Tập tin Microsoft Windows Metafile"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_OS2_METAFILE\nLngText.text"
+msgid "OS/2 Metafile"
+msgstr "Tập tin OS/2 Metafile"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PDF\nLngText.text"
+msgid "PDF (Portable Document Format)"
+msgstr "PDF (Portable Document Format)"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PERSONAL_COMPUTER_EXCHANGE\nLngText.text"
+msgid "Personal Computer Exchange File"
+msgstr "Tập tin Personal Computer Exchange"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PHOTOSHOP_DOCUMENT\nLngText.text"
+msgid "Adobe Photoshop Document"
+msgstr "Tài liệu Adobe Photoshop"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PORTABLE_BITMAP_FORMAT\nLngText.text"
+msgid "Portable Bitmap Format File"
+msgstr "Tập tin Portable Bitmap Format"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PORTABLE_GRAYMAP_FORMAT\nLngText.text"
+msgid "Portable Graymap Format File"
+msgstr "Tập tin Portable Graymap Format"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PORTABLE_NETWORK_GRAPHICS\nLngText.text"
+msgid "Portable Network Graphics File"
+msgstr "Tập tin Portable Network Graphics"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_PORTABLE_PIXMAP_FORMAT\nLngText.text"
+msgid "Portable Pixmap Format File"
+msgstr "Tập tin Portable Pixmap Format"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_SCALABLE_VECTOR_GRAPHICS\nLngText.text"
+msgid "Scalable Vector Graphics File"
+msgstr "Tập tin Scalable Vector Graphics"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_SUN_RASTER_GRAPHIC\nLngText.text"
+msgid "Sun Raster Graphic File"
+msgstr "Tập tin ảnh Sun Raster"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_TAGGED_IMAGE_FILE_FORMAT\nLngText.text"
+msgid "Tagged Image File"
+msgstr "Tập tin Tagged Image"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_TRUEVISION_TGA\nLngText.text"
+msgid "Truevision TGA File"
+msgstr "Tập tin Truevision TGA"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_WORDPERFECT_GRAPHIC_FILE\nLngText.text"
+msgid "WordPerfect Graphic File"
+msgstr "Tập tin ảnh WordPerfect"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_X_BITMAP\nLngText.text"
+msgid "X BitMap File"
+msgstr "Tập tin X BitMap"
+
+msgctxt "registryitem_draw.ulf\nSTR_REG_VAL_X_PIXMAP\nLngText.text"
+msgid "X Pixmap File"
+msgstr "Tập tin X Pixmap"
+

@@ -1,0 +1,14 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "module_python_librelogo.ulf\nSTR_DESC_MODULE_OPTIONAL_PYTHON_LIBRELOGO\nLngText.text"
+msgid "Logo (turtle graphics) toolbar for Writer"
+msgstr "Thanh công cụ Logo (đồ họa con rùa) cho Writer"
+
+msgctxt "module_python_librelogo.ulf\nSTR_NAME_MODULE_OPTIONAL_PYTHON_LIBRELOGO\nLngText.text"
+msgid "LibreLogo"
+msgstr "LibreLogo"
+
