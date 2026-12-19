@@ -25,11 +25,20 @@ jobs:
         with:
           distribution: Ubuntu-24.04
           use-cache: false
+          # WSL1: may ao cua GitHub chay WSL2 (ao hoa long) rat cham/de mat ket noi khi truy cap nhieu
+          # file tren o Windows. Tren may that anh dung WSL2 hay WSL1 deu duoc.
+          wsl-version: 1
 
-      - name: build-windows.ps1 (fetch, brand, configure)
+      - name: build-windows.ps1 -Steps fetch,brand
         shell: powershell
         run: |
-          .\build-windows.ps1 -Work D:\9o -Steps fetch,brand,configure -MinFreeGB 10
+          .\build-windows.ps1 -Work D:\9o -Steps fetch,brand -MinFreeGB 10
+          exit $LASTEXITCODE
+
+      - name: build-windows.ps1 -Steps configure
+        shell: powershell
+        run: |
+          .\build-windows.ps1 -Work D:\9o -Steps configure -MinFreeGB 10
           exit $LASTEXITCODE
 
       - name: Luu nhat ky

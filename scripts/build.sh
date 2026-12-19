@@ -50,7 +50,7 @@ export PATH="$newpath"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=core.autocrlf GIT_CONFIG_VALUE_0=false \
        GIT_CONFIG_KEY_1=core.longpaths GIT_CONFIG_VALUE_1=true
 
-say()  { echo "== $*" | tee -a "$LOG"; }
+say()  { echo "== [$(date +%H:%M:%S)] $*" | tee -a "$LOG"; }
 die()  { echo "[LOI] $*" | tee -a "$LOG"; echo "Nhat ky: $(cygpath -w "$LOG")"; exit 1; }
 want() { [ "$STEPS" = "all" ] || [[ ",$STEPS," == *",$1,"* ]]; }
 run()  { "$@" 2>&1 | tee -a "$LOG"; return "${PIPESTATUS[0]}"; }
