@@ -163,9 +163,9 @@ if want package; then
             "/DMsiFile=$(cygpath -w "$out_msi")" "/DAppVersion=$VER" "/DAppName=$PRODUCT" \
             "/DOutName=$SETUPNAME" "/DUiLangs=en_US,$UILANGS" \
             "/O$(cygpath -w "$DIST")" "$(cygpath -w "$REPO/installer/9Office_Setup.iss")" \
-            || die "Inno Setup dong goi exe that bai (file .msi van dung duoc)"
+            && say "EXE: $(cygpath -w "$DIST/$SETUPNAME.exe")" \
+            || say "[!] Inno Setup dong goi exe that bai -- van dung file .msi o tren binh thuong"
         unset MSYS_NO_PATHCONV
-        say "EXE: $(cygpath -w "$DIST/$SETUPNAME.exe")"
     else
         say "Khong co Inno Setup -> chi co file .msi (cai binh thuong bang cach bam dup)"
     fi

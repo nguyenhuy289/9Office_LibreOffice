@@ -32,7 +32,7 @@ Writer mở ra ở giao diện Tab, Times New Roman 13pt, ngôn ngữ tài liệ
 
 ## Build trên Windows
 
-**Cần:** Windows 10 (2004+) hoặc 11, 64-bit; ~60 GB trống ở ổ C:; nên có 16 GB RAM; mạng ổn định.
+**Cần:** Windows 10 (2004+) hoặc 11, 64-bit; ~60 GB trống ở ổ chứa thư mục làm việc (mặc định `C:\9office-lo`; ổ khác thì thêm `-Work D:\9office-lo`); nên có 16 GB RAM; mạng ổn định. Thư mục build ONLYOFFICE cũ `C:\9office-work` có thể xóa để lấy chỗ.
 Các thứ còn lại (Visual Studio 2022, WSL Ubuntu, make, Strawberry Perl…) script **tự kiểm tra và tự cài** — khi cần quyền Admin, Windows sẽ hiện hộp thoại để anh bấm **Yes**.
 
 Mở PowerShell (không cần chạy bằng Admin):
@@ -72,9 +72,11 @@ Các bước: `fetch` (tải mã nguồn LibreOffice) → `brand` (áp thương 
 
 Script làm đúng theo cấu hình chính thức mà LibreOffice để sẵn trong mã nguồn (`.config/*.winget`) và đang dùng trên máy build CI của họ: Visual Studio 2022 + Git Bash + WSL Ubuntu‑24.04 chạy `configure`, `make-4.2.1-msvc`, `pkgconf-2.4.3`, Strawberry Perl portable (đúng phiên bản, kiểm tra SHA256). Các công cụ tải về `C:\9office-lo\tools`, không đụng Python/Perl/make anh đã cài sẵn trên máy; lúc build PATH được làm sạch để không dùng nhầm.
 
-Kiểm tra tự động trên GitHub Actions:
-- **Kiểm tra bản vá**: áp thương hiệu lên mã nguồn LibreOffice 26.8.3.1, kiểm tra XML/Perl/PO/PowerShell hợp lệ.
-- **Windows - chuẩn bị + configure**: chạy chính `build-windows.ps1` trên máy Windows của GitHub đến hết bước configure, để bắt lỗi môi trường trước khi anh build thật.
+Kiểm tra tự động trên GitHub Actions (tab **Actions** của repo):
+- **Kiểm tra bản vá**: áp thương hiệu lên mã nguồn LibreOffice 26.8.3.1, kiểm tra XML/Perl/PO/PowerShell và chạy đúng các bước XSLT mà LibreOffice dùng cho officecfg.
+- **Windows - chuẩn bị + configure**: chạy chính `build-windows.ps1` trên máy Windows của GitHub: kiểm tra/cài công cụ, tải mã nguồn, áp thương hiệu, configure — **đã chạy thành công**. Bước `make` (nhiều giờ) và đóng gói MSI chỉ chạy được trên máy anh.
+
+Lỗi đã bắt được nhờ chạy thử trên Windows thật: Git for Windows 2.56 đổi thư mục `mingw64` → `ucrt64` làm configure của LibreOffice 26.8.3 không nhận ra chế độ WSL; 9Office áp sẵn bản vá chính thức tdf#174154 lấy từ LibreOffice 27.2.
 
 ## Bản dịch tiếng Việt
 

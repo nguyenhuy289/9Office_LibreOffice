@@ -41,6 +41,16 @@ jobs:
           .\build-windows.ps1 -Work D:\9o -Steps configure -MinFreeGB 10
           exit $LASTEXITCODE
 
+      - name: Thu dong goi 9Office_Setup.exe (voi file .msi gia)
+        shell: powershell
+        run: |
+          $msi = "D:\9o\dummy.msi"
+          [IO.File]::WriteAllBytes($msi, [byte[]](1..200))
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          & $iscc "/DMsiFile=$msi" "/DAppVersion=26.8.3.1" "/OD:\9o\innotest" installer\9Office_Setup.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Get-Item D:\9o\innotest\9Office_Setup.exe | Format-List Name, Length
+
       - name: Luu nhat ky
         if: always()
         uses: actions/upload-artifact@v7
