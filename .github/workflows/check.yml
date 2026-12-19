@@ -17,7 +17,7 @@ jobs:
           git clone -q --depth 1 --branch "$TAG" --filter=blob:none --no-checkout https://github.com/LibreOffice/core lo
           cd lo
           git sparse-checkout init --no-cone
-          printf '%s\n' /configure.ac /officecfg/ /postprocess/ /i18nutil/source/utility/ /cui/source/dialogs/ \
+          printf '%s\n' /configure.ac /autogen.sh /officecfg/ /postprocess/ /i18nutil/source/utility/ /cui/source/dialogs/ \
             /instsetoo_native/ /scp2/source/ooo/ /solenv/bin/modules/ /sysui/desktop/icons/ /vcl/win/src/ \
             > .git/info/sparse-checkout
           git checkout -q
