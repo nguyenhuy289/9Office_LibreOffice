@@ -1,0 +1,78 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "STR_RELOAD_FILE_WARNING"
+msgid "Reload the file to apply the new macro security level"
+msgstr "Tải lại tập tin để áp dụng mức bảo mật vĩ lệnh mới"
+
+msgctxt "STR_TRUST_UNTRUSTED_PUBKEY"
+msgid "Security warning: the following OpenPGP public key is untrusted:\n\n%{data}\n\nEncrypting with an untrusted public key increases the risk of a \"man-in-the-middle\" attack. A successful \"man-in-the-middle\" attack gives malicious third parties the ability to decrypt your document.\n\nDo you really want to encrypt your document with this untrusted public key?"
+msgstr "Cảnh báo bảo mật: khóa công khai OpenPGP sau không được tin cậy:\n\n%{data}\n\nMã hóa bằng khóa công khai không tin cậy làm tăng nguy cơ tấn công \"kẻ đứng giữa\". Nếu bị tấn công thành công, bên thứ ba có thể giải mã tài liệu của bạn.\n\nBạn có thật sự muốn mã hóa tài liệu bằng khóa công khai không tin cậy này không?"
+
+msgctxt "STR_XMLSECDLG_OPENED_CRTMGR"
+msgid "You have opened the certificate manager at\n"
+msgstr "Bạn đã mở trình quản lý chứng nhận tại\n"
+
+msgctxt "SecurityLevelPage|highimg"
+msgid "High security level"
+msgstr "Mức bảo mật cao"
+
+msgctxt "SecurityLevelPage|lowimg"
+msgid "Low security level"
+msgstr "Mức bảo mật thấp"
+
+msgctxt "SecurityLevelPage|medimg"
+msgid "Medium security level"
+msgstr "Mức bảo mật vừa"
+
+msgctxt "SecurityLevelPage|vhighimg"
+msgid "Very high security level"
+msgstr "Mức bảo mật rất cao"
+
+msgctxt "SecurityLevelPage|warningimg"
+msgid "File reload needed"
+msgstr "Cần tải lại tập tin"
+
+msgctxt "certgeneral|type"
+msgid "Key type: "
+msgstr "Loại khóa: "
+
+msgctxt "certpage|label2"
+msgid "Certificate status"
+msgstr "Trạng thái chứng nhận"
+
+msgctxt "digitalsignaturesdialog|start_certmanager"
+msgid "GPG Certificate Manager"
+msgstr "Trình quản lý chứng nhận GPG"
+
+msgctxt "securitylevelpage|high"
+msgid "H_igh.\nOnly signed macros and macros from trusted file locations are executed.\nUnsigned macros are disabled."
+msgstr "Cao.\nChỉ chạy vĩ lệnh đã ký và vĩ lệnh từ vị trí tin cậy.\nVĩ lệnh chưa ký bị tắt."
+
+msgctxt "selectcertificatedialog|reloadcert"
+msgid "Reload Certificates"
+msgstr "Tải lại chứng nhận"
+
+msgctxt "selectcertificatedialog|sign"
+msgid "Select the certificate you want to use for signing."
+msgstr "Chọn chứng nhận muốn dùng để ký."
+
+msgctxt "selectcertificatedialog|str_loaded_certs_base"
+msgid "Certificates are loaded from:\n"
+msgstr "Chứng nhận được tải từ:\n"
+
+msgctxt "selectcertificatedialog|str_loaded_certs_openpgp_gpg"
+msgid "GPG/GnuPG (OpenPGP)"
+msgstr "GPG/GnuPG (OpenPGP)"
+
+msgctxt "selectcertificatedialog|str_loaded_certs_x509_mscrypt"
+msgid "Windows Certificate Manager / CertMgr (X.509)"
+msgstr "Trình quản lý chứng nhận Windows / CertMgr (X.509)"
+
+msgctxt "selectcertificatedialog|str_loaded_certs_x509_nss"
+msgid "NSS Certificate DB in the Mozilla Profile (X.509) at:\n"
+msgstr "CSDL chứng nhận NSS trong hồ sơ Mozilla (X.509) tại:\n"
+

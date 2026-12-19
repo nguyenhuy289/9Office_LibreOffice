@@ -32,6 +32,14 @@ msgctxt "BMP_CRUMPLED_PAPER"
 msgid "Crumpled Paper"
 msgstr "Giấy nhàu"
 
+msgctxt "BMP_FENCE"
+msgid "Fence"
+msgstr "Hàng rào"
+
+msgctxt "BMP_FLORAL"
+msgid "Floral"
+msgstr "Hoa lá"
+
 msgctxt "BMP_FUZZY_DARKGREY"
 msgid "Fuzzy Darkgrey"
 msgstr "Xám đậm mờ"
@@ -64,9 +72,25 @@ msgctxt "BMP_LEAF"
 msgid "Leaf"
 msgstr "Lá cây"
 
+msgctxt "BMP_MAPLE_LEAVES"
+msgid "Maple Leaves"
+msgstr "Lá phong"
+
+msgctxt "BMP_MARBLE"
+msgid "Marble"
+msgstr "Đá cẩm thạch"
+
+msgctxt "BMP_PAINTED_WHITE"
+msgid "Painted White"
+msgstr "Sơn trắng"
+
 msgctxt "BMP_PAINTED_WOOD"
 msgid "Painted Wood"
 msgstr "Gỗ sơn"
+
+msgctxt "BMP_PARCHMENT_PAPER"
+msgid "Parchment Paper"
+msgstr "Giấy da"
 
 msgctxt "BMP_PEBBLE_LIGHT"
 msgid "Pebble Light"
@@ -84,6 +108,10 @@ msgctxt "BMP_SAND_LIGHT"
 msgid "Sand Light"
 msgstr "Cát nhạt"
 
+msgctxt "BMP_STONE"
+msgid "Stone"
+msgstr "Đá"
+
 msgctxt "BMP_STONES"
 msgid "Stones"
 msgstr "Đá cuội"
@@ -91,6 +119,14 @@ msgstr "Đá cuội"
 msgctxt "BMP_STONE_GRAY"
 msgid "Stone Gray"
 msgstr "Xám đá"
+
+msgctxt "BMP_STONE_WALL"
+msgid "Stone Wall"
+msgstr "Tường đá"
+
+msgctxt "BMP_STUDIO"
+msgid "Studio"
+msgstr "Studio"
 
 msgctxt "BMP_SURFACE_BLACK"
 msgid "Surface Black"
@@ -108,9 +144,25 @@ msgctxt "BMP_TILES"
 msgid "Tiles"
 msgstr "Ô lát"
 
+msgctxt "BMP_WHITE_DIFFUSION"
+msgid "White Diffusion"
+msgstr "Khuếch tán trắng"
+
+msgctxt "BMP_WOOD"
+msgid "Wood"
+msgstr "Gỗ"
+
+msgctxt "BMP_WOODEN_BOARD"
+msgid "Wooden Board"
+msgstr "Tấm gỗ"
+
 msgctxt "BMP_WOODEN_FENCE"
 msgid "Wooden Fence"
 msgstr "Hàng rào gỗ"
+
+msgctxt "BMP_ZEBRA"
+msgid "Zebra"
+msgstr "Ngựa vằn"
 
 msgctxt "FileExtCheck|Checkbox_Tooltip"
 msgid "Enable the dialog again at Tools - Options - %PRODUCTNAME - General"
@@ -432,6 +484,10 @@ msgctxt "REG_WRITERBASELINEGRID"
 msgid "Baseline grid"
 msgstr "Lưới đường cơ sở"
 
+msgctxt "REG_WRITERDIRECTCURSOR"
+msgid "Direct cursor"
+msgstr "Con trỏ trực tiếp"
+
 msgctxt "REG_WRITERFIELDSHADINGS"
 msgid "Field shadings"
 msgstr "Tô nền trường"
@@ -535,6 +591,10 @@ msgstr "Gõ để tìm..."
 msgctxt "RID_SVXSTR_UI_APPLY"
 msgid "Apply to %MODULE"
 msgstr "Áp dụng cho %MODULE"
+
+msgctxt "SID_GENERAL_OPTIONS_RES"
+msgid "Appearance"
+msgstr "Diện mạo"
 
 msgctxt "STR_AVOID_BACKGROUND_IMAGES"
 msgid "Check if the document contains background images."
@@ -836,6 +896,14 @@ msgctxt "dbregisterpage|removeembedded"
 msgid "_Remove Embedded Database"
 msgstr "_Gỡ cơ sở dữ liệu nhúng"
 
+msgctxt "extended tip | company"
+msgid "Type the name of your organization in this field."
+msgstr "Nhập tên tổ chức của bạn vào ô này."
+
+msgctxt "extended tip | position"
+msgid "Type your position in the organization in this field."
+msgstr "Nhập chức vụ của bạn trong tổ chức vào ô này."
+
 msgctxt "hyperlinkinternetpage|label2"
 msgid "Hyperlink Settings"
 msgstr "Thiết lập siêu liên kết"
@@ -860,9 +928,17 @@ msgctxt "imagetabpage|tileoffmtr"
 msgid "Tiling Offset Value"
 msgstr "Giá trị dịch ô lát"
 
+msgctxt "insertbreak|pagenumcb-atkobject"
+msgid "Assigns the page number that you specify to the page that follows the manual page break. This option is only available if you assign an arbitrary page style to the page that follows manual page break."
+msgstr "Gán số trang bạn chỉ định cho trang sau dấu ngắt trang thủ công. Tùy chọn này chỉ có khi bạn gán một kiểu trang bất kỳ cho trang sau dấu ngắt trang thủ công."
+
 msgctxt "linestyletabpage|CBX_SYNCHRONIZE"
 msgid "_Fit to line thickness"
 msgstr "_Vừa độ dày đường"
+
+msgctxt "linetabpage|FT_LINE_WIDTH"
+msgid "T_hickness:"
+msgstr "Độ dày:"
 
 msgctxt "listdialog|ListDialog"
 msgid "Edit List"
@@ -904,9 +980,17 @@ msgctxt "numberingoptionspage|islegal"
 msgid "All sublevels Arabic"
 msgstr "Mọi cấp con dùng số Ả Rập"
 
+msgctxt "numberingpositionpage|numfollowedby"
+msgid "Followed by:"
+msgstr "Theo sau là:"
+
 msgctxt "objecttitledescdialog|ObjectTitleDescDialog"
 msgid "Alt Text"
 msgstr "Văn bản thay thế"
+
+msgctxt "objecttitledescdialog|decorative"
+msgid "Decorative"
+msgstr "Trang trí"
 
 msgctxt "objecttitledescdialog|desc_label"
 msgid "_Alt Text:"
@@ -996,9 +1080,17 @@ msgctxt "optsavepage|userautosave"
 msgid "Automatically save the document instead"
 msgstr "Tự động lưu tài liệu thay vào đó"
 
+msgctxt "optsecuritypage|label10"
+msgid "GPG Certificate Manager"
+msgstr "Trình quản lý chứng nhận GPG"
+
 msgctxt "optsecuritypage|label11"
 msgid "Select custom certificate manager executable. Note that %PRODUCTNAME tries to locate installed ones automatically."
 msgstr "Chọn chương trình quản lý chứng nhận tùy chỉnh. Lưu ý %PRODUCTNAME sẽ tự tìm các chương trình đã cài."
+
+msgctxt "optuserpage|companyft"
+msgid "Or_ganization:"
+msgstr "_Tổ chức:"
 
 msgctxt "optuserpage|contact_informationlabel"
 msgid "Contact Information"
@@ -1241,12 +1333,20 @@ msgid "Hyphenate last word"
 msgstr "Gạch nối từ cuối"
 
 msgctxt "textflowpage|checkOrphan"
+msgid "Don’t split at _beginning of paragraph"
+msgstr "_Không tách ở đầu đoạn"
+
+msgctxt "textflowpage|checkOrphan"
 msgid "Minimum number of lines in a paragraph before a page break."
 msgstr "Số dòng tối thiểu của đoạn trước khi ngắt trang."
 
 msgctxt "textflowpage|checkSplitPara"
 msgid "_Allow to split paragraph"
 msgstr "_Cho phép tách đoạn"
+
+msgctxt "textflowpage|checkWidow"
+msgid "Don’t split at _end of paragraph"
+msgstr "_Không tách ở cuối đoạn"
 
 msgctxt "textflowpage|checkWidow"
 msgid "Minimum number of lines in a paragraph in the first page after the break."
@@ -1303,6 +1403,10 @@ msgstr "Bộ ứng dụng văn phòng tự lưu chính tài liệu đã sửa th
 msgctxt "welcomedialog|WelcomeDialog"
 msgid "What's new in %PRODUCTVERSION"
 msgstr "Có gì mới trong %PRODUCTVERSION"
+
+msgctxt "welcomedialog|appearancetab"
+msgid "Appearance"
+msgstr "Diện mạo"
 
 msgctxt "welcomedialog|showagain"
 msgid "Do not show again"

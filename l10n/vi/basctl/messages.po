@@ -28,6 +28,10 @@ msgctxt "RID_STR_OB_TYPE_SERVICE"
 msgid "Service"
 msgstr "Dịch vụ"
 
+msgctxt "gotolinedialog|line_count"
+msgid "of $1"
+msgstr "trên $1"
+
 msgctxt "objectbrowser|ScopeSelectorLabel"
 msgid "Scope:"
 msgstr "Phạm vi áp dụng:"

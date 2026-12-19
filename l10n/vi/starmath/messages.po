@@ -4,7 +4,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "RID_INFINITY_HELP"
+msgid "Infinity"
+msgstr "Vô cực"
+
 msgctxt "RID_PRINTUIOPT_SCALING"
 msgid "~Scaling"
 msgstr "~Co giãn"
+
+msgctxt "fonttypedialog|menuitem1"
+msgid "_Variables"
+msgstr "_Biến"
+
+msgctxt "matrixeditor|Rows"
+msgid "Rows:"
+msgstr "Hàng:"
 

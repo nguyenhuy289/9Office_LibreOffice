@@ -4,15 +4,415 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "RID_TAB_ASIANTYPO"
+msgid "Asian Typography"
+msgstr "Bố trí chữ Á Đông"
+
+msgctxt "RID_TAB_CHART_APPEARANCE"
+msgid "Appearance"
+msgstr "Diện mạo"
+
+msgctxt "RID_TAB_CMIS"
+msgid "CMIS Properties"
+msgstr "Thuộc tính CMIS"
+
+msgctxt "RID_TAB_CONTEXTMENUS"
+msgid "Context Menus"
+msgstr "Menu ngữ cảnh"
+
+msgctxt "RID_TAB_CROSSREF"
+msgid "Cross-references"
+msgstr "Tham chiếu chéo"
+
+msgctxt "RID_TAB_CUSTOM"
+msgid "Custom Properties"
+msgstr "Thuộc tính tùy chỉnh"
+
+msgctxt "RID_TAB_DIMENSIONING"
+msgid "Dimensioning"
+msgstr "Ghi kích thước"
+
+msgctxt "RID_TAB_FILES"
+msgid "Files"
+msgstr "Tập tin"
+
+msgctxt "RID_TAB_FOOTENDNOTES"
+msgid "Footnotes/Endnotes"
+msgstr "Cước chú/Chú thích cuối"
+
+msgctxt "RID_TAB_FOOTER_FIRST"
+msgid "Footer (first)"
+msgstr "Chân trang (đầu)"
+
+msgctxt "RID_TAB_HEADER_FIRST"
+msgid "Header (first)"
+msgstr "Đầu trang (đầu)"
+
+msgctxt "RID_TAB_INDENTS"
+msgid "Indents & Spacing"
+msgstr "Thụt lề & giãn cách"
+
+msgctxt "RID_TAB_MENUS"
+msgid "Menus"
+msgstr "Menu"
+
+msgctxt "RID_TAB_NOTEBOOKBARS"
+msgid "Notebookbars"
+msgstr "Thanh tab"
+
+msgctxt "RID_TAB_OFA_EXCEPTIONS"
+msgid "Exceptions"
+msgstr "Ngoại lệ"
+
+msgctxt "RID_TAB_OFA_LOCALIZED"
+msgid "Localized Options"
+msgstr "Tùy chọn bản địa hóa"
+
+msgctxt "RID_TAB_ORDERED"
+msgid "Ordered"
+msgstr "Có thứ tự"
+
+msgctxt "RID_TAB_OUTLINELIST"
+msgid "Outline & List"
+msgstr "Dàn ý & danh sách"
+
+msgctxt "RID_TAB_PDFINITIAL"
+msgid "Initial View"
+msgstr "Khung xem ban đầu"
+
+msgctxt "RID_TAB_SHADOW"
+msgid "Shadowing"
+msgstr "Đổ bóng"
+
+msgctxt "RID_TAB_SLANT"
+msgid "Slant & Corner Radius"
+msgstr "Độ nghiêng & bán kính góc"
+
+msgctxt "RID_TAB_SORT"
+msgid "Sort Criteria"
+msgstr "Tiêu chí sắp xếp"
+
+msgctxt "RID_TAB_SUBTOTAL_1ST"
+msgid "1st Group"
+msgstr "Nhóm 1"
+
+msgctxt "RID_TAB_SUBTOTAL_2ND"
+msgid "2nd Group"
+msgstr "Nhóm 2"
+
+msgctxt "RID_TAB_SUBTOTAL_3RD"
+msgid "3rd Group"
+msgstr "Nhóm 3"
+
+msgctxt "RID_TAB_TEXTGRID"
+msgid "Text Grid"
+msgstr "Lưới chữ"
+
+msgctxt "RID_TAB_UIMODE"
+msgid "UI Mode"
+msgstr "Chế độ giao diện"
+
+msgctxt "RID_TAB_UNOORDERED"
+msgid "Unordered"
+msgstr "Không thứ tự"
+
+msgctxt "RID_TAB_VALIDITY_ERROR"
+msgid "Error Alert"
+msgstr "Thông báo lỗi"
+
+msgctxt "RID_TAB_VALIDITY_INPUT"
+msgid "Input Help"
+msgstr "Trợ giúp nhập"
+
+msgctxt "RID_TAB_VARIABLES"
+msgid "Variables"
+msgstr "Biến"
+
+msgctxt "STR_FONT_FEATURE_ID_SWSH"
+msgid "Swash"
+msgstr "Nét bay"
+
+msgctxt "STR_FONT_FEATURE_ID_TITL"
+msgid "Titling"
+msgstr "Chữ tiêu đề"
+
+msgctxt "STR_FONT_FEATURE_ID_TNAM"
+msgid "Traditional Name Forms"
+msgstr "Dạng tên truyền thống"
+
+msgctxt "STR_FONT_FEATURE_ID_TNUM"
+msgid "Tabular Numbers"
+msgstr "Số dạng bảng"
+
+msgctxt "STR_FONT_FEATURE_ID_TRAD"
+msgid "Traditional Forms"
+msgstr "Dạng truyền thống"
+
+msgctxt "STR_FONT_FEATURE_ID_TWID"
+msgid "Third Widths"
+msgstr "Độ rộng một phần ba"
+
+msgctxt "STR_FONT_FEATURE_ID_UNIC"
+msgid "Unicase"
+msgstr "Chữ đồng cỡ"
+
+msgctxt "STR_FONT_FEATURE_ID_VALT"
+msgid "Alternate Vertical Metrics"
+msgstr "Số đo dọc thay thế"
+
+msgctxt "STR_FONT_FEATURE_ID_VHAL"
+msgid "Alternate Vertical Half Metrics"
+msgstr "Số đo nửa dọc thay thế"
+
+msgctxt "STR_FONT_FEATURE_ID_VKNA"
+msgid "Vertical Kana Alternates"
+msgstr "Dạng thay thế Kana dọc"
+
+msgctxt "STR_FONT_FEATURE_ID_VKRN"
+msgid "Vertical Kerning"
+msgstr "Co khoảng cách dọc"
+
+msgctxt "STR_FONT_FEATURE_ID_VPAL"
+msgid "Proportional Alternate Vertical Metrics"
+msgstr "Số đo dọc thay thế theo tỷ lệ"
+
+msgctxt "STR_FONT_FEATURE_ID_VRT2"
+msgid "Vertical Alternates and Rotation"
+msgstr "Dạng thay thế dọc và xoay"
+
+msgctxt "STR_FONT_FEATURE_ID_VRTR"
+msgid "Vertical Alternates for Rotation"
+msgstr "Dạng thay thế dọc để xoay"
+
+msgctxt "STR_FONT_FEATURE_ID_ZERO"
+msgid "Slashed Zero"
+msgstr "Số 0 có gạch chéo"
+
+msgctxt "SV_FUNIT_STRINGS"
+msgid "em"
+msgstr "em"
+
+msgctxt "SV_FUNIT_STRINGS"
+msgid "ic"
+msgstr "ic"
+
+msgctxt "aboutdialog|buildIdLink"
+msgid "See Log: $GITHASH"
+msgstr "Xem nhật ký: $GITHASH"
+
+msgctxt "cupspassworddialog|CUPSPasswordDialog"
+msgid "Authentication Request"
+msgstr "Yêu cầu xác thực"
+
+msgctxt "cupspassworddialog|label1"
+msgid "_Domain:"
+msgstr "_Miền:"
+
 msgctxt "cupspassworddialog|label1"
 msgid "_User:"
 msgstr "_Người dùng:"
+
+msgctxt "cupspassworddialog|text"
+msgid "Please enter your authentication data for server “%s”"
+msgstr "Hãy nhập thông tin xác thực cho máy chủ “%s”"
 
 msgctxt "editmenu|specialchar"
 msgid "_Special Character..."
 msgstr "_Ký tự đặc biệt..."
 
+msgctxt "errornocontentdialog|ErrorNoContentDialog"
+msgid "Please check your document for ranges relevant to printing."
+msgstr "Hãy kiểm tra các vùng in trong tài liệu."
+
+msgctxt "errornocontentdialog|ErrorNoContentDialog"
+msgid "There are no pages to be printed."
+msgstr "Không có trang nào để in."
+
+msgctxt "errornoprinterdialog|ErrorNoPrinterDialog"
+msgid "No default printer found."
+msgstr "Không tìm thấy máy in mặc định."
+
+msgctxt "errornoprinterdialog|ErrorNoPrinterDialog"
+msgid "Please choose a printer and try again."
+msgstr "Hãy chọn máy in rồi thử lại."
+
+msgctxt "openlockedquerybox|OpenCopyMessage"
+msgid "You can open a copy on your\nlocal system."
+msgstr "Bạn có thể mở một bản sao\ntrên máy của mình."
+
+msgctxt "openlockedquerybox|OpenLockedQueryBox"
+msgid "Displays information about locked files and further steps to take when opening a locked file."
+msgstr "Hiện thông tin về tập tin bị khóa và các bước tiếp theo khi mở tập tin bị khóa."
+
+msgctxt "openlockedquerybox|ReadOnlyMessage"
+msgid "You can open it read only  and\nreceive a notification if ready."
+msgstr "Bạn có thể mở ở chế độ chỉ đọc và\nnhận thông báo khi tập tin sẵn sàng."
+
+msgctxt "openlockedquerybox|expandertext"
+msgid "_More Details"
+msgstr "_Chi tiết hơn"
+
+msgctxt "openlockedquerybox|messagetext"
+msgid "This file has been locked by another user."
+msgstr "Tập tin này đã bị người dùng khác khóa."
+
+msgctxt "openlockedquerybox|questionmark"
+msgid "Question mark icon for dialog box."
+msgstr "Biểu tượng dấu hỏi cho hộp thoại."
+
+msgctxt "openlockedquerybox|questionmark"
+msgid "Question mark image"
+msgstr "Ảnh dấu hỏi"
+
+msgctxt "openlockedquerybox|readonly"
+msgid "Open _R/O"
+msgstr "_Mở chỉ đọc"
+
 msgctxt "printdialog|collate"
 msgid "_Collate"
 msgstr "_Xếp thứ tự bản in"
+
+msgctxt "printdialog|collationpreview"
+msgid "Collation preview"
+msgstr "Xem trước sắp bộ"
+
+msgctxt "printdialog|firstpage"
+msgid "First page"
+msgstr "Trang đầu"
+
+msgctxt "printdialog|fromwhich"
+msgid "_From which print:"
+msgstr "_In từ:"
+
+msgctxt "printdialog|includeevenodd"
+msgid "Include:"
+msgstr "Gồm:"
+
+msgctxt "printdialog|label2"
+msgid "Range and Copies"
+msgstr "Phạm vi và số bản"
+
+msgctxt "printdialog|labelpapersides"
+msgid "Paper _sides:"
+msgstr "_Mặt giấy:"
+
+msgctxt "printdialog|labelsize"
+msgid "Paper size:"
+msgstr "Khổ giấy:"
+
+msgctxt "printdialog|lastpage"
+msgid "Last page"
+msgstr "Trang cuối"
+
+msgctxt "printdialog|layoutexpander"
+msgid "Pages per Sheet"
+msgstr "Số trang mỗi tờ"
+
+msgctxt "printdialog|liststore2"
+msgid "Right to left, then down"
+msgstr "Phải sang trái, rồi xuống"
+
+msgctxt "printdialog|liststore2"
+msgid "Top to bottom, then left"
+msgstr "Trên xuống dưới, rồi sang trái"
+
+msgctxt "printdialog|liststore3"
+msgid "Even Pages"
+msgstr "Trang chẵn"
+
+msgctxt "printdialog|liststore3"
+msgid "Odd Pages"
+msgstr "Trang lẻ"
+
+msgctxt "printdialog|liststore3"
+msgid "Odd and Even Pages"
+msgstr "Trang lẻ và chẵn"
+
+msgctxt "printdialog|liststore4"
+msgid "Print on both sides (duplex long edge)"
+msgstr "In hai mặt (lật cạnh dài)"
+
+msgctxt "printdialog|liststore4"
+msgid "Print on both sides (duplex short edge)"
+msgstr "In hai mặt (lật cạnh ngắn)"
+
+msgctxt "printdialog|liststore4"
+msgid "Print on one side (simplex)"
+msgstr "In một mặt"
+
+msgctxt "printdialog|pagespersheetbtn"
+msgid "Pages per sheet:"
+msgstr "Số trang mỗi tờ:"
+
+msgctxt "printdialog|printpreview"
+msgid "Print preview"
+msgstr "Xem trước khi in"
+
+msgctxt "printdialog|rangeexpander"
+msgid "Collation and Paper Sides"
+msgstr "Sắp bộ và mặt giấy"
+
+msgctxt "printdialog|reverseorder"
+msgid "Print in _reverse order"
+msgstr "_In theo thứ tự ngược"
+
+msgctxt "printdialog|singlejobs"
+msgid "Create separate print jobs for collated output"
+msgstr "Tạo lệnh in riêng cho mỗi bộ"
+
+msgctxt "printdialog|status"
+msgid "Default Printer"
+msgstr "Máy in mặc định"
+
+msgctxt "printerdevicepage|colordepth"
+msgid "24 Bit"
+msgstr "24 bit"
+
+msgctxt "printerdevicepage|colordepth"
+msgid "8 Bit"
+msgstr "8 bit"
+
+msgctxt "printerdevicepage|colorspace"
+msgid "From driver"
+msgstr "Từ trình điều khiển"
+
+msgctxt "printerdevicepage|label11"
+msgid "Color _depth:"
+msgstr "Độ sâu màu (_D):"
+
+msgctxt "printerdevicepage|label7"
+msgid "_Option:"
+msgstr "_Tùy chọn:"
+
+msgctxt "printerdevicepage|label8"
+msgid "Current _value:"
+msgstr "_Giá trị hiện tại:"
+
+msgctxt "printerpaperpage|duplexft"
+msgid "_Duplex:"
+msgstr "_In hai mặt:"
+
+msgctxt "printerpaperpage|paperft"
+msgid "_Paper size:"
+msgstr "_Khổ giấy:"
+
+msgctxt "printerpaperpage|papersizefromsetup"
+msgid "Use only paper size from printer preferences"
+msgstr "Chỉ dùng khổ giấy trong thiết lập máy in"
+
+msgctxt "printerpropertiesdialog|PrinterPropertiesDialog"
+msgid "Properties of %s"
+msgstr "Thuộc tính của %s"
+
+msgctxt "printerpropertiesdialog|device"
+msgid "Device"
+msgstr "Thiết bị"
+
+msgctxt "printerpropertiesdialog|paper"
+msgid "Paper"
+msgstr "Giấy"
+
+msgctxt "printprogressdialog|label"
+msgid "Page %p of %n"
+msgstr "Trang %p trên %n"
 

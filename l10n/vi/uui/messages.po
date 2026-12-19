@@ -1,0 +1,82 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_UUI_ERRHDL"
+msgid "You are saving a password protected Basic library containing the following large module(s): \n$(ARG1)\nStoring those large module(s) in binary format, which is necessary for password protection, makes them unreadable in versions older than LibreOffice 5.0.3. If you want to avoid this please split the module into smaller pieces."
+msgstr "Bạn đang lưu thư viện Basic có mật khẩu chứa các mô-đun lớn sau: \n$(ARG1)\nLưu các mô-đun lớn này ở dạng nhị phân (bắt buộc khi bảo vệ bằng mật khẩu) khiến chúng không đọc được trong các phiên bản cũ hơn LibreOffice 5.0.3. Nếu muốn tránh điều này, hãy chia mô-đun thành các phần nhỏ hơn."
+
+msgctxt "STR_ENTER_PASSWORD_TO_OPEN"
+msgid "The file “%s” is password-protected."
+msgstr "Tập tin “%s” được bảo vệ bằng mật khẩu."
+
+msgctxt "STR_LOADREADONLY_MSG"
+msgid "The author would like you to open '$(ARG1)' as read-only unless you need to make changes. Open as read-only?"
+msgstr "Tác giả muốn bạn mở '$(ARG1)' ở chế độ chỉ đọc trừ khi cần sửa. Mở ở chế độ chỉ đọc?"
+
+msgctxt "STR_READONLY_FONT_MSG"
+msgid "One or more fonts embedded in the document have no editing permission.\nOpen document in read-only mode?\nPressing [ No ] will drop these fonts from the document:\n$(ARG1)"
+msgstr "Một hoặc vài phông nhúng trong tài liệu không có quyền sửa.\nMở tài liệu ở chế độ chỉ đọc?\nNếu bấm [ Không ], các phông này sẽ bị bỏ khỏi tài liệu:\n$(ARG1)"
+
+msgctxt "STR_READONLY_FONT_TITLE"
+msgid "Font Disallows Editing"
+msgstr "Phông không cho phép sửa"
+
+msgctxt "STR_TITLE_FULL_FORMAT"
+msgid "%TITLE - %FILENAME - %PRODUCTNAME"
+msgstr "%TITLE - %FILENAME - %PRODUCTNAME"
+
+msgctxt "STR_VERIFY_CERT"
+msgid "You need to view the certificate first."
+msgstr "Bạn cần xem chứng nhận trước."
+
+msgctxt "logindialog|remember"
+msgid "_Remember credentials"
+msgstr "_Nhớ thông tin đăng nhập"
+
+msgctxt "macrowarnmedium|certNoLongerValidLabel"
+msgid "Warning: The certificate is no longer valid."
+msgstr "Cảnh báo: chứng nhận không còn hiệu lực."
+
+msgctxt "macrowarnmedium|certNotYetValidLabel"
+msgid "Warning: The certificate is not yet valid."
+msgstr "Cảnh báo: chứng nhận chưa có hiệu lực."
+
+msgctxt "macrowarnmedium|viewCertButton"
+msgid "_Show Certificate…"
+msgstr "_Hiện chứng nhận…"
+
+msgctxt "macrowarnmedium|viewSignsButton"
+msgid "_Show Signatures…"
+msgstr "_Hiện chữ ký…"
+
+msgctxt "password|PasswordDialog"
+msgid "Password Protection"
+msgstr "Bảo vệ bằng mật khẩu"
+
+msgctxt "password|label"
+msgid "Reenter password"
+msgstr "Nhập lại mật khẩu"
+
+msgctxt "password|label"
+msgid "The file \"%s\" is password-protected."
+msgstr "Tập tin \"%s\" được bảo vệ bằng mật khẩu."
+
+msgctxt "password|label"
+msgid "_Enter password to edit:"
+msgstr "_Nhập mật khẩu để sửa:"
+
+msgctxt "password|togglebt1-atkobject"
+msgid "Show Characters"
+msgstr "Hiện ký tự"
+
+msgctxt "password|togglebt2-atkobject"
+msgid "Show Characters"
+msgstr "Hiện ký tự"
+
+msgctxt "setmasterpassworddlg|password1levelbar"
+msgid "Bar that displays password strength visually."
+msgstr "Thanh hiển thị độ mạnh của mật khẩu."
+

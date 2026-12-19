@@ -4,21 +4,421 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "FLD_DOCINFO_CREATE"
+msgid "Created"
+msgstr "Ngày tạo"
+
+msgctxt "FLD_DOCINFO_PRINT"
+msgid "Last printed"
+msgstr "In lần cuối"
+
+msgctxt "FLD_INPUT_TEXT"
+msgid "[Text]"
+msgstr "[Văn bản]"
+
+msgctxt "FLD_STAT_PAGE_RANGE"
+msgid "Pages in page numbering range"
+msgstr "Số trang trong phạm vi đánh số trang"
+
+msgctxt "FMT_CHAPTER_NAME"
+msgid "Heading contents"
+msgstr "Nội dung tiêu đề"
+
+msgctxt "FMT_CHAPTER_NAMENO"
+msgid "Heading number and contents"
+msgstr "Số và nội dung tiêu đề"
+
+msgctxt "FMT_CHAPTER_NO"
+msgid "Heading number"
+msgstr "Số tiêu đề"
+
+msgctxt "FMT_CHAPTER_NO_NOSEPARATOR"
+msgid "Heading number without separator"
+msgstr "Số tiêu đề không có dấu phân cách"
+
+msgctxt "FMT_FF_UI_NAME"
+msgid "Template name"
+msgstr "Tên mẫu"
+
+msgctxt "FMT_NUM_ABC_N"
+msgid "A .. AA .. AAA"
+msgstr "A .. AA .. AAA"
+
+msgctxt "FMT_NUM_SABC_N"
+msgid "a .. aa .. aaa"
+msgstr "a .. aa .. aaa"
+
+msgctxt "FMT_REF_PAGE"
+msgid "Page number (unstyled)"
+msgstr "Số trang (không theo kiểu)"
+
+msgctxt "FMT_REF_PAGE_PGDSC"
+msgid "Page number (styled)"
+msgstr "Số trang (theo kiểu)"
+
+msgctxt "FMT_REF_TEXT"
+msgid "Referenced text"
+msgstr "Văn bản được tham chiếu"
+
+msgctxt "FMT_REF_UPDOWN"
+msgid "“Above”/“Below”"
+msgstr "“Trên”/“Dưới”"
+
+msgctxt "FMT_REF_WITH_LOWERCASE_HU_ARTICLE"
+msgid "Article a/az + "
+msgstr "Article a/az + "
+
+msgctxt "FMT_REF_WITH_UPPERCASE_HU_ARTICLE"
+msgid "Article A/Az + "
+msgstr "Article A/Az + "
+
+msgctxt "RA_SALUTATION"
+msgid "Dear"
+msgstr "Kính gửi"
+
+msgctxt "RA_SALUTATION"
+msgid "Hi"
+msgstr "Hi"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Style"
+msgstr "Kiểu tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Left Border"
+msgstr "Viền trái"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Outline Level"
+msgstr "Cấp dàn ý"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Right Border"
+msgstr "Viền phải"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Top Border"
+msgstr "Viền trên"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Add non breaking space"
+msgstr "Thêm dấu cách không ngắt"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Automatic *bold*"
+msgstr "Tự động *đậm*"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Automatic -strikethrough-"
+msgstr "Tự động -gạch ngang-"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Automatic /italic/"
+msgstr "Tự động /nghiêng/"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Automatic _underline_"
+msgstr "Tự động gạch_chân_"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Bullets replaced"
+msgstr "Đã thay dấu đầu dòng"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Capitalize first letter of sentences"
+msgstr "Viết hoa chữ đầu câu"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Combine paragraphs"
+msgstr "Gộp đoạn"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Combine single line paragraphs"
+msgstr "Gộp các đoạn một dòng"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Remove empty paragraphs"
+msgstr "Xóa đoạn trống"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Replace 1/2 ... with ½ ..."
+msgstr "Thay 1/2 ... bằng ½ ..."
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Replace 1st... with 1^st..."
+msgstr "Thay 1st... bằng 1^st..."
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Replace X with circumflex"
+msgstr "Thay X bằng dấu mũ"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Set \"Body Text\" Style"
+msgstr "Đặt kiểu \"Thân văn bản\""
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Set \"Body Text, Indented\" Style"
+msgstr "Đặt kiểu \"Thân văn bản, thụt lề\""
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Set \"Bullet\" or \"Numbering\" Style"
+msgstr "Đặt kiểu \"Dấu đầu dòng\" hoặc \"Đánh số\""
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Set \"Hanging Indent\" Style"
+msgstr "Đặt kiểu \"Thụt lề treo\""
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Set \"Heading $(ARG1)\" Style"
+msgstr "Đặt kiểu \"Tiêu đề $(ARG1)\""
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "Transliterates RTL Hungarian text to Old Hungarian script"
+msgstr "Chuyển tự văn bản tiếng Hungary viết phải sang trái thành chữ Hungary cổ"
+
+msgctxt "RID_SHELLRES_AUTOFMTSTRS"
+msgid "URL recognition"
+msgstr "Nhận dạng URL"
+
+msgctxt "SA_ADDRESS_HEADER"
+msgid "Organization Name"
+msgstr "Tên tổ chức"
+
+msgctxt "STR_A11Y_DESIGN_MODE_PRIMARY"
+msgid "Would you like to switch to design mode?"
+msgstr "Bạn có muốn chuyển sang chế độ thiết kế không?"
+
+msgctxt "STR_A11Y_DESIGN_MODE_SECONDARY"
+msgid "You need to switch to design mode to edit forms."
+msgstr "Bạn cần chuyển sang chế độ thiết kế để sửa biểu mẫu."
+
+msgctxt "STR_A11Y_DESIGN_MODE_TITLE"
+msgid "The forms are not editable"
+msgstr "Không sửa được biểu mẫu"
+
+msgctxt "STR_ACCESSIBILITY_CHECK_HINT"
+msgid "Status of the accessibility check.\nNumber of issues found: %issues%."
+msgstr "Trạng thái kiểm tra trợ năng.\nSố vấn đề tìm thấy: %issues%."
+
 msgctxt "STR_ACCESS_ANNOTATION_RESOLVED_NAME"
 msgid "Resolved"
 msgstr "Đã giải quyết"
+
+msgctxt "STR_ACCESS_FORMULA_TEXT"
+msgid "Formula Text"
+msgstr "Văn bản công thức"
+
+msgctxt "STR_ACCESS_FORMULA_TYPE"
+msgid "Formula Type"
+msgstr "Loại công thức"
+
+msgctxt "STR_ACCESS_TL_CONTENT"
+msgid "Content Navigation View"
+msgstr "Khung xem điều hướng nội dung"
+
+msgctxt "STR_ACCESS_TL_GLOBAL"
+msgid "Global View"
+msgstr "Khung xem tổng thể"
 
 msgctxt "STR_ACTIVE"
 msgid "active"
 msgstr "hoạt động"
 
+msgctxt "STR_ADDITIONAL_ACCNAME_STRING1"
+msgid "Press Ctrl+Alt+A to move focus for more operations"
+msgstr "Nhấn Ctrl+Alt+A để chuyển tiêu điểm cho thêm thao tác"
+
+msgctxt "STR_ADDITIONAL_ACCNAME_STRING2"
+msgid "Press left or right arrow to choose the structure controls"
+msgstr "Nhấn mũi tên trái hoặc phải để chọn điều khiển cấu trúc"
+
+msgctxt "STR_ADDITIONAL_ACCNAME_STRING3"
+msgid "Press Ctrl+Alt+B to move focus back to the current structure control"
+msgstr "Nhấn Ctrl+Alt+B để đưa tiêu điểm về điều khiển cấu trúc hiện tại"
+
+msgctxt "STR_APPLY_EXTENDEDTIP"
+msgid "Applies all modifications without closing dialog. Values are saved and cannot be reverted with Reset."
+msgstr "Áp dụng mọi thay đổi mà không đóng hộp thoại. Giá trị được lưu và không thể hoàn lại bằng Đặt lại."
+
+msgctxt "STR_APPLY_TOOLTIP"
+msgid "Applies modifications on all tabs without closing dialog. Cannot be reverted with Reset."
+msgstr "Áp dụng thay đổi trên mọi thẻ mà không đóng hộp thoại. Không thể hoàn lại bằng Đặt lại."
+
+msgctxt "STR_ATTR_FILL_STYLE"
+msgid "Fill Style"
+msgstr "Kiểu tô"
+
+msgctxt "STR_ATTR_GRADIENT_STEPS"
+msgid "Gradient Steps"
+msgstr "Số bước chuyển sắc"
+
+msgctxt "STR_ATTR_LIST_LEVEL"
+msgid "List Level"
+msgstr "Cấp danh sách"
+
+msgctxt "STR_ATTR_LIST_RESTART"
+msgid "List Restart"
+msgstr "Bắt đầu lại danh sách"
+
+msgctxt "STR_ATTR_LIST_RESTART_VALUE"
+msgid "List Restart Value"
+msgstr "Giá trị bắt đầu lại danh sách"
+
+msgctxt "STR_ATTR_OUTLINE_LEVEL"
+msgid "Outline Level"
+msgstr "Cấp dàn ý"
+
 msgctxt "STR_ATTR_TEXT_DIRECTION"
 msgid "Text Direction"
 msgstr "Hướng văn bản"
 
+msgctxt "STR_AUTHMRK_EDIT"
+msgid "Edit Citation"
+msgstr "Sửa trích dẫn"
+
+msgctxt "STR_AUTHMRK_INSERT"
+msgid "Insert Citation"
+msgstr "Chèn trích dẫn"
+
+msgctxt "STR_AUTHORITY"
+msgid "Citation"
+msgstr "Trích dẫn"
+
+msgctxt "STR_AUTHORITY_ENTRY"
+msgid "citation"
+msgstr "trích dẫn"
+
+msgctxt "STR_AUTH_FIELD_TARGET_TYPE"
+msgid "Mark link target"
+msgstr "Đánh dấu đích liên kết"
+
+msgctxt "STR_AUTH_FIELD_TARGET_URL"
+msgid "Target URL"
+msgstr "URL đích"
+
+msgctxt "STR_AUTOMARK_TYPE"
+msgid "Selection file for the alphabetical index (*.sdi)"
+msgstr "Tập tin chọn cho chỉ mục chữ cái (*.sdi)"
+
+msgctxt "STR_AVOID_EMPTY_NUM_PARA"
+msgid "Avoid new empty lines between numbered paragraphs."
+msgstr "Tránh thêm dòng trống giữa các đoạn đánh số."
+
+msgctxt "STR_AVOID_SPACES_SPACE"
+msgid "Avoid repeated spaces."
+msgstr "Tránh dấu cách lặp lại."
+
+msgctxt "STR_BACKGROUND_BITMAP"
+msgid "Background bitmap"
+msgstr "Ảnh bitmap nền"
+
+msgctxt "STR_BACKGROUND_PATTERN"
+msgid "Background pattern"
+msgstr "Mẫu nền"
+
+msgctxt "STR_BOOKCTRL_HINT"
+msgid "Page number in document. Click to open Go to Page dialog or right-click for bookmark list."
+msgstr "Số trang trong tài liệu. Bấm để mở hộp thoại Tới trang hoặc bấm chuột phải để xem danh sách dấu trang."
+
+msgctxt "STR_BOOKCTRL_HINT_EXTENDED"
+msgid "Page number in document (Page number on printed document). Click to open Go to Page dialog."
+msgstr "Số trang trong tài liệu (số trang khi in). Bấm để mở hộp thoại Tới trang."
+
+msgctxt "STR_BOOKMARK_FORBIDDENCHARS"
+msgid "Forbidden characters:"
+msgstr "Ký tự cấm:"
+
+msgctxt "STR_BOTH_MIRROR"
+msgid "Horizontal and Vertical Flip"
+msgstr "Lật ngang và dọc"
+
+msgctxt "STR_BROKEN_LINK"
+msgid "File not found: "
+msgstr "Không tìm thấy tập tin: "
+
+msgctxt "STR_CALC_BRACK"
+msgid "** Wrong use of brackets **"
+msgstr "** Dùng ngoặc sai **"
+
+msgctxt "STR_CALC_DEFAULT"
+msgid "** Error **"
+msgstr "** Lỗi **"
+
+msgctxt "STR_CALC_ERROR"
+msgid "** Expression is faulty **"
+msgstr "** Biểu thức sai **"
+
+msgctxt "STR_CALC_OVERFLOW"
+msgid "** Overflow **"
+msgstr "** Tràn số **"
+
+msgctxt "STR_CALC_POW"
+msgid "** Square function overflow **"
+msgstr "** Tràn hàm bình phương **"
+
+msgctxt "STR_CALC_SYNTAX"
+msgid "** Syntax Error **"
+msgstr "** Lỗi cú pháp **"
+
+msgctxt "STR_CALC_ZERODIV"
+msgid "** Division by zero **"
+msgstr "** Chia cho 0 **"
+
+msgctxt "STR_CANT_SAVE_MACROS"
+msgid "This document has macros, but macros will not be saved in this file format."
+msgstr "Tài liệu này có vĩ lệnh, nhưng vĩ lệnh sẽ không được lưu ở định dạng tập tin này."
+
+msgctxt "STR_CAPTION_FRAME"
+msgid "%PRODUCTNAME Writer Frame"
+msgstr "Khung %PRODUCTNAME Writer"
+
+msgctxt "STR_CAPTION_GRAPHIC"
+msgid "%PRODUCTNAME Writer Image"
+msgstr "Ảnh %PRODUCTNAME Writer"
+
+msgctxt "STR_CAPTION_TABLE"
+msgid "%PRODUCTNAME Writer Table"
+msgstr "Bảng %PRODUCTNAME Writer"
+
+msgctxt "STR_CHANNELB"
+msgid "Blue: "
+msgstr "Lam: "
+
+msgctxt "STR_CHANNELG"
+msgid "Green: "
+msgstr "Lục: "
+
+msgctxt "STR_CHANNELR"
+msgid "Red: "
+msgstr "Đỏ: "
+
 msgctxt "STR_CHARACTER_DIRECT_FORMATTING_TAG"
 msgid "df"
 msgstr "df"
+
+msgctxt "STR_CHARSTYLE"
+msgid "Character Style: "
+msgstr "Kiểu ký tự: "
+
+msgctxt "STR_CLASSIFICATION_LEVEL_CHANGED"
+msgid "Document classification has changed because a paragraph classification level is higher"
+msgstr "Phân loại tài liệu đã thay đổi vì có đoạn được phân loại ở mức cao hơn"
+
+msgctxt "STR_COLLAPSEALL"
+msgid "Collapse All"
+msgstr "Thu gọn tất cả"
+
+msgctxt "STR_COLUMN_BREAK"
+msgid "Manual Column Break"
+msgstr "Ngắt cột thủ công"
+
+msgctxt "STR_COMCORE_CANT_SHOW"
+msgid "Image cannot be displayed."
+msgstr "Không hiển thị được ảnh."
 
 msgctxt "STR_COMCORE_READERROR"
 msgid "Read Error"
@@ -28,25 +428,465 @@ msgctxt "STR_COMMENT_EDIT_MODE"
 msgid "Edit Mode"
 msgstr "Chế độ sửa"
 
+msgctxt "STR_COMPAT_OPT_ADDTABLESPACING"
+msgid "Add paragraph and table spacing at bottom of table cells"
+msgstr "Thêm giãn cách đoạn và bảng ở đáy ô bảng"
+
+msgctxt "STR_COMPAT_OPT_ADJUSTTABLELINEHEIGHTSTOGRIDHEIGHT"
+msgid "Adjust line heights to grid height in table"
+msgstr "Chỉnh chiều cao dòng theo chiều cao lưới trong bảng"
+
+msgctxt "STR_COMPAT_OPT_BALANCESPACESANDIDEOGRAPHICSPACES"
+msgid "Adjust spaces to half the width of ideographic spaces, using Word-compatible rules"
+msgstr "Chỉnh dấu cách bằng nửa độ rộng dấu cách chữ tượng hình, theo quy tắc tương thích Word"
+
+msgctxt "STR_COMPAT_OPT_CONSIDERWRAPPINGSTYLE"
+msgid "Consider wrapping style when positioning objects"
+msgstr "Xét kiểu bao chữ khi định vị đối tượng"
+
+msgctxt "STR_COMPAT_OPT_CONTINUOUS_ENDNOTES"
+msgid "Render endnotes at the end of document inline, rather than on a separate page"
+msgstr "Hiện chú thích cuối ở cuối tài liệu ngay trong dòng chảy văn bản, thay vì trên trang riêng"
+
+msgctxt "STR_COMPAT_OPT_DO_NOT_MIRROR_RTL_DRAW_OBJS"
+msgid "Do not mirror drawing objects anchored in paragraphs with an RTL writing direction"
+msgstr "Không lật đối tượng vẽ neo trong đoạn có hướng viết phải sang trái"
+
+msgctxt "STR_COMPAT_OPT_EMPTYDBFIELDHIDESPARA"
+msgid "Hide paragraphs of mail merge fields with empty value when generating merged documents"
+msgstr "Ẩn đoạn có trường trộn thư trống khi tạo tài liệu trộn"
+
+msgctxt "STR_COMPAT_OPT_IGNORETABSANDBLANKSFORLINECALCULATION"
+msgid "Make whitespace character height not affect line height"
+msgstr "Không để chiều cao ký tự khoảng trắng ảnh hưởng chiều cao dòng"
+
+msgctxt "STR_COMPAT_OPT_LISTLABELALIGNMENTIGNORESDIRECTION"
+msgid "Ignore paragraph directions for list label alignment"
+msgstr "Bỏ qua hướng đoạn khi căn nhãn danh sách"
+
+msgctxt "STR_COMPAT_OPT_MSWORDCOMPGRIDMETRICS"
+msgid "Use Word-compatible font metrics for text grid and Asian text"
+msgstr "Dùng số đo phông tương thích Word cho lưới chữ và chữ Á Đông"
+
+msgctxt "STR_COMPAT_OPT_MSWORDCOMPTRAILINGBLANKS"
+msgid "Word-compatible trailing blanks"
+msgstr "Khoảng trắng cuối theo kiểu Word"
+
+msgctxt "STR_COMPAT_OPT_NOEXTERNALLEADING"
+msgid "Do not add leading (extra space) between lines of text"
+msgstr "Không thêm khoảng cách giữa các dòng văn bản"
+
+msgctxt "STR_COMPAT_OPT_NOGAPAFTERNOTENUMBER"
+msgid "Do not add an extra space after number in footnotes / endnotes with hanging first line"
+msgstr "Không thêm dấu cách sau số trong cước chú / chú thích cuối có dòng đầu treo"
+
+msgctxt "STR_COMPAT_OPT_PROTECTFORM"
+msgid "Protect form (no longer protects whole document. Insert write protected section instead)"
+msgstr "Bảo vệ biểu mẫu (không còn bảo vệ cả tài liệu. Hãy chèn phần chống ghi thay vào đó)"
+
+msgctxt "STR_COMPAT_OPT_SUBTRACTFLYSANCHOREDATFLYS"
+msgid "Tolerate white lines that may appear in PDF page backgrounds"
+msgstr "Chấp nhận các đường trắng có thể xuất hiện trên nền trang PDF"
+
+msgctxt "STR_COMPAT_OPT_TABOVERMARGIN"
+msgid "Allow tabs to extend beyond the right margin"
+msgstr "Cho phép tab vượt quá lề phải"
+
+msgctxt "STR_COMPAT_OPT_TABSRELATIVETOINDENT"
+msgid "Set tabstops relative to indent of paragraph"
+msgstr "Đặt điểm dừng tab tương đối với thụt lề đoạn"
+
+msgctxt "STR_COMPAT_OPT_UNDERLINETRAILINGSPACE"
+msgid "Underline Word-compatible trailing blanks"
+msgstr "Gạch chân khoảng trắng cuối theo kiểu Word"
+
+msgctxt "STR_COMPAT_OPT_USELINESPACING"
+msgid "Use OpenOffice.org 1.1 line spacing"
+msgstr "Dùng giãn dòng OpenOffice.org 1.1"
+
+msgctxt "STR_COMPAT_OPT_USEOBJECTPOSITIONING"
+msgid "Use OpenOffice.org 1.1 object positioning"
+msgstr "Dùng định vị đối tượng OpenOffice.org 1.1"
+
+msgctxt "STR_COMPAT_OPT_USEOURTABSTOPFORMAT"
+msgid "Use OpenOffice.org 1.1 tabstop formatting"
+msgstr "Dùng định dạng điểm dừng tab OpenOffice.org 1.1"
+
+msgctxt "STR_COMPAT_OPT_USEOURTEXTWRAPPING"
+msgid "Use OpenOffice.org 1.1 text wrapping around objects"
+msgstr "Dùng bao chữ quanh đối tượng OpenOffice.org 1.1"
+
+msgctxt "STR_COMPAT_OPT_USEVARIABLEWIDTHNBSP"
+msgid "Render non-breaking spaces (NBSP) as standard-space-width (off for fixed size)"
+msgstr "Hiện dấu cách không ngắt (NBSP) với độ rộng dấu cách chuẩn (tắt nếu cố định)"
+
+msgctxt "STR_CONNECT1"
+msgid "linked to "
+msgstr "liên kết tới "
+
+msgctxt "STR_CONNECT_BORDER_OFF"
+msgid "Do not merge borders"
+msgstr "Không gộp viền"
+
+msgctxt "STR_CONNECT_BORDER_ON"
+msgid "Merge borders"
+msgstr "Gộp viền"
+
+msgctxt "STR_CONTENT_CONTROL_PLACEHOLDER"
+msgid "Click here to enter text"
+msgstr "Bấm vào đây để nhập văn bản"
+
+msgctxt "STR_CONTRAST"
+msgid "Contrast: "
+msgstr "Độ tương phản: "
+
+msgctxt "STR_CTL_FONT"
+msgid "CTL text: "
+msgstr "Văn bản CTL: "
+
+msgctxt "STR_DATE_CONTENT_CONTROL_PLACEHOLDER"
+msgid "Choose a date"
+msgstr "Chọn ngày"
+
 msgctxt "STR_DDEFORMAT"
 msgid "Dynamic Data Exchange (DDE link)"
 msgstr "Dynamic Data Exchange (liên kết DDE)"
+
+msgctxt "STR_DELETE_ALL_BOOKMARKS"
+msgid "Delete All Bookmarks"
+msgstr "Xóa mọi dấu trang"
+
+msgctxt "STR_DELETE_ALL_DRAWOBJECTS"
+msgid "Delete All Drawing Objects"
+msgstr "Xóa mọi đối tượng vẽ"
+
+msgctxt "STR_DELETE_ALL_ENDNOTES"
+msgid "Delete All Endnotes"
+msgstr "Xóa mọi chú thích cuối"
+
+msgctxt "STR_DELETE_ALL_FOOTNOTES"
+msgid "Delete All Footnotes"
+msgstr "Xóa mọi cước chú"
+
+msgctxt "STR_DELETE_ALL_FRAMES"
+msgid "Delete All Frames"
+msgstr "Xóa mọi khung"
+
+msgctxt "STR_DELETE_ALL_INDEXES"
+msgid "Delete All Indexes"
+msgstr "Xóa mọi chỉ mục"
+
+msgctxt "STR_DELETE_ALL_OLE_OBJECTS"
+msgid "Delete All OLE Objects"
+msgstr "Xóa mọi đối tượng OLE"
+
+msgctxt "STR_DELETE_ALL_REFERENCES"
+msgid "Delete All References"
+msgstr "Xóa mọi tham chiếu"
+
+msgctxt "STR_DELETE_ALL_REGIONS"
+msgid "Delete All Sections"
+msgstr "Xóa mọi phần"
+
+msgctxt "STR_DELETE_ALL_TABLES"
+msgid "Delete All Tables"
+msgstr "Xóa mọi bảng"
+
+msgctxt "STR_DELETE_ALL_TEXTFIELDS"
+msgid "Delete All Fields"
+msgstr "Xóa mọi trường"
+
+msgctxt "STR_DELETE_ALL_URLFIELDS"
+msgid "Delete All Hyperlinks"
+msgstr "Xóa mọi siêu liên kết"
+
+msgctxt "STR_DELETE_BOOKMARK"
+msgid "Delete Bookmark"
+msgstr "Xóa dấu trang"
+
+msgctxt "STR_DELETE_BOOKMARKS"
+msgid "Delete bookmarks"
+msgstr "Xóa dấu trang"
+
+msgctxt "STR_DELETE_DRAWOBJECT"
+msgid "Delete Drawing Object"
+msgstr "Xóa đối tượng vẽ"
+
+msgctxt "STR_DELETE_ENDNOTE"
+msgid "Delete Endnote"
+msgstr "Xóa chú thích cuối"
+
+msgctxt "STR_DELETE_FIELDS"
+msgid "Delete fields"
+msgstr "Xóa trường"
+
+msgctxt "STR_DELETE_FOOTER"
+msgid "Delete Footer..."
+msgstr "Xóa chân trang..."
+
+msgctxt "STR_DELETE_FOOTNOTE"
+msgid "Delete Footnote"
+msgstr "Xóa cước chú"
+
+msgctxt "STR_DELETE_GRAPHIC"
+msgid "Delete Image"
+msgstr "Xóa ảnh"
+
+msgctxt "STR_DELETE_HEADER"
+msgid "Delete Header..."
+msgstr "Xóa đầu trang..."
 
 msgctxt "STR_DELETE_INDEX"
 msgid "Delete Index"
 msgstr "Xóa chỉ mục"
 
+msgctxt "STR_DELETE_NOTE_AUTHOR"
+msgid "Delete ~All Comments by $1"
+msgstr "~Xóa mọi ghi chú của $1"
+
+msgctxt "STR_DELETE_OLE_OBJECT"
+msgid "Delete OLE Object"
+msgstr "Xóa đối tượng OLE"
+
+msgctxt "STR_DELETE_OUTLINE"
+msgid "Delete Heading"
+msgstr "Xóa tiêu đề"
+
+msgctxt "STR_DELETE_REFERENCE"
+msgid "Delete Reference"
+msgstr "Xóa tham chiếu"
+
+msgctxt "STR_DELETE_REGION"
+msgid "Delete Section"
+msgstr "Xóa phần"
+
+msgctxt "STR_DELETE_SECTIONS"
+msgid "Delete sections"
+msgstr "Xóa phần"
+
 msgctxt "STR_DELETE_TABLE"
 msgid "Delete Table"
 msgstr "Xóa bảng"
+
+msgctxt "STR_DELETE_TEXTFIELD"
+msgid "Delete Field"
+msgstr "Xóa trường"
+
+msgctxt "STR_DELETE_URLFIELD"
+msgid "Delete Hyperlink"
+msgstr "Xóa siêu liên kết"
+
+msgctxt "STR_DELGRF"
+msgid "Delete Image"
+msgstr "Xóa ảnh"
+
+msgctxt "STR_DICTIONARY_UNAVAILABLE"
+msgid "No dictionary available"
+msgstr "Không có từ điển"
+
+msgctxt "STR_DONTLINECOUNT"
+msgid "don't count lines"
+msgstr "không đếm dòng"
+
+msgctxt "STR_DONT_FOLLOW_TEXT_FLOW"
+msgid "Do not follow text flow"
+msgstr "Không theo dòng văn bản"
+
+msgctxt "STR_DRAWMODE"
+msgid "Graphics mode: "
+msgstr "Chế độ đồ họa: "
 
 msgctxt "STR_DRAWMODE_BLACKWHITE"
 msgid "Black & White"
 msgstr "Đen trắng"
 
+msgctxt "STR_DRAWMODE_GREY"
+msgid "Grayscales"
+msgstr "Thang xám"
+
+msgctxt "STR_DROPDOWN_CONTENT_CONTROL_PLACEHOLDER"
+msgid "Choose an item"
+msgstr "Chọn một mục"
+
+msgctxt "STR_DROP_DOWN_EMPTY_LIST"
+msgid "No Item specified"
+msgstr "Chưa chỉ định mục"
+
+msgctxt "STR_DROP_DOWN_FIELD_ITEM_LIMIT"
+msgid "You can specify maximum of 25 items for a drop-down form field."
+msgstr "Trường biểu mẫu thả xuống có tối đa 25 mục."
+
+msgctxt "STR_DROP_OVER"
+msgid "Drop Caps over"
+msgstr "Chữ hoa lớn đầu đoạn qua"
+
+msgctxt "STR_EDITINDEX"
+msgid "Edit %1"
+msgstr "Sửa %1"
+
+msgctxt "STR_EDIT_LINK"
+msgid "Edit link"
+msgstr "Sửa liên kết"
+
+msgctxt "STR_ENDNOTE"
+msgid "Endnote: "
+msgstr "Chú thích cuối: "
+
+msgctxt "STR_ERR_GLOS_NET_PATH_ACCESS"
+msgid "Access to network paths denied. Please check with Windows Explorer if authentication is required to access."
+msgstr "Bị từ chối truy cập đường dẫn mạng. Hãy kiểm tra trong Windows Explorer xem có cần xác thực không."
+
+msgctxt "STR_ERR_NO_FAX"
+msgid "No fax printer has been set under Tools/Options/%1/Print."
+msgstr "Chưa đặt máy fax ở Công cụ/Tùy chọn/%1/In."
+
+msgctxt "STR_ERR_SRCSTREAM"
+msgid "The source cannot be loaded."
+msgstr "Không tải được nguồn."
+
+msgctxt "STR_ERR_TABLE_MERGE"
+msgid "Selected table cells are too complex to merge."
+msgstr "Các ô bảng đã chọn quá phức tạp để gộp."
+
+msgctxt "STR_EVENT_IMAGE_ABORT"
+msgid "Image loading terminated"
+msgstr "Đã dừng tải ảnh"
+
+msgctxt "STR_EVENT_IMAGE_ERROR"
+msgid "Could not load image"
+msgstr "Không tải được ảnh"
+
+msgctxt "STR_EVENT_IMAGE_LOAD"
+msgid "Image loaded successfully"
+msgstr "Đã tải ảnh thành công"
+
+msgctxt "STR_EXPANDALL"
+msgid "Expand All"
+msgstr "Mở rộng tất cả"
+
+msgctxt "STR_EXPLANATION_LINK"
+msgid "Explanations..."
+msgstr "Giải thích..."
+
+msgctxt "STR_FIELD_FIXED"
+msgid "(fixed)"
+msgstr "(cố định)"
+
+msgctxt "STR_FILTER_ALL_DATA"
+msgid "Address lists"
+msgstr "Danh sách địa chỉ"
+
+msgctxt "STR_FILTER_CSV"
+msgid "Text Comma Separated"
+msgstr "Văn bản phân cách bằng dấu phẩy"
+
+msgctxt "STR_FILTER_DBF"
+msgid "dBase"
+msgstr "dBase"
+
+msgctxt "STR_FILTER_TXT"
+msgid "Plain text"
+msgstr "Văn bản thuần"
+
+msgctxt "STR_FIRST_FOOTER_TITLE"
+msgid "First Page Footer (%1)"
+msgstr "Chân trang đầu (%1)"
+
+msgctxt "STR_FIRST_HEADER_TITLE"
+msgid "First Page Header (%1)"
+msgstr "Đầu trang đầu (%1)"
+
+msgctxt "STR_FLY_AS_CHAR"
+msgid "as character"
+msgstr "như ký tự"
+
+msgctxt "STR_FLY_AT_CHAR"
+msgid "to character"
+msgstr "vào ký tự"
+
+msgctxt "STR_FLY_AT_PAGE"
+msgid "to page"
+msgstr "vào trang"
+
+msgctxt "STR_FLY_AT_PARA"
+msgid "to paragraph"
+msgstr "vào đoạn văn"
+
+msgctxt "STR_FOLLOW_TEXT_FLOW"
+msgid "Follow text flow"
+msgstr "Theo dòng văn bản"
+
+msgctxt "STR_FOOTER_TITLE"
+msgid "Footer (%1)"
+msgstr "Chân trang (%1)"
+
+msgctxt "STR_FORMAT_FOOTER"
+msgid "Format Footer..."
+msgstr "Định dạng chân trang..."
+
+msgctxt "STR_FORMAT_HEADER"
+msgid "Format Header..."
+msgstr "Định dạng đầu trang..."
+
+msgctxt "STR_FOR_SELECTED_ENTRY"
+msgid "For Selected Entry"
+msgstr "Cho mục đã chọn"
+
+msgctxt "STR_FRAMESTYLEFAMILY"
+msgid "Frame Styles"
+msgstr "Kiểu khung"
+
+msgctxt "STR_FRMUI_OLE_EDIT"
+msgid "Edit OLE object"
+msgstr "Sửa đối tượng OLE"
+
+msgctxt "STR_FRMUI_OLE_INSERT"
+msgid "Insert OLE object"
+msgstr "Chèn đối tượng OLE"
+
+msgctxt "STR_FRM_FIXEDHEIGHT"
+msgid "Fixed height:"
+msgstr "Chiều cao cố định:"
+
+msgctxt "STR_FRM_MINHEIGHT"
+msgid "Min. height:"
+msgstr "Chiều cao tối thiểu:"
+
+msgctxt "STR_FTNNOTE"
+msgid "Footnote: "
+msgstr "Cước chú: "
+
+msgctxt "STR_GAMMA"
+msgid "Gamma: "
+msgstr "Gamma: "
+
+msgctxt "STR_GETREFFLD_REFITEMNOTFOUND"
+msgid "Error: Reference source not found"
+msgstr "Lỗi: không tìm thấy nguồn tham chiếu"
+
 msgctxt "STR_GOTO_PAGE_DLG_TITLE"
 msgid "Go to Page"
 msgstr "Tới trang"
+
+msgctxt "STR_GRADIENT_COLOR_1"
+msgid "First gradient color"
+msgstr "Màu chuyển sắc thứ nhất"
+
+msgctxt "STR_GRAPHIC"
+msgid "image"
+msgstr "ảnh"
+
+msgctxt "STR_GRFILTER_TOOBIG"
+msgid "Not enough memory to insert the image."
+msgstr "Không đủ bộ nhớ để chèn ảnh."
+
+msgctxt "STR_HEADER_TITLE"
+msgid "Header (%1)"
+msgstr "Đầu trang (%1)"
+
+msgctxt "STR_HIDDEN"
+msgid "hidden"
+msgstr "ẩn"
 
 msgctxt "STR_HIDDEN_CHANGES_DETAIL"
 msgid "Document contains tracked changes and recording is enabled."
@@ -56,29 +896,597 @@ msgctxt "STR_HIDDEN_CHANGES_DETAIL2"
 msgid "Recording of changes is enabled."
 msgstr "Đang bật ghi thay đổi."
 
+msgctxt "STR_HIDDEN_CHANGES_DETAIL3"
+msgid "Document contains tracked changes."
+msgstr "Tài liệu có thay đổi được theo dõi."
+
+msgctxt "STR_HIDE_COMMENTS"
+msgid "Hide comments"
+msgstr "Ẩn ghi chú"
+
+msgctxt "STR_HIDE_NOTE_AUTHOR"
+msgid "H~ide All Comments by $1"
+msgstr "Ẩn mọi ghi chú của $1 (~I)"
+
+msgctxt "STR_HORI_INSIDE"
+msgid "inside"
+msgstr "bên trong"
+
+msgctxt "STR_HORI_LEFT"
+msgid "at the left"
+msgstr "ở bên trái"
+
+msgctxt "STR_HORI_MIRROR"
+msgid "Flip horizontal"
+msgstr "Lật ngang"
+
+msgctxt "STR_HORI_OUTSIDE"
+msgid "outside"
+msgstr "bên ngoài"
+
+msgctxt "STR_HORI_RIGHT"
+msgid "at the right"
+msgstr "ở bên phải"
+
+msgctxt "STR_HYPERLINK_NO_NAME"
+msgid "Missing 'Name' property of hyperlink."
+msgstr "Thiếu thuộc tính 'Tên' của siêu liên kết."
+
+msgctxt "STR_HYPERLINK_NO_NAME_DLG"
+msgid "Enter a name of the hyperlink:"
+msgstr "Nhập tên siêu liên kết:"
+
+msgctxt "STR_HYPH_MISSING"
+msgid "Missing hyphenation data"
+msgstr "Thiếu dữ liệu gạch nối từ"
+
+msgctxt "STR_HYPH_MISSING"
+msgid "Please install the hyphenation package for locale “%1”."
+msgstr "Hãy cài gói gạch nối từ cho vùng miền “%1”."
+
+msgctxt "STR_HYP_OK"
+msgid "Hyphenation completed"
+msgstr "Đã gạch nối từ xong"
+
+msgctxt "STR_IDXEXAMPLE_IDXMARK_KEYWORD"
+msgid "Keyword"
+msgstr "Từ khóa"
+
+msgctxt "STR_IDXEXAMPLE_IDXMARK_PRIMARY_KEY"
+msgid "Primary key"
+msgstr "Khóa chính"
+
+msgctxt "STR_IDXEXAMPLE_IDXMARK_SECONDARY_KEY"
+msgid "Secondary key"
+msgstr "Khóa phụ"
+
+msgctxt "STR_IDXEXAMPLE_IDXMARK_THIS"
+msgid "this"
+msgstr "này"
+
+msgctxt "STR_IDXEXAMPLE_IDXMARK_USER_DIR_ENTRY"
+msgid "User Directory Entry"
+msgstr "Mục chỉ mục người dùng"
+
+msgctxt "STR_IDXEXAMPLE_IDXTXT_ENTRY1"
+msgid "This is the content from the first chapter. This is a user directory entry."
+msgstr "Đây là nội dung của chương đầu tiên. Đây là mục chỉ mục người dùng."
+
+msgctxt "STR_IDXEXAMPLE_IDXTXT_ENTRY11"
+msgid "This is the content from subchapter 1.1. This is the entry for the table of contents."
+msgstr "Đây là nội dung của tiểu mục 1.1. Đây là mục cho mục lục."
+
+msgctxt "STR_IDXEXAMPLE_IDXTXT_ENTRY12"
+msgid "This is the content from subchapter 1.2. This keyword is a main entry."
+msgstr "Đây là nội dung của tiểu mục 1.2. Từ khóa này là mục chính."
+
+msgctxt "STR_IDXEXAMPLE_IDXTXT_IMAGE1"
+msgid "Image 1: This is image 1"
+msgstr "Ảnh 1: Đây là ảnh 1"
+
+msgctxt "STR_IDXEXAMPLE_IDXTXT_TABLE1"
+msgid "Table 1: This is table 1"
+msgstr "Bảng 1: Đây là bảng 1"
+
+msgctxt "STR_ILLEGAL_PAGENUM"
+msgid "Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages."
+msgstr "Không áp dụng được số trang cho trang hiện tại. Số chẵn dùng cho trang trái, số lẻ cho trang phải."
+
+msgctxt "STR_IMGBTN_BKM_DOWN"
+msgid "Next bookmark"
+msgstr "Dấu trang kế tiếp"
+
+msgctxt "STR_IMGBTN_BKM_UP"
+msgid "Previous bookmark"
+msgstr "Dấu trang trước"
+
+msgctxt "STR_IMGBTN_CTRL_DOWN"
+msgid "Next control"
+msgstr "Điều khiển kế tiếp"
+
+msgctxt "STR_IMGBTN_CTRL_UP"
+msgid "Previous control"
+msgstr "Điều khiển trước"
+
+msgctxt "STR_IMGBTN_DRW_DOWN"
+msgid "Next drawing"
+msgstr "Bản vẽ kế tiếp"
+
+msgctxt "STR_IMGBTN_DRW_UP"
+msgid "Previous drawing"
+msgstr "Bản vẽ trước"
+
+msgctxt "STR_IMGBTN_FIELD_BYTYPE_DOWN"
+msgid "Next '%FIELDTYPE' field"
+msgstr "Trường '%FIELDTYPE' kế tiếp"
+
+msgctxt "STR_IMGBTN_FIELD_BYTYPE_UP"
+msgid "Previous '%FIELDTYPE' field"
+msgstr "Trường '%FIELDTYPE' trước"
+
+msgctxt "STR_IMGBTN_FIELD_DOWN"
+msgid "Next field"
+msgstr "Trường kế tiếp"
+
+msgctxt "STR_IMGBTN_FIELD_UP"
+msgid "Previous field"
+msgstr "Trường trước"
+
+msgctxt "STR_IMGBTN_FRM_DOWN"
+msgid "Next frame"
+msgstr "Khung kế tiếp"
+
+msgctxt "STR_IMGBTN_FRM_UP"
+msgid "Previous frame"
+msgstr "Khung trước"
+
+msgctxt "STR_IMGBTN_FTN_DOWN"
+msgid "Next footnote"
+msgstr "Cước chú kế tiếp"
+
+msgctxt "STR_IMGBTN_FTN_UP"
+msgid "Previous footnote"
+msgstr "Cước chú trước"
+
+msgctxt "STR_IMGBTN_GRF_DOWN"
+msgid "Next graphic"
+msgstr "Ảnh kế tiếp"
+
+msgctxt "STR_IMGBTN_GRF_UP"
+msgid "Previous graphic"
+msgstr "Ảnh trước"
+
+msgctxt "STR_IMGBTN_INDEX_ENTRY_DOWN"
+msgid "Next index entry"
+msgstr "Mục chỉ mục kế tiếp"
+
+msgctxt "STR_IMGBTN_INDEX_ENTRY_UP"
+msgid "Previous index entry"
+msgstr "Mục chỉ mục trước"
+
+msgctxt "STR_IMGBTN_MARK_DOWN"
+msgid "Next Reminder"
+msgstr "Lời nhắc kế tiếp"
+
+msgctxt "STR_IMGBTN_MARK_UP"
+msgid "Previous Reminder"
+msgstr "Lời nhắc trước"
+
+msgctxt "STR_IMGBTN_OLE_DOWN"
+msgid "Next OLE object"
+msgstr "Đối tượng OLE kế tiếp"
+
+msgctxt "STR_IMGBTN_OLE_UP"
+msgid "Previous OLE object"
+msgstr "Đối tượng OLE trước"
+
+msgctxt "STR_IMGBTN_OUTL_DOWN"
+msgid "Next heading"
+msgstr "Tiêu đề kế tiếp"
+
+msgctxt "STR_IMGBTN_OUTL_UP"
+msgid "Previous heading"
+msgstr "Tiêu đề trước"
+
+msgctxt "STR_IMGBTN_RECENCY_DOWN"
+msgid "Go forward"
+msgstr "Tiến tới"
+
+msgctxt "STR_IMGBTN_RECENCY_UP"
+msgid "Go back"
+msgstr "Quay lại"
+
+msgctxt "STR_IMGBTN_REG_DOWN"
+msgid "Next section"
+msgstr "Phần kế tiếp"
+
+msgctxt "STR_IMGBTN_REG_UP"
+msgid "Previous section"
+msgstr "Phần trước"
+
+msgctxt "STR_IMGBTN_SEL_DOWN"
+msgid "Next selection"
+msgstr "Vùng chọn kế tiếp"
+
+msgctxt "STR_IMGBTN_SEL_UP"
+msgid "Previous selection"
+msgstr "Vùng chọn trước"
+
+msgctxt "STR_IMGBTN_SRCH_REP_DOWN"
+msgid "Continue search forward"
+msgstr "Tiếp tục tìm xuôi xuống"
+
+msgctxt "STR_IMGBTN_SRCH_REP_UP"
+msgid "Continue search backwards"
+msgstr "Tiếp tục tìm ngược lên"
+
+msgctxt "STR_IMGBTN_TBLFML_DOWN"
+msgid "Next table formula"
+msgstr "Công thức bảng kế tiếp"
+
+msgctxt "STR_IMGBTN_TBLFML_ERR_DOWN"
+msgid "Next faulty table formula"
+msgstr "Công thức bảng lỗi kế tiếp"
+
+msgctxt "STR_IMGBTN_TBLFML_ERR_UP"
+msgid "Previous faulty table formula"
+msgstr "Công thức bảng lỗi trước"
+
+msgctxt "STR_IMGBTN_TBLFML_UP"
+msgid "Previous table formula"
+msgstr "Công thức bảng trước"
+
+msgctxt "STR_IMGBTN_TBL_DOWN"
+msgid "Next table"
+msgstr "Bảng kế tiếp"
+
+msgctxt "STR_IMGBTN_TBL_UP"
+msgid "Previous table"
+msgstr "Bảng trước"
+
 msgctxt "STR_INACTIVE"
 msgid "inactive"
 msgstr "không hoạt động"
+
+msgctxt "STR_INFORODLG_FOLDED_PRIMARY"
+msgid "You are trying to delete folded (hidden) content."
+msgstr "Bạn đang cố xóa nội dung đã thu gọn (bị ẩn)."
+
+msgctxt "STR_INFORODLG_FOLDED_SECONDARY"
+msgid "To delete this content, first unfold it so you can see what you intend to delete."
+msgstr "Để xóa nội dung này, hãy mở rộng nó trước để thấy rõ phần định xóa."
 
 msgctxt "STR_INSERT_LANDSCAPE_PAGE"
 msgid "Insert Landscape Page Break"
 msgstr "Chèn ngắt trang ngang"
 
+msgctxt "STR_INSERT_PORTRAIT_PAGE"
+msgid "Insert Portrait Page Break"
+msgstr "Chèn ngắt trang dọc"
+
+msgctxt "STR_INVALID"
+msgid "Invalid"
+msgstr "Không hợp lệ"
+
+msgctxt "STR_INVALID_SIGNATURE"
+msgid "Invalid Signature"
+msgstr "Chữ ký không hợp lệ"
+
+msgctxt "STR_INVERT_NOT"
+msgid "do not invert"
+msgstr "không đảo"
+
+msgctxt "STR_INVISIBLE"
+msgid "hidden"
+msgstr "ẩn"
+
+msgctxt "STR_LEFT_FOOTER_TITLE"
+msgid "Left Page Footer (%1)"
+msgstr "Chân trang trái (%1)"
+
+msgctxt "STR_LEFT_HEADER_TITLE"
+msgid "Left Page Header (%1)"
+msgstr "Đầu trang trái (%1)"
+
+msgctxt "STR_LINCOUNT_START"
+msgid "restart line count with: "
+msgstr "đếm lại dòng từ: "
+
+msgctxt "STR_LINECOUNT"
+msgid "Count lines"
+msgstr "Đếm dòng"
+
+msgctxt "STR_LINE_CENTER"
+msgid "Line centered"
+msgstr "Dòng ở giữa"
+
+msgctxt "STR_LINE_WIDTH"
+msgid "Separator Width:"
+msgstr "Độ rộng đường phân cách:"
+
+msgctxt "STR_LINKED_GRAPHIC"
+msgid "“%OBJECT_NAME%” referenced as “%LINK%”."
+msgstr "“%OBJECT_NAME%” được tham chiếu dạng “%LINK%”."
+
+msgctxt "STR_LINK_TEXT_IS_NOT_NESTED"
+msgid "Avoid using links and reference fields in the header or footer."
+msgstr "Tránh dùng liên kết và trường tham chiếu trong đầu hoặc chân trang."
+
+msgctxt "STR_LUMINANCE"
+msgid "Brightness: "
+msgstr "Độ sáng: "
+
+msgctxt "STR_MAILCONFIG_DLG_TITLE"
+msgid "Email settings"
+msgstr "Thiết lập email"
+
+msgctxt "STR_MARGIN_TOOLTIP_BOT"
+msgid ". Bottom: "
+msgstr ". Dưới: "
+
+msgctxt "STR_MARGIN_TOOLTIP_INNER"
+msgid "Inner: "
+msgstr "Trong: "
+
+msgctxt "STR_MARGIN_TOOLTIP_LEFT"
+msgid "Left: "
+msgstr "Trái: "
+
+msgctxt "STR_MARGIN_TOOLTIP_OUTER"
+msgid ". Outer: "
+msgstr ". Ngoài: "
+
+msgctxt "STR_MARGIN_TOOLTIP_RIGHT"
+msgid ". Right: "
+msgstr ". Phải: "
+
+msgctxt "STR_MARGIN_TOOLTIP_TOP"
+msgid ". Top: "
+msgstr ". Trên: "
+
+msgctxt "STR_MARK_COPY"
+msgid "%1 Copy "
+msgstr "Bản sao %1 "
+
+msgctxt "STR_MAX_FTN_HEIGHT"
+msgid "Max. footnote area:"
+msgstr "Vùng cước chú tối đa:"
+
+msgctxt "STR_MIRROR_TOGGLE"
+msgid "+ mirror horizontal on even pages"
+msgstr "+ lật ngang ở trang chẵn"
+
+msgctxt "STR_NB_REPLACED"
+msgid "Search key replaced XX times."
+msgstr "Đã thay từ khóa XX lần."
+
+msgctxt "STR_NOSORTKEY"
+msgid "<None>"
+msgstr "<không có>"
+
+msgctxt "STR_NO_BASE_FOR_MERGE"
+msgid "%PRODUCTNAME Base component is absent, and it is required to use Mail Merge."
+msgstr "Thiếu thành phần %PRODUCTNAME Base, cần có để trộn thư."
+
 msgctxt "STR_NO_CHARFMT"
 msgid "No Character Style"
 msgstr "Không kiểu ký tự"
+
+msgctxt "STR_NO_CHAR_STYLE"
+msgid "<None>"
+msgstr "<không có>"
+
+msgctxt "STR_NO_DROP_LINES"
+msgid "No Drop Caps"
+msgstr "Không có chữ hoa lớn đầu đoạn"
+
+msgctxt "STR_NO_FOOTER"
+msgid "No footer"
+msgstr "Không có chân trang"
+
+msgctxt "STR_NO_HEADER"
+msgid "No header"
+msgstr "Không có đầu trang"
+
+msgctxt "STR_NO_MERGE_ENTRY"
+msgid "Could not merge documents."
+msgstr "Không trộn được tài liệu."
+
+msgctxt "STR_NO_MIRROR"
+msgid "Don't mirror"
+msgstr "Không lật"
+
+msgctxt "STR_NO_TABLE"
+msgid "A table with no rows or no cells cannot be inserted"
+msgstr "Không chèn được bảng không có hàng hoặc ô nào"
+
+msgctxt "STR_NUMDOWN"
+msgid "Promote list level"
+msgstr "Nâng cấp danh sách"
+
+msgctxt "STR_NUMRULE_OFF"
+msgid "List Style: (None)"
+msgstr "Kiểu danh sách: (Không có)"
+
+msgctxt "STR_NUMRULE_ON"
+msgid "List Style: (%LISTSTYLENAME)"
+msgstr "Kiểu danh sách: (%LISTSTYLENAME)"
+
+msgctxt "STR_NUMUP"
+msgid "Demote list level"
+msgstr "Hạ cấp danh sách"
+
+msgctxt "STR_NUM_OUTLINE"
+msgid "Outline "
+msgstr "Dàn ý "
+
+msgctxt "STR_OUTLINENUMBERING_DISABLED"
+msgid "This option is disabled when heading numbering is assigned to a paragraph style"
+msgstr "Tùy chọn này bị tắt khi đánh số tiêu đề được gán cho một kiểu đoạn văn"
+
+msgctxt "STR_OUTLINE_CONTENT_VISIBILITY_HIDE_ALL"
+msgid "Fold Including Sub Levels"
+msgstr "Thu gọn cả cấp con"
+
+msgctxt "STR_OUTLINE_CONTENT_VISIBILITY_SHOW_ALL"
+msgid "Unfold Including Sub Levels"
+msgstr "Mở rộng cả cấp con"
+
+msgctxt "STR_OUTLINE_EDIT"
+msgid "Modify outline"
+msgstr "Sửa dàn ý"
+
+msgctxt "STR_OUTLINE_LEVEL"
+msgid "Outline Level"
+msgstr "Cấp dàn ý"
+
+msgctxt "STR_OUTLINE_LEVELS_SHOWN_HELP_LABEL"
+msgid "Enter maximum outline level allowed for a displayed heading."
+msgstr "Nhập cấp dàn ý tối đa cho tiêu đề được hiển thị."
+
+msgctxt "STR_OUTLINE_LEVELS_SHOWN_SPIN_LABEL"
+msgid "Level (1–10):"
+msgstr "Cấp (1–10):"
+
+msgctxt "STR_OUTLINE_LEVELS_SHOWN_TITLE"
+msgid "Show Up to Outline Level"
+msgstr "Hiện tới cấp dàn ý"
+
+msgctxt "STR_OUTLINE_LR"
+msgid "Promote/demote outline level"
+msgstr "Nâng/hạ cấp dàn ý"
+
+msgctxt "STR_OUTLINE_NUMBERING"
+msgid "Heading Numbering"
+msgstr "Đánh số tiêu đề"
+
+msgctxt "STR_OUTLINE_TRACKING"
+msgid "Outline Tracking"
+msgstr "Theo dõi dàn ý"
+
+msgctxt "STR_OUTLINE_UD"
+msgid "Move chapter up/down"
+msgstr "Chuyển chương lên/xuống"
+
+msgctxt "STR_PAGEDESC_FIRSTNAME"
+msgid "First convert $(ARG1)"
+msgstr "Chuyển đổi trước $(ARG1)"
+
+msgctxt "STR_PAGEDESC_FOLLOWNAME"
+msgid "Next convert $(ARG1)"
+msgstr "Chuyển đổi tiếp $(ARG1)"
+
+msgctxt "STR_PAGEDESC_NAME"
+msgid "Convert $(ARG1)"
+msgstr "Chuyển đổi $(ARG1)"
 
 msgctxt "STR_PARAGRAPHSTYLEFAMILY"
 msgid "Paragraph Styles"
 msgstr "Các kiểu đoạn văn"
 
+msgctxt "STR_PARAGRAPH_SIGNATURE"
+msgid "Paragraph Signature"
+msgstr "Chữ ký đoạn văn"
+
+msgctxt "STR_PARAGRAPH_SIGN_UNDO"
+msgid "Paragraph sign"
+msgstr "Dấu đoạn văn"
+
 msgctxt "STR_POOLCHR_STANDARD"
 msgid "No Character Style"
 msgstr "Không kiểu ký tự"
 
+msgctxt "STR_POOLCOLL_BULLET_LEVEL1"
+msgid "List 1"
+msgstr "Danh sách 1"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL1E"
+msgid "List 1 End"
+msgstr "Danh sách 1 cuối"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL1S"
+msgid "List 1 Start"
+msgstr "Danh sách 1 đầu"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL2"
+msgid "List 2"
+msgstr "Danh sách 2"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL2E"
+msgid "List 2 End"
+msgstr "Danh sách 2 cuối"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL2S"
+msgid "List 2 Start"
+msgstr "Danh sách 2 đầu"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL3"
+msgid "List 3"
+msgstr "Danh sách 3"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL3E"
+msgid "List 3 End"
+msgstr "Danh sách 3 cuối"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL3S"
+msgid "List 3 Start"
+msgstr "Danh sách 3 đầu"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL4"
+msgid "List 4"
+msgstr "Danh sách 4"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL4E"
+msgid "List 4 End"
+msgstr "Danh sách 4 cuối"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL4S"
+msgid "List 4 Start"
+msgstr "Danh sách 4 đầu"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL5"
+msgid "List 5"
+msgstr "Danh sách 5"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL5E"
+msgid "List 5 End"
+msgstr "Danh sách 5 cuối"
+
+msgctxt "STR_POOLCOLL_BULLET_LEVEL5S"
+msgid "List 5 Start"
+msgstr "Danh sách 5 đầu"
+
+msgctxt "STR_POOLCOLL_BULLET_NONUM1"
+msgid "List 1 Cont."
+msgstr "Danh sách 1 tiếp"
+
+msgctxt "STR_POOLCOLL_BULLET_NONUM2"
+msgid "List 2 Cont."
+msgstr "Danh sách 2 tiếp"
+
+msgctxt "STR_POOLCOLL_BULLET_NONUM3"
+msgid "List 3 Cont."
+msgstr "Danh sách 3 tiếp"
+
+msgctxt "STR_POOLCOLL_BULLET_NONUM4"
+msgid "List 4 Cont."
+msgstr "Danh sách 4 tiếp"
+
+msgctxt "STR_POOLCOLL_BULLET_NONUM5"
+msgid "List 5 Cont."
+msgstr "Danh sách 5 tiếp"
+
+msgctxt "STR_POOLCOLL_DOC_APPENDIX"
+msgid "Appendix"
+msgstr "Phụ lục"
+
 msgctxt "STR_POOLCOLL_HTML_BLOCKQUOTE"
 msgid "Block Quotation"
 msgstr "Trích dẫn khối"
+
+msgctxt "STR_POOLCOLL_LABEL_FIGURE"
+msgid "Figure"
+msgstr "Hình"
 
 msgctxt "STR_POOLCOLL_STANDARD"
 msgid "Default Paragraph Style"
@@ -88,17 +1496,305 @@ msgctxt "STR_POOLCOLL_TEXT"
 msgid "Body Text"
 msgstr "Thân văn bản"
 
+msgctxt "STR_POOLCOLL_TEXT_MOVE"
+msgid "Body Text, Indented"
+msgstr "Thân văn bản, thụt lề"
+
+msgctxt "STR_POOLCOLL_TOX_CITATION"
+msgid "Citation"
+msgstr "Trích dẫn"
+
+msgctxt "STR_POOLCOLL_TOX_ILLUS1"
+msgid "Figure Index 1"
+msgstr "Chỉ mục hình 1"
+
+msgctxt "STR_POOLCOLL_TOX_ILLUSH"
+msgid "Figure Index Heading"
+msgstr "Tiêu đề chỉ mục hình"
+
+msgctxt "STR_POOLFRM_INLINE_HEADING"
+msgid "Inline Heading"
+msgstr "Tiêu đề cùng dòng"
+
+msgctxt "STR_POOLNUMRULE_BUL1"
+msgid "Bullet •"
+msgstr "Dấu đầu dòng •"
+
+msgctxt "STR_POOLNUMRULE_BUL2"
+msgid "Bullet –"
+msgstr "Dấu đầu dòng –"
+
+msgctxt "STR_POOLNUMRULE_BUL3"
+msgid "Bullet ☑"
+msgstr "Dấu đầu dòng ☑"
+
+msgctxt "STR_POOLNUMRULE_BUL4"
+msgid "Bullet ➢"
+msgstr "Dấu đầu dòng ➢"
+
+msgctxt "STR_POOLNUMRULE_BUL5"
+msgid "Bullet ✗"
+msgstr "Dấu đầu dòng ✗"
+
 msgctxt "STR_POOLNUMRULE_NOLIST"
 msgid "No List"
 msgstr "Không danh sách"
+
+msgctxt "STR_POOLNUMRULE_NUM1"
+msgid "Numbering 123"
+msgstr "Đánh số 123"
+
+msgctxt "STR_POOLNUMRULE_NUM2"
+msgid "Numbering ABC"
+msgstr "Đánh số ABC"
+
+msgctxt "STR_POOLNUMRULE_NUM3"
+msgid "Numbering abc"
+msgstr "Đánh số abc"
+
+msgctxt "STR_POOLNUMRULE_NUM4"
+msgid "Numbering IVX"
+msgstr "Đánh số IVX"
+
+msgctxt "STR_POOLNUMRULE_NUM5"
+msgid "Numbering ivx"
+msgstr "Đánh số ivx"
+
+msgctxt "STR_POOLPAGE_STANDARD"
+msgid "Default Page Style"
+msgstr "Kiểu trang mặc định"
+
+msgctxt "STR_POS_X"
+msgid "X Coordinate:"
+msgstr "Tọa độ X:"
+
+msgctxt "STR_POS_Y"
+msgid "Y Coordinate:"
+msgstr "Tọa độ Y:"
 
 msgctxt "STR_PRINTOPTUI_LEFT_SCRIPT"
 msgid "Left-to-right script"
 msgstr "Chữ viết trái sang phải"
 
+msgctxt "STR_PRINTOPTUI_NONE"
+msgid "None (document only)"
+msgstr "Không có (chỉ tài liệu)"
+
+msgctxt "STR_PRINTOPTUI_PICTURES"
+msgid "~Images and other graphic objects"
+msgstr "Ảnh và các đối tượng đồ họa khác (~I)"
+
+msgctxt "STR_PRINTOPTUI_PLACE_END"
+msgid "Place at end of document"
+msgstr "Đặt ở cuối tài liệu"
+
+msgctxt "STR_PRINTOPTUI_PLACE_MARGINS"
+msgid "Place in margins"
+msgstr "Đặt ở lề"
+
+msgctxt "STR_PRINTOPTUI_PLACE_PAGE"
+msgid "Place at end of page"
+msgstr "Đặt ở cuối trang"
+
 msgctxt "STR_PRINTOPTUI_RIGHT_SCRIPT"
 msgid "Right-to-left script"
 msgstr "Chữ viết phải sang trái"
+
+msgctxt "STR_PRIVATEGRAPHIC"
+msgid "Image (%PRODUCTNAME %PRODUCTVERSION Text Document)"
+msgstr "Ảnh (tài liệu văn bản %PRODUCTNAME %PRODUCTVERSION)"
+
+msgctxt "STR_PRIVATEOLE"
+msgid "Object (%PRODUCTNAME %PRODUCTVERSION Text Document)"
+msgstr "Đối tượng (tài liệu văn bản %PRODUCTNAME %PRODUCTVERSION)"
+
+msgctxt "STR_QUERY_CHANGE_AUTH_ENTRY"
+msgid "The document already contains the citation but with different data. Do you want to adjust the existing entries?"
+msgstr "Tài liệu đã có trích dẫn này nhưng với dữ liệu khác. Bạn có muốn chỉnh các mục hiện có không?"
+
+msgctxt "STR_QUERY_CLOSE_QUESTION"
+msgid "Do you want to save changes?"
+msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "STR_QUERY_CLOSE_TEXT"
+msgid "The current index entry was modified."
+msgstr "Mục chỉ mục hiện tại đã thay đổi."
+
+msgctxt "STR_QUERY_CLOSE_TITLE"
+msgid "Confirm changes"
+msgstr "Xác nhận thay đổi"
+
+msgctxt "STR_QUERY_CONNECT"
+msgid "A file connection will delete the contents of the current section. Connect anyway?"
+msgstr "Kết nối tập tin sẽ xóa nội dung phần hiện tại. Vẫn kết nối?"
+
+msgctxt "STR_QUERY_DELALLCOMMENTS_QUESTION"
+msgid "Are you sure you want to delete all comments by %AUTHOR?"
+msgstr "Bạn có chắc muốn xóa mọi ghi chú của %AUTHOR không?"
+
+msgctxt "STR_QUERY_DELALLCOMMENTS_QUESTION"
+msgid "Are you sure you want to delete all comments?"
+msgstr "Bạn có chắc muốn xóa mọi ghi chú không?"
+
+msgctxt "STR_QUERY_DELALLCOMMENTS_TITLE"
+msgid "Confirm delete"
+msgstr "Xác nhận xóa"
+
+msgctxt "STR_QUERY_FIELDNAME_QUESTION"
+msgid "Do you want to activate Field Names?"
+msgstr "Bạn có muốn bật Tên trường không?"
+
+msgctxt "STR_QUERY_FIELDNAME_TEXT"
+msgid "This will show the names of fields not as they appear in the final document but with their internal identifiers."
+msgstr "Hiện tên trường theo định danh nội bộ, không phải như trong tài liệu cuối cùng."
+
+msgctxt "STR_QUERY_FIELDNAME_TITLE"
+msgid "You activated Field Names"
+msgstr "Bạn đã bật Tên trường"
+
+msgctxt "STR_QUERY_INSMODE_QUESTION"
+msgid "Do you want to continue?"
+msgstr "Bạn có muốn tiếp tục không?"
+
+msgctxt "STR_QUERY_INSMODE_TEXT"
+msgid "The overwrite mode allows to type over text. It is indicated by a block cursor and at the statusbar. Press Insert again to switch back."
+msgstr "Chế độ ghi đè cho phép gõ đè lên văn bản. Được biểu thị bằng con trỏ khối và trên thanh trạng thái. Nhấn Insert lần nữa để quay lại."
+
+msgctxt "STR_QUERY_INSMODE_TITLE"
+msgid "You are switching to the overwrite mode"
+msgstr "Bạn đang chuyển sang chế độ ghi đè"
+
+msgctxt "STR_QUERY_SPECIAL_FORCED"
+msgid "Check special regions is deactivated. Check anyway?"
+msgstr "Kiểm tra vùng đặc biệt đang tắt. Vẫn kiểm tra?"
+
+msgctxt "STR_REDLINE_COMMENT_ADDED"
+msgid "Comment added"
+msgstr "Đã thêm ghi chú"
+
+msgctxt "STR_REDLINE_COMMENT_DELETED"
+msgid "Comment deleted"
+msgstr "Đã xóa ghi chú"
+
+msgctxt "STR_REDLINE_DELETE"
+msgid "Deleted"
+msgstr "Đã xóa"
+
+msgctxt "STR_REDLINE_DELETE_MOVED"
+msgid "Moved (deletion)"
+msgstr "Đã di chuyển (phần xóa)"
+
+msgctxt "STR_REDLINE_FORMAT"
+msgid "Formatted"
+msgstr "Có định dạng"
+
+msgctxt "STR_REDLINE_INSERT"
+msgid "Inserted"
+msgstr "Đã chèn"
+
+msgctxt "STR_REDLINE_INSERT_MOVED"
+msgid "Moved (insertion)"
+msgstr "Đã di chuyển (phần chèn)"
+
+msgctxt "STR_REDLINE_PARAGRAPH_FORMAT"
+msgid "Paragraph formatting changed"
+msgstr "Đã đổi định dạng đoạn"
+
+msgctxt "STR_REDLINE_TABLE"
+msgid "Table changed"
+msgstr "Đã đổi bảng"
+
+msgctxt "STR_REDLINE_TABLE_CELL_DELETE"
+msgid "Cell Deleted"
+msgstr "Đã xóa ô"
+
+msgctxt "STR_REDLINE_TABLE_CELL_INSERT"
+msgid "Cell Inserted"
+msgstr "Đã chèn ô"
+
+msgctxt "STR_REDLINE_TABLE_COLUMN_DELETE"
+msgid "Column Deleted"
+msgstr "Đã xóa cột"
+
+msgctxt "STR_REDLINE_TABLE_COLUMN_INSERT"
+msgid "Column Inserted"
+msgstr "Đã chèn cột"
+
+msgctxt "STR_REDLINE_TABLE_ROW_DELETE"
+msgid "Row Deleted"
+msgstr "Đã xóa hàng"
+
+msgctxt "STR_REDLINE_TABLE_ROW_INSERT"
+msgid "Row Inserted"
+msgstr "Đã chèn hàng"
+
+msgctxt "STR_REGISTER_OFF"
+msgid "Not page line-spacing"
+msgstr "Không giãn dòng theo trang"
+
+msgctxt "STR_REGISTER_ON"
+msgid "Page line-spacing"
+msgstr "Giãn dòng theo trang"
+
+msgctxt "STR_REINSTATE_REDLINE"
+msgid "Reject but track change: $1"
+msgstr "Từ chối nhưng theo dõi thay đổi: $1"
+
+msgctxt "STR_RENAMETABLE_UNDO"
+msgid "Rename table"
+msgstr "Đổi tên bảng"
+
+msgctxt "STR_RESET_EXTENDEDTIP"
+msgid "Revert any changes made on the current tab to the settings that were present when this dialog was opened, or after the last use of “Apply”."
+msgstr "Hoàn lại mọi thay đổi ở thẻ hiện tại về thiết lập lúc mở hộp thoại, hoặc sau lần dùng “Áp dụng” gần nhất."
+
+msgctxt "STR_RESOLVED"
+msgid "RESOLVED"
+msgstr "ĐÃ GIẢI QUYẾT"
+
+msgctxt "STR_RIGHT_FOOTER_TITLE"
+msgid "Right Page Footer (%1)"
+msgstr "Chân trang phải (%1)"
+
+msgctxt "STR_RIGHT_HEADER_TITLE"
+msgid "Right Page Header (%1)"
+msgstr "Đầu trang phải (%1)"
+
+msgctxt "STR_SAVEACOPY_SRC"
+msgid "~Export copy of source..."
+msgstr "~Xuất bản sao của nguồn..."
+
+msgctxt "STR_SAVEAS_SRC"
+msgid "~Export source..."
+msgstr "~Xuất nguồn..."
+
+msgctxt "STR_SCAN_NOSOURCE"
+msgid "Source not specified."
+msgstr "Chưa chỉ định nguồn."
+
+msgctxt "STR_SECTIONCOPY"
+msgid "Section Copy"
+msgstr "Bản sao phần"
+
+msgctxt "STR_SECTIONLINK"
+msgid "Section Link"
+msgstr "Liên kết phần"
+
+msgctxt "STR_SEND_OUTLINE_TO_CLIPBOARD_ENTRY"
+msgid "Send Outline to Clipboard"
+msgstr "Gửi dàn ý vào bảng tạm"
+
+msgctxt "STR_SHOW_COMMENTS"
+msgid "Show comments"
+msgstr "Hiện ghi chú"
+
+msgctxt "STR_SIGNED_BY"
+msgid "Signed-by"
+msgstr "Người ký"
+
+msgctxt "STR_SMARTTAG_CLICK"
+msgid "%s-click to open Smart Tag menu"
+msgstr "%s-bấm để mở menu thẻ thông minh"
 
 msgctxt "STR_SRCVIEW_COL"
 msgid "Column "
@@ -108,21 +1804,417 @@ msgctxt "STR_SRCVIEW_ROW"
 msgid "Row "
 msgstr "Hàng "
 
+msgctxt "STR_SRTERR"
+msgid "Cannot sort selection"
+msgstr "Không sắp xếp được vùng chọn"
+
+msgctxt "STR_STANDARD_EXTENDEDTIP"
+msgid "Values in this tab are set to the corresponding values of the style specified in “Inherit from” in Organizer. In all cases, also when “Inherit from” is “None”, the current tab values specified in “Contains” are removed."
+msgstr "Giá trị ở thẻ này được đặt theo giá trị tương ứng của kiểu chỉ định ở “Kế thừa từ” trong thẻ Tổ chức. Trong mọi trường hợp, kể cả khi “Kế thừa từ” là “Không có”, giá trị của thẻ hiện tại nêu ở “Chứa” sẽ bị gỡ bỏ."
+
+msgctxt "STR_STANDARD_LABEL"
+msgid "Reset to ~Parent"
+msgstr "Đặt lại theo kiểu cha (~P)"
+
+msgctxt "STR_STANDARD_TOOLTIP"
+msgid "Values on this tab specified in “Contains” in Organizer are removed."
+msgstr "Các giá trị ở thẻ này nêu ở “Chứa” trong thẻ Tổ chức sẽ bị gỡ bỏ."
+
+msgctxt "STR_STRUCTURE"
+msgid "Structure text"
+msgstr "Văn bản cấu trúc"
+
+msgctxt "STR_SURROUND_ANCHORONLY"
+msgid "(Anchor only)"
+msgstr "(Chỉ điểm neo)"
+
+msgctxt "STR_SWTRANSLATE_ERROR"
+msgid "Error translating document."
+msgstr "Lỗi khi dịch tài liệu."
+
 msgctxt "STR_TABLESTYLEFAMILY"
 msgid "Table Styles"
 msgstr "Kiểu bảng"
+
+msgctxt "STR_TABLE_TOO_LARGE"
+msgid "The table cannot be inserted because it is too large"
+msgstr "Không chèn được bảng vì quá lớn"
+
+msgctxt "STR_TABSTYLE_DEFAULT"
+msgid "Default Style"
+msgstr "Kiểu mặc định"
+
+msgctxt "STR_TBL_FORMULA"
+msgid "Text formula"
+msgstr "Công thức văn bản"
+
+msgctxt "STR_TEXTOPTIONS"
+msgid "Text document"
+msgstr "Tài liệu văn bản"
+
+msgctxt "STR_TMPLCTRL_HINT"
+msgid "Page Style. Right-click to change style or click to open Style dialog."
+msgstr "Kiểu trang. Bấm chuột phải để đổi kiểu hoặc bấm để mở hộp thoại Kiểu."
 
 msgctxt "STR_TOC"
 msgid "Table of Contents"
 msgstr "Mục lục"
 
+msgctxt "STR_TOI"
+msgid "Alphabetical Index"
+msgstr "Chỉ mục chữ cái"
+
+msgctxt "STR_TOKEN_CHAPTER_INFO"
+msgid "HI"
+msgstr "HI"
+
+msgctxt "STR_TOKEN_HELP_AUTHORITY"
+msgid "Citation: "
+msgstr "Trích dẫn: "
+
+msgctxt "STR_TOKEN_HELP_CHAPTER_INFO"
+msgid "Heading info"
+msgstr "Thông tin tiêu đề"
+
+msgctxt "STR_TOKEN_HELP_LINK_END"
+msgid "Hyperlink end"
+msgstr "Cuối siêu liên kết"
+
+msgctxt "STR_TOKEN_HELP_LINK_START"
+msgid "Hyperlink start"
+msgstr "Đầu siêu liên kết"
+
+msgctxt "STR_TOKEN_LINK_END"
+msgid "LE"
+msgstr "LE"
+
+msgctxt "STR_TOKEN_LINK_START"
+msgid "LS"
+msgstr "LS"
+
+msgctxt "STR_TOU"
+msgid "User-Defined Index"
+msgstr "Chỉ mục do người dùng định nghĩa"
+
+msgctxt "STR_TOX_AUTH"
+msgid "Bibliography"
+msgstr "Thư mục tham khảo"
+
+msgctxt "STR_TOX_CITATION"
+msgid "Citation"
+msgstr "Trích dẫn"
+
+msgctxt "STR_TOX_ILL"
+msgid "Table of Figures"
+msgstr "Danh mục hình"
+
+msgctxt "STR_TOX_OBJ"
+msgid "Table of Objects"
+msgstr "Danh mục đối tượng"
+
+msgctxt "STR_TOX_TBL"
+msgid "Index of Tables"
+msgstr "Chỉ mục bảng"
+
+msgctxt "STR_TRANSPARENCY"
+msgid "Transparency: "
+msgstr "Độ trong suốt: "
+
+msgctxt "STR_UNDO_CHAIN"
+msgid "Link frames"
+msgstr "Liên kết khung"
+
+msgctxt "STR_UNDO_CHANGE_THEME_COLORS"
+msgid "Change document theme color"
+msgstr "Đổi màu chủ đề tài liệu"
+
+msgctxt "STR_UNDO_CONVERT_FIELD_TO_TEXT"
+msgid "Convert field to text"
+msgstr "Chuyển trường thành văn bản"
+
+msgctxt "STR_UNDO_COPY_HEADER_FOOTER"
+msgid "Undo copy header or footer content"
+msgstr "Hoàn tác sao chép nội dung đầu hoặc chân trang"
+
+msgctxt "STR_UNDO_DELETE_FORM_FIELDS"
+msgid "Delete form fields"
+msgstr "Xóa trường biểu mẫu"
+
+msgctxt "STR_UNDO_FLYFRMFMT_DECORATIVE"
+msgid "Change decorative of $1"
+msgstr "Đổi thuộc tính trang trí của $1"
+
+msgctxt "STR_UNDO_FLYFRMFMT_DESCRIPTION"
+msgid "Change object description of $1"
+msgstr "Đổi mô tả đối tượng của $1"
+
+msgctxt "STR_UNDO_INSERT_FORM_FIELD"
+msgid "Insert form field"
+msgstr "Chèn trường biểu mẫu"
+
 msgctxt "STR_UNDO_INSERT_PAGE_NUMBER"
 msgid "Insert page number"
 msgstr "Chèn số trang"
 
+msgctxt "STR_UNDO_INSERT_TEXTBOX"
+msgid "text box"
+msgstr "hộp văn bản"
+
+msgctxt "STR_UNDO_MAKE_ENDNOTES_FOOTNOTES"
+msgid "Make all endnotes footnotes"
+msgstr "Đổi mọi chú thích cuối thành cước chú"
+
+msgctxt "STR_UNDO_MAKE_FOOTNOTES_ENDNOTES"
+msgid "Make all footnotes endnotes"
+msgstr "Đổi mọi cước chú thành chú thích cuối"
+
+msgctxt "STR_UNDO_REDLINE_FMTCOLL"
+msgid "Style changed"
+msgstr "Đã đổi kiểu"
+
+msgctxt "STR_UNDO_REDLINE_FORMAT"
+msgid "Attributes changed"
+msgstr "Đã đổi thuộc tính"
+
+msgctxt "STR_UNDO_REDLINE_PARAGRAPH_FORMAT"
+msgid "Paragraph formatting changed"
+msgstr "Đã đổi định dạng đoạn"
+
+msgctxt "STR_UNDO_REDLINE_TABLE"
+msgid "Table changed"
+msgstr "Đã đổi bảng"
+
+msgctxt "STR_UNDO_REDLINE_TABLE_CELL_DELETE"
+msgid "Delete Cell"
+msgstr "Xóa ô"
+
+msgctxt "STR_UNDO_SORT_CHAPTERS"
+msgid "Sort chapters"
+msgstr "Sắp xếp chương"
+
 msgctxt "STR_UNDO_TABLE_DELETE"
 msgid "Delete table"
 msgstr "Xóa bảng"
+
+msgctxt "STR_UNDO_TBLSTYLE_CREATE"
+msgid "Create table style: $1"
+msgstr "Tạo kiểu bảng: $1"
+
+msgctxt "STR_UNDO_TBLSTYLE_DELETE"
+msgid "Delete table style: $1"
+msgstr "Xóa kiểu bảng: $1"
+
+msgctxt "STR_UNDO_TBLSTYLE_UPDATE"
+msgid "Update table style: $1"
+msgstr "Cập nhật kiểu bảng: $1"
+
+msgctxt "STR_UNDO_UNCHAIN"
+msgid "Unlink frames"
+msgstr "Bỏ liên kết khung"
+
+msgctxt "STR_UNDO_UNFLOAT_FRAME_CONTENT"
+msgid "Unfloat frame content"
+msgstr "Thôi thả nổi nội dung khung"
+
+msgctxt "STR_UNDO_UPDATE_FORM_FIELD"
+msgid "Update form field"
+msgstr "Cập nhật trường biểu mẫu"
+
+msgctxt "STR_UNDO_UPDATE_FORM_FIELDS"
+msgid "Update form fields"
+msgstr "Cập nhật trường biểu mẫu"
+
+msgctxt "STR_UNFLOAT_TABLE"
+msgid "Un-float Table"
+msgstr "Thôi thả nổi bảng"
+
+msgctxt "STR_UPDATEINDEX"
+msgid "Update %1"
+msgstr "Cập nhật %1"
+
+msgctxt "STR_UPDATE_BOOKMARK"
+msgid "Update bookmark: $1"
+msgstr "Cập nhật dấu trang: $1"
+
+msgctxt "STR_UPDATE_BOOKMARKS"
+msgid "Update bookmarks"
+msgstr "Cập nhật dấu trang"
+
+msgctxt "STR_UPDATE_FIELD"
+msgid "Update field: $1"
+msgstr "Cập nhật trường: $1"
+
+msgctxt "STR_UPDATE_FIELDS"
+msgid "Update fields"
+msgstr "Cập nhật trường"
+
+msgctxt "STR_UPDATE_SECTIONS"
+msgid "Update sections"
+msgstr "Cập nhật phần"
+
+msgctxt "STR_USER_DEFINED_INDEX"
+msgid "User-Defined Index"
+msgstr "Chỉ mục do người dùng định nghĩa"
+
+msgctxt "STR_VALID"
+msgid " Valid "
+msgstr " Hợp lệ "
+
+msgctxt "STR_VERT_BOTTOM"
+msgid "at bottom"
+msgstr "ở dưới"
+
+msgctxt "STR_VERT_MIRROR"
+msgid "Flip vertically"
+msgstr "Lật dọc"
+
+msgctxt "STR_VERT_TOP"
+msgid "at top"
+msgstr "ở trên"
+
+msgctxt "STR_VIEWLAYOUT_BOOK"
+msgid "Book view"
+msgstr "Xem dạng sách"
+
+msgctxt "STR_VIEWLAYOUT_MULTI"
+msgid "Multiple-page view"
+msgstr "Xem nhiều trang"
+
+msgctxt "STR_VIEWLAYOUT_ONE"
+msgid "Single-page view"
+msgstr "Xem một trang"
+
+msgctxt "STR_WORDCOUNT"
+msgid "Selected: $1, $2"
+msgstr "Đã chọn: $1, $2"
+
+msgctxt "STR_WORDCOUNT_HINT"
+msgid "Word and character count. Click to open Word Count dialog."
+msgstr "Đếm từ và ký tự. Bấm để mở hộp thoại Đếm từ."
+
+msgctxt "STR_WRONG_PASSWD_REPEAT"
+msgid "The password has not been set."
+msgstr "Chưa đặt mật khẩu."
+
+msgctxt "STR_WRONG_PASSWORD"
+msgid "The password entered is invalid."
+msgstr "Mật khẩu đã nhập không hợp lệ."
+
+msgctxt "STR_WRONG_TABLENAME"
+msgid "The name of the table must not contain spaces."
+msgstr "Tên bảng không được chứa dấu cách."
+
+msgctxt "ST_ADDRESSBLOCK"
+msgid "Insert Address Block"
+msgstr "Chèn khối địa chỉ"
+
+msgctxt "ST_ADDRESSLIST"
+msgid "Select Address List"
+msgstr "Chọn danh sách địa chỉ"
+
+msgctxt "ST_ADDRESS_INVALID"
+msgid "Address invalid"
+msgstr "Địa chỉ không hợp lệ"
+
+msgctxt "ST_COMPLETED"
+msgid "Successfully sent"
+msgstr "Đã gửi thành công"
+
+msgctxt "ST_CONFIGUREMAIL"
+msgid "In order to be able to send mail merge documents by email, %PRODUCTNAME requires information about the email account to be used.\n\nDo you want to enter email account information now?"
+msgstr "Để gửi tài liệu trộn thư qua email, %PRODUCTNAME cần thông tin tài khoản email sẽ dùng.\n\nBạn có muốn nhập thông tin tài khoản email ngay không?"
+
+msgctxt "ST_DELETE_CONFIRM"
+msgid "Do you want to delete this registered data source?"
+msgstr "Bạn có muốn xóa nguồn dữ liệu đã đăng ký này không?"
+
+msgctxt "ST_DOCUMENTTYPE"
+msgid "Select Document Type"
+msgstr "Chọn loại tài liệu"
+
+msgctxt "ST_DRAGSALUTATION"
+msgid "1. ~Drag salutation elements into the box below"
+msgstr "1. Kéo các thành phần lời chào vào ô dưới (~D)"
+
+msgctxt "ST_EXCLUDE"
+msgid "Exclude recipient"
+msgstr "Loại người nhận"
+
+msgctxt "ST_FAILED"
+msgid "Sending failed"
+msgstr "Gửi không thành công"
+
+msgctxt "ST_FIELD_BYTYPE"
+msgid "Field by type"
+msgstr "Trường theo loại"
+
+msgctxt "ST_GREETINGSLINE"
+msgid "Create Salutation"
+msgstr "Tạo lời chào"
+
+msgctxt "ST_INSERTSALUTATIONFIELD"
+msgid "Add to salutation"
+msgstr "Thêm vào lời chào"
+
+msgctxt "ST_LAYOUT"
+msgid "Adjust Layout"
+msgstr "Điều chỉnh bố cục"
+
+msgctxt "ST_MARK"
+msgid "Reminder"
+msgstr "Lời nhắc"
+
+msgctxt "ST_MMWTITLE"
+msgid "Mail Merge Wizard"
+msgstr "Trình hướng dẫn trộn thư"
+
+msgctxt "ST_PUNCTUATION"
+msgid "Punctuation Mark"
+msgstr "Dấu câu"
+
+msgctxt "ST_RECENCY"
+msgid "Recency"
+msgstr "Mức gần đây"
+
+msgctxt "ST_REMOVESALUTATIONFIELD"
+msgid "Remove from salutation"
+msgstr "Gỡ khỏi lời chào"
+
+msgctxt "ST_SALUTATIONMATCHING"
+msgid "Assign the fields from your data source to match the salutation elements."
+msgstr "Gán các trường từ nguồn dữ liệu cho khớp với các thành phần lời chào."
+
+msgctxt "ST_SENDINGTO"
+msgid "Sending to: %1"
+msgstr "Đang gửi tới: %1"
+
+msgctxt "ST_SRCH_REP"
+msgid "Repeat search"
+msgstr "Lặp lại tìm kiếm"
+
+msgctxt "ST_STARTING"
+msgid "Select Starting Document"
+msgstr "Chọn tài liệu khởi đầu"
+
+msgctxt "ST_TABLE_FORMULA"
+msgid "Table formula"
+msgstr "Công thức bảng"
+
+msgctxt "ST_TABLE_FORMULA_ERROR"
+msgid "Wrong table formula"
+msgstr "Công thức bảng sai"
+
+msgctxt "ST_TITLE_EDIT"
+msgid "Edit Address Block"
+msgstr "Sửa khối địa chỉ"
+
+msgctxt "ST_TITLE_FEMALE"
+msgid "Custom Salutation (Female Recipients)"
+msgstr "Lời chào tùy chỉnh (người nhận nữ)"
+
+msgctxt "ST_TITLE_MALE"
+msgid "Custom Salutation (Male Recipients)"
+msgstr "Lời chào tùy chỉnh (người nhận nam)"
 
 msgctxt "TabbedWriter|labelDrawAnchorWrap"
 msgid "Anchor & Wrap"
@@ -172,85 +2264,2373 @@ msgctxt "TabbedWriter|labelViewWidgets"
 msgid "Widgets"
 msgstr "Thành phần hiển thị"
 
+msgctxt "a11ycheckissuespanel|expand_errors_label"
+msgid "Accessibility errors"
+msgstr "Lỗi trợ năng"
+
+msgctxt "a11ycheckissuespanel|expand_warns_lb"
+msgid "Accessibility warnings"
+msgstr "Cảnh báo trợ năng"
+
+msgctxt "a11ycheckissuespanel|lbOptions"
+msgid "Adjust accessibility check options"
+msgstr "Điều chỉnh tùy chọn kiểm tra trợ năng"
+
+msgctxt "a11ycheckissuespanel|updateLinkButton"
+msgid "Click to update..."
+msgstr "Bấm để cập nhật..."
+
+msgctxt "abstractdialog|label3"
+msgid "Paragraphs per level"
+msgstr "Số đoạn mỗi cấp"
+
+msgctxt "addentrydialog|label1"
+msgid "Element Name"
+msgstr "Tên phần tử"
+
+msgctxt "addressblockdialog|AddressBlockDialog"
+msgid "New Address Block"
+msgstr "Khối địa chỉ mới"
+
+msgctxt "addressblockdialog|addressdestft"
+msgid "1. Drag address elements here"
+msgstr "1. Kéo các thành phần địa chỉ vào đây"
+
+msgctxt "addressblockdialog|customft"
+msgid "2. Customi_ze salutation"
+msgstr "2. Tùy chỉnh lời chào (_Z)"
+
+msgctxt "addressblockdialog|fromaddr|tooltip_text"
+msgid "Remove from address"
+msgstr "Gỡ khỏi địa chỉ"
+
+msgctxt "addressblockdialog|image5|tooltip_text"
+msgid "Add to address"
+msgstr "Thêm vào địa chỉ"
+
+msgctxt "addressblockdialog|left|tooltip_text"
+msgid "Move left"
+msgstr "Sang trái"
+
+msgctxt "addressblockdialog|right|tooltip_text"
+msgid "Move right"
+msgstr "Sang phải"
+
+msgctxt "alreadyexistsdialog|AlreadyExistsDialog"
+msgid "File already exists"
+msgstr "Tập tin đã tồn tại"
+
+msgctxt "alreadyexistsdialog|textbuffer1"
+msgid "A document with the name '%1' already exists."
+msgstr "Đã có tài liệu tên '%1'."
+
+msgctxt "alreadyexistsdialog|textbuffer2"
+msgid "Please save this document under a different name."
+msgstr "Hãy lưu tài liệu này với tên khác."
+
+msgctxt "annotationmenu|deleteby"
+msgid "Delete _All Comments by $1"
+msgstr "_Xóa mọi ghi chú của $1"
+
+msgctxt "annotationmenu|promote"
+msgid "Promote Comment"
+msgstr "Nâng cấp ghi chú"
+
+msgctxt "annotationmenu|resolve"
+msgid "Resolve"
+msgstr "Giải quyết"
+
+msgctxt "annotationmenu|resolvethread"
+msgid "Resolve Thread"
+msgstr "Giải quyết luồng ghi chú"
+
+msgctxt "annotationmenu|unresolve"
+msgid "Unresolve"
+msgstr "Bỏ giải quyết"
+
+msgctxt "annotationmenu|unresolvethread"
+msgid "Unresolve Thread"
+msgstr "Bỏ giải quyết luồng ghi chú"
+
+msgctxt "asciifilterdialog|fontft"
+msgid "Default fonts:"
+msgstr "Phông mặc định:"
+
+msgctxt "asciifilterdialog|includebom"
+msgid "Include byte-order mark"
+msgstr "Thêm dấu thứ tự byte (BOM)"
+
 msgctxt "asciifilterdialog|label2"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "asciifilterdialog|label5"
+msgid "_Paragraph break:"
+msgstr "_Ngắt đoạn:"
+
+msgctxt "asksearchdialog|AskSearchDialog"
+msgid "To proceed with this action, you must first turn off the \"undo\" function. Do you want to turn off the \"undo\" function?"
+msgstr "Để làm thao tác này, trước hết phải tắt chức năng \"hoàn tác\". Bạn có muốn tắt chức năng \"hoàn tác\" không?"
+
+msgctxt "assignfieldsdialog|AssignFieldsDialog"
+msgid "Match Fields"
+msgstr "Khớp trường"
+
+msgctxt "assignfieldsdialog|MATCHING_LABEL"
+msgid "Assign the fields from your data source to match the address elements."
+msgstr "Gán các trường từ nguồn dữ liệu cho khớp với các thành phần địa chỉ."
+
+msgctxt "assignfieldsdialog|PREVIEW_LABEL"
+msgid "Address block preview"
+msgstr "Xem trước khối địa chỉ"
+
+msgctxt "assignfieldsdialog|ST_MATCHESTO"
+msgid "Matches to field"
+msgstr "Khớp với trường"
+
+msgctxt "assignstylesdialog|AssignStylesDialog"
+msgid "Assign Styles"
+msgstr "Gán kiểu"
+
+msgctxt "assignstylesdialog|left|tooltip_text"
+msgid "Promote index level"
+msgstr "Nâng cấp chỉ mục"
+
+msgctxt "assignstylesdialog|right|tooltip_text"
+msgid "Demote index level"
+msgstr "Hạ cấp chỉ mục"
+
+msgctxt "attachnamedialog|AttachNameDialog"
+msgid "No Attachment Name"
+msgstr "Không có tên tập tin đính kèm"
+
+msgctxt "attachnamedialog|textbuffer1"
+msgid "You did not specify a new name for the attachment."
+msgstr "Bạn chưa đặt tên mới cho tập tin đính kèm."
+
+msgctxt "attachnamedialog|textbuffer2"
+msgid "If you would like to provide one, please type it now."
+msgstr "Nếu muốn cung cấp, hãy nhập ngay bây giờ."
+
+msgctxt "authenticationsettingsdialog|AuthenticationSettingsDialog"
+msgid "Server Authentication"
+msgstr "Xác thực máy chủ"
+
+msgctxt "authenticationsettingsdialog|authentication"
+msgid "The outgoing mail server (SMTP) requires au_thentication"
+msgstr "_Máy chủ thư gửi đi (SMTP) cần xác thực"
+
+msgctxt "authenticationsettingsdialog|imap"
+msgid "_IMAP"
+msgstr "_IMAP"
+
+msgctxt "authenticationsettingsdialog|label1"
+msgid "Outgoing mail server:"
+msgstr "Máy chủ thư gửi đi:"
+
+msgctxt "authenticationsettingsdialog|label2"
+msgid "Incoming mail server:"
+msgstr "Máy chủ thư đến:"
+
+msgctxt "authenticationsettingsdialog|pop3"
+msgid "_POP3"
+msgstr "_POP3"
+
+msgctxt "authenticationsettingsdialog|separateauthentication"
+msgid "The outgoing mail server (SMTP) requires _separate authentication"
+msgstr "_Máy chủ thư gửi đi (SMTP) cần xác thực riêng"
+
+msgctxt "authenticationsettingsdialog|server_label"
+msgid "Server _name:"
+msgstr "_Tên máy chủ:"
+
+msgctxt "authenticationsettingsdialog|smtpafterpop"
+msgid "The outgoing mail server uses the same authentication as the _incoming mail server"
+msgstr "_Máy chủ thư gửi đi dùng cùng cách xác thực với máy chủ thư đến"
+
+msgctxt "autotext|categories"
+msgid "Cat_egories..."
+msgstr "_Loại..."
+
+msgctxt "autotext|label1"
+msgid "Save Links Relative To"
+msgstr "Lưu liên kết tương đối với"
+
+msgctxt "autotext|relfile"
+msgid "_File system"
+msgstr "_Hệ thống tập tin"
+
+msgctxt "autotext|shortnameft"
+msgid "Shortcut:"
+msgstr "Phím tắt:"
+
+msgctxt "bibliofragment|targettype0"
+msgid "Open Display URL"
+msgstr "Mở URL hiển thị"
+
+msgctxt "bibliofragment|targettype1"
+msgid "Open Target URL"
+msgstr "Mở URL đích"
+
+msgctxt "bibliofragment|targettype3"
+msgid "Jump to Bibliography Table Row"
+msgstr "Nhảy tới hàng trong bảng thư mục tham khảo"
+
+msgctxt "bibliographyentry|BibliographyEntryDialog"
+msgid "Insert Citation"
+msgstr "Chèn trích dẫn"
+
+msgctxt "bibliographyentry|fromdocument"
+msgid "Document Content"
+msgstr "Nội dung tài liệu"
+
+msgctxt "bibliographyentry|label1"
+msgid "Bibliography Source"
+msgstr "Nguồn tham khảo"
+
+msgctxt "bibliographyentry|label4"
+msgid "Citation"
+msgstr "Trích dẫn"
+
+msgctxt "businessdatapage|company2-atkobject"
+msgid "Organization second line"
+msgstr "Dòng thứ hai của tổ chức"
+
+msgctxt "businessdatapage|countryft"
+msgid "Co_untry/state:"
+msgstr "_Quốc gia/tỉnh bang:"
+
+msgctxt "businessdatapage|eastnameft"
+msgid "Organization 2nd line:"
+msgstr "Tổ chức dòng 2:"
+
+msgctxt "businessdatapage|email-atkobject"
+msgid "Email address"
+msgstr "Địa chỉ email"
+
+msgctxt "businessdatapage|faxft"
+msgid "Homepage/email:"
+msgstr "Trang chủ/email:"
+
+msgctxt "businessdatapage|label1"
+msgid "Business Data"
+msgstr "Dữ liệu doanh nghiệp"
+
+msgctxt "businessdatapage|label5"
+msgid "Organization:"
+msgstr "Tổ chức:"
+
+msgctxt "businessdatapage|phone-atkobject"
+msgid "Phone"
+msgstr "Điện thoại"
+
+msgctxt "businessdatapage|slogan-atkobject"
+msgid "Slogan"
+msgstr "Khẩu hiệu"
+
+msgctxt "businessdatapage|streetft"
+msgid "Slogan:"
+msgstr "Khẩu hiệu:"
+
+msgctxt "businessdatapage|titleft1"
+msgid "Phone/mobile:"
+msgstr "Điện thoại/di động:"
+
+msgctxt "cannotsavelabeldialog|CannotSaveLabelDialog"
+msgid "Cannot Add Label"
+msgstr "Không thêm được nhãn"
+
+msgctxt "cannotsavelabeldialog|CannotSaveLabelDialog"
+msgid "Cannot add label"
+msgstr "Không thêm được nhãn"
+
+msgctxt "cannotsavelabeldialog|CannotSaveLabelDialog"
+msgid "Predefined labels cannot be overwritten, use another name."
+msgstr "Không ghi đè được nhãn định sẵn, hãy dùng tên khác."
+
+msgctxt "captionoptions|CaptionOptionsDialog"
+msgid "Caption Options"
+msgstr "Tùy chọn chú thích"
+
+msgctxt "captionoptions|border_and_shadow"
+msgid "_Use border and shadow of selected object"
+msgstr "_Dùng viền và bóng của đối tượng đã chọn"
+
+msgctxt "captionoptions|extended_tip|separator"
+msgid "Enter the character to display between the heading number and the caption number."
+msgstr "Nhập ký tự hiện giữa số tiêu đề và số chú thích."
+
+msgctxt "captionoptions|label1"
+msgid "Heading Number Before Caption Number"
+msgstr "Số tiêu đề trước số chú thích"
+
+msgctxt "captionoptions|label2"
+msgid "Frame Format"
+msgstr "Định dạng khung"
+
+msgctxt "captionoptions|label3"
+msgid "Category and Caption Number"
+msgstr "Loại và số chú thích"
+
+msgctxt "captionoptions|label5"
+msgid "_Up to level:"
+msgstr "_Tới cấp:"
+
+msgctxt "captionoptions|label6"
+msgid "_Separator:"
+msgstr "_Dấu phân cách:"
+
+msgctxt "captionoptions|label7"
+msgid "Caption order:"
+msgstr "Thứ tự chú thích:"
+
+msgctxt "captionoptions|tooltip_text|chapseparator"
+msgid "Specify the character to display between the heading number and the caption number."
+msgstr "Đặt ký tự hiện giữa số tiêu đề và số chú thích."
+
+msgctxt "captionoptions|tooltip_text|level"
+msgid "Prepend the heading number of the first prior heading whose outline level is equal to or less than the selected outline level. If [None] is selected, no heading number is prepended."
+msgstr "Đặt trước số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn. Nếu chọn [None] thì không đặt số tiêu đề."
+
+msgctxt "captionoptions|tooltip_text|separator"
+msgid "Enter the character to display between the heading number and the caption number."
+msgstr "Nhập ký tự hiện giữa số tiêu đề và số chú thích."
+
+msgctxt "cardmediumpage|label2"
+msgid "Label text:"
+msgstr "Văn bản nhãn:"
 
 msgctxt "cardmediumpage|label4"
 msgid "Database:"
 msgstr "Cơ sở dữ liệu:"
 
+msgctxt "cardmediumpage|label5"
+msgid "Brand:"
+msgstr "Thương hiệu:"
+
+msgctxt "cardmediumpage|label6"
+msgid "Inscription"
+msgstr "Dòng đề tặng"
+
 msgctxt "cardmediumpage|label7"
 msgid "Table:"
 msgstr "Bảng:"
+
+msgctxt "cardmediumpage|label8"
+msgid "Database field:"
+msgstr "Trường cơ sở dữ liệu:"
+
+msgctxt "ccdialog|CCDialog"
+msgid "Copy To"
+msgstr "Sao chép tới"
+
+msgctxt "ccdialog|label1"
+msgid "Send a Copy of This Mail To..."
+msgstr "Gửi bản sao thư này tới..."
+
+msgctxt "ccdialog|label2"
+msgid "_Cc:"
+msgstr "_Cc:"
+
+msgctxt "ccdialog|label3"
+msgid "_Bcc:"
+msgstr "_Bcc:"
+
+msgctxt "ccdialog|label4"
+msgid "Note: Separate email addresses with a semicolon (;)."
+msgstr "Lưu ý: phân cách các địa chỉ email bằng dấu chấm phẩy (;)."
+
+msgctxt "columnpage|applytoft"
+msgid "_Apply to:"
+msgstr "Áp dụng cho (_A):"
+
+msgctxt "columnpage|label11"
+msgid "Separator Line"
+msgstr "Đường phân cách"
+
+msgctxt "columnpage|label4"
+msgid "Width and Spacing"
+msgstr "Chiều rộng và giãn cách"
+
+msgctxt "commentspanel|authorlabel"
+msgid "author"
+msgstr "tác giả"
 
 msgctxt "commentspanel|checkbutton_resolved"
 msgid "Resolved"
 msgstr "Đã giải quyết"
 
+msgctxt "commentspanel|collapsecommentbutton"
+msgid "collapse"
+msgstr "thu gọn"
+
+msgctxt "commentspanel|datelabel"
+msgid "date"
+msgstr "ngày"
+
 msgctxt "commentspanel|label_show"
 msgid "Show:"
 msgstr "Hiện:"
+
+msgctxt "commentspanel|label_sortby"
+msgid "Sort by:"
+msgstr "Sắp xếp theo:"
+
+msgctxt "commentspanel|referencetext"
+msgid "commentedtext"
+msgstr "văn bản có ghi chú"
+
+msgctxt "commentspanel|resolvebutton"
+msgid "Resolve"
+msgstr "Giải quyết"
+
+msgctxt "commentspanel|timelabel"
+msgid "time"
+msgstr "giờ"
+
+msgctxt "conditionpage|filter"
+msgid " 1st List Level"
+msgstr " Danh sách cấp 1"
+
+msgctxt "conditionpage|filter"
+msgid " 1st Outline Level"
+msgstr " Dàn ý cấp 1"
+
+msgctxt "conditionpage|filter"
+msgid " 2nd List Level"
+msgstr " Danh sách cấp 2"
+
+msgctxt "conditionpage|filter"
+msgid " 2nd Outline Level"
+msgstr " Dàn ý cấp 2"
+
+msgctxt "conditionpage|filter"
+msgid " 3rd List Level"
+msgstr " Danh sách cấp 3"
+
+msgctxt "conditionpage|filter"
+msgid " 3rd Outline Level"
+msgstr " Dàn ý cấp 3"
+
+msgctxt "conditionpage|filter"
+msgid " 4th List Level"
+msgstr " Danh sách cấp 4"
+
+msgctxt "conditionpage|filter"
+msgid " 4th Outline Level"
+msgstr " Dàn ý cấp 4"
+
+msgctxt "conditionpage|filter"
+msgid " 5th List Level"
+msgstr " Danh sách cấp 5"
+
+msgctxt "conditionpage|filter"
+msgid " 5th Outline Level"
+msgstr " Dàn ý cấp 5"
+
+msgctxt "conditionpage|filter"
+msgid " 6th List Level"
+msgstr " Danh sách cấp 6"
+
+msgctxt "conditionpage|filter"
+msgid " 6th Outline Level"
+msgstr " Dàn ý cấp 6"
+
+msgctxt "conditionpage|filter"
+msgid " 7th List Level"
+msgstr " Danh sách cấp 7"
+
+msgctxt "conditionpage|filter"
+msgid " 7th Outline Level"
+msgstr " Dàn ý cấp 7"
+
+msgctxt "conditionpage|filter"
+msgid " 8th List Level"
+msgstr " Danh sách cấp 8"
+
+msgctxt "conditionpage|filter"
+msgid " 8th Outline Level"
+msgstr " Dàn ý cấp 8"
+
+msgctxt "conditionpage|filter"
+msgid " 9th List Level"
+msgstr " Danh sách cấp 9"
+
+msgctxt "conditionpage|filter"
+msgid " 9th Outline Level"
+msgstr " Dàn ý cấp 9"
+
+msgctxt "conditionpage|filter"
+msgid "10th List Level"
+msgstr "Danh sách cấp 10"
+
+msgctxt "conditionpage|filter"
+msgid "10th Outline Level"
+msgstr "Dàn ý cấp 10"
+
+msgctxt "conditionpage|filter"
+msgid "Table Header"
+msgstr "Tiêu đề bảng"
 
 msgctxt "conditionpage|styleft"
 msgid "Paragraph Styles"
 msgstr "Các kiểu đoạn văn"
 
+msgctxt "contentcontordlg|listitems"
+msgid "List Items:"
+msgstr "Mục danh sách:"
+
+msgctxt "contentcontroldlg:tabindexspinbutton"
+msgid "Keyboard tab navigation order: -1 to exclude from tab stop"
+msgstr "Thứ tự điều hướng bằng phím Tab: -1 để loại khỏi điểm dừng tab"
+
+msgctxt "contentcontroldlg|checkboxcheckedlabel"
+msgid "Checked character:"
+msgstr "Ký tự khi đánh dấu:"
+
+msgctxt "contentcontroldlg|checkboxuncheckedlabel"
+msgid "Unchecked character:"
+msgstr "Ký tự khi không đánh dấu:"
+
+msgctxt "contentcontroldlg|displayname"
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+msgctxt "contentcontroldlg|idlabel"
+msgid "Id:"
+msgstr "Id:"
+
+msgctxt "contentcontroldlg|lblcheckbox"
+msgid "Check Box:"
+msgstr "Ô đánh dấu:"
+
+msgctxt "contentcontroldlg|lbldate"
+msgid "Date Format:"
+msgstr "Định dạng ngày:"
+
+msgctxt "contentcontroldlg|showing_place_holder"
+msgid "Content is placeholder text"
+msgstr "Nội dung là văn bản giữ chỗ"
+
+msgctxt "contentcontroldlg|tabindexlabel"
+msgid "Tab order:"
+msgstr "Thứ tự tab:"
+
+msgctxt "contentcontroldlg|taglabel"
+msgid "Tag:"
+msgstr "Thẻ:"
+
+msgctxt "contentcontrollistitemdlg|ContentControlListItemDialog"
+msgid "Content Control List Item Properties"
+msgstr "Thuộc tính mục danh sách của điều khiển nội dung"
+
+msgctxt "contentcontrollistitemdlg|lbdisplayname"
+msgid "Display name:"
+msgstr "Tên hiển thị:"
+
+msgctxt "contentcontrollistitemdlg|lbvalue"
+msgid "Value:"
+msgstr "Giá trị:"
+
+msgctxt "contextmenu|delete_thread"
+msgid "Delete Thread"
+msgstr "Xóa luồng ghi chú"
+
+msgctxt "contextmenu|resolve_thread"
+msgid "Resolve Thread"
+msgstr "Giải quyết luồng ghi chú"
+
+msgctxt "contextmenu|toggle_resolved"
+msgid "Toggle Resolved"
+msgstr "Bật/tắt đã giải quyết"
+
+msgctxt "converttexttable|label1"
+msgid "Separate Text At"
+msgstr "Tách văn bản tại"
+
+msgctxt "converttexttable|label3"
+msgid "The first "
+msgstr "Đầu tiên "
+
+msgctxt "converttexttable|repeatheading"
+msgid "Repeat header"
+msgstr "Lặp lại tiêu đề"
+
+msgctxt "copyfielddialog|CopyFieldDialog"
+msgid "Copy field content"
+msgstr "Sao chép nội dung trường"
+
+msgctxt "copyfielddialog|label1"
+msgid "Field content"
+msgstr "Nội dung trường"
+
+msgctxt "copyfielddialog|label2"
+msgid "Content: "
+msgstr "Nội dung: "
+
+msgctxt "createaddresslist|ADDRESS_INFORMATION"
+msgid "Address Information"
+msgstr "Thông tin địa chỉ"
+
+msgctxt "createaddresslist|CreateAddressList"
+msgid "New Address List"
+msgstr "Danh sách địa chỉ mới"
+
+msgctxt "createaddresslist|VIEW_ENTRIES"
+msgid "Sho_w entry number"
+msgstr "_Hiện số mục"
+
+msgctxt "createauthorentry|label1"
+msgid "Entry Data"
+msgstr "Dữ liệu mục"
+
+msgctxt "createautomarkdialog|CreateAutomarkDialog"
+msgid "Edit Concordance File"
+msgstr "Sửa tập tin đối chiếu"
+
+msgctxt "createautomarkdialog|alternative"
+msgid "Alternative entry"
+msgstr "Mục thay thế"
+
 msgctxt "createautomarkdialog|searchterm"
 msgid "Search term"
 msgstr "Từ cần tìm"
+
+msgctxt "createautomarkdialog|wordonly"
+msgid "Word only"
+msgstr "Chỉ từ"
+
+msgctxt "customizeaddrlistdialog|CustomizeAddrListDialog"
+msgid "Customize Address List"
+msgstr "Tùy chỉnh danh sách địa chỉ"
+
+msgctxt "customizeaddrlistdialog|label1"
+msgid "A_ddress list elements:"
+msgstr "Thành phần danh sách địa chỉ:"
+
+msgctxt "datasourcesunavailabledialog|DataSourcesUnavailableDialog"
+msgid "Create a New Data Source?"
+msgstr "Tạo nguồn dữ liệu mới?"
+
+msgctxt "datasourcesunavailabledialog|DataSourcesUnavailableDialog"
+msgid "No data source has been set up yet. You need a data source, such as a database, to supply data (for example, names and addresses) for the fields."
+msgstr "Chưa thiết lập nguồn dữ liệu. Bạn cần một nguồn dữ liệu, như cơ sở dữ liệu, để cung cấp dữ liệu (ví dụ tên và địa chỉ) cho các trường."
+
+msgctxt "datasourcesunavailabledialog|DataSourcesUnavailableDialog"
+msgid "No data sources are available. Create a new one?"
+msgstr "Không có nguồn dữ liệu. Tạo mới?"
+
+msgctxt "dateformfielddialog|DateFormFieldDialog"
+msgid "Date Picker Content Control"
+msgstr "Điều khiển nội dung chọn ngày"
+
+msgctxt "dateformfielddialog|date_format_list_label"
+msgid "Date Format"
+msgstr "Định dạng ngày"
+
+msgctxt "dropcapspage|checkCB_SWITCH"
+msgid "_Display drop caps"
+msgstr "_Hiện chữ hoa lớn đầu đoạn"
+
+msgctxt "dropcapspage|checkCB_WORD"
+msgid "_Whole word"
+msgstr "_Nguyên từ"
+
+msgctxt "dropcapspage|labelFT_DROPCAPS"
+msgid "Number of _characters:"
+msgstr "_Số ký tự:"
+
+msgctxt "dropcapspage|labelTXT_DISTANCE"
+msgid "_Space to text:"
+msgstr "_Khoảng cách tới văn bản:"
+
+msgctxt "dropcapspage|labelTXT_LINES"
+msgid "_Lines:"
+msgstr "_Dòng:"
+
+msgctxt "dropdownformfielddialog|DropDownFormFieldDialog"
+msgid "Drop-down Form Field"
+msgstr "Trường biểu mẫu thả xuống"
+
+msgctxt "dropdownformfielddialog|listitem_label"
+msgid "Items on list"
+msgstr "Mục trong danh sách"
+
+msgctxt "editfielddialog|EditFieldDialog"
+msgid "Edit Fields"
+msgstr "Sửa trường"
+
+msgctxt "editfielddialog|edit_tip"
+msgid "Edit variable field content"
+msgstr "Sửa nội dung trường biến"
+
+msgctxt "editfielddialog|next_tip"
+msgid "Next field of same type"
+msgstr "Trường cùng loại kế tiếp"
+
+msgctxt "editfielddialog|prev_tip"
+msgid "Previous field of same type"
+msgstr "Trường cùng loại trước"
+
+msgctxt "editsectiondialog|ddeft"
+msgid "DDE _Command"
+msgstr "_Lệnh DDE"
+
+msgctxt "editsectiondialog|label6"
+msgid "Write Protection"
+msgstr "Chống ghi"
+
+msgctxt "envformatpage|character1"
+msgid "C_haracter..."
+msgstr "Ký tự..."
+
+msgctxt "envformatpage|character2"
+msgid "C_haracter..."
+msgstr "Ký tự..."
+
+msgctxt "envformatpage|label5"
+msgid "from left"
+msgstr "từ trái"
+
+msgctxt "envformatpage|label6"
+msgid "from top"
+msgstr "từ trên"
+
+msgctxt "envformatpage|label8"
+msgid "from left"
+msgstr "từ trái"
+
+msgctxt "envformatpage|label9"
+msgid "from top"
+msgstr "từ trên"
+
+msgctxt "envprinterpage|bottom"
+msgid "Print from _bottom"
+msgstr "_In từ dưới lên"
+
+msgctxt "envprinterpage|horicenterl|accessible_name"
+msgid "Horizontal Center"
+msgstr "Giữa theo chiều ngang"
+
+msgctxt "envprinterpage|horicenterl|tooltip_text"
+msgid "Horizontal Center"
+msgstr "Giữa theo chiều ngang"
+
+msgctxt "envprinterpage|horicenteru|accessible_name"
+msgid "Horizontal Center"
+msgstr "Giữa theo chiều ngang"
+
+msgctxt "envprinterpage|horicenteru|tooltip_text"
+msgid "Horizontal Center"
+msgstr "Giữa theo chiều ngang"
+
+msgctxt "envprinterpage|horileftl|accessible_name"
+msgid "Horizontal Left"
+msgstr "Trái theo chiều ngang"
+
+msgctxt "envprinterpage|horileftl|tooltip_text"
+msgid "Horizontal Left"
+msgstr "Trái theo chiều ngang"
+
+msgctxt "envprinterpage|horileftu|accessible_name"
+msgid "Horizontal Left"
+msgstr "Trái theo chiều ngang"
+
+msgctxt "envprinterpage|horileftu|tooltip_text"
+msgid "Horizontal Left"
+msgstr "Trái theo chiều ngang"
+
+msgctxt "envprinterpage|horirightl|accessible_name"
+msgid "Horizontal Right"
+msgstr "Phải theo chiều ngang"
+
+msgctxt "envprinterpage|horirightl|tooltip_text"
+msgid "Horizontal Right"
+msgstr "Phải theo chiều ngang"
+
+msgctxt "envprinterpage|horirightu|accessible_name"
+msgid "Horizontal Right"
+msgstr "Phải theo chiều ngang"
+
+msgctxt "envprinterpage|horirightu|tooltip_text"
+msgid "Horizontal Right"
+msgstr "Phải theo chiều ngang"
+
+msgctxt "envprinterpage|label1"
+msgid "Envelope Orientation"
+msgstr "Hướng phong bì"
+
+msgctxt "envprinterpage|label2"
+msgid "Current Printer"
+msgstr "Máy in hiện tại"
+
+msgctxt "envprinterpage|label3"
+msgid "_Shift right"
+msgstr "_Dời sang phải"
+
+msgctxt "envprinterpage|label4"
+msgid "Shift _down"
+msgstr "_Dời xuống"
+
+msgctxt "envprinterpage|printername"
+msgid "Printer Name"
+msgstr "Tên máy in"
+
+msgctxt "envprinterpage|setup"
+msgid "Setup..."
+msgstr "Thiết lập..."
+
+msgctxt "envprinterpage|top"
+msgid "_Print from top"
+msgstr "_In từ trên xuống"
+
+msgctxt "envprinterpage|vertcenterl|accessible_name"
+msgid "Vertical Center"
+msgstr "Giữa theo chiều dọc"
+
+msgctxt "envprinterpage|vertcenterl|tooltip_text"
+msgid "Vertical Center"
+msgstr "Giữa theo chiều dọc"
+
+msgctxt "envprinterpage|vertcenteru|accessible_name"
+msgid "Vertical Center"
+msgstr "Giữa theo chiều dọc"
+
+msgctxt "envprinterpage|vertcenteru|tooltip_text"
+msgid "Vertical Center"
+msgstr "Giữa theo chiều dọc"
+
+msgctxt "envprinterpage|vertleftl|accessible_name"
+msgid "Vertical Left"
+msgstr "Trái theo chiều dọc"
+
+msgctxt "envprinterpage|vertleftl|tooltip_text"
+msgid "Vertical Left"
+msgstr "Trái theo chiều dọc"
+
+msgctxt "envprinterpage|vertleftu|accessible_name"
+msgid "Vertical Left"
+msgstr "Trái theo chiều dọc"
+
+msgctxt "envprinterpage|vertleftu|tooltip_text"
+msgid "Vertical Left"
+msgstr "Trái theo chiều dọc"
+
+msgctxt "envprinterpage|vertrightl|accessible_name"
+msgid "Vertical Right"
+msgstr "Phải theo chiều dọc"
+
+msgctxt "envprinterpage|vertrightl|tooltip_text"
+msgid "Vertical Right"
+msgstr "Phải theo chiều dọc"
+
+msgctxt "envprinterpage|vertrightu|accessible_name"
+msgid "Vertical Right"
+msgstr "Phải theo chiều dọc"
+
+msgctxt "envprinterpage|vertrightu|tooltip_text"
+msgid "Vertical Right"
+msgstr "Phải theo chiều dọc"
+
+msgctxt "exchangedatabases|label6"
+msgid "_Available Databases"
+msgstr "_Cơ sở dữ liệu có sẵn"
+
+msgctxt "extended tip | company"
+msgid "Type the name of your organization in this field."
+msgstr "Nhập tên tổ chức của bạn vào ô này."
+
+msgctxt "extended tip | email"
+msgid "Type your organization email address."
+msgstr "Nhập địa chỉ email tổ chức của bạn."
+
+msgctxt "extended tip | fax"
+msgid "Type organization fax number in this field."
+msgstr "Nhập số fax của tổ chức vào ô này."
+
+msgctxt "extended tip | icity"
+msgid "Type the organization city"
+msgstr "Nhập thành phố của tổ chức"
+
+msgctxt "extended tip | izip"
+msgid "Type organization ZIP in this field."
+msgstr "Nhập mã bưu chính của tổ chức vào ô này."
+
+msgctxt "extended tip | position"
+msgid "Type your position in the organization in this field."
+msgstr "Nhập chức vụ của bạn trong tổ chức vào ô này."
+
+msgctxt "extended tip | state"
+msgid "Type organization state."
+msgstr "Nhập tỉnh/bang của tổ chức."
+
+msgctxt "extended tip | street"
+msgid "Type the name of organization street in this field."
+msgstr "Nhập tên đường của tổ chức vào ô này."
+
+msgctxt "extended tips | company2"
+msgid "Organization second line"
+msgstr "Dòng thứ hai của tổ chức"
+
+msgctxt "extended tips | country"
+msgid "Organization country"
+msgstr "Quốc gia của tổ chức"
+
+msgctxt "extended tips | country"
+msgid "Type the country name"
+msgstr "Nhập tên quốc gia"
+
+msgctxt "extended tips | firstname2"
+msgid "Type your first name"
+msgstr "Nhập tên của bạn"
+
+msgctxt "extended tips | job"
+msgid "Type your profession"
+msgstr "Nhập nghề nghiệp của bạn"
+
+msgctxt "extended tips | lastname2"
+msgid "Type your last name "
+msgstr "Nhập họ của bạn "
+
+msgctxt "extended tips | mobile"
+msgid "Type organization mobile"
+msgstr "Nhập số di động của tổ chức"
+
+msgctxt "extended tips | mobile"
+msgid "Type your mobile phone number"
+msgstr "Nhập số điện thoại di động của bạn"
+
+msgctxt "extended tips | phone"
+msgid "Type business phone"
+msgstr "Nhập điện thoại cơ quan"
+
+msgctxt "extended tips | phone"
+msgid "Type your phone number"
+msgstr "Nhập số điện thoại của bạn"
+
+msgctxt "extended tips | shortname2"
+msgid "Type your initials"
+msgstr "Nhập tên viết tắt của bạn"
+
+msgctxt "extended tips | slogan"
+msgid "Organization slogan"
+msgstr "Khẩu hiệu của tổ chức"
+
+msgctxt "extended tips | url"
+msgid "Enter your home page"
+msgstr "Nhập trang chủ của bạn"
+
+msgctxt "extended tips | url"
+msgid "Organization homepage"
+msgstr "Trang chủ của tổ chức"
+
+msgctxt "findentrydialog|FindEntryDialog"
+msgid "Find Entry"
+msgstr "Tìm mục"
+
+msgctxt "findentrydialog|findin"
+msgid "Find _only in"
+msgstr "_Chỉ tìm trong"
+
+msgctxt "flddbpage|browseft"
+msgid "Add database file"
+msgstr "Thêm tập tin cơ sở dữ liệu"
+
+msgctxt "flddbpage|fromdatabasecb"
+msgid "From database"
+msgstr "Từ cơ sở dữ liệu"
+
+msgctxt "flddbpage|label2"
+msgid "Database S_election"
+msgstr "Chọn cơ sở dữ liệu"
+
+msgctxt "flddocinfopage|fixed"
+msgid "Fi_xed content"
+msgstr "_Nội dung cố định"
+
+msgctxt "flddocumentpage|daysft"
+msgid "Offs_et in days"
+msgstr "Độ lệch theo ngày (_E)"
+
+msgctxt "flddocumentpage|fixed"
+msgid "Fi_xed content"
+msgstr "_Nội dung cố định"
+
+msgctxt "flddocumentpage|levelft"
+msgid "_Up to level:"
+msgstr "_Tới cấp:"
+
+msgctxt "flddocumentpage|level|tooltip_text"
+msgid "Select the first prior heading for display whose outline level is less than or equal to the specified value."
+msgstr "Chọn tiêu đề gần nhất phía trước để hiển thị có cấp dàn ý nhỏ hơn hoặc bằng giá trị chỉ định."
+
+msgctxt "flddocumentpage|minutesft"
+msgid "Offs_et in minutes"
+msgstr "Độ lệch theo phút (_E)"
+
+msgctxt "fldfuncpage|cond1ft"
+msgid "Then"
+msgstr "Thì"
+
+msgctxt "fldfuncpage|cond2ft"
+msgid "Else"
+msgstr "Nếu không"
+
+msgctxt "fldfuncpage|listitemft"
+msgid "Items on _list"
+msgstr "_Mục trong danh sách"
+
+msgctxt "fldrefpage|label3"
+msgid "_Refer using:"
+msgstr "_Tham chiếu bằng:"
+
+msgctxt "fldrefpage|stylerefflags|label1"
+msgid "Search this page from bottom to top"
+msgstr "Tìm trang này từ dưới lên"
+
+msgctxt "fldrefpage|stylerefflags|label2"
+msgid "Hide non-numerical characters"
+msgstr "Ẩn ký tự không phải số"
+
+msgctxt "fldrefpage|tooltip_text|format"
+msgid "Select format for selected reference field."
+msgstr "Chọn định dạng cho trường tham chiếu đã chọn."
+
+msgctxt "fldvarpage|extended_tip|separator"
+msgid "Enter the character to use as a separator between the heading number and the field number."
+msgstr "Nhập ký tự dùng làm dấu phân cách giữa số tiêu đề và số trường."
+
+msgctxt "fldvarpage|invisible"
+msgid "Invisi_ble"
+msgstr "_Vô hình"
+
+msgctxt "fldvarpage|label4"
+msgid "With Heading Number"
+msgstr "Có số tiêu đề"
+
+msgctxt "fldvarpage|label5"
+msgid "_Up to level:"
+msgstr "_Tới cấp:"
+
+msgctxt "fldvarpage|level|tooltip_text"
+msgid "Choose heading number to prepend to displayed field, where the number comes from the first prior heading whose outline level is equal to or less than the selected outline level. If [None] is selected, no heading number is displayed."
+msgstr "Chọn số tiêu đề đặt trước trường hiển thị; số lấy từ tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn. Nếu chọn [None] thì không hiện số tiêu đề."
+
+msgctxt "fldvarpage|separatorft"
+msgid "Se_parator:"
+msgstr "_Dấu phân cách:"
+
+msgctxt "fldvarpage|separator|tooltip_text"
+msgid "Enter the character to use as a separator between the heading number and the field number."
+msgstr "Nhập ký tự dùng làm dấu phân cách giữa số tiêu đề và số trường."
+
+msgctxt "fldvarpage|valueft"
+msgid "_Value:"
+msgstr "_Giá trị:"
+
+msgctxt "floatingsync|sync"
+msgid "Synchronize Labels"
+msgstr "Đồng bộ nhãn"
+
+msgctxt "footendnotedialog|FootEndnoteDialog"
+msgid "Settings of Footnotes and Endnotes"
+msgstr "Thiết lập cước chú và chú thích cuối"
+
+msgctxt "footnoteareapage|label1"
+msgid "Footnote Area"
+msgstr "Vùng cước chú"
+
+msgctxt "footnoteareapage|label2"
+msgid "Separator Line"
+msgstr "Đường phân cách"
+
+msgctxt "footnotepage|label12"
+msgid "Numbering char style"
+msgstr "Kiểu ký tự đánh số"
+
+msgctxt "footnotepage|label12"
+msgid "Text style"
+msgstr "Kiểu chữ"
+
+msgctxt "footnotepage|label17"
+msgid "End of footnote:"
+msgstr "Cuối cước chú:"
+
+msgctxt "footnotepage|label18"
+msgid "Start of next page:"
+msgstr "Đầu trang kế tiếp:"
+
+msgctxt "footnotepage|label4"
+msgid "Anchor in text:"
+msgstr "Điểm neo trong văn bản:"
+
+msgctxt "footnotepage|label4"
+msgid "Paragraph:"
+msgstr "Đoạn văn:"
+
+msgctxt "footnotepage|label5"
+msgid "Continuation Notice"
+msgstr "Thông báo tiếp trang"
+
+msgctxt "footnotepage|label6"
+msgid "Numbering:"
+msgstr "Đánh số:"
+
+msgctxt "footnotepage|label7"
+msgid "Counting:"
+msgstr "Đếm:"
+
+msgctxt "footnotepage|pagestyleft"
+msgid "Anchor in footnote:"
+msgstr "Điểm neo trong cước chú:"
+
+msgctxt "footnotesendnotestabpage|endntattextend"
+msgid "C_ollect at end of section"
+msgstr "Gom ở cuối phần"
+
+msgctxt "footnotesendnotestabpage|endntnumfmt"
+msgid "_Custom format"
+msgstr "Định dạng tùy chỉnh (_C)"
+
+msgctxt "footnotesendnotestabpage|ftnntattextend"
+msgid "Collec_t at end of text"
+msgstr "_Gom ở cuối văn bản"
+
+msgctxt "footnotesendnotestabpage|ftnntnumfmt"
+msgid "Custom _format"
+msgstr "Định dạng tùy chỉnh (_F)"
+
+msgctxt "formattablepage|label44"
+msgid "Properties "
+msgstr "Thuộc tính "
+
+msgctxt "frmaddpage|altname_label"
+msgid "Text _Alternative:"
+msgstr "_Văn bản thay thế:"
+
+msgctxt "frmaddpage|altname_label|tooltip_text"
+msgid "Give a short description for users who do not see this object."
+msgstr "Mô tả ngắn cho người dùng không nhìn thấy đối tượng này."
+
+msgctxt "frmaddpage|decorative"
+msgid "Decorative"
+msgstr "Trang trí"
+
+msgctxt "frmaddpage|description_label"
+msgid "Give a longer explanation of the content if it is too complex to be described briefly in “Text Alternative.”"
+msgstr "Giải thích chi tiết hơn nếu nội dung quá phức tạp để mô tả ngắn trong “Văn bản thay thế”."
+
+msgctxt "frmaddpage|label2"
+msgid "_Vertical alignment:"
+msgstr "_Căn dọc:"
+
+msgctxt "frmaddpage|label7"
+msgid "Content Alignment"
+msgstr "Căn nội dung"
+
+msgctxt "frmaddpage|labelSequence"
+msgid "Sequence"
+msgstr "Dãy số"
+
+msgctxt "frmaddpage|labelSequence"
+msgid "Specify the sequence for linked frames."
+msgstr "Đặt thứ tự cho các khung liên kết."
+
+msgctxt "frmaddpage|next"
+msgid "<None>"
+msgstr "<không có>"
+
+msgctxt "frmaddpage|next_label"
+msgid "Link this frame after the current frame."
+msgstr "Liên kết khung này sau khung hiện tại."
+
+msgctxt "frmaddpage|next_label"
+msgid "_Next link:"
+msgstr "_Liên kết kế tiếp:"
+
+msgctxt "frmaddpage|prev"
+msgid "<None>"
+msgstr "<không có>"
+
+msgctxt "frmaddpage|prev_label"
+msgid "Link this frame prior to current frame."
+msgstr "Liên kết khung này trước khung hiện tại."
+
+msgctxt "frmaddpage|prev_label"
+msgid "_Previous link:"
+msgstr "_Liên kết trước:"
+
+msgctxt "frmtypepage|autoheight"
+msgid "AutoSize"
+msgstr "Tự đổi cỡ"
+
+msgctxt "frmtypepage|autoheightft"
+msgid "H_eight (at least)"
+msgstr "Chiều cao (tối thiểu)"
+
+msgctxt "frmtypepage|autowidth"
+msgid "AutoSize"
+msgstr "Tự đổi cỡ"
+
+msgctxt "frmtypepage|autowidthft"
+msgid "_Width (at least)"
+msgstr "_Chiều rộng (tối thiểu)"
+
+msgctxt "frmtypepage|flysplit"
+msgid "Allow frame to split across pages"
+msgstr "Cho phép khung tách qua trang"
+
+msgctxt "frmtypepage|horitoft"
+msgid "_to"
+msgstr "_tới"
+
+msgctxt "frmtypepage|relheight"
+msgid "Re_lative to"
+msgstr "_Tương đối với"
+
+msgctxt "frmtypepage|relwidth"
+msgid "Relat_ive to"
+msgstr "_Tương đối với"
+
+msgctxt "frmurlpage|client"
+msgid "_Client-side image map"
+msgstr "_Bản đồ ảnh phía máy khách"
+
+msgctxt "frmurlpage|label1"
+msgid "Link to"
+msgstr "Liên kết tới"
+
+msgctxt "frmurlpage|label2"
+msgid "Image Map"
+msgstr "Bản đồ ảnh"
+
+msgctxt "frmurlpage|server"
+msgid "_Server-side image map"
+msgstr "_Bản đồ ảnh phía máy chủ"
+
+msgctxt "headerfootermenu|borderback"
+msgid "Border and Background..."
+msgstr "Viền và nền..."
+
+msgctxt "headerfootermenu|insert_pagecount"
+msgid "Insert Page Count"
+msgstr "Chèn số trang"
+
+msgctxt "headerfootermenu|insert_pagecount_in_range"
+msgid "Insert Page Count In Page Numbering Range"
+msgstr "Chèn số trang trong phạm vi đánh số trang"
+
+msgctxt "headerfootermenu|insert_pagecount_in_range|tooltip_text"
+msgid "Insert number of pages in the range of pages until the page numbering is modified."
+msgstr "Chèn số trang trong phạm vi trang tới khi cách đánh số trang thay đổi."
 
 msgctxt "headerfootermenu|insert_pagenumber"
 msgid "Insert Page Number"
 msgstr "Chèn số trang"
 
+msgctxt "indentpage|label1"
+msgid "_Before section"
+msgstr "_Trước phần"
+
+msgctxt "indentpage|label3"
+msgid "_After section"
+msgstr "_Sau phần"
+
+msgctxt "indexentry|applytoallcb"
+msgid "Apply to all other occurrences"
+msgstr "Áp dụng cho mọi lần xuất hiện khác"
+
+msgctxt "indexentry|applytoallcb|tooltip_text"
+msgid "Add an index entry to any other occurrences of the text selected into “Entry”."
+msgstr "Thêm mục chỉ mục cho mọi lần xuất hiện khác của văn bản đã chọn vào “Mục”."
+
+msgctxt "indexentry|first|tooltip_text"
+msgid "Previous entry (same name)"
+msgstr "Mục trước (cùng tên)"
+
+msgctxt "indexentry|key1ft"
+msgid "1st key:"
+msgstr "Khóa 1:"
+
+msgctxt "indexentry|key2ft"
+msgid "2nd key:"
+msgstr "Khóa 2:"
+
+msgctxt "indexentry|label3"
+msgid "Entry:"
+msgstr "Mục:"
+
+msgctxt "indexentry|last|tooltip_text"
+msgid "Next entry (same name)"
+msgstr "Mục kế tiếp (cùng tên)"
+
+msgctxt "indexentry|levelft"
+msgid "Index level:"
+msgstr "Cấp chỉ mục:"
+
+msgctxt "indexentry|levelnf"
+msgid "Enter the index level for the entry, which determines the appearance of the entry in the generated index."
+msgstr "Nhập cấp chỉ mục cho mục, quyết định cách mục hiển thị trong chỉ mục được tạo."
+
+msgctxt "indexentry|next|tooltip_text"
+msgid "Next entry"
+msgstr "Mục kế tiếp"
+
+msgctxt "indexentry|phonetic0ft"
+msgid "Phonetic reading:"
+msgstr "Cách đọc phiên âm:"
+
+msgctxt "indexentry|phonetic1ft"
+msgid "Phonetic reading:"
+msgstr "Cách đọc phiên âm:"
+
+msgctxt "indexentry|phonetic2ft"
+msgid "Phonetic reading:"
+msgstr "Cách đọc phiên âm:"
+
+msgctxt "indexentry|previous|tooltip_text"
+msgid "Previous entry"
+msgstr "Mục trước"
+
+msgctxt "indexentry|sync|tooltip_text"
+msgid "Update entry from selection"
+msgstr "Cập nhật mục từ vùng chọn"
+
+msgctxt "indexentry|tooltip_text|close"
+msgid "Close dialog without saving non-applied changes."
+msgstr "Đóng hộp thoại mà không lưu các thay đổi chưa áp dụng."
+
+msgctxt "indexentry|typeft"
+msgid "Index:"
+msgstr "Chỉ mục:"
+
+msgctxt "infonotfounddialog|InfoNotFoundDialog"
+msgid "Search key not found."
+msgstr "Không tìm thấy từ khóa."
+
+msgctxt "inforeadonlydialog|InfoReadonlyDialog"
+msgid "No modifications will be accepted."
+msgstr "Sẽ không chấp nhận thay đổi nào."
+
+msgctxt "inforeadonlydialog|InfoReadonlyDialog"
+msgid "Read-Only Content"
+msgstr "Nội dung chỉ đọc"
+
+msgctxt "inforeadonlydialog|InfoReadonlyDialog"
+msgid "Write-protected content cannot be changed."
+msgstr "Không thể thay đổi nội dung được chống ghi."
+
+msgctxt "inputfielddialog|InputFieldDialog"
+msgid "Review Fields"
+msgstr "Xem lại các trường"
+
+msgctxt "inputfielddialog|inputfieldname"
+msgid "Reference:"
+msgstr "Tham chiếu:"
+
+msgctxt "inputwinmenu|abs"
+msgid "Abs"
+msgstr "Abs"
+
+msgctxt "inputwinmenu|and"
+msgid "Boolean And"
+msgstr "Và logic"
+
+msgctxt "inputwinmenu|eq"
+msgid "Equal"
+msgstr "Bằng"
+
+msgctxt "inputwinmenu|g"
+msgid "Greater"
+msgstr "Lớn hơn"
+
+msgctxt "inputwinmenu|geq"
+msgid "Greater Than or Equal"
+msgstr "Lớn hơn hoặc bằng"
+
+msgctxt "inputwinmenu|int"
+msgid "Int"
+msgstr "Int"
+
+msgctxt "inputwinmenu|leq"
+msgid "Less Than or Equal"
+msgstr "Nhỏ hơn hoặc bằng"
+
+msgctxt "inputwinmenu|neq"
+msgid "Not Equal"
+msgstr "Khác"
+
+msgctxt "inputwinmenu|not"
+msgid "Boolean Not"
+msgstr "Phủ định logic"
+
+msgctxt "inputwinmenu|or"
+msgid "Boolean Or"
+msgstr "Hoặc logic"
+
+msgctxt "inputwinmenu|statistics"
+msgid "Statistical Functions"
+msgstr "Hàm thống kê"
+
+msgctxt "inputwinmenu|xor"
+msgid "Boolean Xor"
+msgstr "Hoặc loại trừ logic"
+
+msgctxt "inputwinmenu||"
+msgid "List Separator"
+msgstr "Dấu phân cách danh sách"
+
+msgctxt "insertautotextdialog|label1"
+msgid "Autotexts for Shortcut "
+msgstr "Văn bản tự động cho phím tắt "
+
+msgctxt "insertbookmark|bookmarks"
+msgid "_Bookmarks:"
+msgstr "_Dấu trang:"
+
 msgctxt "insertbookmark|condlabel"
 msgid "_Condition:"
 msgstr "Điều kiện (_C):"
+
+msgctxt "insertbookmark|edittext"
+msgid "Edit Text"
+msgstr "Sửa văn bản"
+
+msgctxt "insertbookmark|goto"
+msgid "Go to"
+msgstr "Tới"
+
+msgctxt "insertbreak|clearft"
+msgid "Restart Location:"
+msgstr "Vị trí bắt đầu lại:"
+
+msgctxt "insertbreak|clearlb0"
+msgid "Next Line"
+msgstr "Dòng kế tiếp"
+
+msgctxt "insertbreak|clearlb3"
+msgid "Next Full Line"
+msgstr "Dòng đầy đủ kế tiếp"
+
+msgctxt "insertbreak|columnrb-atkobject"
+msgid "Inserts a manual column break (in a multiple column layout), and moves the text found to the right of the cursor to the beginning of the next column. A manual column break is indicated by a nonprinting border at the top of the new column."
+msgstr "Chèn ngắt cột thủ công (trong bố cục nhiều cột) và đưa phần văn bản bên phải con trỏ lên đầu cột kế tiếp. Ngắt cột thủ công được biểu thị bằng một đường viền không in ở đầu cột mới."
+
+msgctxt "insertbreak|linerb-atkobject"
+msgid "Ends the current line, and moves the text found to the right of the cursor to the next line, without creating a new paragraph."
+msgstr "Kết thúc dòng hiện tại và đưa phần văn bản bên phải con trỏ xuống dòng tiếp theo mà không tạo đoạn mới."
+
+msgctxt "insertbreak|pagenumcb-atkobject"
+msgid "Assigns the page number that you specify to the page that follows the manual page break. This option is only available if you assign an arbitrary page style to the page that follows manual page break."
+msgstr "Gán số trang bạn chỉ định cho trang sau dấu ngắt trang thủ công. Tùy chọn này chỉ có khi bạn gán một kiểu trang bất kỳ cho trang sau dấu ngắt trang thủ công."
+
+msgctxt "insertbreak|styleft"
+msgid "Page Style:"
+msgstr "Kiểu trang:"
 
 msgctxt "insertcaption|InsertCaptionDialog"
 msgid "Insert Caption"
 msgstr "Chèn chú thích ảnh"
 
+msgctxt "insertcaption|auto"
+msgid "Auto..."
+msgstr "Tự động..."
+
+msgctxt "insertcaption|num_separator"
+msgid "After number:"
+msgstr "Sau số:"
+
+msgctxt "insertcaption|num_separator_edit|tooltip_text"
+msgid "When “Caption order” (in Options) is “Numbering first”, enter optional text to appear after caption number."
+msgstr "Khi “Thứ tự chú thích” (trong Tùy chọn) là “Đánh số trước”, nhập văn bản tùy chọn hiện sau số chú thích."
+
+msgctxt "insertcaption|numbering_label"
+msgid "Numbering:"
+msgstr "Đánh số:"
+
+msgctxt "insertcaption|separator_edit|tooltip_text"
+msgid "Enter optional text characters to appear after the caption category and number and before the caption text."
+msgstr "Nhập ký tự tùy chọn hiện sau loại và số chú thích, trước nội dung chú thích."
+
+msgctxt "insertcaption|separator_label"
+msgid "Before caption:"
+msgstr "Trước chú thích:"
+
+msgctxt "insertdbcolumnsdialog|InsertDbColumnsDialog"
+msgid "Insert Database Columns"
+msgstr "Chèn cột cơ sở dữ liệu"
+
+msgctxt "insertdbcolumnsdialog|autoformat"
+msgid "Aut_oFormat..."
+msgstr "_Tự định dạng..."
+
+msgctxt "insertdbcolumnsdialog|columnname"
+msgid "Apply column _name"
+msgstr "Áp dụng tên cột (_N)"
+
+msgctxt "insertdbcolumnsdialog|fromdatabase"
+msgid "From _database"
+msgstr "_Từ cơ sở dữ liệu"
+
+msgctxt "insertdbcolumnsdialog|label1"
+msgid "Insert data as:"
+msgstr "Chèn dữ liệu dạng:"
+
+msgctxt "insertdbcolumnsdialog|label4"
+msgid "Database _columns"
+msgstr "_Cột cơ sở dữ liệu"
+
+msgctxt "insertdbcolumnsdialog|parastylelabel"
+msgid "Paragraph _style:"
+msgstr "_Kiểu đoạn văn:"
+
+msgctxt "insertdbcolumnsdialog|rowonly"
+msgid "Create row only"
+msgstr "Chỉ tạo hàng"
+
+msgctxt "insertdbcolumnsdialog|tablecolft"
+msgid "Tab_le column(s)"
+msgstr "_Cột bảng"
+
+msgctxt "insertdbcolumnsdialog|tableheading"
+msgid "Insert table heading"
+msgstr "Chèn tiêu đề bảng"
+
+msgctxt "insertfootnote|choosecharacter"
+msgid "Choose…"
+msgstr "Chọn…"
+
+msgctxt "insertfootnote|next"
+msgid "Next footnote/endnote"
+msgstr "Cước chú/chú thích cuối kế tiếp"
+
+msgctxt "insertfootnote|prev"
+msgid "Previous footnote/endnote"
+msgstr "Cước chú/chú thích cuối trước"
+
+msgctxt "insertscript|browse"
+msgid "Browse…"
+msgstr "Duyệt…"
+
+msgctxt "insertscript|label1"
+msgid "Script type:"
+msgstr "Loại chữ viết:"
+
+msgctxt "insertsectiondialog|InsertSectionDialog"
+msgid "Insert Section"
+msgstr "Chèn phần"
+
+msgctxt "inserttable|4"
+msgid "_Rows:"
+msgstr "_Hàng:"
+
+msgctxt "inserttable|dontsplitcb"
+msgid "Don’t _split table over pages"
+msgstr "_Không tách bảng qua trang"
+
+msgctxt "inserttable|lbwarning"
+msgid "Warning : Large tables may adversely affect performance and compatibility"
+msgstr "Cảnh báo: bảng lớn có thể ảnh hưởng xấu tới hiệu năng và tính tương thích"
+
+msgctxt "inserttable|repeatcb"
+msgid "Repeat header rows on new _pages"
+msgstr "_Lặp lại hàng tiêu đề trên trang mới"
+
+msgctxt "inserttable|repeatheaderafter"
+msgid "Header ro_ws:"
+msgstr "_Hàng tiêu đề:"
+
 msgctxt "labeldialog|cards"
 msgid "Business Cards"
 msgstr "Danh thiếp"
+
+msgctxt "labelformatpage|label1"
+msgid "Hori_zontal pitch:"
+msgstr "_Bước ngang:"
+
+msgctxt "labelformatpage|label2"
+msgid "_Vertical pitch:"
+msgstr "_Bước dọc:"
+
+msgctxt "labelformatpage|label5"
+msgid "_Left margin:"
+msgstr "_Lề trái:"
+
+msgctxt "labelformatpage|label6"
+msgid "_Top margin:"
+msgstr "_Lề trên:"
+
+msgctxt "labelformatpage|label8"
+msgid "R_ows:"
+msgstr "Hàng:"
+
+msgctxt "labeloptionspage|label1"
+msgid "Distribute"
+msgstr "Phân bố"
+
+msgctxt "labeloptionspage|printername"
+msgid "Printer Name"
+msgstr "Tên máy in"
+
+msgctxt "labeloptionspage|setup"
+msgid "Setup..."
+msgstr "Thiết lập..."
+
+msgctxt "labeloptionspage|singlelabel"
+msgid "_Single label"
+msgstr "_Một nhãn"
+
+msgctxt "labeloptionspage|synchronize"
+msgid "Synchroni_ze contents"
+msgstr "Đồng bộ nội dung (_Z)"
+
+msgctxt "linenumbering|every"
+msgid "Every:"
+msgstr "Mỗi:"
 
 msgctxt "linenumbering|interval"
 msgid "Interval:"
 msgstr "Khoảng:"
 
+msgctxt "linenumbering|showfooterheadernumbering"
+msgid "Include header and footer"
+msgstr "Gồm đầu và chân trang"
+
+msgctxt "mailconfigpage|address_label"
+msgid "_Email address:"
+msgstr "Địa chỉ email (_E):"
+
+msgctxt "mailconfigpage|displayname_label"
+msgid "_Your name:"
+msgstr "_Tên của bạn:"
+
+msgctxt "mailconfigpage|label1"
+msgid "User Information"
+msgstr "Thông tin người dùng"
+
+msgctxt "mailconfigpage|label2"
+msgid "Outgoing Email Server (SMTP Only)"
+msgstr "Máy chủ email gửi đi (chỉ SMTP)"
+
+msgctxt "mailconfigpage|replyto_label"
+msgid "_Reply address:"
+msgstr "Địa chỉ trả lời (_R):"
+
+msgctxt "mailconfigpage|replytocb"
+msgid "Send replies to _different email address"
+msgstr "_Gửi trả lời tới địa chỉ email khác"
+
+msgctxt "mailconfigpage|secure"
+msgid "_Use secure connection (TLS/SSL)"
+msgstr "_Dùng kết nối bảo mật (TLS/SSL)"
+
+msgctxt "mailconfigpage|server_label"
+msgid "_Server name:"
+msgstr "_Tên máy chủ:"
+
+msgctxt "mailconfigpage|serverauthentication"
+msgid "Ser_ver Authentication…"
+msgstr "_Xác thực máy chủ…"
+
+msgctxt "mailconfigpage|test"
+msgid "_Test Settings"
+msgstr "_Kiểm tra thiết lập"
+
 msgctxt "mailmergedialog|MailMergeDialog"
 msgid "Mail Merge"
 msgstr "Trộn thư"
+
+msgctxt "mailmergedialog|document"
+msgid "From this _document"
+msgstr "_Từ tài liệu này"
+
+msgctxt "mailmergedialog|template"
+msgid "From a _template"
+msgstr "_Từ mẫu"
 
 msgctxt "mailmerge|MailmergeDialog"
 msgid "Mail Merge"
 msgstr "Trộn thư"
 
+msgctxt "mailmerge|attachmentslabel"
+msgid "Attachments:"
+msgstr "Tập tin đính kèm:"
+
+msgctxt "mailmerge|electronic"
+msgid "_Electronic"
+msgstr "Điện tử (_E)"
+
+msgctxt "mailmerge|fieldlabel"
+msgid "Field:"
+msgstr "Trường:"
+
+msgctxt "mailmerge|generate"
+msgid "Generate file name from _database"
+msgstr "_Tạo tên tập tin từ cơ sở dữ liệu"
+
+msgctxt "mailmerge|individualdocuments"
+msgid "Sa_ve as individual documents"
+msgstr "_Lưu thành từng tài liệu riêng"
+
+msgctxt "mailmerge|mailformatlabel"
+msgid "Mail format:"
+msgstr "Định dạng thư:"
+
+msgctxt "mailmerge|outputlabel"
+msgid "Output"
+msgstr "Đầu ra"
+
+msgctxt "mailmerge|passwd-label"
+msgid "Password field:"
+msgstr "Trường mật khẩu:"
+
+msgctxt "mailmerge|recordslabel"
+msgid "Records"
+msgstr "Bản ghi"
+
+msgctxt "mailmerge|rtf"
+msgid "RT_F"
+msgstr "RTF"
+
+msgctxt "mailmerge|savemergeddoclabel"
+msgid "Save Merged Document"
+msgstr "Lưu tài liệu đã trộn"
+
+msgctxt "mailmerge|selected"
+msgid "_Selected records"
+msgstr "_Bản ghi đã chọn"
+
+msgctxt "mailmerge|singledocument"
+msgid "S_ave as single document"
+msgstr "Lưu thành một tài liệu"
+
+msgctxt "managechangessidebar|writeredit"
+msgid "Edit Comment..."
+msgstr "Sửa ghi chú..."
+
+msgctxt "managechangessidebar|writerposition"
+msgid "Document Position"
+msgstr "Vị trí trong tài liệu"
+
+msgctxt "managechangessidebar|writersort"
+msgid "Sort By"
+msgstr "Sắp xếp theo"
+
+msgctxt "mastercontextmenu|STR_EDIT_LINK"
+msgid "Edit link"
+msgstr "Sửa liên kết"
+
+msgctxt "mergeconnectdialog|MergeConnectDialog"
+msgid "Data Source Connection"
+msgstr "Kết nối nguồn dữ liệu"
+
+msgctxt "mergeconnectdialog|existing"
+msgid "_Use existing"
+msgstr "_Dùng cái có sẵn"
+
+msgctxt "mergeconnectdialog|label2"
+msgid "Fields are used to personalize form letters. The fields are placeholders for data from a data source, such as a database. The fields in the form letter must be connected to the data source."
+msgstr "Trường dùng để cá nhân hóa thư mẫu. Trường là chỗ giữ dữ liệu từ một nguồn dữ liệu, như cơ sở dữ liệu. Các trường trong thư mẫu phải được kết nối với nguồn dữ liệu."
+
+msgctxt "mergeconnectdialog|new"
+msgid "_Create new connection"
+msgstr "_Tạo kết nối mới"
+
+msgctxt "mmaddressblockpage|address"
+msgid "_This document shall contain an address block"
+msgstr "_Tài liệu này sẽ có khối địa chỉ"
+
+msgctxt "mmaddressblockpage|addresslist"
+msgid "Select A_ddress List..."
+msgstr "Chọn danh sách địa chỉ..."
+
+msgctxt "mmaddressblockpage|assign"
+msgid "Match _Fields..."
+msgstr "_Khớp trường..."
+
+msgctxt "mmaddressblockpage|currentaddress"
+msgid "Current address list: %1"
+msgstr "Danh sách địa chỉ hiện tại: %1"
+
+msgctxt "mmaddressblockpage|differentlist"
+msgid "Select Different A_ddress List..."
+msgstr "Chọn danh sách địa chỉ khác..."
+
+msgctxt "mmaddressblockpage|documentindex"
+msgid "Document: %1"
+msgstr "Tài liệu: %1"
+
+msgctxt "mmaddressblockpage|hideempty"
+msgid "_Suppress lines with just empty fields"
+msgstr "_Bỏ các dòng chỉ có trường trống"
+
+msgctxt "mmaddressblockpage|label1"
+msgid "Insert Address Block"
+msgstr "Chèn khối địa chỉ"
+
+msgctxt "mmaddressblockpage|label2"
+msgid "Select the address list containing the address data you want to use. This data is needed to create the address block."
+msgstr "Chọn danh sách địa chỉ chứa dữ liệu địa chỉ muốn dùng. Cần dữ liệu này để tạo khối địa chỉ."
+
+msgctxt "mmaddressblockpage|label4"
+msgid "Match the field name used in the mail merge to the column headers in your data source."
+msgstr "Khớp tên trường dùng trong trộn thư với tiêu đề cột trong nguồn dữ liệu."
+
+msgctxt "mmaddressblockpage|label6"
+msgid "Check if the address data matches correctly."
+msgstr "Kiểm tra dữ liệu địa chỉ có khớp đúng không."
+
+msgctxt "mmaddressblockpage|next|tooltip_text"
+msgid "Preview Next Address Block"
+msgstr "Xem trước khối địa chỉ kế tiếp"
+
+msgctxt "mmaddressblockpage|prev|tooltip_text"
+msgid "Preview Previous Address Block"
+msgstr "Xem trước khối địa chỉ trước"
+
 msgctxt "mmcreatingdialog|MMCreatingDialog"
 msgid "Mail Merge"
 msgstr "Trộn thư"
+
+msgctxt "mmcreatingdialog|label2"
+msgid "Progress:"
+msgstr "Tiến độ:"
+
+msgctxt "mmcreatingdialog|label3"
+msgid "Creating documents..."
+msgstr "Đang tạo tài liệu..."
+
+msgctxt "mmcreatingdialog|progress"
+msgid "%X of %Y"
+msgstr "%X trên %Y"
+
+msgctxt "mmlayoutpage|align"
+msgid "Align to text body"
+msgstr "Căn theo thân văn bản"
+
+msgctxt "mmlayoutpage|label1"
+msgid "Adjust Layout of Address Block and Salutation"
+msgstr "Điều chỉnh bố cục khối địa chỉ và lời chào"
+
+msgctxt "mmlayoutpage|label2"
+msgid "Address Block Position"
+msgstr "Vị trí khối địa chỉ"
+
+msgctxt "mmlayoutpage|label3"
+msgid "Salutation Position"
+msgstr "Vị trí lời chào"
+
+msgctxt "mmmailbody|MailBodyDialog"
+msgid "Email Message"
+msgstr "Thư email"
+
+msgctxt "mmmailbody|bodyft"
+msgid "Write your message here"
+msgstr "Viết thư của bạn ở đây"
+
+msgctxt "mmmailbody|femalefi"
+msgid "Address list field indicating a female recipient"
+msgstr "Trường danh sách địa chỉ chỉ người nhận là nữ"
+
+msgctxt "mmmailbody|femalefieldft"
+msgid "Field value"
+msgstr "Giá trị trường"
+
+msgctxt "mmmailbody|femaleft"
+msgid "_Female"
+msgstr "_Nữ"
+
+msgctxt "mmmailbody|generalft"
+msgid "General salutation"
+msgstr "Lời chào chung"
+
+msgctxt "mmmailbody|greeting"
+msgid "This email should contain a salutation"
+msgstr "Email này nên có lời chào"
+
+msgctxt "mmmailbody|maleft"
+msgid "_Male"
+msgstr "_Nam"
+
+msgctxt "mmmailbody|personalized"
+msgid "Insert personalized salutation"
+msgstr "Chèn lời chào cá nhân hóa"
+
+msgctxt "mmoutputtypepage|email"
+msgid "_Email message"
+msgstr "_Thư email"
+
+msgctxt "mmoutputtypepage|emailft"
+msgid "Send email messages to a group of recipients. The email messages can contain a salutation. The email messages can be personalized for each recipient."
+msgstr "Gửi email tới một nhóm người nhận. Email có thể có lời chào và được cá nhân hóa cho từng người nhận."
+
+msgctxt "mmoutputtypepage|label1"
+msgid "What Type of Document Do You Want to Create?"
+msgstr "Bạn muốn tạo loại tài liệu nào?"
+
+msgctxt "mmoutputtypepage|letterft"
+msgid "Send letters to a group of recipients. The letters can contain an address block and a salutation. The letters can be personalized for each recipient."
+msgstr "Gửi thư tới một nhóm người nhận. Thư có thể có khối địa chỉ, lời chào và được cá nhân hóa cho từng người nhận."
+
+msgctxt "mmresultemaildialog|MMResultEmailDialog"
+msgid "Email merged document"
+msgstr "Gửi email tài liệu đã trộn"
+
+msgctxt "mmresultemaildialog|attachft"
+msgid "Name of the a_ttachment"
+msgstr "_Tên tập tin đính kèm"
+
+msgctxt "mmresultemaildialog|copyto"
+msgid "_Copy to..."
+msgstr "_Sao chép tới..."
+
+msgctxt "mmresultemaildialog|fromrb"
+msgid "_From"
+msgstr "_Từ"
+
+msgctxt "mmresultemaildialog|label1"
+msgid "Send Records"
+msgstr "Gửi bản ghi"
+
+msgctxt "mmresultemaildialog|label2"
+msgid "Email Options"
+msgstr "Tùy chọn email"
+
+msgctxt "mmresultemaildialog|liststore1"
+msgid "HTML Message"
+msgstr "Thư HTML"
+
+msgctxt "mmresultemaildialog|liststore1"
+msgid "PDF Document"
+msgstr "Tài liệu PDF"
+
+msgctxt "mmresultemaildialog|ok"
+msgid "Send Documents"
+msgstr "Gửi tài liệu"
+
+msgctxt "mmresultemaildialog|sendallrb"
+msgid "S_end all documents"
+msgstr "Gửi mọi tài liệu"
+
+msgctxt "mmresultemaildialog|sendasft"
+msgid "Sen_d as"
+msgstr "_Gửi dạng"
+
+msgctxt "mmresultemaildialog|toft"
+msgid "_To"
+msgstr "_Tới"
+
+msgctxt "mmresultprintdialog|MMResultPrintDialog"
+msgid "Print merged document"
+msgstr "In tài liệu đã trộn"
+
+msgctxt "mmresultprintdialog|fromrb"
+msgid "_From"
+msgstr "_Từ"
+
+msgctxt "mmresultprintdialog|label1"
+msgid "Print Records"
+msgstr "In bản ghi"
+
+msgctxt "mmresultprintdialog|ok"
+msgid "Print Documents"
+msgstr "In tài liệu"
+
+msgctxt "mmresultprintdialog|printallrb"
+msgid "Print _all documents"
+msgstr "_In mọi tài liệu"
+
+msgctxt "mmresultprintdialog|toft"
+msgid "_To"
+msgstr "_Tới"
+
+msgctxt "mmresultsavedialog|MMResultSaveDialog"
+msgid "Save merged document"
+msgstr "Lưu tài liệu đã trộn"
+
+msgctxt "mmresultsavedialog|fromrb"
+msgid "_From"
+msgstr "_Từ"
+
+msgctxt "mmresultsavedialog|individualrb"
+msgid "Sa_ve as individual documents"
+msgstr "_Lưu thành từng tài liệu riêng"
+
+msgctxt "mmresultsavedialog|label2"
+msgid "Save As Options"
+msgstr "Tùy chọn Lưu thành"
+
+msgctxt "mmresultsavedialog|ok"
+msgid "Save Documents"
+msgstr "Lưu tài liệu"
+
+msgctxt "mmresultsavedialog|singlerb"
+msgid "S_ave as a single large document"
+msgstr "Lưu thành một tài liệu lớn"
+
+msgctxt "mmresultsavedialog|toft"
+msgid "_To"
+msgstr "_Tới"
+
+msgctxt "mmsalutationpage|assign"
+msgid "_Match fields..."
+msgstr "_Khớp trường..."
+
+msgctxt "mmsalutationpage|documentindex"
+msgid "Document: %1"
+msgstr "Tài liệu: %1"
+
+msgctxt "mmsalutationpage|femalefi"
+msgid "Address list field indicating a female recipient"
+msgstr "Trường danh sách địa chỉ chỉ người nhận là nữ"
+
+msgctxt "mmsalutationpage|femalefieldft"
+msgid "Field value"
+msgstr "Giá trị trường"
+
+msgctxt "mmsalutationpage|femaleft"
+msgid "_Female"
+msgstr "_Nữ"
+
+msgctxt "mmsalutationpage|generalft"
+msgid "General salutation"
+msgstr "Lời chào chung"
+
+msgctxt "mmsalutationpage|greeting"
+msgid "This document should contain a salutation"
+msgstr "Tài liệu này nên có lời chào"
+
+msgctxt "mmsalutationpage|label1"
+msgid "Create a Salutation"
+msgstr "Tạo lời chào"
+
+msgctxt "mmsalutationpage|maleft"
+msgid "_Male"
+msgstr "_Nam"
+
+msgctxt "mmsalutationpage|next|tooltip_text"
+msgid "Preview Next Address Block"
+msgstr "Xem trước khối địa chỉ kế tiếp"
+
+msgctxt "mmsalutationpage|personalized"
+msgid "Insert personalized salutation"
+msgstr "Chèn lời chào cá nhân hóa"
+
+msgctxt "mmsalutationpage|prev|tooltip_text"
+msgid "Preview Previous Address Block"
+msgstr "Xem trước khối địa chỉ trước"
+
+msgctxt "mmselectpage|currentdoc"
+msgid "Use the current _document"
+msgstr "_Dùng tài liệu hiện tại"
+
+msgctxt "mmselectpage|datasourcewarning"
+msgid "Data source of the current document is not registered. Please exchange database."
+msgstr "Nguồn dữ liệu của tài liệu hiện tại chưa được đăng ký. Hãy đổi cơ sở dữ liệu."
+
+msgctxt "mmselectpage|exchangedatabase"
+msgid "Exchange Databases..."
+msgstr "Đổi cơ sở dữ liệu..."
+
+msgctxt "mmselectpage|label1"
+msgid "Select Starting Document for the Mail Merge"
+msgstr "Chọn tài liệu khởi đầu cho trộn thư"
+
+msgctxt "mmselectpage|loaddoc"
+msgid "Start from _existing document"
+msgstr "_Bắt đầu từ tài liệu có sẵn"
+
+msgctxt "mmselectpage|newdoc"
+msgid "Create a ne_w document"
+msgstr "_Tạo tài liệu mới"
+
+msgctxt "mmselectpage|recentdoc"
+msgid "Start fro_m a recently saved starting document"
+msgstr "_Bắt đầu từ tài liệu khởi đầu đã lưu gần đây"
+
+msgctxt "mmselectpage|template"
+msgid "Start from a t_emplate"
+msgstr "_Bắt đầu từ mẫu"
+
+msgctxt "mmsendmails|SendMailsDialog"
+msgid "Sending Email messages"
+msgstr "Đang gửi email"
+
+msgctxt "mmsendmails|errorstatus"
+msgid "Emails not sent: %1"
+msgstr "Email chưa gửi: %1"
+
+msgctxt "mmsendmails|label1"
+msgid "Connection Status"
+msgstr "Trạng thái kết nối"
+
+msgctxt "mmsendmails|label2"
+msgid "Transfer Status"
+msgstr "Trạng thái truyền"
+
+msgctxt "mmsendmails|label3"
+msgid "The connection to the outgoing mail server has been established"
+msgstr "Đã kết nối được máy chủ thư gửi đi"
+
+msgctxt "mmsendmails|nameft"
+msgid "Task"
+msgstr "Tác vụ"
+
+msgctxt "mmsendmails|paused"
+msgid "Sending paused"
+msgstr "Đã tạm dừng gửi"
+
+msgctxt "mmsendmails|transferstatus"
+msgid "%1 of %2 emails processed"
+msgstr "Đã xử lý %1 trên %2 email"
+
+msgctxt "navigatorcontextmenu|STR_BOOKMARK_TRACKING"
+msgid "Bookmark Tracking"
+msgstr "Theo dõi dấu trang"
+
+msgctxt "navigatorcontextmenu|STR_COLLAPSE_ALL_CATEGORIES"
+msgid "Collapse All Categories"
+msgstr "Thu gọn mọi loại"
+
+msgctxt "navigatorcontextmenu|STR_COMMENT_TRACKING"
+msgid "Comment Tracking"
+msgstr "Theo dõi ghi chú"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_BOOKMARKS"
+msgid "Delete All Bookmarks"
+msgstr "Xóa mọi dấu trang"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_DRAWING_OBJECTS"
+msgid "Delete All Drawing objects"
+msgstr "Xóa mọi đối tượng vẽ"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_ENDNOTES"
+msgid "Delete All Endnotes"
+msgstr "Xóa mọi chú thích cuối"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_FIELDS"
+msgid "Delete All Fields"
+msgstr "Xóa mọi trường"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_FOOTNOTES"
+msgid "Delete All Footnotes"
+msgstr "Xóa mọi cước chú"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_FRAMES"
+msgid "Delete All Frames"
+msgstr "Xóa mọi khung"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_HYPERLINKS"
+msgid "Delete All Hyperlinks"
+msgstr "Xóa mọi siêu liên kết"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_INDEXES"
+msgid "Delete All Indexes"
+msgstr "Xóa mọi chỉ mục"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_OLE_OBJECTS"
+msgid "Delete All OLE objects"
+msgstr "Xóa mọi đối tượng OLE"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_REFERENCES"
+msgid "Delete All References"
+msgstr "Xóa mọi tham chiếu"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_SECTIONS"
+msgid "Delete All Sections"
+msgstr "Xóa mọi phần"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ALL_TABLES"
+msgid "Delete All Tables"
+msgstr "Xóa mọi bảng"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_BOOKMARK"
+msgid "Delete Bookmark"
+msgstr "Xóa dấu trang"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_CHAPTER"
+msgid "Delete Heading"
+msgstr "Xóa tiêu đề"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_DRAWING_OBJECT"
+msgid "Delete Drawing object"
+msgstr "Xóa đối tượng vẽ"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_ENDNOTE"
+msgid "Delete Endnote"
+msgstr "Xóa chú thích cuối"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_FIELD"
+msgid "Delete Field"
+msgstr "Xóa trường"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_FOOTNOTE"
+msgid "Delete Footnote"
+msgstr "Xóa cước chú"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_HYPERLINK"
+msgid "Delete Hyperlink"
+msgstr "Xóa siêu liên kết"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_IMAGE"
+msgid "Delete Image"
+msgstr "Xóa ảnh"
 
 msgctxt "navigatorcontextmenu|STR_DELETE_INDEX"
 msgid "Delete Index"
 msgstr "Xóa chỉ mục"
 
+msgctxt "navigatorcontextmenu|STR_DELETE_OLE_OBJECT"
+msgid "Delete OLE object"
+msgstr "Xóa đối tượng OLE"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_REFERENCE"
+msgid "Delete Reference"
+msgstr "Xóa tham chiếu"
+
+msgctxt "navigatorcontextmenu|STR_DELETE_REGION"
+msgid "Delete Section"
+msgstr "Xóa phần"
+
 msgctxt "navigatorcontextmenu|STR_DELETE_TABLE"
 msgid "Delete Table"
 msgstr "Xóa bảng"
+
+msgctxt "navigatorcontextmenu|STR_DEMOTE_CHAPTER"
+msgid "Move Heading Down"
+msgstr "Chuyển tiêu đề xuống"
 
 msgctxt "navigatorcontextmenu|STR_DEMOTE_LEVEL"
 msgid "Demote Outline Level"
 msgstr "Hạ cấp dàn ý"
 
+msgctxt "navigatorcontextmenu|STR_DRAWING_OBJECT_TRACKING"
+msgid "Drawing Object Tracking"
+msgstr "Theo dõi đối tượng vẽ"
+
+msgctxt "navigatorcontextmenu|STR_ENDNOTE_TRACKING"
+msgid "Endnote Tracking"
+msgstr "Theo dõi chú thích cuối"
+
+msgctxt "navigatorcontextmenu|STR_FIELD_TRACKING"
+msgid "Field Tracking"
+msgstr "Theo dõi trường"
+
+msgctxt "navigatorcontextmenu|STR_FOOTNOTE_TRACKING"
+msgid "Footnote Tracking"
+msgstr "Theo dõi cước chú"
+
+msgctxt "navigatorcontextmenu|STR_FRAME_TRACKING"
+msgid "Frame Tracking"
+msgstr "Theo dõi khung"
+
+msgctxt "navigatorcontextmenu|STR_GOTO"
+msgid "Go to"
+msgstr "Tới"
+
+msgctxt "navigatorcontextmenu|STR_HIDE_SECTION"
+msgid "Hide Section"
+msgstr "Ẩn phần"
+
+msgctxt "navigatorcontextmenu|STR_HYPERLINK_TRACKING"
+msgid "Hyperlink Tracking"
+msgstr "Theo dõi siêu liên kết"
+
+msgctxt "navigatorcontextmenu|STR_IMAGE_TRACKING"
+msgid "Image Tracking"
+msgstr "Theo dõi ảnh"
+
+msgctxt "navigatorcontextmenu|STR_INDEX_TRACKING"
+msgid "Index Tracking"
+msgstr "Theo dõi chỉ mục"
+
+msgctxt "navigatorcontextmenu|STR_MAKE_ALL_ENDNOTES_FOOTNOTES"
+msgid "Make All Endnotes Footnotes"
+msgstr "Đổi mọi chú thích cuối thành cước chú"
+
+msgctxt "navigatorcontextmenu|STR_MAKE_ALL_FOOTNOTES_ENDNOTES"
+msgid "Make All Footnotes Endnotes"
+msgstr "Đổi mọi cước chú thành chú thích cuối"
+
+msgctxt "navigatorcontextmenu|STR_OLE_OBJECT_TRACKING"
+msgid "OLE Object Tracking"
+msgstr "Theo dõi đối tượng OLE"
+
+msgctxt "navigatorcontextmenu|STR_OUTLINE_LEVEL"
+msgid "Show Up to Outline Level"
+msgstr "Hiện tới cấp dàn ý"
+
+msgctxt "navigatorcontextmenu|STR_OUTLINE_TRACKING"
+msgid "Outline Tracking"
+msgstr "Theo dõi dàn ý"
+
 msgctxt "navigatorcontextmenu|STR_POSTIT_SHOW"
 msgid "Show Comments"
 msgstr "Hiện ghi chú"
 
+msgctxt "navigatorcontextmenu|STR_POSTIT_SHOW_RESOLVED"
+msgid "Show Resolved Comments"
+msgstr "Hiện ghi chú đã giải quyết"
+
+msgctxt "navigatorcontextmenu|STR_PROMOTE_CHAPTER"
+msgid "Move Heading Up"
+msgstr "Chuyển tiêu đề lên"
+
 msgctxt "navigatorcontextmenu|STR_PROMOTE_LEVEL"
 msgid "Promote Outline Level"
 msgstr "Nâng cấp dàn ý"
+
+msgctxt "navigatorcontextmenu|STR_PROTECT_SECTION"
+msgid "Protect Section"
+msgstr "Bảo vệ phần"
+
+msgctxt "navigatorcontextmenu|STR_READONLY_IDX"
+msgid "Protected against manual changes"
+msgstr "Được bảo vệ khỏi thay đổi thủ công"
+
+msgctxt "navigatorcontextmenu|STR_REFERENCE_TRACKING"
+msgid "Reference Tracking"
+msgstr "Theo dõi tham chiếu"
+
+msgctxt "navigatorcontextmenu|STR_REMOVE_INDEX"
+msgid "_Remove Index"
+msgstr "_Gỡ chỉ mục"
+
+msgctxt "navigatorcontextmenu|STR_REMOVE_TBL_PROTECTION"
+msgid "_Unprotect"
+msgstr "_Bỏ bảo vệ"
+
+msgctxt "navigatorcontextmenu|STR_SECTION_TRACKING"
+msgid "Section Tracking"
+msgstr "Theo dõi phần"
+
+msgctxt "navigatorcontextmenu|STR_SEND_OUTLINE_TO_CLIPBOARD_ENTRY"
+msgid "Send Outline to Clipboard"
+msgstr "Gửi dàn ý vào bảng tạm"
+
+msgctxt "navigatorcontextmenu|STR_SORT_ALPHABETICALLY"
+msgid "Display Alphabetically"
+msgstr "Hiện theo bảng chữ cái"
+
+msgctxt "navigatorcontextmenu|STR_SORT_ALPHABETICALLY_IN_DOCUMENT"
+msgid "Sort Alphabetically in Document"
+msgstr "Sắp xếp theo bảng chữ cái trong tài liệu"
+
+msgctxt "navigatorcontextmenu|STR_TABLE_TRACKING"
+msgid "Table Tracking"
+msgstr "Theo dõi bảng"
+
+msgctxt "navigatorcontextmenu|STR_TEXT_ALTERNATIVE"
+msgid "Text Alternative..."
+msgstr "Văn bản thay thế..."
+
+msgctxt "navigatorpanel|HeadingsContentFunctionButtonsToolbar|chaptermovedown|tooltip_text"
+msgid "Move Heading Down"
+msgstr "Chuyển tiêu đề xuống"
+
+msgctxt "navigatorpanel|HeadingsContentFunctionButtonsToolbar|chaptermoveup|tooltip_text"
+msgid "Move Heading Up"
+msgstr "Chuyển tiêu đề lên"
 
 msgctxt "navigatorpanel|HeadingsContentFunctionButtonsToolbar|demote|tooltip_text"
 msgid "Demote Outline Level"
@@ -260,13 +4640,57 @@ msgctxt "navigatorpanel|HeadingsContentFunctionButtonsToolbar|promote|tooltip_te
 msgid "Promote Outline Level"
 msgstr "Nâng cấp dàn ý"
 
+msgctxt "navigatorpanel|accessible_name|contenttoggle"
+msgid "Toggle Master View"
+msgstr "Bật/tắt khung xem chủ"
+
 msgctxt "navigatorpanel|accessible_name|navigateby"
 msgid "Navigate By"
 msgstr "Duyệt theo"
 
+msgctxt "navigatorpanel|anchor|accessible_name"
+msgid "Anchor<->Text"
+msgstr "Điểm neo<->Văn bản"
+
+msgctxt "navigatorpanel|anchor|tooltip_text"
+msgid "Anchor<->Text"
+msgstr "Điểm neo<->Văn bản"
+
+msgctxt "navigatorpanel|contenttoggle|tooltip_text"
+msgid "Toggle Master View"
+msgstr "Bật/tắt khung xem chủ"
+
 msgctxt "navigatorpanel|documents|tooltip_text"
 msgid "Open Documents"
 msgstr "Tài liệu đang mở"
+
+msgctxt "navigatorpanel|globaltoggle|tooltip_text"
+msgid "Toggle Master View"
+msgstr "Bật/tắt khung xem chủ"
+
+msgctxt "navigatorpanel|gotopage|accessible_name"
+msgid "Go to page"
+msgstr "Tới trang"
+
+msgctxt "navigatorpanel|gotopage|tooltip_text"
+msgid "Go to page"
+msgstr "Tới trang"
+
+msgctxt "navigatorpanel|headings|accessible_name"
+msgid "Show Up to Outline Level"
+msgstr "Hiện tới cấp dàn ý"
+
+msgctxt "navigatorpanel|headings|tooltip_text"
+msgid "Show Up to Outline Level"
+msgstr "Hiện tới cấp dàn ý"
+
+msgctxt "navigatorpanel|listbox|accessible_name"
+msgid "List Box On/Off"
+msgstr "Bật/tắt hộp danh sách"
+
+msgctxt "navigatorpanel|listbox|tooltip_text"
+msgid "List Box On/Off"
+msgstr "Bật/tắt hộp danh sách"
 
 msgctxt "navigatorpanel|reminder|accessible_name"
 msgid "Set Reminder"
@@ -275,6 +4699,26 @@ msgstr "Đặt lời nhắc"
 msgctxt "navigatorpanel|reminder|tooltip_text"
 msgid "Set Reminder"
 msgstr "Đặt lời nhắc"
+
+msgctxt "navigatorpanel|root|accessible_name"
+msgid "Content Navigation View"
+msgstr "Khung xem điều hướng nội dung"
+
+msgctxt "navigatorpanel|root|tooltip_text"
+msgid "Content Navigation View"
+msgstr "Khung xem điều hướng nội dung"
+
+msgctxt "navigatorpanel|save|accessible_name"
+msgid "Save Contents as well"
+msgstr "Lưu cả nội dung"
+
+msgctxt "navigatorpanel|save|tooltip_text"
+msgid "Save Contents as well"
+msgstr "Lưu cả nội dung"
+
+msgctxt "newuserindexdialog|label1"
+msgid "New User Index"
+msgstr "Chỉ mục người dùng mới"
 
 msgctxt "notebookbar_groupedbar_compact|CompareButton"
 msgid "Com_pare"
@@ -287,6 +4731,50 @@ msgstr "_So sánh"
 msgctxt "notebookbar_groups|chardefault"
 msgid "Default Character"
 msgstr "Ký tự mặc định"
+
+msgctxt "notebookbar_groups|imagestylecolorblue"
+msgid "Colorize Blue"
+msgstr "Tô màu lam"
+
+msgctxt "notebookbar_groups|imagestylecolorgreen"
+msgid "Colorize Green"
+msgstr "Tô màu lục"
+
+msgctxt "notebookbar_groups|imagestylecolororange"
+msgid "Colorize Orange"
+msgstr "Tô màu cam"
+
+msgctxt "notebookbar_groups|imagestylecolorred"
+msgid "Colorize Red"
+msgstr "Tô màu đỏ"
+
+msgctxt "notebookbar_groups|imagestylecorrectionb20m"
+msgid "-20% Brightness"
+msgstr "-20% độ sáng"
+
+msgctxt "notebookbar_groups|imagestylecorrectionb20p"
+msgid "+20% Brightness"
+msgstr "+20% độ sáng"
+
+msgctxt "notebookbar_groups|imagestylecorrectionbc20m"
+msgid "-20% Brightness & Contrast"
+msgstr "-20% độ sáng & tương phản"
+
+msgctxt "notebookbar_groups|imagestylecorrectionbc20p"
+msgid "+20% Brightness & Contrast"
+msgstr "+20% độ sáng & tương phản"
+
+msgctxt "notebookbar_groups|imagestylecorrectionc20m"
+msgid "-20% Contrast"
+msgstr "-20% tương phản"
+
+msgctxt "notebookbar_groups|imagestylecorrectionc20p"
+msgid "+20% Contrast"
+msgstr "+20% tương phản"
+
+msgctxt "notebookbar_groups|imagestylecorrectiondefault"
+msgid "0% Brightness & Contrast"
+msgstr "0% độ sáng & tương phản"
 
 msgctxt "notebookbar_groups|paradefault"
 msgid "Default Paragraph"
@@ -316,37 +4804,521 @@ msgctxt "notebookbar_groups|tablestyle4"
 msgid "Style 4"
 msgstr "Kiểu 4"
 
+msgctxt "numberingnamedialog|entry"
+msgid "Enter name to identify the format to be saved."
+msgstr "Nhập tên để nhận biết định dạng cần lưu."
+
+msgctxt "numberingnamedialog|grid1"
+msgid "Names of saved formats."
+msgstr "Tên các định dạng đã lưu."
+
+msgctxt "numparapagedlg|labelFT_LIST_LEVEL"
+msgid "List level:"
+msgstr "Cấp danh sách:"
+
+msgctxt "numparapage|checkCB_NEW_START"
+msgid "For ordered lists and List Styles with numbering"
+msgstr "Cho danh sách có thứ tự và kiểu danh sách có đánh số"
+
+msgctxt "numparapage|checkCB_NEW_START"
+msgid "R_estart numbering at this paragraph"
+msgstr "Bắt đầu lại đánh số từ đoạn này"
+
+msgctxt "numparapage|comboLB_LIST_LEVEL"
+msgid "Assigned List Level"
+msgstr "Cấp danh sách đã gán"
+
+msgctxt "numparapage|comboLB_LIST_LEVEL"
+msgid "Same as outline level"
+msgstr "Giống cấp dàn ý"
+
+msgctxt "numparapage|comboLB_NUMBER_STYLE"
+msgid "Assigned List Style"
+msgstr "Kiểu danh sách đã gán"
+
 msgctxt "numparapage|comboLB_NUMBER_STYLE"
 msgid "No List"
 msgstr "Không danh sách"
+
+msgctxt "numparapage|comboLB_OUTLINE_LEVEL"
+msgid "Assigned Outline Level"
+msgstr "Cấp dàn ý đã gán"
 
 msgctxt "numparapage|editnumstyle"
 msgid "Edit Style"
 msgstr "Sửa kiểu"
 
+msgctxt "numparapage|label2"
+msgid "Apply List Style"
+msgstr "Áp dụng kiểu danh sách"
+
+msgctxt "numparapage|labelFT_NUMBER_STYLE"
+msgid "Select a List Style to apply to the paragraph."
+msgstr "Chọn kiểu danh sách áp dụng cho đoạn."
+
+msgctxt "numparapage|labelFT_NUMBER_STYLE"
+msgid "_List style:"
+msgstr "_Kiểu danh sách:"
+
+msgctxt "numparapage|labelFT_OUTLINE_LEVEL"
+msgid "Outline level:"
+msgstr "Cấp dàn ý:"
+
+msgctxt "numparapage|labelFT_OUTLINE_LEVEL"
+msgid "Select or change the Outline Level applied to the selected paragraphs or Paragraph Style."
+msgstr "Chọn hoặc đổi cấp dàn ý áp dụng cho các đoạn hoặc kiểu đoạn văn đã chọn."
+
 msgctxt "objectdialog|ObjectDialog"
 msgid "OLE Object"
 msgstr "Đối tượng OLE"
+
+msgctxt "optcaptionpage|applyborder"
+msgid "Apply border and shadow"
+msgstr "Áp dụng viền và bóng"
+
+msgctxt "optcaptionpage|label1"
+msgid "Add captions automatically\nwhen inserting:"
+msgstr "Tự thêm chú thích\nkhi chèn:"
+
+msgctxt "optcaptionpage|label10"
+msgid "Category and Frame Format"
+msgstr "Loại và định dạng khung"
+
+msgctxt "optcaptionpage|label11"
+msgid "Heading Number Before Caption Number"
+msgstr "Số tiêu đề trước số chú thích"
+
+msgctxt "optcaptionpage|label13"
+msgid "Caption Order"
+msgstr "Thứ tự chú thích"
+
+msgctxt "optcaptionpage|label4"
+msgid "_Up to level:"
+msgstr "_Tới cấp:"
+
+msgctxt "optcaptionpage|label6"
+msgid "Separator:"
+msgstr "Dấu phân cách:"
+
+msgctxt "optcaptionpage|numberingft"
+msgid "_Numbering:"
+msgstr "Đánh số (_N):"
+
+msgctxt "optcaptionpage|numseparatorft"
+msgid "After number:"
+msgstr "Sau số:"
+
+msgctxt "optcaptionpage|separatorft"
+msgid "Before caption:"
+msgstr "Trước chú thích:"
+
+msgctxt "optcaptionpage|tooltip_text|level"
+msgid "Display the heading number of the first prior heading whose outline level is equal to or less than the selected outline level. If [None] is selected, no heading number is displayed."
+msgstr "Hiện số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn. Nếu chọn [None] thì không hiện số tiêu đề."
+
+msgctxt "optcaptionpage|tooltip_text|numseparator"
+msgid "For Numbering first option, define characters to display between caption number and caption category."
+msgstr "Với tùy chọn Đánh số trước, xác định ký tự hiện giữa số chú thích và loại chú thích."
+
+msgctxt "optcaptionpage|tooltip_text|separator"
+msgid "Enter optional text characters to appear after the caption category and number."
+msgstr "Nhập ký tự tùy chọn hiện sau loại và số chú thích."
+
+msgctxt "optcationpage|extended_tip|chapseparator"
+msgid "Specify the character to display between the heading number and the caption number."
+msgstr "Đặt ký tự hiện giữa số tiêu đề và số chú thích."
+
+msgctxt "optcomparison|auto"
+msgid "A_uto"
+msgstr "Tự động"
+
+msgctxt "optcomparison|bycharacter"
+msgid "By _character"
+msgstr "_Theo ký tự"
+
+msgctxt "optcomparison|byword"
+msgid "By w_ord"
+msgstr "_Theo từ"
+
+msgctxt "optcomparison|label1"
+msgid "Compare Documents"
+msgstr "So sánh tài liệu"
+
+msgctxt "optcomparison|setting"
+msgid "Random number to improve accuracy of document comparison"
+msgstr "Số ngẫu nhiên giúp so sánh tài liệu chính xác hơn"
+
+msgctxt "optcomparison|storeRSID"
+msgid "Store it when changing the document"
+msgstr "Lưu khi thay đổi tài liệu"
+
+msgctxt "optcomparison|useRSID"
+msgid "Take it into account when comparing"
+msgstr "Tính đến khi so sánh"
+
+msgctxt "optcompatpage|default"
+msgid "Use as _Default"
+msgstr "_Dùng làm mặc định"
+
+msgctxt "optcompatpage|label11"
+msgid "Compatibility options for “%DOCNAME”"
+msgstr "Tùy chọn tương thích cho “%DOCNAME”"
+
+msgctxt "optfonttabpage|caption_label"
+msgid "C_aption:"
+msgstr "Chú thích:"
+
+msgctxt "optfonttabpage|default_label"
+msgid "De_fault:"
+msgstr "_Mặc định:"
+
+msgctxt "optfonttabpage|heading_label"
+msgid "Headin_g:"
+msgstr "_Tiêu đề:"
+
+msgctxt "optfonttabpage|index_label"
+msgid "_Index:"
+msgstr "_Chỉ mục:"
+
+msgctxt "optfonttabpage|label1"
+msgid "Basic Fonts (%1)"
+msgstr "Phông cơ bản (%1)"
+
+msgctxt "optfonttabpage|list_label"
+msgid "_List:"
+msgstr "_Danh sách:"
+
+msgctxt "optformataidspage|allowdragdrop"
+msgid "Allow text to be dragged and dropped"
+msgstr "Cho phép kéo thả văn bản"
 
 msgctxt "optformataidspage|anchor"
 msgid "_Anchor:"
 msgstr "_Neo:"
 
+msgctxt "optformataidspage|autocomplete"
+msgid "Auto complete"
+msgstr "Tự hoàn thành"
+
+msgctxt "optformataidspage|bookmarks_label|tooltip_text"
+msgid "⌶ indicates a point bookmark,\n[ and ] indicate the start and end of a bookmark on a text range"
+msgstr "⌶ là dấu trang tại một điểm,\n[ và ] là đầu và cuối của dấu trang trên một đoạn văn bản"
+
+msgctxt "optformataidspage|cbSectionBoundaries"
+msgid "_Sections and Frames"
+msgstr "_Phần và khung"
+
+msgctxt "optformataidspage|cursorinprot"
+msgid "Enable cursor"
+msgstr "Bật con trỏ"
+
+msgctxt "optformataidspage|cursorlabel"
+msgid "Direct Cursor"
+msgstr "Con trỏ trực tiếp"
+
+msgctxt "optformataidspage|cursoronoff"
+msgid "_Direct cursor"
+msgstr "_Con trỏ trực tiếp"
+
+msgctxt "optformataidspage|cursoropt"
+msgid "Protected Areas"
+msgstr "Vùng được bảo vệ"
+
+msgctxt "optformataidspage|displayfl"
+msgid "Display Formatting"
+msgstr "Hiện định dạng"
+
+msgctxt "optformataidspage|enclosewithcharacters"
+msgid "Enclose with characters"
+msgstr "Bao bằng ký tự"
+
+msgctxt "optformataidspage|enclosewithcharacters|tooltip_text"
+msgid "When enabled you can enclose selected text with parentheses, square brackets, curly braces or double/single quotation marks when pressing the respective button."
+msgstr "Khi bật, bạn có thể bao văn bản đã chọn bằng ngoặc đơn, ngoặc vuông, ngoặc nhọn hoặc dấu nháy đôi/đơn khi nhấn phím tương ứng."
+
+msgctxt "optformataidspage|fillindent"
+msgid "Left paragraph margin"
+msgstr "Lề trái đoạn văn"
+
+msgctxt "optformataidspage|fillmode"
+msgid "Insert:"
+msgstr "Chèn:"
+
+msgctxt "optformataidspage|fillspace"
+msgid "Spaces"
+msgstr "Dấu cách"
+
+msgctxt "optformataidspage|filltabandspace"
+msgid "Tabs and spaces"
+msgstr "Tab và dấu cách"
+
+msgctxt "optformataidspage|hiddentext"
+msgid "_Hidden characters"
+msgstr "_Ký tự ẩn"
+
+msgctxt "optformataidspage|hyphens"
+msgid "Soft h_yphens"
+msgstr "_Gạch nối mềm"
+
+msgctxt "optformataidspage|layoutopt"
+msgid "Layout Assistance"
+msgstr "Hỗ trợ bố trí"
+
+msgctxt "optformataidspage|lbDragDrop"
+msgid "Drag 'n Drop"
+msgstr "Kéo và thả"
+
+msgctxt "optformataidspage|lbObjectBoundaries"
+msgid "Object Boundaries"
+msgstr "Đường biên đối tượng"
+
+msgctxt "optformataidspage|lbTyping"
+msgid "Typing"
+msgstr "Gõ phím"
+
+msgctxt "optformataidspage|mathbaseline"
+msgid "_Math baseline alignment"
+msgstr "_Căn đường cơ sở công thức toán"
+
+msgctxt "optformataidspage|nonbreak"
+msgid "Non-breaking s_paces and hyphen"
+msgstr "_Dấu cách và gạch nối không ngắt"
+
+msgctxt "optformataidspage|paragraph"
+msgid "Pa_ragraph end"
+msgstr "_Cuối đoạn"
+
+msgctxt "optformataidspage|rbTextBoundariesCrop"
+msgid "_Crop marks"
+msgstr "_Dấu cắt"
+
+msgctxt "optformataidspage|rbTextBoundariesFull"
+msgid "Border _Outline"
+msgstr "Đường viền ngoài (_O)"
+
+msgctxt "optformataidspage|spaces"
+msgid "Spac_es"
+msgstr "_Dấu cách"
+
+msgctxt "optformataidspage|typingreplacesselection"
+msgid "Typing replaces selection"
+msgstr "Gõ sẽ thay vùng chọn"
+
+msgctxt "optgeneralpage|label1"
+msgid "Update Links when Loading"
+msgstr "Cập nhật liên kết khi tải"
+
+msgctxt "optgeneralpage|label2"
+msgid "Automatically Update"
+msgstr "Tự cập nhật"
+
 msgctxt "optgeneralpage|label5"
 msgid "_Measurement unit:"
 msgstr "Đơn vị đo (_M):"
+
+msgctxt "optgeneralpage|label7"
+msgid "_Additional separators:"
+msgstr "_Dấu phân cách bổ sung:"
+
+msgctxt "optgeneralpage|labelstandardpages"
+msgid "Characters per standardized page:"
+msgstr "Số ký tự mỗi trang chuẩn:"
 
 msgctxt "optgeneralpage|onrequest"
 msgid "_On request"
 msgstr "_Khi được yêu cầu"
 
+msgctxt "optgeneralpage|squaremode"
+msgid "_Use CJK manuscript grid"
+msgstr "_Dùng lưới bản thảo CJK"
+
+msgctxt "optgeneralpage|standardizedpageshow"
+msgid "Show standardized page count"
+msgstr "Hiện số trang chuẩn"
+
+msgctxt "optgeneralpage|usecharunit"
+msgid "_Enable char unit"
+msgstr "_Bật đơn vị ký tự"
+
+msgctxt "optredlinepage|changed_label"
+msgid "Attrib_utes:"
+msgstr "_Thuộc tính:"
+
+msgctxt "optredlinepage|changedcolor-atkobject"
+msgid "Color of Changed Attributes"
+msgstr "Màu thuộc tính đã đổi"
+
+msgctxt "optredlinepage|deleted_label"
+msgid "Attri_butes:"
+msgstr "_Thuộc tính:"
+
+msgctxt "optredlinepage|deletedcolor-atkobject"
+msgid "Color of Deletions"
+msgstr "Màu phần xóa"
+
+msgctxt "optredlinepage|insert"
+msgid "Title font"
+msgstr "Phông tiêu đề"
+
+msgctxt "optredlinepage|insert"
+msgid "Underlined: double"
+msgstr "Gạch chân: đôi"
+
+msgctxt "optredlinepage|insert"
+msgid "Uppercase"
+msgstr "Chữ hoa"
+
+msgctxt "optredlinepage|insert_label"
+msgid "_Attributes:"
+msgstr "_Thuộc tính:"
+
+msgctxt "optredlinepage|insertcolor-atkobject"
+msgid "Color of Insertions"
+msgstr "Màu phần chèn"
+
+msgctxt "optredlinepage|label2"
+msgid "Insertions"
+msgstr "Phần chèn"
+
+msgctxt "optredlinepage|label3"
+msgid "Deletions"
+msgstr "Phần xóa"
+
+msgctxt "optredlinepage|label4"
+msgid "Changed Attributes"
+msgstr "Thuộc tính đã đổi"
+
+msgctxt "optredlinepage|label5"
+msgid "Lines Changed"
+msgstr "Dòng đã đổi"
+
+msgctxt "optredlinepage|markcolor-atkobject"
+msgid "Color of Mark"
+msgstr "Màu dấu thay đổi"
+
+msgctxt "optredlinepage|markpos"
+msgid "Inner margin"
+msgstr "Lề trong"
+
+msgctxt "optredlinepage|markpos"
+msgid "Outer margin"
+msgstr "Lề ngoài"
+
+msgctxt "optredlinepage|markpos"
+msgid "Right margin"
+msgstr "Lề phải"
+
+msgctxt "optredlinepage|markpos_label"
+msgid "Mar_k:"
+msgstr "_Dấu:"
+
+msgctxt "opttablepage|dontsplit"
+msgid "_Do not split"
+msgstr "_Không tách"
+
+msgctxt "opttablepage|fixprop"
+msgid "Fi_xed, proportional"
+msgstr "_Cố định, tỷ lệ"
+
+msgctxt "opttablepage|label1"
+msgid "New Table Defaults"
+msgstr "Mặc định cho bảng mới"
+
+msgctxt "opttablepage|label10"
+msgid "Behavior of rows/columns"
+msgstr "Hành vi của hàng/cột"
+
+msgctxt "opttablepage|label11"
+msgid "Changes affect the adjacent area only"
+msgstr "Thay đổi chỉ ảnh hưởng vùng kề bên"
+
+msgctxt "opttablepage|label12"
+msgid "Changes affect the entire table"
+msgstr "Thay đổi ảnh hưởng cả bảng"
+
+msgctxt "opttablepage|label13"
+msgid "Changes affect the table size"
+msgstr "Thay đổi ảnh hưởng kích thước bảng"
+
+msgctxt "opttablepage|label14"
+msgid "Insert cell"
+msgstr "Chèn ô"
+
 msgctxt "opttablepage|label15"
 msgid "Ro_w:"
 msgstr "_Hàng:"
 
+msgctxt "opttablepage|label2"
+msgid "Input in Tables"
+msgstr "Nhập trong bảng"
+
+msgctxt "opttablepage|label3"
+msgid "Keyboard Handling"
+msgstr "Xử lý bàn phím"
+
+msgctxt "opttablepage|label4"
+msgid "Move cells"
+msgstr "Di chuyển ô"
+
 msgctxt "opttablepage|label5"
 msgid "_Row:"
 msgstr "_Hàng:"
+
+msgctxt "opttablepage|numfmtformatting"
+msgid "N_umber format recognition"
+msgstr "Nhận dạng định dạng số"
+
+msgctxt "opttablepage|numformatting"
+msgid "_Number recognition"
+msgstr "_Nhận dạng số"
+
+msgctxt "opttablepage|repeatheader"
+msgid "Re_peat on each page"
+msgstr "_Lặp lại trên mỗi trang"
+
+msgctxt "outlinenumberingpage|extended_tip|style"
+msgid "Select the paragraph style to assign to the selected outline level. Select [None] to skip the outline level."
+msgstr "Chọn kiểu đoạn văn gán cho cấp dàn ý đã chọn. Chọn [None] để bỏ qua cấp dàn ý."
+
+msgctxt "outlinenumberingpage|label3"
+msgid "Paragraph style:"
+msgstr "Kiểu đoạn văn:"
+
+msgctxt "outlinenumberingpage|tooltip_text|style"
+msgid "Select the paragraph style to assign to the selected outline level. Select [None] to skip the outline level."
+msgstr "Chọn kiểu đoạn văn gán cho cấp dàn ý đã chọn. Chọn [None] để bỏ qua cấp dàn ý."
+
+msgctxt "outlinenumbering|OutlineNumberingDialog"
+msgid "Heading Numbering"
+msgstr "Đánh số tiêu đề"
+
+msgctxt "outlinepositionpage|numfollowedby"
+msgid "Followed by:"
+msgstr "Theo sau là:"
+
+msgctxt "pagecolumncontrol|column1"
+msgid "1 Column"
+msgstr "1 cột"
+
+msgctxt "pagecolumncontrol|column1L"
+msgid "1 Column"
+msgstr "1 cột"
+
+msgctxt "pagecolumncontrol|column2"
+msgid "2 Columns"
+msgstr "2 cột"
+
+msgctxt "pagecolumncontrol|column2L"
+msgid "2 Columns"
+msgstr "2 cột"
+
+msgctxt "pagecolumncontrol|column3"
+msgid "3 Columns"
+msgstr "3 cột"
+
+msgctxt "pagecolumncontrol|column3L"
+msgid "3 Columns"
+msgstr "3 cột"
 
 msgctxt "pagecolumncontrol|moreoptions"
 msgid "_More Options"
@@ -356,6 +5328,58 @@ msgctxt "pagecolumncontrol|moreoptions|tooltip_text"
 msgid "More Options"
 msgstr "Thêm tùy chọn"
 
+msgctxt "pagefooterpanel|footertoggle"
+msgid "Enable Footer"
+msgstr "Bật chân trang"
+
+msgctxt "pagefooterpanel|margins"
+msgid "Margins:"
+msgstr "Lề:"
+
+msgctxt "pagefooterpanel|samecontent"
+msgid "Same Content:"
+msgstr "Nội dung giống nhau:"
+
+msgctxt "pageformatpanel|extended tip"
+msgid "Specify the amount of space to leave between the edges of the page and the document text."
+msgstr "Đặt khoảng cách giữa mép trang và văn bản."
+
+msgctxt "pageformatpanel|margin"
+msgid "Margins:"
+msgstr "Lề:"
+
+msgctxt "pageformatpanel|paperheight|tooltip_text"
+msgid "Paper Height"
+msgstr "Chiều cao giấy"
+
+msgctxt "pageformatpanel|papersize|extended tip"
+msgid "Set page size. Use the Width and Height fields to set a custom page size"
+msgstr "Đặt khổ giấy. Dùng ô Chiều rộng và Chiều cao để đặt khổ tùy chỉnh"
+
+msgctxt "pageformatpanel|paperwidth|tooltip_text"
+msgid "Paper Width"
+msgstr "Chiều rộng giấy"
+
+msgctxt "pageheaderpanel|headertoggle"
+msgid "Enable Header"
+msgstr "Bật đầu trang"
+
+msgctxt "pageheaderpanel|margins"
+msgid "Margins:"
+msgstr "Lề:"
+
+msgctxt "pageheaderpanel|samecontent"
+msgid "Same Content:"
+msgstr "Nội dung giống nhau:"
+
+msgctxt "pagemargincontrol|last"
+msgid "Last Custom Value"
+msgstr "Giá trị tự chọn gần nhất"
+
+msgctxt "pagemargincontrol|lastL"
+msgid "Last Custom Value"
+msgstr "Giá trị tự chọn gần nhất"
+
 msgctxt "pagemargincontrol|moreoptions"
 msgid "_More Options"
 msgstr "_Thêm tùy chọn"
@@ -363,6 +5387,30 @@ msgstr "_Thêm tùy chọn"
 msgctxt "pagemargincontrol|moreoptions|tooltip_text"
 msgid "More Options"
 msgstr "Thêm tùy chọn"
+
+msgctxt "pagenumberdlg|PageNumberDialog"
+msgid "Page Number Wizard"
+msgstr "Trình hướng dẫn số trang"
+
+msgctxt "pagenumberdlg|fitintoexistingmarginsCheckbox"
+msgid "Fit into existing margins"
+msgstr "Vừa trong lề hiện có"
+
+msgctxt "pagenumberdlg|pagerangetotalCheckbox"
+msgid "Include page total in page numbering range"
+msgstr "Gồm tổng số trang trong phạm vi đánh số trang"
+
+msgctxt "pagenumberdlg|pagetotalCheckbox"
+msgid "Include page total"
+msgstr "Gồm tổng số trang"
+
+msgctxt "pagenumberdlg|positionCombo"
+msgid "Bottom of page (Footer)"
+msgstr "Cuối trang (chân trang)"
+
+msgctxt "pagenumberdlg|positionCombo"
+msgid "Top of page (Header)"
+msgstr "Đầu trang (đầu trang)"
 
 msgctxt "pagesizecontrol|moreoptions"
 msgid "_More Options"
@@ -372,39 +5420,987 @@ msgctxt "pagesizecontrol|moreoptions|tooltip_text"
 msgid "More Options"
 msgstr "Thêm tùy chọn"
 
+msgctxt "pagestylepanel|lbbitmap|accessible_name"
+msgid "Background Image"
+msgstr "Ảnh nền"
+
+msgctxt "pagestylespanel|columnbox"
+msgid "1 Column"
+msgstr "1 cột"
+
+msgctxt "pagestylespanel|columnbox"
+msgid "2 Columns"
+msgstr "2 cột"
+
+msgctxt "pagestylespanel|columnbox"
+msgid "3 Columns"
+msgstr "3 cột"
+
+msgctxt "pagestylespanel|hatching|accessible_name"
+msgid "Background Hatching"
+msgstr "Gạch mẫu nền"
+
 msgctxt "pagestylespanel|layoutlabel"
 msgid "Layout:"
 msgstr "Bố cục:"
+
+msgctxt "pagestylespanel|second_gradient_color|accessible_name"
+msgid "Second gradient color"
+msgstr "Màu chuyển sắc thứ hai"
+
+msgctxt "picturepage|FT_ANGLEPRESETS"
+msgid "Default _settings:"
+msgstr "_Thiết lập mặc định:"
+
+msgctxt "picturepage|allpages"
+msgid "On all pages"
+msgstr "Trên mọi trang"
+
+msgctxt "picturepage|label16"
+msgid "Image Information"
+msgstr "Thông tin ảnh"
+
+msgctxt "picturepage|leftpages"
+msgid "On left pages"
+msgstr "Trên trang trái"
+
+msgctxt "picturepage|rightpages"
+msgid "On right pages"
+msgstr "Trên trang phải"
+
+msgctxt "printeroptions|pictures"
+msgid "Images and other graphic objects"
+msgstr "Ảnh và các đối tượng đồ họa khác"
+
+msgctxt "printmergedialog|PrintMergeDialog"
+msgid "Your document contains address database fields. Do you want to print a form letter?"
+msgstr "Tài liệu có trường cơ sở dữ liệu địa chỉ. Bạn có muốn in thư mẫu không?"
+
+msgctxt "printmonitordialog|PrintMonitorDialog"
+msgid "Print monitor"
+msgstr "Theo dõi in"
+
+msgctxt "printmonitordialog|PrintMonitorDialog"
+msgid "Save monitor"
+msgstr "Theo dõi lưu"
+
+msgctxt "printmonitordialog|printing"
+msgid "is being prepared for printing on"
+msgstr "đang được chuẩn bị để in trên"
+
+msgctxt "printmonitordialog|saving"
+msgid "is being saved to"
+msgstr "đang được lưu vào"
+
+msgctxt "printoptionspage|inmargins"
+msgid "In margins"
+msgstr "Ở lề"
+
+msgctxt "privateuserpage|countryft"
+msgid "Co_untry/state:"
+msgstr "_Quốc gia/tỉnh bang:"
+
+msgctxt "privateuserpage|eastnameft"
+msgid "First/last _name/initials 2:"
+msgstr "_Họ/tên/tên viết tắt 2:"
+
+msgctxt "privateuserpage|email-atkobject"
+msgid "Email address"
+msgstr "Địa chỉ email"
+
+msgctxt "privateuserpage|homepageft"
+msgid "Homepage/email:"
+msgstr "Trang chủ/email:"
+
+msgctxt "privateuserpage|label1"
+msgid "Private Data"
+msgstr "Dữ liệu riêng"
+
+msgctxt "privateuserpage|mobile-atkobject"
+msgid "Mobile phone number"
+msgstr "Số điện thoại di động"
+
+msgctxt "privateuserpage|phone-atkobject"
+msgid "Phone number"
+msgstr "Số điện thoại"
+
+msgctxt "privateuserpage|phoneft"
+msgid "Phone/mobile:"
+msgstr "Điện thoại/di động:"
+
+msgctxt "privateuserpage|privateuserpage-atkobject"
+msgid "Private data"
+msgstr "Dữ liệu riêng"
+
+msgctxt "privateuserpage|titleft"
+msgid "_Title/profession:"
+msgstr "_Chức danh/nghề nghiệp:"
+
+msgctxt "querycontinuebegindialog|QueryContinueBeginDialog"
+msgid "%PRODUCTNAME Writer has searched to the end of the document."
+msgstr "%PRODUCTNAME Writer đã tìm tới cuối tài liệu."
+
+msgctxt "querycontinuebegindialog|QueryContinueBeginDialog"
+msgid "Continue at the beginning?"
+msgstr "Tiếp tục từ đầu?"
+
+msgctxt "querycontinuebegindialog|QueryContinueBeginDialog"
+msgid "Do you want to continue at the beginning?"
+msgstr "Bạn có muốn tiếp tục từ đầu không?"
+
+msgctxt "querycontinueenddialog|QueryContinueEndDialog"
+msgid "%PRODUCTNAME Writer has searched to the beginning of the document."
+msgstr "%PRODUCTNAME Writer đã tìm tới đầu tài liệu."
+
+msgctxt "querycontinueenddialog|QueryContinueEndDialog"
+msgid "Continue at the end?"
+msgstr "Tiếp tục từ cuối?"
+
+msgctxt "querycontinueenddialog|QueryContinueEndDialog"
+msgid "Do you want to continue at the end?"
+msgstr "Bạn có muốn tiếp tục từ cuối không?"
+
+msgctxt "querydefaultcompatdialog|QueryDefaultCompatDialog"
+msgid "Do you want to change the compatibility options of the default template?"
+msgstr "Bạn có muốn đổi tùy chọn tương thích của mẫu mặc định không?"
+
+msgctxt "querydefaultcompatdialog|QueryDefaultCompatDialog"
+msgid "This will affect all new documents based on the default template."
+msgstr "Việc này sẽ ảnh hưởng mọi tài liệu mới dựa trên mẫu mặc định."
+
+msgctxt "querydefaultcompatdialog|QueryDefaultCompatDialog"
+msgid "Use as default?"
+msgstr "Dùng làm mặc định?"
+
+msgctxt "querysavelabeldialog|QuerySaveLabelDialog"
+msgid "A label already exists with brand \"%1\" and type \"%2\". Replacing it will overwrite its contents."
+msgstr "Đã có nhãn thương hiệu \"%1\" loại \"%2\". Thay thế sẽ ghi đè nội dung."
+
+msgctxt "querysavelabeldialog|QuerySaveLabelDialog"
+msgid "A label named \"%1 / %2\" already exists. Do you want to replace it?"
+msgstr "Đã có nhãn tên \"%1 / %2\". Bạn có muốn thay thế không?"
+
+msgctxt "querysavelabeldialog|QuerySaveLabelDialog"
+msgid "Save label?"
+msgstr "Lưu nhãn?"
+
+msgctxt "quickfindpanel|moresearchoptions|accessible_name"
+msgid "Search Options"
+msgstr "Tùy chọn tìm kiếm"
+
+msgctxt "quickfindpanel|moresearchoptions|tooltip_text"
+msgid "Search Options"
+msgstr "Tùy chọn tìm kiếm"
+
+msgctxt "quickfindpanel|searchdialog|accessible_name"
+msgid "Search with Find and Replace"
+msgstr "Tìm bằng Tìm và thay thế"
+
+msgctxt "quickfindpanel|searchdialog|tooltip_text"
+msgid "Search with Find and Replace"
+msgstr "Tìm bằng Tìm và thay thế"
+
+msgctxt "quickfindpanel|searchoptionsbox|similarity"
+msgid "Similarity"
+msgstr "Độ tương đồng"
 
 msgctxt "readonlymenu|backaslink"
 msgid "As Link"
 msgstr "Dạng liên kết"
 
+msgctxt "readonlymenu|copyfield"
+msgid "Copy _Field Contents..."
+msgstr "_Sao chép nội dung trường..."
+
+msgctxt "readonlymenu|copylink"
+msgid "Copy _Link"
+msgstr "_Sao chép liên kết"
+
+msgctxt "readonlymenu|fullscreen"
+msgid "Leave Full-Screen Mode"
+msgstr "Thoát chế độ toàn màn hình"
+
 msgctxt "readonlymenu|graphicaslink"
 msgid "As Link"
 msgstr "Dạng liên kết"
+
+msgctxt "readonlymenu|imagesoff"
+msgid "Image Off"
+msgstr "Tắt ảnh"
+
+msgctxt "readonlymenu|loadgraphic"
+msgid "Load Image"
+msgstr "Tải ảnh"
+
+msgctxt "readonlymenu|opendoc"
+msgid "Open in New Window"
+msgstr "Mở trong cửa sổ mới"
+
+msgctxt "readonlymenu|reloadframe"
+msgid "Reload Frame"
+msgstr "Tải lại khung"
+
+msgctxt "readonlymenu|savebackground"
+msgid "Save Background..."
+msgstr "Lưu nền..."
+
+msgctxt "readonlymenu|savegraphic"
+msgid "Save Image..."
+msgstr "Lưu ảnh..."
+
+msgctxt "renameentrydialog|RenameEntryDialog"
+msgid "Rename Element"
+msgstr "Đổi tên phần tử"
+
+msgctxt "renameentrydialog|label1"
+msgid "Element Name"
+msgstr "Tên phần tử"
+
+msgctxt "renameobjectdialog|label1"
+msgid "Change Name"
+msgstr "Đổi tên"
+
+msgctxt "renameobjectdialog|label2"
+msgid "New name:"
+msgstr "Tên mới:"
+
+msgctxt "saveashtmldialog|SaveAsHTMLDialog"
+msgid "Save as HTML?"
+msgstr "Lưu thành HTML?"
+
+msgctxt "saveashtmldialog|SaveAsHTMLDialog"
+msgid "The source code can only be displayed if the document is saved in HTML format."
+msgstr "Chỉ hiện được mã nguồn nếu tài liệu được lưu ở định dạng HTML."
+
+msgctxt "saveashtmldialog|SaveAsHTMLDialog"
+msgid "Would you like to save the document as HTML?"
+msgstr "Bạn có muốn lưu tài liệu thành HTML không?"
+
+msgctxt "savelabeldialog|SaveLabelDialog"
+msgid "Save Label Format"
+msgstr "Lưu định dạng nhãn"
+
+msgctxt "savelabeldialog|label2"
+msgid "Brand"
+msgstr "Thương hiệu"
+
+msgctxt "sectionpage|ddelabel"
+msgid "DDE _command"
+msgstr "_Lệnh DDE"
+
+msgctxt "sectionpage|label2"
+msgid "Write Protection"
+msgstr "Chống ghi"
+
+msgctxt "sectionpage|label4"
+msgid "New Section"
+msgstr "Phần mới"
+
+msgctxt "selectaddressdialog|SelectAddressDialog"
+msgid "Select Address List"
+msgstr "Chọn danh sách địa chỉ"
+
+msgctxt "selectaddressdialog|changetable"
+msgid "Change _Table..."
+msgstr "Đổi bảng (_T)..."
+
+msgctxt "selectaddressdialog|desc"
+msgid "Select an address list. Click '%1' to select recipients from a different list. If you do not have an address list you can create one by clicking '%2'."
+msgstr "Chọn một danh sách địa chỉ. Bấm '%1' để chọn người nhận từ danh sách khác. Nếu chưa có danh sách địa chỉ, bạn có thể tạo bằng cách bấm '%2'."
+
+msgctxt "selectaddressdialog|label2"
+msgid "Your recipients are currently selected from:"
+msgstr "Người nhận hiện được chọn từ:"
+
+msgctxt "selectautotextdialog|SelectAutoTextDialog"
+msgid "Select AutoText:"
+msgstr "Chọn văn bản tự động:"
+
+msgctxt "selectautotextdialog|label1"
+msgid "AutoText - Group"
+msgstr "Văn bản tự động - Nhóm"
+
+msgctxt "selectblockdialog|SelectBlockDialog"
+msgid "Select Address Block"
+msgstr "Chọn khối địa chỉ"
+
+msgctxt "selectblockdialog|always"
+msgid "_Always include the country/region"
+msgstr "_Luôn ghi quốc gia/vùng"
+
+msgctxt "selectblockdialog|dependent"
+msgid "Only _include the country/region if it is not:"
+msgstr "_Chỉ ghi quốc gia/vùng nếu không phải:"
+
+msgctxt "selectblockdialog|label1"
+msgid "_Select your preferred address block"
+msgstr "_Chọn khối địa chỉ bạn muốn"
+
+msgctxt "selectblockdialog|label2"
+msgid "Address Block Settings"
+msgstr "Thiết lập khối địa chỉ"
+
+msgctxt "selectblockdialog|never"
+msgid "N_ever include the country/region"
+msgstr "Không bao giờ ghi quốc gia/vùng"
+
+msgctxt "selectindexdialog|SelectIndexDialog"
+msgid "Index Markings"
+msgstr "Đánh dấu chỉ mục"
+
+msgctxt "selecttabledialog|select"
+msgid "The file you have selected contains more than one table. Please select the table containing the address list you want to use."
+msgstr "Tập tin đã chọn có nhiều bảng. Hãy chọn bảng chứa danh sách địa chỉ muốn dùng."
+
+msgctxt "sidebartableedit|align_label"
+msgid "Right spacing:"
+msgstr "Giãn cách phải:"
+
+msgctxt "sidebartableedit|alignmentLB|tooltip_text"
+msgid "Set the alignment options for the selected table."
+msgstr "Đặt tùy chọn căn cho bảng đã chọn."
+
+msgctxt "sidebartableedit|column_width_label"
+msgid "Column width:"
+msgstr "Độ rộng cột:"
+
+msgctxt "sidebartableedit|delete_label"
+msgid "Delete:"
+msgstr "Xóa:"
+
+msgctxt "sidebartableedit|insert_label"
+msgid "Insert:"
+msgstr "Chèn:"
+
+msgctxt "sidebartableedit|leftspace_label"
+msgid "Left spacing:"
+msgstr "Giãn cách trái:"
+
+msgctxt "sidebartableedit|misc_label"
+msgid "Miscellaneous:"
+msgstr "Khác:"
+
+msgctxt "sidebartableedit|row_height_label"
+msgid "Row height:"
+msgstr "Chiều cao hàng:"
+
+msgctxt "sidebartableedit|select_label"
+msgid "Select:"
+msgstr "Chọn:"
+
+msgctxt "sidebartableedit|split_merge_label"
+msgid "Split/Merge:"
+msgstr "Tách/Gộp:"
+
+msgctxt "sidebarwrap|label2"
+msgid "Wrap:"
+msgstr "Bao chữ:"
+
+msgctxt "sidebarwrap|spacingLB|tooltip_text"
+msgid "Set the amount of space between the image and surrounding text"
+msgstr "Đặt khoảng cách giữa ảnh và văn bản xung quanh"
+
+msgctxt "sidebatableedit|leftspace|tooltip_text"
+msgid "Left Spacing"
+msgstr "Giãn cách trái"
+
+msgctxt "sidebatableedit|rightspace|tooltip_text"
+msgid "Right Spacing"
+msgstr "Giãn cách phải"
+
+msgctxt "sortdialog|1"
+msgid "Sort Criteria"
+msgstr "Tiêu chí sắp xếp"
 
 msgctxt "spellmenu|accept"
 msgid "Accept Change"
 msgstr "Chấp nhận thay đổi"
 
+msgctxt "spellmenu|correctmenu"
+msgid "Add selected correction as replacement for incorrect word in AutoCorrect replacement table."
+msgstr "Thêm cách sửa đã chọn làm từ thay thế cho từ sai trong bảng thay thế của Tự sửa."
+
+msgctxt "spellmenu|correctmenu"
+msgid "Always AutoCorrect _to"
+msgstr "_Luôn tự sửa thành"
+
+msgctxt "spellmenu|langselection"
+msgid "Set Language for Selection"
+msgstr "Đặt ngôn ngữ cho vùng chọn"
+
+msgctxt "spellmenu|next"
+msgid "Next Change"
+msgstr "Thay đổi kế tiếp"
+
+msgctxt "spellmenu|prev"
+msgid "Previous Change"
+msgstr "Thay đổi trước"
+
 msgctxt "spellmenu|reject"
 msgid "Reject Change"
 msgstr "Từ chối thay đổi"
+
+msgctxt "statisticsinfopage|label31"
+msgid "OLE objects:"
+msgstr "Đối tượng OLE:"
+
+msgctxt "statisticsinfopage|label32"
+msgid "Paragraphs:"
+msgstr "Đoạn văn:"
+
+msgctxt "statisticsinfopage|label33"
+msgid "Words:"
+msgstr "Từ:"
+
+msgctxt "statisticsinfopage|label34"
+msgid "Characters:"
+msgstr "Ký tự:"
+
+msgctxt "statisticsinfopage|label35"
+msgid "Characters excluding spaces:"
+msgstr "Số ký tự không tính dấu cách:"
+
+msgctxt "statisticsinfopage|label5"
+msgid "Tables:"
+msgstr "Bảng:"
+
+msgctxt "statisticsinfopage|label6"
+msgid "Images:"
+msgstr "Ảnh:"
+
+msgctxt "statisticsinfopage|lineft"
+msgid "Lines:"
+msgstr "Dòng:"
+
+msgctxt "subjectdialog|SubjectDialog"
+msgid "No Subject"
+msgstr "Không có tiêu đề thư"
+
+msgctxt "subjectdialog|textbuffer1"
+msgid "You did not specify a subject for this message."
+msgstr "Bạn chưa nhập tiêu đề cho thư này."
+
+msgctxt "subjectdialog|textbuffer2"
+msgid "If you would like to provide one, please type it now."
+msgstr "Nếu muốn cung cấp, hãy nhập ngay bây giờ."
+
+msgctxt "tablecolumnpage|spaceft"
+msgid "Remaining space:"
+msgstr "Chỗ còn trống:"
+
+msgctxt "tablecolumnpage|width1-atkobject"
+msgid "Column 1 Width"
+msgstr "Độ rộng cột 1"
+
+msgctxt "tablecolumnpage|width2-atkobject"
+msgid "Column 2 Width"
+msgstr "Độ rộng cột 2"
+
+msgctxt "tablecolumnpage|width3-atkobject"
+msgid "Column 3 Width"
+msgstr "Độ rộng cột 3"
+
+msgctxt "tablecolumnpage|width4-atkobject"
+msgid "Column 4 Width"
+msgstr "Độ rộng cột 4"
+
+msgctxt "tablecolumnpage|width5-atkobject"
+msgid "Column 5 Width"
+msgstr "Độ rộng cột 5"
+
+msgctxt "tablecolumnpage|width6-atkobject"
+msgid "Column 6 Width"
+msgstr "Độ rộng cột 6"
+
+msgctxt "tablepreviewdialog|TablePreviewDialog"
+msgid "Mail Merge Recipients"
+msgstr "Người nhận trộn thư"
+
+msgctxt "tablepreviewdialog|description"
+msgid "The list below shows the contents of: %1"
+msgstr "Danh sách dưới đây là nội dung của: %1"
+
+msgctxt "tabletextflowpage|headline"
+msgid "R_epeat header"
+msgstr "Lặp lại tiêu đề"
+
+msgctxt "tabletextflowpage|label38"
+msgid "The first "
+msgstr "Đầu tiên "
+
+msgctxt "tabletextflowpage|label40"
+msgid "Text _orientation"
+msgstr "_Hướng văn bản"
+
+msgctxt "tabletextflowpage|liststore1"
+msgid "Vertical (bottom to top)"
+msgstr "Dọc (dưới lên trên)"
+
+msgctxt "tabletextflowpage|liststore1"
+msgid "Vertical (top to bottom)"
+msgstr "Dọc (trên xuống dưới)"
+
+msgctxt "templatedialog16|TemplateDialog16"
+msgid "List Style"
+msgstr "Kiểu danh sách"
 
 msgctxt "templatedialog2|TemplateDialog2"
 msgid "Paragraph Style"
 msgstr "Kiểu đoạn văn"
 
+msgctxt "templatedialog4|TemplateDialog4"
+msgid "Frame Style"
+msgstr "Kiểu khung"
+
+msgctxt "testmailsettings|TestMailSettings"
+msgid "Test Account Settings"
+msgstr "Kiểm tra thiết lập tài khoản"
+
+msgctxt "testmailsettings|establish"
+msgid "Establish network connection"
+msgstr "Tạo kết nối mạng"
+
+msgctxt "testmailsettings|find"
+msgid "Find outgoing mail server"
+msgstr "Tìm máy chủ thư gửi đi"
+
+msgctxt "testmailsettings|label1"
+msgid "Errors"
+msgstr "Lỗi"
+
+msgctxt "testmailsettings|label8"
+msgid "%PRODUCTNAME is testing the email account settings..."
+msgstr "%PRODUCTNAME đang kiểm tra thiết lập tài khoản email..."
+
+msgctxt "testmailsettings|result1"
+msgid "Successful"
+msgstr "Thành công"
+
+msgctxt "testmailsettings|result2"
+msgid "Failed"
+msgstr "Không thành công"
+
+msgctxt "testmailsettings|textbuffer1"
+msgid "%PRODUCTNAME could not connect to the outgoing mail server. Check your system's settings and the settings in %PRODUCTNAME. Check the server name, the port and the secure connections settings"
+msgstr "%PRODUCTNAME không kết nối được máy chủ thư gửi đi. Hãy kiểm tra thiết lập hệ thống và thiết lập trong %PRODUCTNAME: tên máy chủ, cổng và kết nối bảo mật"
+
+msgctxt "textgridpage|labelFL_DISPLAY"
+msgid "Grid Display"
+msgstr "Hiện lưới"
+
+msgctxt "textgridpage|labelFT_CHARSPERLINE"
+msgid "Characters per line:"
+msgstr "Số ký tự mỗi dòng:"
+
+msgctxt "textgridpage|labelFT_CHARWIDTH"
+msgid "Character _width:"
+msgstr "Độ rộng ký tự (_W):"
+
+msgctxt "textgridpage|labelFT_COLOR"
+msgid "Grid color:"
+msgstr "Màu lưới:"
+
+msgctxt "textgridpage|labelFT_LINESPERPAGE"
+msgid "Lines per page:"
+msgstr "Số dòng mỗi trang:"
+
+msgctxt "textgridpage|labelFT_RUBYSIZE"
+msgid "Max. Ruby text size:"
+msgstr "Cỡ chữ chú âm tối đa:"
+
+msgctxt "textgridpage|labelFT_TEXTSIZE"
+msgid "Max. base text size:"
+msgstr "Cỡ chữ gốc tối đa:"
+
+msgctxt "textgridpage|labelGridLayout"
+msgid "Grid Layout"
+msgstr "Bố cục lưới"
+
+msgctxt "titlepage|CB_RESTART_NUMBERING"
+msgid "Reset page numbering after title pages"
+msgstr "Đặt lại số trang sau các trang tiêu đề"
+
+msgctxt "titlepage|CB_SET_PAGE_NUMBER"
+msgid "Set page number for first title page"
+msgstr "Đặt số trang cho trang tiêu đề đầu tiên"
+
+msgctxt "titlepage|RB_DOCUMENT_START"
+msgid "Document start"
+msgstr "Đầu tài liệu"
+
+msgctxt "titlepage|label6"
+msgid "Number of title pages:"
+msgstr "Số trang tiêu đề:"
+
+msgctxt "titlepage|label7"
+msgid "Place title pages at:"
+msgstr "Đặt trang tiêu đề tại:"
+
+msgctxt "tocdialog|TocDialog"
+msgid "Table of Contents, Index or Bibliography"
+msgstr "Mục lục, chỉ mục hoặc thư mục tham khảo"
+
+msgctxt "tocentriespage|alphadelim"
+msgid "Alphabetical delimiter"
+msgstr "Dấu phân cách chữ cái"
+
+msgctxt "tocentriespage|applytoalllevels"
+msgid "_Apply to all levels"
+msgstr "Áp dụng cho mọi cấp (_A)"
+
+msgctxt "tocentriespage|chapterentry"
+msgid "Number and contents"
+msgstr "Số và nội dung"
+
+msgctxt "tocentriespage|chapterentryft"
+msgid "Heading _info:"
+msgstr "_Thông tin tiêu đề:"
+
+msgctxt "tocentriespage|chapterinfo"
+msgid "_Heading Info"
+msgstr "_Thông tin tiêu đề"
+
+msgctxt "tocentriespage|chapterno|tooltip_text"
+msgid "Insert in the “Structure” to include the heading number or list number of the entry text in the generated index."
+msgstr "Chèn vào “Cấu trúc” để đưa số tiêu đề hoặc số danh sách của văn bản mục vào chỉ mục được tạo."
+
+msgctxt "tocentriespage|commasep"
+msgid "Key separated by commas"
+msgstr "Khóa phân cách bằng dấu phẩy"
+
+msgctxt "tocentriespage|entryoutlinelevel"
+msgid "Enter the number of levels of the heading number or list number to show in the index. For example, select “2” to show the first two levels of the number."
+msgstr "Nhập số cấp của số tiêu đề hoặc số danh sách cần hiện trong chỉ mục. Ví dụ, chọn “2” để hiện hai cấp đầu của số."
+
+msgctxt "tocentriespage|entryoutlinelevelft"
+msgid "Show up to level:"
+msgstr "Hiện tới cấp:"
+
+msgctxt "tocentriespage|entrytext"
+msgid "Entry Text"
+msgstr "Văn bản mục"
+
+msgctxt "tocentriespage|entrytext|tooltip_text"
+msgid "Insert to include the text of the index entries generated from the settings in the “Type“ tab."
+msgstr "Chèn để đưa văn bản của các mục chỉ mục được tạo theo thiết lập ở thẻ “Loại”."
+
+msgctxt "tocentriespage|extended_tip|chapterentry"
+msgid "Select the heading information to include in the index entry."
+msgstr "Chọn thông tin tiêu đề cần đưa vào mục chỉ mục."
+
+msgctxt "tocentriespage|fillcharft"
+msgid "Fill character:"
+msgstr "Ký tự điền:"
+
+msgctxt "tocentriespage|label1"
+msgid "Structure and Formatting"
+msgstr "Cấu trúc và định dạng"
+
+msgctxt "tocentriespage|label13"
+msgid "Sort Keys"
+msgstr "Khóa sắp xếp"
+
+msgctxt "tocentriespage|label4"
+msgid "_Structure:"
+msgstr "_Cấu trúc:"
+
+msgctxt "tocentriespage|mainstyleft"
+msgid "Character style for main entries:"
+msgstr "Kiểu ký tự cho mục chính:"
+
+msgctxt "tocentriespage|numberformat"
+msgid "Number without separator"
+msgstr "Số không có dấu phân cách"
+
+msgctxt "tocentriespage|pageno"
+msgid "Page No."
+msgstr "Số trang"
+
+msgctxt "tocentriespage|reltostyle"
+msgid "Tab position relati_ve to paragraph style indent"
+msgstr "_Vị trí tab tương đối với thụt lề của kiểu đoạn văn"
+
+msgctxt "tocentriespage|sortpos"
+msgid "Document _position"
+msgstr "_Vị trí trong tài liệu"
+
+msgctxt "tocentriespage|tabstop"
+msgid "Tab Stop"
+msgstr "Điểm dừng tab"
+
+msgctxt "tocentriespage|tabstopposft"
+msgid "Tab stop position:"
+msgstr "Vị trí điểm dừng tab:"
+
+msgctxt "tocentriespage|tooltip_text|chapterentry"
+msgid "Select the heading information to include in the index entry."
+msgstr "Chọn thông tin tiêu đề cần đưa vào mục chỉ mục."
+
+msgctxt "tocindexpage|addstylescb"
+msgid "_Additional styles"
+msgstr "_Kiểu bổ sung"
+
+msgctxt "tocindexpage|addstylescb|tooltip_text"
+msgid "Include selected paragraph styles in the index. Click the “Assign Styles” button."
+msgstr "Đưa các kiểu đoạn văn đã chọn vào chỉ mục. Bấm nút “Gán kiểu”."
+
+msgctxt "tocindexpage|brackets"
+msgid "[none]"
+msgstr "[không có]"
+
+msgctxt "tocindexpage|captions"
+msgid "Captions"
+msgstr "Chú thích"
+
+msgctxt "tocindexpage|combinesame"
+msgid "Combine identical entries"
+msgstr "Gộp các mục giống nhau"
+
+msgctxt "tocindexpage|displayft"
+msgid "Display:"
+msgstr "Hiện:"
+
+msgctxt "tocindexpage|extended_tip|fromheadings"
+msgid "Creates the index from all paragraphs that have an outline level equal to or greater than “1”."
+msgstr "Tạo chỉ mục từ mọi đoạn có cấp dàn ý lớn hơn hoặc bằng “1”."
+
+msgctxt "tocindexpage|fromfile"
+msgid "_Concordance file"
+msgstr "_Tập tin đối chiếu"
+
+msgctxt "tocindexpage|fromframes"
+msgid "Te_xt frames"
+msgstr "_Khung văn bản"
+
+msgctxt "tocindexpage|fromheadings|tooltip_text"
+msgid "Creates the index from all paragraphs that have an outline level equal to or greater than “1”."
+msgstr "Tạo chỉ mục từ mọi đoạn có cấp dàn ý lớn hơn hoặc bằng “1”."
+
+msgctxt "tocindexpage|indexmarks"
+msgid "Inde_x entries"
+msgstr "_Mục chỉ mục"
+
+msgctxt "tocindexpage|initcaps"
+msgid "AutoCapitalize entries"
+msgstr "Tự viết hoa mục"
+
+msgctxt "tocindexpage|keyasentry"
+msgid "Keys as separate entries"
+msgstr "Khóa thành mục riêng"
+
+msgctxt "tocindexpage|label1"
+msgid "Create Index or Table of Contents"
+msgstr "Tạo chỉ mục hoặc mục lục"
+
+msgctxt "tocindexpage|label2"
+msgid "Create From"
+msgstr "Tạo từ"
+
+msgctxt "tocindexpage|label3"
+msgid "Type and Title"
+msgstr "Loại và tiêu đề"
+
+msgctxt "tocindexpage|label6"
+msgid "Create From the Following Objects"
+msgstr "Tạo từ các đối tượng sau"
+
+msgctxt "tocindexpage|label7"
+msgid "Formatting of the Entries"
+msgstr "Định dạng mục"
+
+msgctxt "tocindexpage|levelft"
+msgid "Include up to level:"
+msgstr "Gồm tới cấp:"
+
+msgctxt "tocindexpage|level|tooltip_text"
+msgid "Enter the number of outline levels to include in the index."
+msgstr "Nhập số cấp dàn ý đưa vào chỉ mục."
+
+msgctxt "tocindexpage|liststore1"
+msgid "Alphabetical Index"
+msgstr "Chỉ mục chữ cái"
+
+msgctxt "tocindexpage|liststore1"
+msgid "Bibliography"
+msgstr "Thư mục tham khảo"
+
+msgctxt "tocindexpage|liststore1"
+msgid "Index of Tables"
+msgstr "Chỉ mục bảng"
+
 msgctxt "tocindexpage|liststore1"
 msgid "Table of Contents"
 msgstr "Mục lục"
+
+msgctxt "tocindexpage|liststore1"
+msgid "Table of Figures"
+msgstr "Danh mục hình"
+
+msgctxt "tocindexpage|liststore1"
+msgid "Table of Objects"
+msgstr "Danh mục đối tượng"
+
+msgctxt "tocindexpage|liststore1"
+msgid "User-Defined Index"
+msgstr "Chỉ mục do người dùng định nghĩa"
+
+msgctxt "tocindexpage|mainstyleft2"
+msgid "For:"
+msgstr "Cho:"
+
+msgctxt "tocindexpage|mainstyleft5"
+msgid "Key type:"
+msgstr "Loại khóa:"
+
+msgctxt "tocindexpage|mainstyleft9"
+msgid "_Brackets:"
+msgstr "_Ngoặc:"
+
+msgctxt "tocindexpage|numberentries"
+msgid "_Number entries"
+msgstr "Đánh số mục (_N)"
+
+msgctxt "tocindexpage|objnames"
+msgid "Object names"
+msgstr "Tên đối tượng"
+
+msgctxt "tocindexpage|readonly"
+msgid "Protected against manual changes"
+msgstr "Được bảo vệ khỏi thay đổi thủ công"
+
+msgctxt "tocindexpage|scope"
+msgid "Entire document"
+msgstr "Cả tài liệu"
+
+msgctxt "tocindexpage|styles"
+msgid "Assign styles..."
+msgstr "Gán kiểu..."
+
+msgctxt "tocindexpage|tooltip_text|indexmarks"
+msgid "Choose this option to include any index entries inserted in the document for the selected index “Type”."
+msgstr "Chọn tùy chọn này để đưa mọi mục chỉ mục đã chèn trong tài liệu cho “Loại” chỉ mục đã chọn."
+
+msgctxt "tocindexpage|usedash"
+msgid "Combine with -"
+msgstr "Gộp bằng -"
+
+msgctxt "tocindexpage|useff"
+msgid "Combine identical entries with f. or _ff."
+msgstr "_Gộp các mục giống nhau bằng f. hoặc ff."
+
+msgctxt "tocindexpage|uselevel"
+msgid "Use outline level"
+msgstr "Dùng cấp dàn ý"
+
+msgctxt "tocindexpage|uselevel|tooltip_text"
+msgid "Assign index level according to the outline level of the heading immediately prior to the object."
+msgstr "Gán cấp chỉ mục theo cấp dàn ý của tiêu đề ngay trước đối tượng."
+
+msgctxt "tocindexpage|useparastyle"
+msgid "Create from additional paragraph style"
+msgstr "Tạo từ kiểu đoạn văn bổ sung"
+
+msgctxt "tocstylespage|label1"
+msgid "_Levels"
+msgstr "_Cấp"
 
 msgctxt "tocstylespage|label2"
 msgid "Paragraph _Styles"
 msgstr "_Các kiểu đoạn văn"
 
+msgctxt "tocstylespage|labelGrid"
+msgid "Assignment"
+msgstr "Phép gán"
+
+msgctxt "tokenwidget|right"
+msgid "Scroll right"
+msgstr "Cuộn sang phải"
+
+msgctxt "tokenwidget|right|tooltip_text"
+msgid "Scroll right"
+msgstr "Cuộn sang phải"
+
 msgctxt "viewoptionspage|measureunitlabel"
 msgid "Measurement unit:"
 msgstr "Đơn vị đo:"
+
+msgctxt "warndatasourcedialog|WarnDataSourceDialog"
+msgid "Data Source Not Found"
+msgstr "Không tìm thấy nguồn dữ liệu"
+
+msgctxt "warndatasourcedialog|WarnDataSourceDialog"
+msgid "The connection to the data source could not be established. Please check the connection settings."
+msgstr "Không kết nối được nguồn dữ liệu. Hãy kiểm tra thiết lập kết nối."
+
+msgctxt "warndatasourcedialog|WarnDataSourceDialog"
+msgid "The data source “%1” was not found."
+msgstr "Không tìm thấy nguồn dữ liệu “%1”."
+
+msgctxt "warndatasourcedialog|check"
+msgid "Check Connection Settings..."
+msgstr "Kiểm tra thiết lập kết nối..."
+
+msgctxt "warnemaildialog|WarnEmailDialog"
+msgid "Emails could not be sent"
+msgstr "Không gửi được email"
+
+msgctxt "warnemaildialog|WarnEmailDialog"
+msgid "The following error occurred:"
+msgstr "Đã xảy ra lỗi sau:"
+
+msgctxt "warnhiddensectiondialog|WarnHiddenSectionDialog"
+msgid "Delete hidden section(s)?"
+msgstr "Xóa phần bị ẩn?"
+
+msgctxt "warnhiddensectiondialog|WarnHiddenSectionDialog"
+msgid "There are hidden sections in the deleted area."
+msgstr "Vùng bị xóa có phần bị ẩn."
+
+msgctxt "warnhiddensectiondialog|WarnHiddenSectionDialog"
+msgid "Would you like to delete the hidden section(s)?"
+msgstr "Bạn có muốn xóa các phần bị ẩn không?"
+
+msgctxt "wordcount|cjkcharsft"
+msgid "Asian characters and Korean words"
+msgstr "Ký tự Á Đông và từ tiếng Hàn"
+
+msgctxt "wordcount|label_cursor"
+msgid "Words before/after cursor"
+msgstr "Từ trước/sau con trỏ"
+
+msgctxt "wordcount|standardizedpages"
+msgid "Standardized pages"
+msgstr "Trang chuẩn"
+
+msgctxt "wrappage|anchoronly"
+msgid "_First paragraph"
+msgstr "Đoạn đầu tiên (_F)"
+
+msgctxt "wrappage|none"
+msgid "_Wrap Off"
+msgstr "_Không bao chữ"
+
+msgctxt "wrappage|outside"
+msgid "Allow overlap"
+msgstr "Cho phép chồng lên nhau"
+
+msgctxt "wrappage|outside"
+msgid "Outside only"
+msgstr "Chỉ bên ngoài"
+
+msgctxt "wrappage|transparent"
+msgid "In bac_kground"
+msgstr "Ở nền (_K)"
+
+msgctxt "zoomdialog|zoomcustom"
+msgid "Custom: "
+msgstr "Tùy chỉnh: "
+
+msgctxt "zoomdialog|zoomlatest"
+msgid "Use last document setting"
+msgstr "Dùng thiết lập tài liệu gần nhất"
+
+msgctxt "zoomdialog|zoompreferred"
+msgid "Use preferred values"
+msgstr "Dùng giá trị ưu tiên"
 

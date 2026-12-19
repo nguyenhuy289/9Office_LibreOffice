@@ -16,6 +16,46 @@ msgctxt "RID_ATTR_NAMES"
 msgid "Character scaling"
 msgstr "Co giãn ký tự"
 
+msgctxt "RID_ATTR_NAMES"
+msgid "Don’t split at beginning of paragraph"
+msgstr "Không tách ở đầu đoạn"
+
+msgctxt "RID_ATTR_NAMES"
+msgid "Don’t split at end of paragraph"
+msgstr "Không tách ở cuối đoạn"
+
+msgctxt "RID_ATTR_NAMES"
+msgid "Don’t split paragraph"
+msgstr "Không tách đoạn"
+
+msgctxt "RID_ATTR_NAMES"
+msgid "Page line-spacing"
+msgstr "Giãn dòng theo trang"
+
+msgctxt "RID_ATTR_NAMES"
+msgid "Paragraph indent"
+msgstr "Thụt lề đoạn"
+
+msgctxt "RID_GALLERYSTR_THEME_DIAGRAMS"
+msgid "Diagrams"
+msgstr "Sơ đồ"
+
+msgctxt "RID_GALLERYSTR_THEME_ENVIRONMENT"
+msgid "Environment"
+msgstr "Môi trường"
+
+msgctxt "RID_GALLERYSTR_THEME_FINANCE"
+msgid "Finance"
+msgstr "Tài chính"
+
+msgctxt "RID_GALLERYSTR_THEME_TRANSPORT"
+msgid "Transport"
+msgstr "Vận chuyển"
+
+msgctxt "RID_GALLERYSTR_THEME_TXTSHAPES"
+msgid "Textshapes"
+msgstr "Hình chữ"
+
 msgctxt "RID_RSC_SQL_INTERNATIONAL"
 msgid "AVG"
 msgstr "TB"
@@ -32,9 +72,89 @@ msgctxt "RID_RSC_SQL_INTERNATIONAL"
 msgid "Collect"
 msgstr "Thu thập"
 
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "EMPTY"
+msgstr "TRỐNG"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "Every"
+msgstr "Mỗi"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "Fusion"
+msgstr "Hòa trộn"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "IS"
+msgstr "LÀ"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "LIKE"
+msgstr "GIỐNG"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "STDDEV_POP"
+msgstr "STDDEV_POP"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "STDDEV_SAMP"
+msgstr "STDDEV_SAMP"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "Some"
+msgstr "Một số"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "VAR_POP"
+msgstr "VAR_POP"
+
+msgctxt "RID_RSC_SQL_INTERNATIONAL"
+msgid "VAR_SAMP"
+msgstr "VAR_SAMP"
+
 msgctxt "RID_STR_ATTRIBUTE"
 msgid "Attribute"
 msgstr "Thuộc tính"
+
+msgctxt "RID_STR_DATE_AND_TIME"
+msgid "Date and Time Field"
+msgstr "Trường ngày và giờ"
+
+msgctxt "RID_STR_METHOD_GET"
+msgid "Get"
+msgstr "Get"
+
+msgctxt "RID_STR_METHOD_POST"
+msgid "Post"
+msgstr "Post"
+
+msgctxt "RID_STR_METHOD_PUT"
+msgid "Put"
+msgstr "Put"
+
+msgctxt "RID_STR_QRY_REMOVE_BINDING"
+msgid "Deleting the binding '$BINDINGNAME' affects all controls currently bound to this binding.\n\nDo you really want to delete this binding?"
+msgstr "Xóa liên kết '$BINDINGNAME' sẽ ảnh hưởng tới mọi điều khiển đang gắn với liên kết này.\n\nBạn có thật sự muốn xóa liên kết này không?"
+
+msgctxt "RID_STR_QRY_REMOVE_ELEMENT"
+msgid "Deleting the element '$ELEMENTNAME' affects all controls currently bound to this element.\nDo you really want to delete this element?"
+msgstr "Xóa phần tử '$ELEMENTNAME' sẽ ảnh hưởng tới mọi điều khiển đang gắn với phần tử này.\nBạn có thật sự muốn xóa phần tử này không?"
+
+msgctxt "RID_STR_QRY_REMOVE_INSTANCE"
+msgid "Deleting the instance '$INSTANCENAME' affects all controls currently bound to this instance.\nDo you really want to delete this instance?"
+msgstr "Xóa thể hiện '$INSTANCENAME' sẽ ảnh hưởng tới mọi điều khiển đang gắn với thể hiện này.\nBạn có thật sự muốn xóa thể hiện này không?"
+
+msgctxt "RID_STR_QRY_REMOVE_MODEL"
+msgid "Deleting the model '$MODELNAME' affects all controls currently bound to this model.\nDo you really want to delete this model?"
+msgstr "Xóa mô hình '$MODELNAME' sẽ ảnh hưởng tới mọi điều khiển đang gắn với mô hình này.\nBạn có thật sự muốn xóa mô hình này không?"
+
+msgctxt "RID_STR_QRY_REMOVE_SUBMISSION"
+msgid "Deleting the submission '$SUBMISSIONNAME' affects all controls currently bound to this submission.\n\nDo you really want to delete this submission?"
+msgstr "Xóa lần gửi '$SUBMISSIONNAME' sẽ ảnh hưởng tới mọi điều khiển đang gắn với lần gửi này.\n\nBạn có thật sự muốn xóa lần gửi này không?"
+
+msgctxt "RID_STR_REPLACE_INST"
+msgid "Instance"
+msgstr "Thể hiện"
 
 msgctxt "RID_SUBSETMAP"
 msgid "Odia"
@@ -56,6 +176,78 @@ msgctxt "RID_SVXITEMS_BRUSH_CHAR"
 msgid "Character highlighting color"
 msgstr "Màu tô sáng ký tự"
 
+msgctxt "RID_SVXITEMS_ROTATE_MODE_BOTTOM"
+msgid "From lower cell edge"
+msgstr "Từ cạnh dưới ô"
+
+msgctxt "RID_SVXITEMS_ROTATE_MODE_CENTER"
+msgid "From vertical middle cell"
+msgstr "Từ giữa ô theo chiều dọc"
+
+msgctxt "RID_SVXITEMS_ROTATE_MODE_STANDARD"
+msgid "Rotation only within cell"
+msgstr "Chỉ xoay trong ô"
+
+msgctxt "RID_SVXITEMS_ROTATE_MODE_TOP"
+msgid "From upper cell edge"
+msgstr "Từ cạnh trên ô"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Extra Large (%1)"
+msgstr "Rất lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Extra Small (%1)"
+msgstr "Rất nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Large (%1)"
+msgstr "Lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Medium (%1)"
+msgstr "Vừa (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Medium Large (%1)"
+msgstr "Hơi lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Small (%1)"
+msgstr "Nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_CM"
+msgid "Small Medium (%1)"
+msgstr "Hơi nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Extra Large (1″)"
+msgstr "Rất lớn (1″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Extra Small (1/16″)"
+msgstr "Rất nhỏ (1/16″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Large (3/4″)"
+msgstr "Lớn (3/4″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Medium (3/8″)"
+msgstr "Vừa (3/8″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Medium Large (1/2″)"
+msgstr "Hơi lớn (1/2″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Small (1/8″)"
+msgstr "Nhỏ (1/8″)"
+
+msgctxt "RID_SVXSTRARY_MARGINS_INCH"
+msgid "Small Medium (1/4″)"
+msgstr "Hơi nhỏ (1/4″)"
+
 msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
 msgid "1st, 2nd, 3rd, ..."
 msgstr "1st, 2nd, 3rd, ..."
@@ -67,6 +259,114 @@ msgstr "A, .., AA, .., AAA, ..."
 msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
 msgid "Bullet"
 msgstr "Dấu đầu dòng"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "First, Second, Third, ..."
+msgstr "Thứ nhất, Thứ hai, Thứ ba, ..."
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "I, II, III, ..."
+msgstr "I, II, III, ..."
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "Linked graphics"
+msgstr "Ảnh liên kết"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "Native Numbering"
+msgstr "Đánh số bản địa"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "One, Two, Three, ..."
+msgstr "Một, Hai, Ba, ..."
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "a, .., aa, .., aaa, ..."
+msgstr "a, .., aa, .., aaa, ..."
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "i, ii, iii, ..."
+msgstr "i, ii, iii, ..."
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "Α, Β, Γ, ... (Greek)"
+msgstr "Α, Β, Γ, ... (Hy Lạp)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "α, β, γ, ... (Greek)"
+msgstr "α, β, γ, ... (Hy Lạp)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Аб, ... (Bulgarian)"
+msgstr "А, Б, .., Аа, Аб, ... (Bulgaria)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Аб, ... (Russian)"
+msgstr "А, Б, .., Аа, Аб, ... (Nga)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Аб, ... (Serbian)"
+msgstr "А, Б, .., Аа, Аб, ... (Serbia)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Аб, ... (Ukrainian)"
+msgstr "А, Б, .., Аа, Аб, ... (Ukraina)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Бб, ... (Bulgarian)"
+msgstr "А, Б, .., Аа, Бб, ... (Bulgaria)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Бб, ... (Russian)"
+msgstr "А, Б, .., Аа, Бб, ... (Nga)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Бб, ... (Serbian)"
+msgstr "А, Б, .., Аа, Бб, ... (Serbia)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "А, Б, .., Аа, Бб, ... (Ukrainian)"
+msgstr "А, Б, .., Аа, Бб, ... (Ukraina)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, аб, ... (Bulgarian)"
+msgstr "а, б, .., аа, аб, ... (Bulgaria)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, аб, ... (Russian)"
+msgstr "а, б, .., аа, аб, ... (Nga)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, аб, ... (Serbian)"
+msgstr "а, б, .., аа, аб, ... (Serbia)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, аб, ... (Ukrainian)"
+msgstr "а, б, .., аа, аб, ... (Ukraina)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, бб, ... (Bulgarian)"
+msgstr "а, б, .., аа, бб, ... (Bulgaria)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, бб, ... (Russian)"
+msgstr "а, б, .., аа, бб, ... (Nga)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, бб, ... (Serbian)"
+msgstr "а, б, .., аа, бб, ... (Serbia)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "а, б, .., аа, бб, ... (Ukrainian)"
+msgstr "а, б, .., аа, бб, ... (Ukraina)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "١, ٢, ٣, ٤, ... (Arabic)"
+msgstr "١, ٢, ٣, ٤, ... (Ả Rập)"
+
+msgctxt "RID_SVXSTRARY_NUMBERINGTYPE"
+msgid "۱, ۲, ۳, ۴, ... (Farsi)"
+msgstr "۱, ۲, ۳, ۴, ... (Ba Tư)"
 
 msgctxt "RID_SVXSTRARY_PAPERSIZE_DRAW"
 msgid "User"
@@ -84,9 +384,77 @@ msgctxt "RID_SVXSTRARY_PAPERSIZE_STD"
 msgid "User"
 msgstr "Người dùng"
 
+msgctxt "RID_SVXSTRARY_SAMECONTENT"
+msgid "First, Left and Right Pages"
+msgstr "Trang đầu, trang trái và phải"
+
+msgctxt "RID_SVXSTRARY_SAMECONTENT"
+msgid "Left and Right Pages"
+msgstr "Trang trái và phải"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Extra Large (%1)"
+msgstr "Rất lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Extra Small (%1)"
+msgstr "Rất nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Large (%1)"
+msgstr "Lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Medium (%1)"
+msgstr "Vừa (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Medium Large (%1)"
+msgstr "Hơi lớn (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Small (%1)"
+msgstr "Nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_CM"
+msgid "Small Medium (%1)"
+msgstr "Hơi nhỏ (%1)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Extra Large (1″)"
+msgstr "Rất lớn (1″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Extra Small (1/16″)"
+msgstr "Rất nhỏ (1/16″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Large (3/4″)"
+msgstr "Lớn (3/4″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Medium (3/8″)"
+msgstr "Vừa (3/8″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Medium Large (1/2″)"
+msgstr "Hơi lớn (1/2″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Small (1/8″)"
+msgstr "Nhỏ (1/8″)"
+
+msgctxt "RID_SVXSTRARY_SPACING_INCH"
+msgid "Small Medium (1/4″)"
+msgstr "Hơi nhỏ (1/4″)"
+
 msgctxt "RID_SVXSTR_BMP0"
 msgid "Empty"
 msgstr "Trống"
+
+msgctxt "RID_SVXSTR_BMP1"
+msgid "Painted White"
+msgstr "Sơn trắng"
 
 msgctxt "RID_SVXSTR_BMP10"
 msgid "Colorful Pebbles"
@@ -96,13 +464,41 @@ msgctxt "RID_SVXSTR_BMP11"
 msgid "Coffee Beans"
 msgstr "Hạt cà phê"
 
+msgctxt "RID_SVXSTR_BMP12"
+msgid "Little Clouds"
+msgstr "Mây nhỏ"
+
 msgctxt "RID_SVXSTR_BMP13"
 msgid "Bathroom Tiles"
 msgstr "Gạch lát phòng tắm"
 
+msgctxt "RID_SVXSTR_BMP14"
+msgid "Wall of Rock"
+msgstr "Vách đá"
+
+msgctxt "RID_SVXSTR_BMP15"
+msgid "Zebra"
+msgstr "Ngựa vằn"
+
 msgctxt "RID_SVXSTR_BMP16"
 msgid "Color Stripes"
 msgstr "Sọc màu"
+
+msgctxt "RID_SVXSTR_BMP17"
+msgid "Gravel"
+msgstr "Sỏi"
+
+msgctxt "RID_SVXSTR_BMP18"
+msgid "Parchment Studio"
+msgstr "Giấy da studio"
+
+msgctxt "RID_SVXSTR_BMP19"
+msgid "Night Sky"
+msgstr "Bầu trời đêm"
+
+msgctxt "RID_SVXSTR_BMP2"
+msgid "Paper Texture"
+msgstr "Giấy vân"
 
 msgctxt "RID_SVXSTR_BMP22"
 msgid "5 Percent"
@@ -136,6 +532,10 @@ msgctxt "RID_SVXSTR_BMP29"
 msgid "60 Percent"
 msgstr "60 phần trăm"
 
+msgctxt "RID_SVXSTR_BMP3"
+msgid "Paper Crumpled"
+msgstr "Giấy nhàu"
+
 msgctxt "RID_SVXSTR_BMP30"
 msgid "70 Percent"
 msgstr "70 phần trăm"
@@ -152,6 +552,14 @@ msgctxt "RID_SVXSTR_BMP33"
 msgid "90 Percent"
 msgstr "90 phần trăm"
 
+msgctxt "RID_SVXSTR_BMP34"
+msgid "Light Downward Diagonal"
+msgstr "Chéo xuống nhạt"
+
+msgctxt "RID_SVXSTR_BMP35"
+msgid "Light Upward Diagonal"
+msgstr "Chéo lên nhạt"
+
 msgctxt "RID_SVXSTR_BMP36"
 msgid "Dark Downward Diagonal"
 msgstr "Chéo xuống đậm"
@@ -159,6 +567,34 @@ msgstr "Chéo xuống đậm"
 msgctxt "RID_SVXSTR_BMP37"
 msgid "Dark Upward Diagonal"
 msgstr "Chéo lên đậm"
+
+msgctxt "RID_SVXSTR_BMP38"
+msgid "Wide Downward Diagonal"
+msgstr "Chéo xuống rộng"
+
+msgctxt "RID_SVXSTR_BMP39"
+msgid "Wide Upward Diagonal"
+msgstr "Chéo lên rộng"
+
+msgctxt "RID_SVXSTR_BMP4"
+msgid "Paper Graph"
+msgstr "Giấy kẻ ô"
+
+msgctxt "RID_SVXSTR_BMP40"
+msgid "Light Vertical"
+msgstr "Dọc nhạt"
+
+msgctxt "RID_SVXSTR_BMP41"
+msgid "Light Horizontal"
+msgstr "Ngang nhạt"
+
+msgctxt "RID_SVXSTR_BMP42"
+msgid "Narrow Vertical"
+msgstr "Dọc hẹp"
+
+msgctxt "RID_SVXSTR_BMP43"
+msgid "Narrow Horizontal"
+msgstr "Ngang hẹp"
 
 msgctxt "RID_SVXSTR_BMP44"
 msgid "Dark Vertical"
@@ -172,9 +608,113 @@ msgctxt "RID_SVXSTR_BMP46"
 msgid "Dashed Downward Diagonal"
 msgstr "Chéo xuống nét đứt"
 
+msgctxt "RID_SVXSTR_BMP47"
+msgid "Dashed Upward Diagonal"
+msgstr "Chéo lên nét đứt"
+
 msgctxt "RID_SVXSTR_BMP48"
 msgid "Dashed Horizontal"
 msgstr "Ngang nét đứt"
+
+msgctxt "RID_SVXSTR_BMP49"
+msgid "Dashed Vertical"
+msgstr "Dọc nét đứt"
+
+msgctxt "RID_SVXSTR_BMP5"
+msgid "Parchment Paper"
+msgstr "Giấy da"
+
+msgctxt "RID_SVXSTR_BMP50"
+msgid "Small Confetti"
+msgstr "Hoa giấy nhỏ"
+
+msgctxt "RID_SVXSTR_BMP51"
+msgid "Large Confetti"
+msgstr "Hoa giấy lớn"
+
+msgctxt "RID_SVXSTR_BMP52"
+msgid "Zig Zag"
+msgstr "Zíc zắc"
+
+msgctxt "RID_SVXSTR_BMP54"
+msgid "Diagonal Brick"
+msgstr "Gạch chéo"
+
+msgctxt "RID_SVXSTR_BMP55"
+msgid "Horizontal Brick"
+msgstr "Gạch ngang"
+
+msgctxt "RID_SVXSTR_BMP56"
+msgid "Weave"
+msgstr "Đan"
+
+msgctxt "RID_SVXSTR_BMP57"
+msgid "Plaid"
+msgstr "Kẻ ô len"
+
+msgctxt "RID_SVXSTR_BMP58"
+msgid "Divot"
+msgstr "Lõm"
+
+msgctxt "RID_SVXSTR_BMP59"
+msgid "Dotted Grid"
+msgstr "Lưới chấm"
+
+msgctxt "RID_SVXSTR_BMP6"
+msgid "Fence"
+msgstr "Hàng rào"
+
+msgctxt "RID_SVXSTR_BMP60"
+msgid "Dotted Diamond"
+msgstr "Hình thoi chấm"
+
+msgctxt "RID_SVXSTR_BMP61"
+msgid "Shingle"
+msgstr "Ngói"
+
+msgctxt "RID_SVXSTR_BMP62"
+msgid "Trellis"
+msgstr "Giàn mắt cáo"
+
+msgctxt "RID_SVXSTR_BMP64"
+msgid "Small Grid"
+msgstr "Lưới nhỏ"
+
+msgctxt "RID_SVXSTR_BMP65"
+msgid "Large Grid"
+msgstr "Lưới lớn"
+
+msgctxt "RID_SVXSTR_BMP66"
+msgid "Small Checker Board"
+msgstr "Bàn cờ nhỏ"
+
+msgctxt "RID_SVXSTR_BMP67"
+msgid "Large Checker Board"
+msgstr "Bàn cờ lớn"
+
+msgctxt "RID_SVXSTR_BMP68"
+msgid "Outlined Diamond"
+msgstr "Hình thoi viền"
+
+msgctxt "RID_SVXSTR_BMP69"
+msgid "Solid Diamond"
+msgstr "Hình thoi đặc"
+
+msgctxt "RID_SVXSTR_BMP7"
+msgid "Wooden Board"
+msgstr "Tấm gỗ"
+
+msgctxt "RID_SVXSTR_BMP72"
+msgid "Downward Diagonal"
+msgstr "Chéo xuống"
+
+msgctxt "RID_SVXSTR_BMP73"
+msgid "Upward Diagonal"
+msgstr "Chéo lên"
+
+msgctxt "RID_SVXSTR_BMP75"
+msgid "Diagonal Cross"
+msgstr "Chữ thập chéo"
 
 msgctxt "RID_SVXSTR_BMP76"
 msgid "Dashed Dotted"
@@ -184,6 +724,18 @@ msgctxt "RID_SVXSTR_BMP77"
 msgid "Dashed Dotted Upward Diagonal"
 msgstr "Chéo lên gạch chấm"
 
+msgctxt "RID_SVXSTR_BMP78"
+msgid "Solid Dotted"
+msgstr "Chấm đặc"
+
+msgctxt "RID_SVXSTR_BMP79"
+msgid "Kraft Paper"
+msgstr "Giấy kraft"
+
+msgctxt "RID_SVXSTR_BMP8"
+msgid "Maple Leaves"
+msgstr "Lá phong"
+
 msgctxt "RID_SVXSTR_BMP80"
 msgid "Concrete"
 msgstr "Bê tông"
@@ -192,21 +744,105 @@ msgctxt "RID_SVXSTR_BMP81"
 msgid "Brick Wall"
 msgstr "Tường gạch"
 
+msgctxt "RID_SVXSTR_BMP82"
+msgid "Stone Wall"
+msgstr "Tường đá"
+
+msgctxt "RID_SVXSTR_BMP83"
+msgid "Floral"
+msgstr "Hoa lá"
+
+msgctxt "RID_SVXSTR_BMP85"
+msgid "Ice light"
+msgstr "Băng nhạt"
+
+msgctxt "RID_SVXSTR_BMP86"
+msgid "Marble"
+msgstr "Đá cẩm thạch"
+
+msgctxt "RID_SVXSTR_BMP87"
+msgid "Sand light"
+msgstr "Cát nhạt"
+
+msgctxt "RID_SVXSTR_BMP88"
+msgid "Stone"
+msgstr "Đá"
+
+msgctxt "RID_SVXSTR_BMP89"
+msgid "White Diffusion"
+msgstr "Khuếch tán trắng"
+
+msgctxt "RID_SVXSTR_BMP9"
+msgid "Lawn"
+msgstr "Bãi cỏ"
+
 msgctxt "RID_SVXSTR_BMP91"
 msgid "Cardboard"
 msgstr "Bìa các-tông"
+
+msgctxt "RID_SVXSTR_BMP92"
+msgid "Studio"
+msgstr "Studio"
 
 msgctxt "RID_SVXSTR_BY_AUTHOR"
 msgid "By author"
 msgstr "Theo tác giả"
 
+msgctxt "RID_SVXSTR_CHARFONTNAME_NOTAVAILABLE"
+msgid "Font Name. The current font is not available and will be substituted."
+msgstr "Tên phông. Phông hiện tại không có sẵn và sẽ được thay thế."
+
 msgctxt "RID_SVXSTR_COLOR_LIBRE_BLUE_ACCENT"
 msgid "Blue Accent"
 msgstr "Nhấn lam"
 
+msgctxt "RID_SVXSTR_COLOR_LIBRE_GREEN_1"
+msgid "Green 1 (%PRODUCTNAME Main Color)"
+msgstr "Lục 1 (màu chính của %PRODUCTNAME)"
+
+msgctxt "RID_SVXSTR_COLOR_LIBRE_GREEN_ACCENT"
+msgid "Green Accent"
+msgstr "Nhấn lục"
+
+msgctxt "RID_SVXSTR_COLOR_LIBRE_ORANGE_ACCENT"
+msgid "Orange Accent"
+msgstr "Nhấn cam"
+
+msgctxt "RID_SVXSTR_COLOR_LIBRE_PURPLE_ACCENT"
+msgid "Purple Accent"
+msgstr "Nhấn tím"
+
+msgctxt "RID_SVXSTR_COLOR_LIBRE_YELLOW_ACCENT"
+msgid "Yellow Accent"
+msgstr "Nhấn vàng"
+
 msgctxt "RID_SVXSTR_COLOR_PALETTE_CHARTPALETTES"
 msgid "Chart Palettes"
 msgstr "Bảng màu đồ thị"
+
+msgctxt "RID_SVXSTR_COLOR_PALETTE_FREECOLOURHLC"
+msgid "Freecolour HLC"
+msgstr "Freecolour HLC"
+
+msgctxt "RID_SVXSTR_COLOR_PALETTE_MATERIAL"
+msgid "Material"
+msgstr "Chất liệu"
+
+msgctxt "RID_SVXSTR_COLOR_PALETTE_TONAL"
+msgid "Tonal"
+msgstr "Tông màu"
+
+msgctxt "RID_SVXSTR_DASH1"
+msgid "Long Dot"
+msgstr "Chấm dài"
+
+msgctxt "RID_SVXSTR_DASH10"
+msgid "Fine Dotted"
+msgstr "Chấm mảnh"
+
+msgctxt "RID_SVXSTR_DASH11"
+msgid "Ultrafine Dashed"
+msgstr "Gạch siêu mảnh"
 
 msgctxt "RID_SVXSTR_DASH12"
 msgid "Fine Dashed"
@@ -220,17 +856,37 @@ msgctxt "RID_SVXSTR_DASH14"
 msgid "Dashed"
 msgstr "Nét đứt"
 
+msgctxt "RID_SVXSTR_DASH15"
+msgid "Sparse Dash"
+msgstr "Gạch thưa"
+
 msgctxt "RID_SVXSTR_DASH16"
 msgid "3 Dashes 3 Dots"
 msgstr "3 gạch 3 chấm"
+
+msgctxt "RID_SVXSTR_DASH17"
+msgid "Ultrafine 2 Dots 3 Dashes"
+msgstr "Siêu mảnh 2 chấm 3 gạch"
 
 msgctxt "RID_SVXSTR_DASH18"
 msgid "2 Dots 1 Dash"
 msgstr "2 chấm 1 gạch"
 
+msgctxt "RID_SVXSTR_DASH19"
+msgid "Line with Fine Dots"
+msgstr "Đường chấm mảnh"
+
+msgctxt "RID_SVXSTR_DASH2"
+msgid "Dot (Rounded)"
+msgstr "Chấm (bo tròn)"
+
 msgctxt "RID_SVXSTR_DASH20"
 msgid "Dash Dot"
 msgstr "Gạch chấm"
+
+msgctxt "RID_SVXSTR_DASH21"
+msgid "Long Dot (Rounded)"
+msgstr "Chấm dài (bo tròn)"
 
 msgctxt "RID_SVXSTR_DASH22"
 msgid "Dash Dot Dot"
@@ -240,21 +896,141 @@ msgctxt "RID_SVXSTR_DASH23"
 msgid "Dash (Rounded)"
 msgstr "Gạch (bo tròn)"
 
+msgctxt "RID_SVXSTR_DASH24"
+msgid "Long Dash (Rounded)"
+msgstr "Gạch dài (bo tròn)"
+
+msgctxt "RID_SVXSTR_DASH25"
+msgid "Double Dash (Rounded)"
+msgstr "Gạch đôi (bo tròn)"
+
 msgctxt "RID_SVXSTR_DASH26"
 msgid "Dash Dot (Rounded)"
 msgstr "Gạch chấm (bo tròn)"
+
+msgctxt "RID_SVXSTR_DASH27"
+msgid "Long Dash Dot (Rounded)"
+msgstr "Gạch dài chấm (bo tròn)"
+
+msgctxt "RID_SVXSTR_DASH28"
+msgid "Double Dash Dot (Rounded)"
+msgstr "Gạch đôi chấm (bo tròn)"
 
 msgctxt "RID_SVXSTR_DASH29"
 msgid "Dash Dot Dot (Rounded)"
 msgstr "Gạch chấm chấm (bo tròn)"
 
+msgctxt "RID_SVXSTR_DASH30"
+msgid "Double Dash Dot Dot (Rounded)"
+msgstr "Gạch đôi chấm chấm (bo tròn)"
+
+msgctxt "RID_SVXSTR_DASH5"
+msgid "Double Dash"
+msgstr "Gạch đôi"
+
+msgctxt "RID_SVXSTR_DASH6"
+msgid "Long Dash Dot"
+msgstr "Gạch dài chấm"
+
+msgctxt "RID_SVXSTR_DASH7"
+msgid "Double Dash Dot"
+msgstr "Gạch đôi chấm"
+
+msgctxt "RID_SVXSTR_DASH8"
+msgid "Double Dash Dot Dot"
+msgstr "Gạch đôi chấm chấm"
+
+msgctxt "RID_SVXSTR_DASH9"
+msgid "Ultrafine Dotted"
+msgstr "Chấm siêu mảnh"
+
+msgctxt "RID_SVXSTR_DEL_AUTOFORMAT_MSG"
+msgid "Do you want to delete the following AutoFormat?"
+msgstr "Bạn có muốn xóa mẫu tự định dạng sau không?"
+
+msgctxt "RID_SVXSTR_DOC_COLORS"
+msgid "Document colors"
+msgstr "Màu tài liệu"
+
+msgctxt "RID_SVXSTR_DOC_COLOR_PREFIX"
+msgid "Document Color"
+msgstr "Màu tài liệu"
+
+msgctxt "RID_SVXSTR_DOC_MODIFIED_YES"
+msgid "The document has been modified. Click to save the document."
+msgstr "Tài liệu đã thay đổi. Bấm để lưu tài liệu."
+
+msgctxt "RID_SVXSTR_ERR_OLD_PASSWD"
+msgid "Invalid password"
+msgstr "Mật khẩu không hợp lệ"
+
+msgctxt "RID_SVXSTR_ERR_REPEAT_PASSWD"
+msgid "Passwords do not match"
+msgstr "Mật khẩu không khớp"
+
+msgctxt "RID_SVXSTR_EXPORT_GRAPHIC_TITLE"
+msgid "Image Export"
+msgstr "Xuất ảnh"
+
 msgctxt "RID_SVXSTR_FINDBAR_MATCHDIACRITICS"
 msgid "Match Diacritics"
 msgstr "Phân biệt dấu phụ"
 
+msgctxt "RID_SVXSTR_FIT_PAGE"
+msgid "Fit page to current window."
+msgstr "Vừa trang vào cửa sổ hiện tại."
+
+msgctxt "RID_SVXSTR_FIT_SLIDE"
+msgid "Fit slide to current window."
+msgstr "Vừa trang chiếu vào cửa sổ hiện tại."
+
+msgctxt "RID_SVXSTR_FONTWORK"
+msgid "Text along Path..."
+msgstr "Chữ theo đường dẫn..."
+
+msgctxt "RID_SVXSTR_FRAMEDIR_LTR"
+msgid "Left-to-right (LTR)"
+msgstr "Trái sang phải (LTR)"
+
+msgctxt "RID_SVXSTR_FRAMEDIR_RTL"
+msgid "Right-to-left (RTL)"
+msgstr "Phải sang trái (RTL)"
+
+msgctxt "RID_SVXSTR_GRDT70"
+msgid "Pastel Bouquet"
+msgstr "Bó hoa pastel"
+
+msgctxt "RID_SVXSTR_GRDT71"
+msgid "Pastel Dream"
+msgstr "Giấc mơ pastel"
+
 msgctxt "RID_SVXSTR_GRDT72"
 msgid "Blue Touch"
 msgstr "Chạm lam"
+
+msgctxt "RID_SVXSTR_GRDT78"
+msgid "Mahogany"
+msgstr "Gỗ gụ"
+
+msgctxt "RID_SVXSTR_HATCH10"
+msgid "Red 90 Degrees Crossed"
+msgstr "Đỏ chéo 90 độ"
+
+msgctxt "RID_SVXSTR_HATCH11"
+msgid "Red -45 Degrees Triple"
+msgstr "Đỏ -45 độ ba nét"
+
+msgctxt "RID_SVXSTR_HATCH12"
+msgid "Yellow 45 Degrees"
+msgstr "Vàng 45 độ"
+
+msgctxt "RID_SVXSTR_HATCH13"
+msgid "Yellow 45 Degrees Crossed"
+msgstr "Vàng chéo 45 độ"
+
+msgctxt "RID_SVXSTR_HATCH14"
+msgid "Yellow 45 Degrees Triple"
+msgstr "Vàng 45 độ ba nét"
 
 msgctxt "RID_SVXSTR_HATCH2"
 msgid "Black 180 Degrees Crossed"
@@ -264,17 +1040,81 @@ msgctxt "RID_SVXSTR_HATCH5"
 msgid "Blue 45 Degrees Crossed"
 msgstr "Lam chéo 45 độ"
 
+msgctxt "RID_SVXSTR_HATCH6"
+msgid "Green 30 Degrees"
+msgstr "Lục 30 độ"
+
+msgctxt "RID_SVXSTR_HATCH7"
+msgid "Green 60 Degrees"
+msgstr "Lục 60 độ"
+
+msgctxt "RID_SVXSTR_HATCH8"
+msgid "Green 90 Degrees Triple"
+msgstr "Lục 90 độ ba nét"
+
+msgctxt "RID_SVXSTR_HATCH9"
+msgid "Red 45 Degrees"
+msgstr "Đỏ 45 độ"
+
+msgctxt "RID_SVXSTR_HOR_PRESET_ONLYHOR"
+msgid "Top and Bottom Borders, and All Inner Lines"
+msgstr "Viền trên và dưới, cùng mọi đường bên trong"
+
 msgctxt "RID_SVXSTR_IMAP_ALL_FILTER"
 msgid "All formats"
 msgstr "Mọi định dạng"
+
+msgctxt "RID_SVXSTR_INSERT_HELPTEXT"
+msgid "Insert mode. Click to change to overwrite mode."
+msgstr "Chế độ chèn. Bấm để chuyển sang chế độ ghi đè."
+
+msgctxt "RID_SVXSTR_INVALID_AUTOFORMAT_NAME"
+msgid "You have entered an invalid name.\nThe desired AutoFormat could not be created. \nTry again using a different name. \n(The name shouldn't contain '.' or '-')"
+msgstr "Bạn đã nhập tên không hợp lệ.\nKhông tạo được mẫu tự định dạng. \nHãy thử lại với tên khác. \n(Tên không được chứa '.' hoặc '-')"
 
 msgctxt "RID_SVXSTR_LEND0"
 msgid "Concave short"
 msgstr "Lõm ngắn"
 
+msgctxt "RID_SVXSTR_LEND12"
+msgid "Half Circle"
+msgstr "Nửa hình tròn"
+
+msgctxt "RID_SVXSTR_LEND13"
+msgid "Triangle unfilled"
+msgstr "Tam giác rỗng"
+
+msgctxt "RID_SVXSTR_LEND14"
+msgid "Diamond unfilled"
+msgstr "Hình thoi rỗng"
+
+msgctxt "RID_SVXSTR_LEND19"
+msgid "Half Circle unfilled"
+msgstr "Nửa hình tròn rỗng"
+
 msgctxt "RID_SVXSTR_LEND2"
 msgid "Arrow short"
 msgstr "Mũi tên ngắn"
+
+msgctxt "RID_SVXSTR_LEND20"
+msgid "Dimension Line Arrow"
+msgstr "Mũi tên đường kích thước"
+
+msgctxt "RID_SVXSTR_LEND21"
+msgid "Line short"
+msgstr "Đường ngắn"
+
+msgctxt "RID_SVXSTR_LEND23"
+msgid "Half Arrow left"
+msgstr "Nửa mũi tên trái"
+
+msgctxt "RID_SVXSTR_LEND24"
+msgid "Half Arrow right"
+msgstr "Nửa mũi tên phải"
+
+msgctxt "RID_SVXSTR_LEND25"
+msgid "Reversed Arrow"
+msgstr "Mũi tên ngược"
 
 msgctxt "RID_SVXSTR_LEND26"
 msgid "CF One"
@@ -300,6 +1140,10 @@ msgctxt "RID_SVXSTR_LEND31"
 msgid "CF Zero Many"
 msgstr "CF không hoặc nhiều"
 
+msgctxt "RID_SVXSTR_LEND5"
+msgid "Triangle"
+msgstr "Tam giác"
+
 msgctxt "RID_SVXSTR_LEND6"
 msgid "Concave"
 msgstr "Lõm"
@@ -312,13 +1156,69 @@ msgctxt "RID_SVXSTR_LEND8"
 msgid "Dimension Line"
 msgstr "Đường kích thước"
 
+msgctxt "RID_SVXSTR_LIST_STYLE_HINT"
+msgid "List Style and Level."
+msgstr "Kiểu danh sách và cấp."
+
+msgctxt "RID_SVXSTR_MISSING_CHAR"
+msgid "Missing character"
+msgstr "Thiếu ký tự"
+
 msgctxt "RID_SVXSTR_MORE"
 msgid "More Options..."
 msgstr "Thêm tùy chọn..."
 
+msgctxt "RID_SVXSTR_MORE_STYLES"
+msgid "More Styles..."
+msgstr "Kiểu khác..."
+
+msgctxt "RID_SVXSTR_NUMBERING_HINT"
+msgid "Numbering Level. Click to open Numbering dialog."
+msgstr "Cấp đánh số. Bấm để mở hộp thoại Đánh số."
+
+msgctxt "RID_SVXSTR_OUTLINENUM_DESCRIPTION_0"
+msgid "Uppercase Roman, uppercase letters, numeric, lowercase letters, lowercase Roman, solid small circular bullet"
+msgstr "Số La Mã hoa, chữ hoa, số, chữ thường, số La Mã thường, dấu tròn nhỏ đặc"
+
+msgctxt "RID_SVXSTR_OUTLINENUM_DESCRIPTION_1"
+msgid "Uppercase letters, numeric, lowercase letters, numeric, solid small circular bullet"
+msgstr "Chữ hoa, số, chữ thường, số, dấu tròn nhỏ đặc"
+
+msgctxt "RID_SVXSTR_OUTLINENUM_DESCRIPTION_3"
+msgid "Numeric, numeric, lowercase letters, solid small circular bullet"
+msgstr "Số, số, chữ thường, dấu tròn nhỏ đặc"
+
+msgctxt "RID_SVXSTR_OUTLINENUM_DESCRIPTION_4"
+msgid "Uppercase letters, uppercase Roman, lowercase letters, lowercase Roman, solid small circular bullet"
+msgstr "Chữ hoa, số La Mã hoa, chữ thường, số La Mã thường, dấu tròn nhỏ đặc"
+
+msgctxt "RID_SVXSTR_OUTLINENUM_DESCRIPTION_5"
+msgid "Numeric, lowercase letters, numeric, uppercase letters, solid small circular bullet"
+msgstr "Số, chữ thường, số, chữ hoa, dấu tròn nhỏ đặc"
+
+msgctxt "RID_SVXSTR_OVERWRITE_HELPTEXT"
+msgid "Overwrite mode. Click to change to insert mode."
+msgstr "Chế độ ghi đè. Bấm để chuyển sang chế độ chèn."
+
 msgctxt "RID_SVXSTR_PAGEDIR_LTR_BTT_VERT"
 msgid "Bottom-to-top, left-to-right (vertical)"
 msgstr "Dưới lên trên, trái sang phải (dọc)"
+
+msgctxt "RID_SVXSTR_PAGEDIR_LTR_HORI"
+msgid "Left-to-right (horizontal)"
+msgstr "Trái sang phải (ngang)"
+
+msgctxt "RID_SVXSTR_PAGEDIR_LTR_VERT"
+msgid "Left-to-right (vertical)"
+msgstr "Trái sang phải (dọc)"
+
+msgctxt "RID_SVXSTR_PAGEDIR_RTL_HORI"
+msgid "Right-to-left (horizontal)"
+msgstr "Phải sang trái (ngang)"
+
+msgctxt "RID_SVXSTR_PAGEDIR_RTL_VERT"
+msgid "Right-to-left (vertical)"
+msgstr "Phải sang trái (dọc)"
 
 msgctxt "RID_SVXSTR_PARA_PRESET_ALL"
 msgid "All Four Borders"
@@ -328,17 +1228,225 @@ msgctxt "RID_SVXSTR_PARA_PRESET_CRISSCROSS"
 msgid "Criss-Cross Border"
 msgstr "Viền chéo chữ thập"
 
+msgctxt "RID_SVXSTR_PARA_PRESET_DIAGONAL"
+msgid "Diagonal Lines Only"
+msgstr "Chỉ đường chéo"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_DIAGONALDOWN"
+msgid "Diagonal Down Border"
+msgstr "Viền chéo xuống"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_DIAGONALUP"
+msgid "Diagonal Up Border"
+msgstr "Viền chéo lên"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_LEFTRIGHT"
+msgid "Left and Right Borders"
+msgstr "Viền trái và phải"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_ONLYLEFT"
+msgid "Left Border"
+msgstr "Viền trái"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_ONLYLEFTRIGHT"
+msgid "Left and Right Borders Only"
+msgstr "Chỉ viền trái và phải"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_ONLYRIGHT"
+msgid "Right Border"
+msgstr "Viền phải"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_ONLYTOP"
+msgid "Top Border"
+msgstr "Viền trên"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_ONLYTOPBOTTOM"
+msgid "Top and Bottom Borders Only"
+msgstr "Chỉ viền trên và dưới"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_TOPBOTTOM"
+msgid "Top and Bottom Borders"
+msgstr "Viền trên và dưới"
+
+msgctxt "RID_SVXSTR_PARA_PRESET_TOPBOTTOMHORI"
+msgid "Top and Bottom Borders, and All Horizontal Lines"
+msgstr "Viền trên và dưới, cùng mọi đường ngang"
+
 msgctxt "RID_SVXSTR_QUERY_EXIT_RECOVERY"
 msgid "Are you sure you want to discard the %PRODUCTNAME document recovery data?"
 msgstr "Bạn có chắc muốn bỏ dữ liệu khôi phục tài liệu %PRODUCTNAME không?"
+
+msgctxt "RID_SVXSTR_RECOVERYONLY_FINISH_DESCR"
+msgid "Recovery of your documents was finished. Click 'Finish' to see your documents."
+msgstr "Đã khôi phục xong tài liệu. Bấm 'Xong' để xem tài liệu."
 
 msgctxt "RID_SVXSTR_RECOVERY_INPROGRESS"
 msgid "%PRODUCTNAME %PRODUCTVERSION has begun recovering your documents. Depending on the size of the documents this process can take some time."
 msgstr "%PRODUCTNAME %PRODUCTVERSION đã bắt đầu khôi phục tài liệu của bạn. Tùy kích thước tài liệu, việc này có thể mất một lúc."
 
+msgctxt "RID_SVXSTR_REMOVE_FAVORITES"
+msgid "Remove from Favorites"
+msgstr "Gỡ khỏi yêu thích"
+
+msgctxt "RID_SVXSTR_ROW_COLUMN_HINT"
+msgid "Row and Column"
+msgstr "Hàng và cột"
+
+msgctxt "RID_SVXSTR_RULER_TAB_POS_CENTER"
+msgid "Tab Position: Centered"
+msgstr "Vị trí tab: giữa"
+
+msgctxt "RID_SVXSTR_RULER_TAB_POS_DECIMAL"
+msgid "Tab Position: Decimal"
+msgstr "Vị trí tab: thập phân"
+
+msgctxt "RID_SVXSTR_RULER_TAB_POS_LEFT"
+msgid "Tab Position: Left/Top"
+msgstr "Vị trí tab: trái/trên"
+
+msgctxt "RID_SVXSTR_RULER_TAB_POS_RIGHT"
+msgid "Tab Position: Right/Bottom"
+msgstr "Vị trí tab: phải/dưới"
+
+msgctxt "RID_SVXSTR_SAFEMODE_USER_PROFILE_EXPORTED"
+msgid "Your user profile has been exported as 'libreoffice-profile.zip'."
+msgstr "Hồ sơ người dùng đã được xuất thành 'libreoffice-profile.zip'."
+
+msgctxt "RID_SVXSTR_SAFEMODE_ZIP_FAILURE"
+msgid "The zip file could not be created."
+msgstr "Không tạo được tập tin zip."
+
+msgctxt "RID_SVXSTR_SAVEAS_IMAGE"
+msgid "Save as Image"
+msgstr "Lưu thành ảnh"
+
+msgctxt "RID_SVXSTR_SAVE_MODIFIED_IMAGE"
+msgid "The image has been modified. By default the original image will be saved.\nDo you want to save the modified version instead?"
+msgstr "Ảnh đã thay đổi. Mặc định ảnh gốc sẽ được lưu.\nBạn có muốn lưu bản đã sửa thay vào đó không?"
+
+msgctxt "RID_SVXSTR_SEARCH"
+msgid "Search for formatting"
+msgstr "Tìm theo định dạng"
+
+msgctxt "RID_SVXSTR_SEARCH_END"
+msgid "Reached the end of the document"
+msgstr "Đã tới cuối tài liệu"
+
+msgctxt "RID_SVXSTR_SEARCH_END_SHEET"
+msgid "Reached the end of the sheet"
+msgstr "Đã tới cuối trang tính"
+
+msgctxt "RID_SVXSTR_SEARCH_END_WRAPPED"
+msgid "Reached the end of the document, continued from the beginning"
+msgstr "Đã tới cuối tài liệu, tiếp tục từ đầu"
+
+msgctxt "RID_SVXSTR_SEARCH_NAV_ELEMENT_NOT_FOUND"
+msgid "Navigation Element not found"
+msgstr "Không tìm thấy phần tử điều hướng"
+
+msgctxt "RID_SVXSTR_SEARCH_REMINDER_END_WRAPPED"
+msgid "Reached the last reminder, continued from the first"
+msgstr "Đã tới lời nhắc cuối, tiếp tục từ lời nhắc đầu"
+
+msgctxt "RID_SVXSTR_SEARCH_REMINDER_START_WRAPPED"
+msgid "Reached the first reminder, continued from the last"
+msgstr "Đã tới lời nhắc đầu tiên, tiếp tục từ lời nhắc cuối"
+
+msgctxt "RID_SVXSTR_SEARCH_START"
+msgid "Reached the beginning of the document"
+msgstr "Đã tới đầu tài liệu"
+
+msgctxt "RID_SVXSTR_SEARCH_START_WRAPPED"
+msgid "Reached the beginning of the document, continued from the end"
+msgstr "Đã tới đầu tài liệu, tiếp tục từ cuối"
+
+msgctxt "RID_SVXSTR_SECTION_HINT"
+msgid "Section name. Click to open Edit Sections dialog."
+msgstr "Tên phần. Bấm để mở hộp thoại Sửa phần."
+
 msgctxt "RID_SVXSTR_SELECTIONMODE_HELPTEXT"
 msgid "%1. Click to change selection mode."
 msgstr "%1. Bấm để đổi chế độ chọn."
+
+msgctxt "RID_SVXSTR_SIGNATURELINE_DATE"
+msgid "Date: %1"
+msgstr "Ngày: %1"
+
+msgctxt "RID_SVXSTR_SIGNATURELINE_DSIGNED_BY"
+msgid "Digitally signed by:"
+msgstr "Người ký số:"
+
+msgctxt "RID_SVXSTR_SINGLENUM_DESCRIPTION_0"
+msgid "Number 1) 2) 3)"
+msgstr "Số 1) 2) 3)"
+
+msgctxt "RID_SVXSTR_TABLECELL_HINT"
+msgid "Table cell address. Click to open Table Properties dialog."
+msgstr "Địa chỉ ô bảng. Bấm để mở hộp thoại Thuộc tính bảng."
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_DOUBLEBOTTOM"
+msgid "Double Bottom Border"
+msgstr "Viền đáy đôi"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_NONE"
+msgid "No Borders"
+msgstr "Không viền"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_ONLYOUTER"
+msgid "Outer Border Only"
+msgstr "Chỉ viền ngoài"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_OUTER"
+msgid "Outer Border"
+msgstr "Viền ngoài"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_OUTERALL"
+msgid "Outer Border and All Inner Lines"
+msgstr "Viền ngoài và mọi đường bên trong"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_OUTERHORI"
+msgid "Outer Border and Horizontal Lines"
+msgstr "Viền ngoài và đường ngang"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_OUTERINNER"
+msgid "Outer Border Without Changing Inner Lines"
+msgstr "Viền ngoài, không đổi đường bên trong"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_OUTERVERI"
+msgid "Outer Border and Vertical Lines"
+msgstr "Viền ngoài và đường dọc"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_THICK"
+msgid "Thick Box Border"
+msgstr "Viền hộp dày"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_THICKBOTTOM"
+msgid "Thick Bottom Border"
+msgstr "Viền đáy dày"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_TOPDOUBLEBOTTOM"
+msgid "Top and Double Bottom Borders"
+msgstr "Viền trên và viền đáy đôi"
+
+msgctxt "RID_SVXSTR_TABLE_PRESET_TOPTHICKBOTTOM"
+msgid "Top and Thick Bottom Borders"
+msgstr "Viền trên và viền đáy dày"
+
+msgctxt "RID_SVXSTR_TEXTENCODING_TABLE"
+msgid "Eastern Europe (Apple Macintosh/Romanian)"
+msgstr "Đông Âu (Apple Macintosh/Rumani)"
+
+msgctxt "RID_SVXSTR_TEXTENCODING_TABLE"
+msgid "Unicode (UTF-16)"
+msgstr "Unicode (UTF-16)"
+
+msgctxt "RID_SVXSTR_TEXTENCODING_TABLE"
+msgid "Vietnamese (Windows-1258)"
+msgstr "Tiếng Việt (Windows-1258)"
+
+msgctxt "RID_SVXSTR_TEXTENCODING_TABLE"
+msgid "Western Europe (Windows-1252/WinLatin 1)"
+msgstr "Tây Âu (Windows-1252/WinLatin 1)"
 
 msgctxt "RID_SVXSTR_THEME_COLOR1"
 msgid "Dark 1"
@@ -348,9 +1456,21 @@ msgctxt "RID_SVXSTR_THEME_COLOR10"
 msgid "Accent 6"
 msgstr "Màu nhấn 6"
 
+msgctxt "RID_SVXSTR_THEME_COLOR12"
+msgid "Followed Hyperlink"
+msgstr "Siêu liên kết đã xem"
+
+msgctxt "RID_SVXSTR_THEME_COLOR2"
+msgid "Light 1"
+msgstr "Sáng 1"
+
 msgctxt "RID_SVXSTR_THEME_COLOR3"
 msgid "Dark 2"
 msgstr "Tối 2"
+
+msgctxt "RID_SVXSTR_THEME_COLOR4"
+msgid "Light 2"
+msgstr "Sáng 2"
 
 msgctxt "RID_SVXSTR_THEME_COLOR8"
 msgid "Accent 4"
@@ -360,6 +1480,10 @@ msgctxt "RID_SVXSTR_THEME_COLOR9"
 msgid "Accent 5"
 msgstr "Màu nhấn 5"
 
+msgctxt "RID_SVXSTR_THEME_COLORS"
+msgid "Theme colors"
+msgstr "Màu chủ đề"
+
 msgctxt "RID_SVXSTR_THEME_EFFECT_DARKER"
 msgid "$THEME_NAME, $PERCENTAGE% Darker"
 msgstr "$THEME_NAME, tối hơn $PERCENTAGE%"
@@ -368,17 +1492,49 @@ msgctxt "RID_SVXSTR_THEME_EFFECT_LIGHTER"
 msgid "$THEME_NAME, $PERCENTAGE% Lighter"
 msgstr "$THEME_NAME, sáng hơn $PERCENTAGE%"
 
+msgctxt "RID_SVXSTR_TOC_HINT"
+msgid "Table of Contents. Click to open Table of Contents dialog."
+msgstr "Mục lục. Bấm để mở hộp thoại Mục lục."
+
 msgctxt "RID_SVXSTR_UNDO_GRAFMODE"
 msgid "Image Mode"
 msgstr "Chế độ ảnh"
+
+msgctxt "RID_SVXSTR_VER_PRESET_ONLYVER"
+msgid "Left and Right Borders, and All Inner Lines"
+msgstr "Viền trái và phải, cùng mọi đường bên trong"
 
 msgctxt "RID_SVXSTR_WARN_MISSING_SMARTART"
 msgid "Could not load all SmartArt objects. Saving in Microsoft Office 2010 or later would avoid this issue."
 msgstr "Không tải được mọi đối tượng SmartArt. Lưu bằng Microsoft Office 2010 trở lên sẽ tránh được vấn đề này."
 
+msgctxt "RID_SVXSTR_WIDTH_LAST_CUSTOM"
+msgid "Last Custom Value"
+msgstr "Giá trị tự chọn gần nhất"
+
+msgctxt "RID_SVXSTR_WILLDISCARD"
+msgid "Will be discarded"
+msgstr "Sẽ bị bỏ"
+
 msgctxt "RID_SVXSTR_WRITER_STYLES"
 msgid "Paragraph St~yles"
 msgstr "~Các kiểu đoạn văn"
+
+msgctxt "RID_SVXSTR_XMLSEC_SIG_NOT_OK"
+msgid "Digital Signature: The document signature does not match the document content. We strongly recommend you not to trust this document."
+msgstr "Chữ ký số: chữ ký không khớp với nội dung tài liệu. Chúng tôi khuyên bạn không nên tin cậy tài liệu này."
+
+msgctxt "RID_SVXSTR_ZOOMTOOL_HINT"
+msgid "Zoom factor. Right-click to change zoom factor or click to open Zoom dialog."
+msgstr "Tỷ lệ thu phóng. Bấm chuột phải để đổi tỷ lệ hoặc bấm để mở hộp thoại Thu phóng."
+
+msgctxt "RID_SVXSW_CONVERTMENU|ConvertToRadio"
+msgid "~Radio Button"
+msgstr "~Nút chọn"
+
+msgctxt "RID_SVXSW_CONVERTMENU|ConvertToScrollBar"
+msgid "Scroll bar"
+msgstr "Thanh cuộn"
 
 msgctxt "RID_SVXSW_FRAMEPOSITIONS"
 msgid "Above page text area"
@@ -388,9 +1544,45 @@ msgctxt "RID_SVXSW_FRAMEPOSITIONS"
 msgid "Below page text area"
 msgstr "Dưới vùng văn bản của trang"
 
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Entire paragraph area"
+msgstr "Toàn vùng đoạn văn"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Left of frame text area"
+msgstr "Bên trái vùng văn bản của khung"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Left of page text area"
+msgstr "Bên trái vùng văn bản của trang"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Left of paragraph text area"
+msgstr "Bên trái vùng văn bản của đoạn"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Right of frame text area"
+msgstr "Bên phải vùng văn bản của khung"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Right of page text area"
+msgstr "Bên phải vùng văn bản của trang"
+
+msgctxt "RID_SVXSW_FRAMEPOSITIONS"
+msgid "Right of paragraph text area"
+msgstr "Bên phải vùng văn bản của đoạn"
+
 msgctxt "SIP_SA_GLOW_TEXT_COLOR"
 msgid "Color of text glow effect"
 msgstr "Màu hiệu ứng phát sáng chữ"
+
+msgctxt "SIP_SA_GLOW_TEXT_RADIUS"
+msgid "Radius of text glow effect"
+msgstr "Bán kính hiệu ứng phát sáng chữ"
+
+msgctxt "SIP_SA_GLOW_TEXT_TRANSPARENCY"
+msgid "Transparency of text glow effect"
+msgstr "Độ trong suốt của hiệu ứng phát sáng chữ"
 
 msgctxt "SIP_SA_TEXTCOLUMNS_NUMBER"
 msgid "Number of columns"
@@ -399,6 +1591,14 @@ msgstr "Số cột"
 msgctxt "SIP_SA_TEXTCOLUMNS_SPACING"
 msgid "Column spacing"
 msgstr "Giãn cách cột"
+
+msgctxt "STR_DiagramModelDissolveData"
+msgid "Diagram model dissolve %1"
+msgstr "Rã mô hình sơ đồ %1"
+
+msgctxt "STR_GRAPHIC_SIZE_CHECK_DIALOG_TITLE"
+msgid "Graphic Size Check"
+msgstr "Kiểm tra kích thước ảnh"
 
 msgctxt "STR_IMAGE_BMP"
 msgid "BMP image"
@@ -412,13 +1612,77 @@ msgctxt "STR_IMAGE_CAPACITY_WITH_REDUCTION"
 msgid "$(CAPACITY) KiB ($(REDUCTION)% reduction)"
 msgstr "$(CAPACITY) KiB (giảm $(REDUCTION)%)"
 
+msgctxt "STR_IMAGE_GIF"
+msgid "GIF image"
+msgstr "Ảnh GIF"
+
+msgctxt "STR_IMAGE_JPEG"
+msgid "JPEG image"
+msgstr "Ảnh JPEG"
+
+msgctxt "STR_IMAGE_MET"
+msgid "MET image"
+msgstr "Ảnh MET"
+
 msgctxt "STR_IMAGE_ORIGINAL_SIZE"
 msgid "$(WIDTH) × $(HEIGHT) ($(WIDTH_IN_PX) × $(HEIGHT_IN_PX) px)"
 msgstr "$(WIDTH) × $(HEIGHT) ($(WIDTH_IN_PX) × $(HEIGHT_IN_PX) px)"
 
+msgctxt "STR_IMAGE_PCT"
+msgid "PCT image"
+msgstr "Ảnh PCT"
+
+msgctxt "STR_IMAGE_PNG"
+msgid "PNG image"
+msgstr "Ảnh PNG"
+
+msgctxt "STR_IMAGE_SVG"
+msgid "SVG image"
+msgstr "Ảnh SVG"
+
+msgctxt "STR_IMAGE_TIFF"
+msgid "TIFF image"
+msgstr "Ảnh TIFF"
+
 msgctxt "STR_IMAGE_VIEW_SIZE"
 msgid "$(WIDTH) × $(HEIGHT) at $(DPI) DPI"
 msgstr "$(WIDTH) × $(HEIGHT) ở $(DPI) DPI"
+
+msgctxt "STR_IMAGE_WEBP"
+msgid "WebP image"
+msgstr "Ảnh WebP"
+
+msgctxt "STR_IMAGE_WMF"
+msgid "WMF image"
+msgstr "Ảnh WMF"
+
+msgctxt "STR_ObjNameNoObj"
+msgid "No drawing object"
+msgstr "Không có đối tượng vẽ"
+
+msgctxt "STR_ObjNamePluralGRAFPDF"
+msgid "PDFs"
+msgstr "PDF"
+
+msgctxt "STR_ObjNameSingulPLIN_PointCount"
+msgid "Polyline with %2 points"
+msgstr "Đường gấp khúc %2 điểm"
+
+msgctxt "STR_ObjNameSingulPOLY_PointCount"
+msgid "Polygon with %2 points"
+msgstr "Đa giác %2 điểm"
+
+msgctxt "STR_SLIDE_NUMBERS"
+msgid "Slide numbers:"
+msgstr "Số trang chiếu:"
+
+msgctxt "STR_WARNING_GRAPHIC_PIXEL_COUNT_HIGH"
+msgid "Image '%NAME%' has too many pixels for the current size (%DPIX% x %DPIY% DPI)"
+msgstr "Ảnh '%NAME%' có quá nhiều điểm ảnh so với kích thước hiện tại (%DPIX% x %DPIY% DPI)"
+
+msgctxt "STR_WARNING_GRAPHIC_PIXEL_COUNT_LOW"
+msgid "Image '%NAME%' has too few pixels for the current size (%DPIX% x %DPIY% DPI)"
+msgstr "Ảnh '%NAME%' có quá ít điểm ảnh so với kích thước hiện tại (%DPIX% x %DPIY% DPI)"
 
 msgctxt "TableStylesDialog|title"
 msgid "Table Styles"
@@ -428,29 +1692,137 @@ msgctxt "acceptrejectchangesdialog|AcceptRejectChangesDialog"
 msgid "Manage Changes"
 msgstr "Quản lý thay đổi"
 
+msgctxt "acceptrejectchangesdialog|calcedit"
+msgid "Edit Comment..."
+msgstr "Sửa ghi chú..."
+
+msgctxt "acceptrejectchangesdialog|writeredit"
+msgid "Edit Comment..."
+msgstr "Sửa ghi chú..."
+
+msgctxt "acceptrejectchangesdialog|writerposition"
+msgid "Document Position"
+msgstr "Vị trí trong tài liệu"
+
+msgctxt "acceptrejectchangesdialog|writersort"
+msgid "Sort By"
+msgstr "Sắp xếp theo"
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryBox - Accessible Description"
+msgid "This is a document accessibility issue container, which describes an document accessibility issue and potentially provides a solution how to fix the issue."
+msgstr "Đây là khung vấn đề trợ năng của tài liệu, mô tả vấn đề và có thể đưa ra cách khắc phục."
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryBox - Accessible Name"
+msgid "Document accessibility issue container"
+msgstr "Khung vấn đề trợ năng của tài liệu"
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryFixButton"
+msgid "Fix…"
+msgstr "Sửa…"
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryFixButton - Accessible Description"
+msgid "This is a document accessibility issue fix button, which will provide a way to fix the issue if clicked."
+msgstr "Đây là nút sửa vấn đề trợ năng của tài liệu, bấm vào sẽ có cách khắc phục."
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryFixButton - Accessible Name"
+msgid "Document accessibility issue fix button"
+msgstr "Nút sửa vấn đề trợ năng của tài liệu"
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryLabel - Accessible Description"
+msgid "This is a document accessibility issue text label, which describes the issue."
+msgstr "Đây là nhãn chữ vấn đề trợ năng của tài liệu, mô tả vấn đề."
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryLabel - Accessible Name"
+msgid "Document accessibility issue text label"
+msgstr "Nhãn chữ vấn đề trợ năng của tài liệu"
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryLinkButton - Accessible Description"
+msgid "This is a document accessibility issue link button, which describes the issue and provides a link, which will jump to the place of the issue in the document when clicked."
+msgstr "Đây là nút liên kết vấn đề trợ năng của tài liệu, mô tả vấn đề và khi bấm sẽ nhảy tới chỗ có vấn đề trong tài liệu."
+
+msgctxt "accessibilitycheckentry|accessibilityCheckEntryLinkButton - Accessible Name"
+msgid "Document accessibility issue text link button"
+msgstr "Nút liên kết vấn đề trợ năng của tài liệu"
+
+msgctxt "accessibilitychecklevel|expand_direct_formatting_lb"
+msgid "Direct Formatting"
+msgstr "Định dạng trực tiếp"
+
+msgctxt "accessibilitychecklevel|expand_fakes_lb"
+msgid "Simulated captions"
+msgstr "Chú thích giả lập"
+
+msgctxt "accessibilitychecklevel|expand_linked_lb"
+msgid "Missing linked graphic"
+msgstr "Thiếu ảnh liên kết"
+
+msgctxt "accessibilitychecklevel|expand_no_alt_lb"
+msgid "Missing alternative or description text"
+msgstr "Thiếu văn bản thay thế hoặc mô tả"
+
 msgctxt "addconditiondialog|AddConditionDialog"
 msgid "Add Condition"
 msgstr "Thêm điều kiện"
+
+msgctxt "addconditiondialog|edit"
+msgid "_Edit Namespaces..."
+msgstr "_Sửa không gian tên..."
 
 msgctxt "addconditiondialog|label1"
 msgid "_Condition:"
 msgstr "Điều kiện (_C):"
 
+msgctxt "adddataitemdialog|datatypeft"
+msgid "_Data type:"
+msgstr "_Kiểu dữ liệu:"
+
+msgctxt "adddataitemdialog|valueft"
+msgid "_Default value:"
+msgstr "_Giá trị mặc định:"
+
 msgctxt "addinstancedialog|AddInstanceDialog"
 msgid "Add Instance"
 msgstr "Thêm thể hiện"
+
+msgctxt "addinstancedialog|alttitle"
+msgid "Edit Instance"
+msgstr "Sửa thể hiện"
+
+msgctxt "addinstancedialog|link"
+msgid "_Link instance"
+msgstr "_Thể hiện liên kết"
 
 msgctxt "addmodeldialog|AddModelDialog"
 msgid "Add Model"
 msgstr "Thêm mô hình"
 
+msgctxt "addmodeldialog|alttitle"
+msgid "Edit Model"
+msgstr "Sửa mô hình"
+
+msgctxt "addmodeldialog|modify"
+msgid "Model data updates change document's modification status"
+msgstr "Cập nhật dữ liệu mô hình làm thay đổi trạng thái sửa đổi của tài liệu"
+
 msgctxt "addnamespacedialog|AddNamespaceDialog"
 msgid "Add Namespace"
 msgstr "Thêm không gian tên"
 
+msgctxt "addnamespacedialog|alttitle"
+msgid "Edit Namespace"
+msgstr "Sửa không gian tên"
+
+msgctxt "addnamespacedialog|label1"
+msgid "_Prefix:"
+msgstr "_Tiền tố:"
+
 msgctxt "addsubmissiondialog|label3"
 msgid "_Action:"
 msgstr "_Thao tác:"
+
+msgctxt "addsubmissiondialog|label4"
+msgid "_Method:"
+msgstr "_Phương pháp:"
 
 msgctxt "addsubmissiondialog|label5"
 msgid "_Binding:"
@@ -459,6 +1831,10 @@ msgstr "_Liên kết:"
 msgctxt "addsubmissiondialog|urlft"
 msgid "Binding e_xpression:"
 msgstr "_Biểu thức liên kết:"
+
+msgctxt "applystylebox|applystyle|accessible_name"
+msgid "Paragraph style"
+msgstr "Kiểu đoạn văn"
 
 msgctxt "asianphoneticguidedialog|Left2ED-atkobject"
 msgid "Base text"
@@ -476,6 +1852,14 @@ msgctxt "asianphoneticguidedialog|basetextft"
 msgid "Base text"
 msgstr "Văn bản gốc"
 
+msgctxt "asianphoneticguidedialog|label1"
+msgid "Preview:"
+msgstr "Xem trước:"
+
+msgctxt "asianphoneticguidedialog|selectionmono"
+msgid "_Mono"
+msgstr "Đơn âm (_M)"
+
 msgctxt "asianphoneticguidedialog|styleft"
 msgid "Character style for ruby text:"
 msgstr "Kiểu ký tự cho chữ chú âm:"
@@ -484,9 +1868,25 @@ msgctxt "autoformattable|autofitcb"
 msgid "A_utoFit width and height"
 msgstr "Tự vừa chiều rộng và chiều cao"
 
+msgctxt "basicnameentry-atkobject|accessible-description"
+msgid "Enter table style name"
+msgstr "Nhập tên kiểu bảng"
+
+msgctxt "border-atkobject|accessible-name"
+msgid "border"
+msgstr "viền"
+
 msgctxt "borderlayoutlb|label"
 msgid "Layout:"
 msgstr "Bố cục:"
+
+msgctxt "cell-atkobject|accessible-name"
+msgid "cell"
+msgstr "ô"
+
+msgctxt "cellpaddinglb|label"
+msgid "Padding:"
+msgstr "Đệm:"
 
 msgctxt "charviewmenu|STR_CLEAR_ALL_CHAR"
 msgid "Add to favorites"
@@ -496,6 +1896,14 @@ msgctxt "charviewmenu|STR_CLEAR_ALL_CHAR"
 msgid "Copy to clipboard"
 msgstr "Sao chép vào bảng tạm"
 
+msgctxt "charviewmenu|STR_CLEAR_ALL_CHAR"
+msgid "Remove from favorites"
+msgstr "Gỡ khỏi yêu thích"
+
+msgctxt "charviewmenu|STR_CLEAR_CHAR"
+msgid "Insert into document"
+msgstr "Chèn vào tài liệu"
+
 msgctxt "chineseconversiondialog|label1"
 msgid "Conversion Direction"
 msgstr "Hướng chuyển đổi"
@@ -503,6 +1911,14 @@ msgstr "Hướng chuyển đổi"
 msgctxt "chineseconversiondialog|label2"
 msgid "Common Terms"
 msgstr "Thuật ngữ chung"
+
+msgctxt "chinesedictionary|ChineseDictionaryDialog"
+msgid "Edit Dictionary"
+msgstr "Sửa từ điển"
+
+msgctxt "chinesedictionary|mappingft"
+msgid "Mapping"
+msgstr "Ánh xạ"
 
 msgctxt "chinesedictionary|property"
 msgid "Adjective"
@@ -512,9 +1928,69 @@ msgctxt "chinesedictionary|property"
 msgid "Brand name"
 msgstr "Tên thương hiệu"
 
+msgctxt "chinesedictionary|property"
+msgid "Foreign"
+msgstr "Từ nước ngoài"
+
+msgctxt "chinesedictionary|property"
+msgid "Idiom"
+msgstr "Thành ngữ"
+
+msgctxt "chinesedictionary|property"
+msgid "Noun"
+msgstr "Danh từ"
+
+msgctxt "chinesedictionary|property"
+msgid "Numerical"
+msgstr "Dạng số"
+
+msgctxt "chinesedictionary|property"
+msgid "Place name"
+msgstr "Địa danh"
+
+msgctxt "chinesedictionary|property"
+msgid "Verb"
+msgstr "Động từ"
+
+msgctxt "chinesedictionary|reverse"
+msgid "Reverse mapping"
+msgstr "Ánh xạ ngược"
+
+msgctxt "chinesedictionary|termft"
+msgid "Term"
+msgstr "Thuật ngữ"
+
 msgctxt "classificationdialog|label-Classification"
 msgid "Classification:"
 msgstr "Phân loại:"
+
+msgctxt "classificationdialog|label-Classification"
+msgid "Recently Used:"
+msgstr "Dùng gần đây:"
+
+msgctxt "classificationdialog|label-IntellectualProperty"
+msgid "Intellectual Property"
+msgstr "Sở hữu trí tuệ"
+
+msgctxt "classificationdialog|label-InternationalClassification"
+msgid "International:"
+msgstr "Quốc tế:"
+
+msgctxt "classificationdialog|label-Marking"
+msgid "Marking:"
+msgstr "Đánh dấu:"
+
+msgctxt "classificationdialog|label-PartNumber"
+msgid "Part Number:"
+msgstr "Số phần:"
+
+msgctxt "classificationdialog|label-PartNumber"
+msgid "Part text:"
+msgstr "Văn bản phần:"
+
+msgctxt "classificationdialog|signButton"
+msgid "Sign Paragraph"
+msgstr "Ký đoạn văn"
 
 msgctxt "colorwindow|color_picker_button"
 msgid "Custom Color…"
@@ -527,6 +2003,10 @@ msgstr "Gần đây"
 msgctxt "colsmenu|column"
 msgid "Column..."
 msgstr "Cột..."
+
+msgctxt "colsmenu|hide"
+msgid "_Hide Column"
+msgstr "Ẩn cột (_H)"
 
 msgctxt "compressgraphicdialog|CompressGraphicDialog"
 msgid "Compress Image"
@@ -544,6 +2024,26 @@ msgctxt "compressgraphicdialog|interpolation-method-store"
 msgid "Bilinear"
 msgstr "Song tuyến"
 
+msgctxt "compressgraphicdialog|interpolation-method-store"
+msgid "Lanczos"
+msgstr "Lanczos"
+
+msgctxt "compressgraphicdialog|label1"
+msgid "Image Information"
+msgstr "Thông tin ảnh"
+
+msgctxt "compressgraphicdialog|label12"
+msgid "Interpolation:"
+msgstr "Nội suy:"
+
+msgctxt "compressgraphicdialog|label13"
+msgid "px"
+msgstr "px"
+
+msgctxt "compressgraphicdialog|label14"
+msgid "px"
+msgstr "px"
+
 msgctxt "compressgraphicdialog|label16"
 msgid "DPI"
 msgstr "DPI"
@@ -556,9 +2056,49 @@ msgctxt "compressgraphicdialog|label8"
 msgid "Apparent dimensions:"
 msgstr "Kích thước hiển thị:"
 
+msgctxt "compressgraphicdialog|label9"
+msgid "Image size:"
+msgstr "Kích thước ảnh:"
+
+msgctxt "compressgraphicdialog|radio-jpeg"
+msgid "JPEG Quality"
+msgstr "Chất lượng JPEG"
+
+msgctxt "compressgraphicdialog|radio-jpeg|tooltip_text"
+msgid "Lossy compression"
+msgstr "Nén mất dữ liệu"
+
+msgctxt "compressgraphicdialog|radio-lossless"
+msgid "PNG Compression"
+msgstr "Nén PNG"
+
 msgctxt "crashreportdlg|CrashReportDialog"
 msgid "Crash Report"
 msgstr "Báo cáo lỗi"
+
+msgctxt "crashreportdlg|btn_cancel"
+msgid "Do _Not Send"
+msgstr "_Không gửi"
+
+msgctxt "crashreportdlg|btn_send"
+msgid "_Send Crash Report"
+msgstr "_Gửi báo cáo lỗi"
+
+msgctxt "crashreportdlg|check_safemode"
+msgid "Restart %PRODUCTNAME to enter troubleshoot mode"
+msgstr "Khởi động lại %PRODUCTNAME để vào chế độ khắc phục sự cố"
+
+msgctxt "crashreportdlg|ed_bugreport"
+msgid "Please check the report and if no bug report is connected to the crash report yet, open a new bug report at bugs.documentfoundation.org.\n\nAdd detailed instructions on how to reproduce the crash and the shown crash ID into the crash report field.\n\nThank you for your help in improving %PRODUCTNAME."
+msgstr "Hãy xem báo cáo, nếu báo cáo lỗi chưa được gắn với báo cáo này, hãy mở báo cáo lỗi mới tại bugs.documentfoundation.org.\n\nGhi chi tiết cách tái hiện lỗi và mã lỗi đang hiện vào ô báo cáo lỗi.\n\nCảm ơn bạn đã giúp cải thiện %PRODUCTNAME."
+
+msgctxt "crashreportdlg|ed_post"
+msgid "The crash report was successfully uploaded. You can soon find the report at:"
+msgstr "Đã tải báo cáo lỗi lên thành công. Bạn sẽ sớm thấy báo cáo tại:"
+
+msgctxt "crashreportdlg|ed_pre"
+msgid "Unfortunately it seems that %PRODUCTNAME crashed when it was last run.\n\nYou can help us to fix this issue by sending an anonymous crash report to the %PRODUCTNAME crash reporting server."
+msgstr "Có vẻ %PRODUCTNAME đã bị lỗi ở lần chạy trước.\n\nBạn có thể giúp chúng tôi sửa lỗi bằng cách gửi báo cáo lỗi ẩn danh tới máy chủ báo cáo lỗi của %PRODUCTNAME."
 
 msgctxt "currency|tooltip-text"
 msgid "Format as Currency"
@@ -567,6 +2107,26 @@ msgstr "Định dạng tiền tệ"
 msgctxt "datanavigator|bindings"
 msgid "Bindings"
 msgstr "Liên kết"
+
+msgctxt "datanavigator|instance"
+msgid "Instance"
+msgstr "Thể hiện"
+
+msgctxt "datanavigator|instances"
+msgid "_Instances"
+msgstr "_Thể hiện"
+
+msgctxt "datanavigator|instancesremove"
+msgid "_Remove..."
+msgstr "_Gỡ..."
+
+msgctxt "datanavigator|modelsbutton"
+msgid "_Models"
+msgstr "_Mô hình"
+
+msgctxt "datanavigator|submissions"
+msgid "Submissions"
+msgstr "Lần gửi"
 
 msgctxt "decimal|tooltip-text"
 msgid "Format as Number"
@@ -588,6 +2148,10 @@ msgctxt "deletefooterdialog|DeleteFooterDialog"
 msgid "Are you sure you want to delete the footer?"
 msgstr "Bạn có chắc muốn xóa chân trang không?"
 
+msgctxt "deletefooterdialog|DeleteFooterDialog"
+msgid "Delete footer?"
+msgstr "Xóa chân trang?"
+
 msgctxt "deleteheaderdialog|DeleteHeaderDialog"
 msgid "All contents of the header will be deleted and can not be restored."
 msgstr "Toàn bộ nội dung đầu trang sẽ bị xóa và không khôi phục được."
@@ -596,9 +2160,25 @@ msgctxt "deleteheaderdialog|DeleteHeaderDialog"
 msgid "Are you sure you want to delete the header?"
 msgstr "Bạn có chắc muốn xóa đầu trang không?"
 
+msgctxt "deleteheaderdialog|DeleteHeaderDialog"
+msgid "Delete header?"
+msgstr "Xóa đầu trang?"
+
 msgctxt "depthwindow|RID_SVXSTR_CUSTOM"
 msgid "_Custom..."
 msgstr "_Tự chọn..."
+
+msgctxt "depthwindow|RID_SVXSTR_INFINITY"
+msgid "_Infinity"
+msgstr "_Vô cực"
+
+msgctxt "direct_formatting_toggle_btn|tooltip_text"
+msgid "Direct Formatting"
+msgstr "Định dạng trực tiếp"
+
+msgctxt "docking3deffects|angleft"
+msgid "_Rotation angle"
+msgstr "_Góc xoay"
 
 msgctxt "docking3deffects|colorbutton1|tooltip_text"
 msgid "Colors Dialog"
@@ -620,29 +2200,205 @@ msgctxt "docking3deffects|colorbutton5|tooltip_text"
 msgid "Colors Dialog"
 msgstr "Hộp thoại màu"
 
+msgctxt "docking3deffects|doublesidedillum|tooltip_text"
+msgid "Double-Sided Illumination"
+msgstr "Chiếu sáng hai mặt"
+
+msgctxt "docking3deffects|doublesided|tooltip_text"
+msgid "Double-Sided"
+msgstr "Hai mặt"
+
 msgctxt "docking3deffects|favorites"
 msgid "Chrome"
 msgstr "Crôm"
+
+msgctxt "docking3deffects|favorites"
+msgid "Plastic"
+msgstr "Nhựa"
+
+msgctxt "docking3deffects|favorites"
+msgid "Wood"
+msgstr "Gỗ"
+
+msgctxt "docking3deffects|geometry|tooltip_text"
+msgid "Geometry"
+msgstr "Hình học"
+
+msgctxt "docking3deffects|invertnormals|tooltip_text"
+msgid "Invert Normals"
+msgstr "Đảo pháp tuyến"
+
+msgctxt "docking3deffects|label1"
+msgid "Geometry"
+msgstr "Hình học"
+
+msgctxt "docking3deffects|label10"
+msgid "Segments"
+msgstr "Phân đoạn"
+
+msgctxt "docking3deffects|label11"
+msgid "Normals"
+msgstr "Pháp tuyến"
+
+msgctxt "docking3deffects|label15"
+msgid "_Focal length"
+msgstr "_Tiêu cự"
+
+msgctxt "docking3deffects|label17"
+msgid "_Light source"
+msgstr "_Nguồn sáng"
 
 msgctxt "docking3deffects|label18"
 msgid "_Ambient light"
 msgstr "Ánh sáng môi trường (_A)"
 
+msgctxt "docking3deffects|label21"
+msgid "Textures"
+msgstr "Vân"
+
+msgctxt "docking3deffects|label23"
+msgid "_Projection X"
+msgstr "_Chiếu X"
+
+msgctxt "docking3deffects|label24"
+msgid "P_rojection Y"
+msgstr "Chiếu Y"
+
+msgctxt "docking3deffects|label25"
+msgid "_Filtering"
+msgstr "_Lọc"
+
 msgctxt "docking3deffects|label26"
 msgid "_Favorites"
 msgstr "_Yêu thích"
+
+msgctxt "docking3deffects|label27"
+msgid "_Object color"
+msgstr "_Màu đối tượng"
+
+msgctxt "docking3deffects|label28"
+msgid "Material"
+msgstr "Chất liệu"
+
+msgctxt "docking3deffects|label29"
+msgid "_Illumination color"
+msgstr "_Màu chiếu sáng"
+
+msgctxt "docking3deffects|label31"
+msgid "I_ntensity"
+msgstr "Cường độ"
+
+msgctxt "docking3deffects|label32"
+msgid "Specular"
+msgstr "Phản chiếu"
+
+msgctxt "docking3deffects|light1|tooltip_text"
+msgid "Light Source 1"
+msgstr "Nguồn sáng 1"
+
+msgctxt "docking3deffects|light2|tooltip_text"
+msgid "Light Source 2"
+msgstr "Nguồn sáng 2"
+
+msgctxt "docking3deffects|light3|tooltip_text"
+msgid "Light Source 3"
+msgstr "Nguồn sáng 3"
+
+msgctxt "docking3deffects|light4|tooltip_text"
+msgid "Light Source 4"
+msgstr "Nguồn sáng 4"
+
+msgctxt "docking3deffects|light5|tooltip_text"
+msgid "Light Source 5"
+msgstr "Nguồn sáng 5"
+
+msgctxt "docking3deffects|light6|tooltip_text"
+msgid "Light Source 6"
+msgstr "Nguồn sáng 6"
+
+msgctxt "docking3deffects|light7|tooltip_text"
+msgid "Light Source 7"
+msgstr "Nguồn sáng 7"
+
+msgctxt "docking3deffects|light8|tooltip_text"
+msgid "Light Source 8"
+msgstr "Nguồn sáng 8"
+
+msgctxt "docking3deffects|lightcolor1|tooltip_text"
+msgid "Light 1 color"
+msgstr "Màu ánh sáng 1"
+
+msgctxt "docking3deffects|lightcolor2|tooltip_text"
+msgid "Light 2 color"
+msgstr "Màu ánh sáng 2"
+
+msgctxt "docking3deffects|lightcolor3|tooltip_text"
+msgid "Light 3 color"
+msgstr "Màu ánh sáng 3"
+
+msgctxt "docking3deffects|lightcolor4|tooltip_text"
+msgid "Light 4 color"
+msgstr "Màu ánh sáng 4"
+
+msgctxt "docking3deffects|lightcolor5|tooltip_text"
+msgid "Light 5 color"
+msgstr "Màu ánh sáng 5"
+
+msgctxt "docking3deffects|lightcolor6|tooltip_text"
+msgid "Light 6 color"
+msgstr "Màu ánh sáng 6"
+
+msgctxt "docking3deffects|lightcolor7|tooltip_text"
+msgid "Light 7 color"
+msgstr "Màu ánh sáng 7"
+
+msgctxt "docking3deffects|lightcolor8|tooltip_text"
+msgid "Light 8 color"
+msgstr "Màu ánh sáng 8"
 
 msgctxt "docking3deffects|lightpreview-atkobject"
 msgid "Color Light Preview"
 msgstr "Xem trước ánh sáng màu"
 
+msgctxt "docking3deffects|material|tooltip_text"
+msgid "Material"
+msgstr "Chất liệu"
+
+msgctxt "docking3deffects|mode"
+msgid "Gouraud"
+msgstr "Gouraud"
+
+msgctxt "docking3deffects|mode"
+msgid "Phong"
+msgstr "Phong"
+
+msgctxt "docking3deffects|objspecific|tooltip_text"
+msgid "Object-Specific"
+msgstr "Riêng cho đối tượng"
+
+msgctxt "docking3deffects|perspective|tooltip_text"
+msgid "Perspective On/Off"
+msgstr "Bật/tắt phối cảnh"
+
 msgctxt "docking3deffects|preview-atkobject"
 msgid "3D Preview"
 msgstr "Xem trước 3D"
 
+msgctxt "docking3deffects|scaleddepthft"
+msgid "_Scaled depth"
+msgstr "Độ sâu co giãn (_S)"
+
 msgctxt "docking3deffects|shadow|tooltip_text"
 msgid "3D Shadowing On/Off"
 msgstr "Bật/tắt bóng 3D"
+
+msgctxt "docking3deffects|slantft"
+msgid "S_urface angle"
+msgstr "Góc bề mặt"
+
+msgctxt "docking3deffects|spherical|tooltip_text"
+msgid "Spherical"
+msgstr "Cầu"
 
 msgctxt "docking3deffects|texcirclex|tooltip_text"
 msgid "Circular"
@@ -651,6 +2407,30 @@ msgstr "Tròn"
 msgctxt "docking3deffects|texcircley|tooltip_text"
 msgid "Circular"
 msgstr "Tròn"
+
+msgctxt "docking3deffects|texfilter|tooltip_text"
+msgid "Filtering On/Off"
+msgstr "Bật/tắt lọc"
+
+msgctxt "docking3deffects|texmodulate|tooltip_text"
+msgid "Texture and Shading"
+msgstr "Vân và đổ bóng"
+
+msgctxt "docking3deffects|texobjx|tooltip_text"
+msgid "Object-Specific"
+msgstr "Riêng cho đối tượng"
+
+msgctxt "docking3deffects|texobjy|tooltip_text"
+msgid "Object-Specific"
+msgstr "Riêng cho đối tượng"
+
+msgctxt "docking3deffects|texreplace|tooltip_text"
+msgid "Only Texture"
+msgstr "Chỉ vân"
+
+msgctxt "docking3deffects|texture|tooltip_text"
+msgid "Textures"
+msgstr "Vân"
 
 msgctxt "docking3deffects|textype|tooltip_text"
 msgid "Black & White"
@@ -664,37 +2444,197 @@ msgctxt "docking3deffects|tolathe|tooltip_text"
 msgid "Convert to Rotation Object"
 msgstr "Chuyển thành đối tượng xoay"
 
+msgctxt "dockingcolorreplace|cbx1-atkobject"
+msgid "Source Color 1"
+msgstr "Màu nguồn 1"
+
+msgctxt "dockingcolorreplace|cbx2-atkobject"
+msgid "Source Color 2"
+msgstr "Màu nguồn 2"
+
+msgctxt "dockingcolorreplace|cbx3-atkobject"
+msgid "Source Color 3"
+msgstr "Màu nguồn 3"
+
+msgctxt "dockingcolorreplace|cbx4-atkobject"
+msgid "Source Color 4"
+msgstr "Màu nguồn 4"
+
+msgctxt "dockingcolorreplace|color1-atkobject"
+msgid "Replace with 1"
+msgstr "Thay bằng 1"
+
+msgctxt "dockingcolorreplace|color2-atkobject"
+msgid "Replace with 2"
+msgstr "Thay bằng 2"
+
+msgctxt "dockingcolorreplace|color3-atkobject"
+msgid "Replace with 3"
+msgstr "Thay bằng 3"
+
+msgctxt "dockingcolorreplace|color4-atkobject"
+msgid "Replace with 4"
+msgstr "Thay bằng 4"
+
+msgctxt "dockingcolorreplace|label2"
+msgid "Source color"
+msgstr "Màu nguồn"
+
+msgctxt "dockingcolorreplace|label3"
+msgid "Tolerance"
+msgstr "Dung sai"
+
+msgctxt "dockingcolorreplace|label4"
+msgid "Replace with..."
+msgstr "Thay bằng..."
+
+msgctxt "dockingcolorreplace|pipette"
+msgid "Pipette"
+msgstr "Ống hút màu"
+
+msgctxt "dockingcolorreplace|tol1-atkobject"
+msgid "Tolerance 1"
+msgstr "Dung sai 1"
+
+msgctxt "dockingcolorreplace|tol2-atkobject"
+msgid "Tolerance 2"
+msgstr "Dung sai 2"
+
+msgctxt "dockingcolorreplace|tol3-atkobject"
+msgid "Tolerance 3"
+msgstr "Dung sai 3"
+
+msgctxt "dockingcolorreplace|tol4-atkobject"
+msgid "Tolerance 4"
+msgstr "Dung sai 4"
+
 msgctxt "dockingfontwork|autosize|tooltip_text"
 msgid "AutoSize Text"
 msgstr "Tự cỡ chữ"
+
+msgctxt "dockingfontwork|color|tooltip_text"
+msgid "Shadow Color"
+msgstr "Màu bóng"
+
+msgctxt "dockingfontwork|distancex|tooltip_text"
+msgid "Distance X"
+msgstr "Khoảng cách X"
+
+msgctxt "dockingfontwork|distancey|tooltip_text"
+msgid "Distance Y"
+msgstr "Khoảng cách Y"
 
 msgctxt "dockingfontwork|frameAdjust"
 msgid "Adjust"
 msgstr "Điều chỉnh"
 
+msgctxt "dockingfontwork|frameColor"
+msgid "Shadow Color"
+msgstr "Màu bóng"
+
+msgctxt "dockingfontwork|framePosition"
+msgid "Position and Indent"
+msgstr "Vị trí và thụt lề"
+
+msgctxt "dockingfontwork|frameShadowOffset"
+msgid "Shadow Offset"
+msgstr "Độ lệch bóng"
+
+msgctxt "dockingfontwork|hori|tooltip_text"
+msgid "Slant Horizontal"
+msgstr "Nghiêng ngang"
+
+msgctxt "dockingfontwork|noshadow|tooltip_text"
+msgid "No Text Shadow"
+msgstr "Không bóng chữ"
+
 msgctxt "dockingfontwork|off|tooltip_text"
 msgid "Baseline Off"
 msgstr "Tắt đường cơ sở"
+
+msgctxt "dockingfontwork|slant|tooltip_text"
+msgid "Slant Text Shadow"
+msgstr "Bóng chữ nghiêng"
+
+msgctxt "dockingfontwork|textcontour|tooltip_text"
+msgid "Text Contour"
+msgstr "Đường viền chữ"
+
+msgctxt "dockingfontwork|upright|tooltip_text"
+msgid "Upright"
+msgstr "Thẳng đứng"
 
 msgctxt "dockingfontwork|vertical|tooltip_text"
 msgid "Add Text Shadow"
 msgstr "Thêm bóng chữ"
 
+msgctxt "dockingfontwork|vert|tooltip_text"
+msgid "Slant Vertical"
+msgstr "Nghiêng dọc"
+
 msgctxt "docrecoverybrokendialog|DocRecoveryBrokenDialog"
 msgid "%PRODUCTNAME Document Recovery"
 msgstr "Khôi phục tài liệu %PRODUCTNAME"
+
+msgctxt "docrecoverybrokendialog|label1"
+msgid "The automatic recovery process was interrupted.\n\nThe documents listed below will be saved in the folder noted below if you click 'Save'. Click 'Cancel' to close the wizard without saving the documents."
+msgstr "Quá trình tự khôi phục bị gián đoạn.\n\nNếu bấm 'Lưu', các tài liệu dưới đây sẽ được lưu vào thư mục ghi bên dưới. Bấm 'Thôi' để đóng trình hướng dẫn mà không lưu."
+
+msgctxt "docrecoverybrokendialog|label3"
+msgid "Documents:"
+msgstr "Tài liệu:"
+
+msgctxt "docrecoveryprogressdialog|DocRecoveryProgressDialog"
+msgid "Documents Are Being Saved"
+msgstr "Đang lưu tài liệu"
+
+msgctxt "docrecoveryprogressdialog|label2"
+msgid "Progress of saving:"
+msgstr "Tiến độ lưu:"
 
 msgctxt "docrecoveryrecoverdialog|DocRecoveryRecoverDialog"
 msgid "%PRODUCTNAME %PRODUCTVERSION Document Recovery"
 msgstr "Khôi phục tài liệu %PRODUCTNAME %PRODUCTVERSION"
 
+msgctxt "docrecoveryrecoverdialog|cancel"
+msgid "_Discard All"
+msgstr "_Bỏ tất cả"
+
 msgctxt "docrecoveryrecoverdialog|desc"
 msgid "%PRODUCTNAME will attempt to recover the state of the files you were working on before it crashed. Click 'Recover Selected' to begin the process, or click 'Discard' to cancel the recovery."
 msgstr "%PRODUCTNAME sẽ thử khôi phục trạng thái các tập tin bạn đang làm trước khi bị lỗi. Bấm 'Khôi phục mục đã chọn' để bắt đầu, hoặc bấm 'Bỏ' để hủy khôi phục."
 
+msgctxt "docrecoveryrecoverdialog|label2"
+msgid "Status of recovered documents:"
+msgstr "Trạng thái tài liệu đã khôi phục:"
+
+msgctxt "docrecoveryrecoverdialog|next"
+msgid "_Recover Selected"
+msgstr "_Khôi phục mục đã chọn"
+
+msgctxt "docrecoveryrecoverdialog|recoverft"
+msgid "Recover Document"
+msgstr "Khôi phục tài liệu"
+
 msgctxt "docrecoverysavedialog|DocRecoverySaveDialog"
 msgid "%PRODUCTNAME %PRODUCTVERSION Document Recovery"
 msgstr "Khôi phục tài liệu %PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "docrecoverysavedialog|label1"
+msgid "Due to an error, %PRODUCTNAME crashed. All the files you were working on will now be saved. The next time %PRODUCTNAME is launched, your files will be recovered automatically."
+msgstr "Do có lỗi, %PRODUCTNAME đã bị dừng. Mọi tập tin bạn đang làm sẽ được lưu ngay. Lần tới khi mở %PRODUCTNAME, các tập tin sẽ được tự khôi phục."
+
+msgctxt "docrecoverysavedialog|label2"
+msgid "The following files will be recovered:"
+msgstr "Các tập tin sau sẽ được khôi phục:"
+
+msgctxt "elementbox|body"
+msgid "Odd Columns"
+msgstr "Cột lẻ"
+
+msgctxt "elementbox|evencolumns"
+msgid "Odd Rows"
+msgstr "Hàng lẻ"
 
 msgctxt "elementbox|evenrows"
 msgid "Body"
@@ -708,21 +2648,105 @@ msgctxt "elementbox|firstrow"
 msgid "First Row"
 msgstr "Hàng đầu"
 
+msgctxt "elementbox|firstrowendcolumn"
+msgid "First Row End Column"
+msgstr "Hàng đầu cột cuối"
+
+msgctxt "elementbox|firstrowevencolumn"
+msgid "First Row Even Columns"
+msgstr "Hàng đầu cột chẵn"
+
+msgctxt "elementbox|firstrowstartcolumn"
+msgid "First Row Start Column"
+msgstr "Hàng đầu cột đầu"
+
 msgctxt "elementbox|lastcolumn"
 msgid "Last Column"
 msgstr "Cột cuối"
+
+msgctxt "elementbox|lastrow"
+msgid "Last Row"
+msgstr "Hàng cuối"
+
+msgctxt "elementbox|lastrowendcolumn"
+msgid "Last Row End Column"
+msgstr "Hàng cuối cột cuối"
+
+msgctxt "elementbox|lastrowevencolumn"
+msgid "Last Row Even Columns"
+msgstr "Hàng cuối cột chẵn"
+
+msgctxt "elementbox|lastrowstartcolumn"
+msgid "Last Row Start Column"
+msgstr "Hàng cuối cột đầu"
+
+msgctxt "elementbox|oddcolumns"
+msgid "Even Columns"
+msgstr "Cột chẵn"
+
+msgctxt "elementbox|oddrows"
+msgid "Even Rows"
+msgstr "Hàng chẵn"
+
+msgctxt "fileexporteddialog|FileExportedDialog"
+msgid "File Exported"
+msgstr "Đã xuất tập tin"
+
+msgctxt "fileexporteddialog|openfolder"
+msgid "Open Containing _Folder"
+msgstr "_Mở thư mục chứa"
+
+msgctxt "filtermenu|isnotnull"
+msgid "I_s not Null"
+msgstr "Không rỗng"
+
+msgctxt "filtermenu|isnull"
+msgid "_Is Null"
+msgstr "_Là rỗng"
 
 msgctxt "findreplacedialog|attributes"
 msgid "Attribut_es..."
 msgstr "_Thuộc tính..."
 
+msgctxt "findreplacedialog|includekashida"
+msgid "_Kashida-sensitive"
+msgstr "_Có tính Kashida"
+
+msgctxt "findreplacedialog|label1"
+msgid "Search For"
+msgstr "Tìm"
+
 msgctxt "findreplacedialog|label2"
 msgid "Re_place With"
 msgstr "_Thay bằng"
 
+msgctxt "findreplacedialog|layout"
+msgid "Search for st_yles"
+msgstr "_Tìm kiểu"
+
+msgctxt "findreplacedialog|searchicon"
+msgid "Search icon"
+msgstr "Biểu tượng tìm kiếm"
+
+msgctxt "floatingareastyle|angle|tooltip_text"
+msgid "Specify the angle of rotation for the gradient shading style."
+msgstr "Đặt góc xoay cho kiểu tô chuyển sắc."
+
+msgctxt "floatingareastyle|border|tooltip_text"
+msgid "Specify the border value of gradient transparency."
+msgstr "Đặt giá trị biên của độ trong suốt chuyển sắc."
+
 msgctxt "floatingareastyle|label6"
 msgid "_Border:"
 msgstr "_Viền:"
+
+msgctxt "floatingareastyle|left|tooltip_text"
+msgid "Rotate counterclockwise by 45 degrees."
+msgstr "Xoay ngược chiều kim đồng hồ 45 độ."
+
+msgctxt "floatingareastyle|right|tooltip_text"
+msgid "Rotate clockwise by 45 degrees."
+msgstr "Xoay theo chiều kim đồng hồ 45 độ."
 
 msgctxt "floatingcontour|FloatingContour"
 msgid "Contour Editor"
@@ -732,9 +2756,17 @@ msgctxt "floatingcontour|TBI_AUTOCONTOUR"
 msgid "AutoContour"
 msgstr "Tự đường bao"
 
+msgctxt "floatingcontour|TBI_PIPETTE"
+msgid "Pipette"
+msgstr "Ống hút màu"
+
 msgctxt "floatingcontour|TBI_REDO"
 msgid "Redo"
 msgstr "Làm lại"
+
+msgctxt "floatingcontour|TBI_UNDO"
+msgid "Undo "
+msgstr "Hoàn tác "
 
 msgctxt "floatingcontour|spinbutton|tooltip_text"
 msgid "Color Tolerance"
@@ -744,29 +2776,133 @@ msgctxt "floatinglineproperty|label1"
 msgid "Custom Line Thickness:"
 msgstr "Độ dày đường tự chọn:"
 
+msgctxt "fontstyletoolbox|applystyle"
+msgid "Paragraph style"
+msgstr "Kiểu đoạn văn"
+
+msgctxt "fontworkalignmentcontrol|RID_SVXSTR_ALIGN_STRETCH"
+msgid "S_tretch Justify"
+msgstr "Căn đều giãn"
+
 msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_CUSTOM"
 msgid "_Custom..."
 msgstr "_Tự chọn..."
+
+msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_KERN_PAIRS"
+msgid "_Kern Character Pairs"
+msgstr "_Co khoảng cách cặp ký tự"
+
+msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_LOOSE"
+msgid "_Loose"
+msgstr "_Thưa"
+
+msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_TIGHT"
+msgid "_Tight"
+msgstr "_Chặt"
+
+msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_VERY_LOOSE"
+msgid "Very _Loose"
+msgstr "_Rất thưa"
+
+msgctxt "fontworkcharacterspacingcontrol|RID_SVXSTR_CHARS_SPACING_VERY_TIGHT"
+msgid "_Very Tight"
+msgstr "_Rất chặt"
+
+msgctxt "fontworkgallerydialog|FontworkGalleryDialog"
+msgid "Fontwork Gallery"
+msgstr "Thư viện chữ nghệ thuật"
+
+msgctxt "fontworkgallerydialog|label1"
+msgid "Select a Fontwork style:"
+msgstr "Chọn kiểu chữ nghệ thuật:"
+
+msgctxt "fontworkspacingdialog|label2"
+msgid "_Value:"
+msgstr "_Giá trị:"
 
 msgctxt "formdatamenu|additem"
 msgid "Add Item"
 msgstr "Thêm mục"
 
+msgctxt "formlinkwarndialog|FormLinkWarnDialog"
+msgid "The changes you make to this instance will be lost when the form is reloaded.\n\nHow do you want to proceed?"
+msgstr "Các thay đổi với thể hiện này sẽ mất khi tải lại biểu mẫu.\n\nBạn muốn làm gì?"
+
+msgctxt "formlinkwarndialog|FormLinkWarnDialog"
+msgid "This instance is linked with the form."
+msgstr "Thể hiện này được liên kết với biểu mẫu."
+
+msgctxt "formnavimenu|taborder"
+msgid "Tab Order..."
+msgstr "Thứ tự tab..."
+
 msgctxt "gallerymenu1|assign"
 msgid "Assign _ID"
 msgstr "_Gán ID"
+
+msgctxt "gallerymenu2|background"
+msgid "Insert as Bac_kground"
+msgstr "_Chèn làm nền"
+
+msgctxt "genericcheckentry|markButton"
+msgid "Mark"
+msgstr "Đánh dấu"
 
 msgctxt "gotopagedialog|GotoPageDialog"
 msgid "Go to Page"
 msgstr "Tới trang"
 
+msgctxt "gotopagedialog|page_count"
+msgid "of $1"
+msgstr "trên $1"
+
+msgctxt "headfootformatpage|checkSameFP"
+msgid "Same content on first _page"
+msgstr "_Nội dung trang đầu giống nhau"
+
+msgctxt "headfootformatpage|checkSameLR"
+msgid "Same co_ntent on left and right pages"
+msgstr "_Nội dung trang trái và phải giống nhau"
+
+msgctxt "headfootformatpage|drawingareaPageHF-atkobject"
+msgid "Header and Footer Preview"
+msgstr "Xem trước đầu và chân trang"
+
+msgctxt "headfootformatpage|labelLeftMarg"
+msgid "_Left margin:"
+msgstr "_Lề trái:"
+
+msgctxt "headfootformatpage|labelRightMarg"
+msgid "R_ight margin:"
+msgstr "Lề phải:"
+
+msgctxt "imapdialog|ImapDialog"
+msgid "ImageMap Editor"
+msgstr "Trình sửa bản đồ ảnh"
+
+msgctxt "imapdialog|TBI_FREEPOLY"
+msgid "Freeform Polygon"
+msgstr "Đa giác tự do"
+
 msgctxt "imapdialog|TBI_REDO"
 msgid "Redo"
 msgstr "Làm lại"
 
+msgctxt "imapdialog|TBI_UNDO"
+msgid "Undo "
+msgstr "Hoàn tác "
+
+msgctxt "imapdialog|textft"
+msgid "_Text Alternative:"
+msgstr "_Văn bản thay thế:"
+
 msgctxt "imapdialog|urlft"
 msgid "Address:"
 msgstr "Địa chỉ:"
+
+msgctxt "inspectortextpanel|directformatting-atkobject"
+msgid "Direct Formatting"
+msgstr "Định dạng trực tiếp"
 
 msgctxt "inspectortextpanel|paragraphstyles-atkobject"
 msgid "Paragraph Styles"
@@ -776,6 +2912,10 @@ msgctxt "lightingwindow|RID_SVXSTR_BRIGHT"
 msgid "_Bright"
 msgstr "_Sáng"
 
+msgctxt "lightingwindow|RID_SVXSTR_DIM"
+msgid "_Dim"
+msgstr "_Mờ"
+
 msgctxt "linkedwithlb|label"
 msgid "Inherit from:"
 msgstr "Kế thừa từ:"
@@ -784,21 +2924,141 @@ msgctxt "linkwarndialog|LinkWarnDialog"
 msgid "Confirm Linked Graphic"
 msgstr "Xác nhận ảnh liên kết"
 
+msgctxt "linkwarndialog|LinkWarnDialog"
+msgid "The file %FILENAME will not be stored along with your document, but only referenced as a link."
+msgstr "Tập tin %FILENAME sẽ không được lưu cùng tài liệu mà chỉ được tham chiếu dạng liên kết."
+
+msgctxt "linkwarndialog|LinkWarnDialog"
+msgid "This is dangerous if you move and/or rename the files. Do you want to embed the graphic instead?"
+msgstr "Điều này nguy hiểm nếu bạn di chuyển hoặc đổi tên tập tin. Bạn có muốn nhúng ảnh thay vào đó không?"
+
 msgctxt "linkwarndialog|ask"
 msgid "_Ask when linking a graphic"
 msgstr "_Hỏi khi liên kết ảnh"
+
+msgctxt "linkwarndialog|cancel"
+msgid "_Embed Graphic"
+msgstr "_Nhúng ảnh"
+
+msgctxt "linkwarndialog|ok"
+msgid "_Keep Link"
+msgstr "_Giữ liên kết"
+
+msgctxt "medialine|toolbutton_mute"
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgctxt "mediaplayback|label1"
+msgid "Playback:"
+msgstr "Phát:"
+
+msgctxt "mediaplayback|label2"
+msgid "Seek:"
+msgstr "Tua:"
+
+msgctxt "mediaplayback|label3"
+msgid "Volume:"
+msgstr "Âm lượng:"
+
+msgctxt "mediaplayback|mute"
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgctxt "mediawindow|toolbutton_mute"
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgctxt "namespacedialog|NamespaceDialog"
+msgid "Namespaces for Forms"
+msgstr "Không gian tên cho biểu mẫu"
+
+msgctxt "namespacedialog|label1"
+msgid "Namespaces"
+msgstr "Không gian tên"
+
+msgctxt "navigationbar|first"
+msgid "First"
+msgstr "Đầu"
+
+msgctxt "navigationbar|last"
+msgid "Last"
+msgstr "Cuối"
 
 msgctxt "numberingwindow|label_default"
 msgid "Bullet Library"
 msgstr "Thư viện dấu đầu dòng"
 
+msgctxt "numberingwindow|label_doc"
+msgid "Document Bullets"
+msgstr "Dấu đầu dòng trong tài liệu"
+
+msgctxt "optgridpage|baselinegridvisible"
+msgid "V_isible grid"
+msgstr "Hiện lưới"
+
+msgctxt "optgridpage|bigortho"
+msgid "_Extend edges"
+msgstr "_Mở rộng cạnh"
+
+msgctxt "optgridpage|gridvisible"
+msgid "_Visible grid"
+msgstr "_Hiện lưới"
+
 msgctxt "optgridpage|label10"
 msgid "Baseline Grid"
 msgstr "Lưới đường cơ sở"
 
+msgctxt "optgridpage|label3"
+msgid "Subdivision"
+msgstr "Chia nhỏ"
+
+msgctxt "optgridpage|label4"
+msgid "space(s)"
+msgstr "dấu cách"
+
+msgctxt "optgridpage|label5"
+msgid "space(s)"
+msgstr "dấu cách"
+
+msgctxt "optgridpage|label7"
+msgid "_Snap range:"
+msgstr "_Phạm vi bắt dính:"
+
 msgctxt "optgridpage|label8"
 msgid "Constrain Objects"
 msgstr "Ràng buộc đối tượng"
+
+msgctxt "optgridpage|ortho"
+msgid "_When creating or moving objects"
+msgstr "_Khi tạo hoặc di chuyển đối tượng"
+
+msgctxt "optgridpage|rotate"
+msgid "When ro_tating:"
+msgstr "_Khi xoay:"
+
+msgctxt "optgridpage|snapborder"
+msgid "To the _page margins"
+msgstr "_Vào lề trang"
+
+msgctxt "optgridpage|snapframe"
+msgid "To object _frame"
+msgstr "_Vào khung đối tượng"
+
+msgctxt "optgridpage|snaphelplines"
+msgid "To snap lines"
+msgstr "Vào đường bắt dính"
+
+msgctxt "optgridpage|snappoints"
+msgid "To obje_ct points"
+msgstr "_Vào điểm đối tượng"
+
+msgctxt "optgridpage|synchronize"
+msgid "Synchronize a_xes"
+msgstr "Đồng bộ các trục (_X)"
+
+msgctxt "optgridpage|usegridsnap"
+msgid "_Snap to grid"
+msgstr "_Bắt dính vào lưới"
 
 msgctxt "paragraph_style_toggle_btn|tooltip_text"
 msgid "Paragraph Styles"
@@ -807,6 +3067,30 @@ msgstr "Các kiểu đoạn văn"
 msgctxt "paralinespacingcontrol|label2"
 msgid "Custom Value"
 msgstr "Giá trị tự chọn"
+
+msgctxt "paralinespacingcontrol|label3"
+msgid "Line Spacing:"
+msgstr "Giãn dòng:"
+
+msgctxt "paralinespacingcontrol|spacing_1"
+msgid "Spacing: 1"
+msgstr "Giãn dòng: 1"
+
+msgctxt "paralinespacingcontrol|spacing_115"
+msgid "Spacing: 1.15"
+msgstr "Giãn dòng: 1.15"
+
+msgctxt "paralinespacingcontrol|spacing_15"
+msgid "Spacing: 1.5"
+msgstr "Giãn dòng: 1.5"
+
+msgctxt "paralinespacingcontrol|spacing_2"
+msgid "Spacing: 2"
+msgstr "Giãn dòng: 2"
+
+msgctxt "paralinespacingcontrol|value_label"
+msgid "Value:"
+msgstr "Giá trị:"
 
 msgctxt "paralrspacing|aftertextindent|tooltip_text"
 msgid "After Text Indent"
@@ -828,17 +3112,105 @@ msgctxt "passwd|PasswordDialog"
 msgid "Change Password"
 msgstr "Đổi mật khẩu"
 
+msgctxt "passwd|label2"
+msgid "New Password"
+msgstr "Mật khẩu mới"
+
 msgctxt "passwd|label5"
 msgid "Confi_rm:"
 msgstr "_Xác nhận:"
+
+msgctxt "passwd|oldpass"
+msgid "Old Password"
+msgstr "Mật khẩu cũ"
+
+msgctxt "percent|tooltip-text"
+msgid "Format as Percentage"
+msgstr "Định dạng phần trăm"
 
 msgctxt "querydeletecontourdialog|QueryDeleteContourDialog"
 msgid "Are you sure you want to continue?"
 msgstr "Bạn có chắc muốn tiếp tục không?"
 
+msgctxt "querydeletecontourdialog|QueryDeleteContourDialog"
+msgid "Delete the contour?"
+msgstr "Xóa đường bao?"
+
+msgctxt "querydeletecontourdialog|QueryDeleteContourDialog"
+msgid "Setting a new workspace will\ncause the contour to be deleted."
+msgstr "Đặt vùng làm việc mới sẽ\nxóa đường bao."
+
+msgctxt "querydeleteobjectdialog|QueryDeleteObjectDialog"
+msgid "Delete this object?"
+msgstr "Xóa đối tượng này?"
+
+msgctxt "querydeleteobjectdialog|QueryDeleteObjectDialog"
+msgid "Do you really want to delete this object?"
+msgstr "Bạn có thật sự muốn xóa đối tượng này không?"
+
+msgctxt "querydeletethemedialog|QueryDeleteThemeDialog"
+msgid "Delete this theme?"
+msgstr "Xóa chủ đề này?"
+
+msgctxt "querydeletethemedialog|QueryDeleteThemeDialog"
+msgid "Do you really want to delete this theme?"
+msgstr "Bạn có thật sự muốn xóa chủ đề này không?"
+
+msgctxt "querymodifyimagemapchangesdialog|QueryModifyImageMapChangesDialog"
+msgid "Do you want to save the changes?"
+msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "querymodifyimagemapchangesdialog|QueryModifyImageMapChangesDialog"
+msgid "Save ImageMap changes?"
+msgstr "Lưu thay đổi bản đồ ảnh?"
+
+msgctxt "querymodifyimagemapchangesdialog|QueryModifyImageMapChangesDialog"
+msgid "The ImageMap has been modified."
+msgstr "Bản đồ ảnh đã thay đổi."
+
 msgctxt "querynewcontourdialog|QueryNewContourDialog"
 msgid "Create a new contour?"
 msgstr "Tạo đường bao mới?"
+
+msgctxt "querynewcontourdialog|QueryNewContourDialog"
+msgid "Do you want to create a new contour?"
+msgstr "Bạn có muốn tạo đường bao mới không?"
+
+msgctxt "querysavecontchangesdialog|QuerySaveContourChangesDialog"
+msgid "Do you want to save the changes?"
+msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "querysavecontchangesdialog|QuerySaveContourChangesDialog"
+msgid "Save contour changes?"
+msgstr "Lưu thay đổi đường bao?"
+
+msgctxt "querysavecontchangesdialog|QuerySaveContourChangesDialog"
+msgid "The contour has been modified."
+msgstr "Đường bao đã thay đổi."
+
+msgctxt "querysaveimagemapchangesdialog|QuerySaveImageMapChangesDialog"
+msgid "Do you want to save the changes?"
+msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "querysaveimagemapchangesdialog|QuerySaveImageMapChangesDialog"
+msgid "Save ImageMap changes?"
+msgstr "Lưu thay đổi bản đồ ảnh?"
+
+msgctxt "querysaveimagemapchangesdialog|QuerySaveImageMapChangesDialog"
+msgid "The ImageMap has been modified."
+msgstr "Bản đồ ảnh đã thay đổi."
+
+msgctxt "queryunlinkgraphicsdialog|QueryUnlinkGraphicsDialog"
+msgid "Do you want to unlink the graphics in order to edit it?"
+msgstr "Bạn có muốn bỏ liên kết ảnh để sửa không?"
+
+msgctxt "queryunlinkgraphicsdialog|QueryUnlinkGraphicsDialog"
+msgid "This graphic object is linked to the document."
+msgstr "Đối tượng ảnh này được liên kết với tài liệu."
+
+msgctxt "queryunlinkgraphicsdialog|QueryUnlinkGraphicsDialog"
+msgid "Unlink the graphics?"
+msgstr "Bỏ liên kết ảnh?"
 
 msgctxt "redlinefilterpage|action"
 msgid "A_ction:"
@@ -848,9 +3220,33 @@ msgctxt "redlinefilterpage|comment"
 msgid "C_omment:"
 msgstr "Ghi chú:"
 
+msgctxt "redlinefilterpage|dotdotdot|tooltip_text"
+msgid "Set reference"
+msgstr "Đặt tham chiếu"
+
+msgctxt "redlinefilterpage|endclock|tooltip_text"
+msgid "Set current time and date"
+msgstr "Đặt ngày giờ hiện tại"
+
 msgctxt "redlinefilterpage|range"
 msgid "_Range:"
 msgstr "_Phạm vi:"
+
+msgctxt "redlinefilterpage|startclock|tooltip_text"
+msgid "Set current time and date"
+msgstr "Đặt ngày giờ hiện tại"
+
+msgctxt "redlineviewpage|sortbycombobox"
+msgid "Document Position"
+msgstr "Vị trí trong tài liệu"
+
+msgctxt "redlineviewpage|sortbylabel"
+msgid "Sort by:"
+msgstr "Sắp xếp theo:"
+
+msgctxt "safemodedialog|SafeModeDialog"
+msgid "Troubleshoot Mode"
+msgstr "Chế độ khắc phục sự cố"
 
 msgctxt "safemodedialog|btn_apply"
 msgid "_Apply Changes and Restart"
@@ -864,13 +3260,85 @@ msgctxt "safemodedialog|btn_create_zip"
 msgid "Archive User Profile"
 msgstr "Lưu trữ hồ sơ người dùng"
 
+msgctxt "safemodedialog|btn_restart"
+msgid "_Restart Normally"
+msgstr "_Khởi động lại bình thường"
+
+msgctxt "safemodedialog|check_deinstall_user_extensions"
+msgid "Uninstall all user extensions"
+msgstr "Gỡ mọi tiện ích mở rộng của người dùng"
+
+msgctxt "safemodedialog|check_disable_all_extensions"
+msgid "Disable all user extensions"
+msgstr "Tắt mọi tiện ích mở rộng của người dùng"
+
+msgctxt "safemodedialog|check_disable_hw_acceleration"
+msgid "Disable hardware acceleration (OpenGL, OpenCL, Vulkan)"
+msgstr "Tắt tăng tốc phần cứng (OpenGL, OpenCL, Vulkan)"
+
+msgctxt "safemodedialog|check_profilesafe_config"
+msgid "Restore user configuration to the last known working state"
+msgstr "Khôi phục cấu hình người dùng về lần chạy tốt gần nhất"
+
+msgctxt "safemodedialog|check_profilesafe_extensions"
+msgid "Restore state of installed user extensions to the last known working state"
+msgstr "Khôi phục trạng thái các tiện ích mở rộng đã cài về lần chạy tốt gần nhất"
+
+msgctxt "safemodedialog|check_reset_bundled_extensions"
+msgid "Reset state of bundled extensions"
+msgstr "Đặt lại trạng thái tiện ích mở rộng đi kèm"
+
+msgctxt "safemodedialog|check_reset_customizations"
+msgid "Reset settings and user interface modifications"
+msgstr "Đặt lại thiết lập và thay đổi giao diện"
+
+msgctxt "safemodedialog|check_reset_shared_extensions"
+msgid "Reset state of shared extensions"
+msgstr "Đặt lại trạng thái tiện ích mở rộng dùng chung"
+
+msgctxt "safemodedialog|check_reset_whole_userprofile"
+msgid "Reset entire user profile"
+msgstr "Đặt lại toàn bộ hồ sơ người dùng"
+
 msgctxt "safemodedialog|label1"
 msgid "%PRODUCTNAME is now running in troubleshoot mode, which temporarily disables your user configuration and extensions.\n\nYou can make one or more of the following changes to your user profile to return %PRODUCTNAME to a working state."
 msgstr "%PRODUCTNAME đang chạy ở chế độ khắc phục sự cố, tạm tắt cấu hình người dùng và các tiện ích mở rộng.\n\nBạn có thể thực hiện một hoặc vài thay đổi sau với hồ sơ người dùng để %PRODUCTNAME chạy bình thường trở lại."
 
+msgctxt "safemodedialog|label3"
+msgid "If using troubleshoot mode does not fix your issues, click this link to get assistance or report a bug."
+msgstr "Nếu chế độ khắc phục sự cố không giải quyết được vấn đề, bấm liên kết này để được hỗ trợ hoặc báo lỗi."
+
+msgctxt "safemodedialog|label4"
+msgid "You can also include relevant parts of your user profile in the bugreport (be aware it might contain personal data)."
+msgstr "Bạn có thể đính kèm các phần liên quan trong hồ sơ người dùng vào báo cáo lỗi (lưu ý có thể chứa dữ liệu cá nhân)."
+
+msgctxt "safemodedialog|linkbutton_bugs"
+msgid "Get Help"
+msgstr "Nhận trợ giúp"
+
+msgctxt "safemodedialog|linkbutton_profile"
+msgid "Show User Profile"
+msgstr "Hiện hồ sơ người dùng"
+
 msgctxt "safemodedialog|radio_configure"
 msgid "Configure"
 msgstr "Cấu hình"
+
+msgctxt "safemodedialog|radio_reset"
+msgid "Reset to factory settings"
+msgstr "Đặt lại về thiết lập gốc"
+
+msgctxt "safemodedialog|radio_restore"
+msgid "Restore from backup"
+msgstr "Khôi phục từ bản sao dự phòng"
+
+msgctxt "savemodifieddialog|SaveModifiedDialog"
+msgid "Do you want to save your changes?"
+msgstr "Bạn có muốn lưu các thay đổi không?"
+
+msgctxt "savemodifieddialog|SaveModifiedDialog"
+msgid "The content of the current form has been modified."
+msgstr "Nội dung biểu mẫu hiện tại đã thay đổi."
 
 msgctxt "selectionmenu|adding"
 msgid "Adding selection"
@@ -880,6 +3348,34 @@ msgctxt "selectionmenu|block"
 msgid "Block selection"
 msgstr "Chọn khối"
 
+msgctxt "selectionmenu|extending"
+msgid "Extending selection"
+msgstr "Mở rộng vùng chọn"
+
+msgctxt "selectionmenu|standard"
+msgid "Standard selection"
+msgstr "Chọn chuẩn"
+
+msgctxt "sidebararea|color|tooltip_text"
+msgid "Select the color to apply."
+msgstr "Chọn màu áp dụng."
+
+msgctxt "sidebararea|fillattrhb-atkobject"
+msgid "Hatching/Bitmap"
+msgstr "Gạch mẫu/Ảnh"
+
+msgctxt "sidebararea|fillattrhb|tooltip_text"
+msgid "Select the effect to apply."
+msgstr "Chọn hiệu ứng áp dụng."
+
+msgctxt "sidebararea|fillgrad1|tooltip_text"
+msgid "Fill gradient from."
+msgstr "Chuyển sắc từ."
+
+msgctxt "sidebararea|fillgrad2|tooltip_text"
+msgid "Fill gradient to."
+msgstr "Chuyển sắc tới."
+
 msgctxt "sidebararea|filllabel"
 msgid "_Fill:"
 msgstr "Điền (_F):"
@@ -887,6 +3383,66 @@ msgstr "Điền (_F):"
 msgctxt "sidebararea|filllabel|tooltip_text"
 msgid "Fill:"
 msgstr "Điền:"
+
+msgctxt "sidebararea|fillstylearea-atkobject"
+msgid "Fill Type"
+msgstr "Kiểu tô"
+
+msgctxt "sidebararea|fillstylearea|tooltip_text"
+msgid "Select the fill type to apply."
+msgstr "Chọn kiểu tô áp dụng."
+
+msgctxt "sidebararea|gradangle-atkobject"
+msgid "Gradient angle"
+msgstr "Góc chuyển sắc"
+
+msgctxt "sidebararea|gradangle|tooltip_text"
+msgid "Select the gradient angle."
+msgstr "Chọn góc chuyển sắc."
+
+msgctxt "sidebararea|gradientstyle-atkobject"
+msgid "Gradient Type"
+msgstr "Kiểu chuyển sắc"
+
+msgctxt "sidebararea|gradientstyle|tooltip_text"
+msgid "Select the gradient style."
+msgstr "Chọn kiểu chuyển sắc."
+
+msgctxt "sidebararea|gradient|tooltip_text"
+msgid "Specify the variation of gradient transparency."
+msgstr "Đặt biến thiên của độ trong suốt chuyển sắc."
+
+msgctxt "sidebararea|settransparency|tooltip_text"
+msgid "Specify 0% for fully opaque through 100% for fully transparent."
+msgstr "Đặt 0% là hoàn toàn đục, tới 100% là hoàn toàn trong suốt."
+
+msgctxt "sidebararea|transparencyslider|tooltip_text"
+msgid "Specify 0% for fully opaque through 100% for fully transparent."
+msgstr "Đặt 0% là hoàn toàn đục, tới 100% là hoàn toàn trong suốt."
+
+msgctxt "sidebararea|transtype-atkobject"
+msgid "Transparency Type"
+msgstr "Loại trong suốt"
+
+msgctxt "sidebararea|transtype|tooltip_text"
+msgid "Select the type of transparency to apply."
+msgstr "Chọn loại trong suốt áp dụng."
+
+msgctxt "sidebarempty|RID_SIDEBAR_EMPTY_PANEL_TEXT"
+msgid "Properties for the task that you are performing are not available for the current selection."
+msgstr "Thuộc tính cho tác vụ bạn đang làm không có sẵn với vùng chọn hiện tại."
+
+msgctxt "sidebargallery|RID_SVXSTR_GALLERY_ICONVIEW"
+msgid "Icon View"
+msgstr "Xem dạng biểu tượng"
+
+msgctxt "sidebargallery|RID_SVXSTR_GALLERY_LISTVIEW"
+msgid "Detailed View"
+msgstr "Xem chi tiết"
+
+msgctxt "sidebargallery|RID_SVXSTR_GALLERY_SEARCH"
+msgid "Search for icons"
+msgstr "Tìm biểu tượng"
 
 msgctxt "sidebargallery|THEMELIST"
 msgid "Click a theme to view the objects associated with the theme."
@@ -896,6 +3452,10 @@ msgctxt "sidebargallery|btnMoreGalleries"
 msgid "Add more galleries via extension"
 msgstr "Thêm thư viện ảnh qua tiện ích mở rộng"
 
+msgctxt "sidebarglow|glow"
+msgid "Glow"
+msgstr "Phát sáng"
+
 msgctxt "sidebargraphic|colorlmodelabel"
 msgid "Color _mode:"
 msgstr "_Chế độ màu:"
@@ -904,9 +3464,21 @@ msgctxt "sidebargraphic|contrastlabel"
 msgid "_Contrast:"
 msgstr "Độ tương phản (_C):"
 
+msgctxt "sidebargraphic|setbrightness|tooltip_text"
+msgid "Specify the luminance of the graphic."
+msgstr "Đặt độ sáng của ảnh."
+
 msgctxt "sidebargraphic|setcolormode-atkobject"
 msgid "Color mode"
 msgstr "Chế độ màu"
+
+msgctxt "sidebargraphic|setcontrast|tooltip_text"
+msgid "Specify the degree of difference between the lightest and darkest parts of the graphic."
+msgstr "Đặt mức chênh lệch giữa phần sáng nhất và tối nhất của ảnh."
+
+msgctxt "sidebargraphic|setgraphtransparency|tooltip_text"
+msgid "Specify the percentage of transparency; 0% is fully opaque and 100% is fully transparent."
+msgstr "Đặt phần trăm trong suốt; 0% là hoàn toàn đục, 100% là hoàn toàn trong suốt."
 
 msgctxt "sidebarline|SelectWidth-atkobject"
 msgid "Line Thickness"
@@ -916,9 +3488,41 @@ msgctxt "sidebarline|SelectWidth|tooltip_text"
 msgid "Line Thickness"
 msgstr "Độ dày đường"
 
+msgctxt "sidebarline|arrowheadstyle|tooltip_text"
+msgid "Select the style of the arrowheads."
+msgstr "Chọn kiểu đầu mũi tên."
+
 msgctxt "sidebarline|arrowlabel"
 msgid "Arrow styles:"
 msgstr "Kiểu mũi tên:"
+
+msgctxt "sidebarline|color|tooltip_text"
+msgid "Select the color of the line."
+msgstr "Chọn màu đường."
+
+msgctxt "sidebarline|linestyle|tooltip_text"
+msgid "Select the style of the line."
+msgstr "Chọn kiểu đường."
+
+msgctxt "sidebarline|linetransparency|tooltip_text"
+msgid "Specify the transparency of the line."
+msgstr "Đặt độ trong suốt của đường."
+
+msgctxt "sidebarline|setcolor|tooltip_text"
+msgid "Select the color of the line."
+msgstr "Chọn màu đường."
+
+msgctxt "sidebarline|widthlabel"
+msgid "T_hickness:"
+msgstr "Độ dày:"
+
+msgctxt "sidebarline|widthlabel"
+msgid "_Line:"
+msgstr "Đường (_L):"
+
+msgctxt "sidebarline|width|tooltip_text"
+msgid "Select the width of the line."
+msgstr "Chọn độ rộng đường."
 
 msgctxt "sidebarparagraph|aboveparaspacing-atkobject"
 msgid "Above Paragraph Spacing"
@@ -936,6 +3540,10 @@ msgctxt "sidebarparagraph|aftertextindent|tooltip_text"
 msgid "After Text Indent"
 msgstr "Thụt lề sau văn bản"
 
+msgctxt "sidebarparagraph|backgroundcolor|tooltip_text"
+msgid "Paragraph Background Color"
+msgstr "Màu nền đoạn văn"
+
 msgctxt "sidebarparagraph|beforetextindent-atkobject"
 msgid "Before Text Indent"
 msgstr "Thụt lề trước văn bản"
@@ -952,9 +3560,41 @@ msgctxt "sidebarparagraph|belowparaspacing|tooltip_text"
 msgid "Below Paragraph Spacing"
 msgstr "Giãn cách dưới đoạn"
 
+msgctxt "sidebarparagraph|hangingindent|tooltip_text"
+msgid "Switch to Hanging Indent"
+msgstr "Chuyển sang thụt lề treo"
+
 msgctxt "sidebarparagraph|horizontalalignment|tooltip_text"
 msgid "Horizontal Alignment"
 msgstr "Căn ngang"
+
+msgctxt "sidebarparagraph|hyphenationlabel"
+msgid "_Hyphenation:"
+msgstr "_Gạch nối từ:"
+
+msgctxt "sidebarparagraph|hyphenation|caps"
+msgid "Hyphenate CAPS"
+msgstr "Gạch nối CHỮ HOA"
+
+msgctxt "sidebarparagraph|hyphenation|column"
+msgid "Hyphenate Across Column"
+msgstr "Gạch nối qua cột"
+
+msgctxt "sidebarparagraph|hyphenation|lastfullline"
+msgid "Hyphenate Last Full Paragraph Line"
+msgstr "Gạch nối dòng đầy đủ cuối của đoạn"
+
+msgctxt "sidebarparagraph|hyphenation|lastword"
+msgid "Hyphenate Last Paragraph Word"
+msgstr "Gạch nối từ cuối của đoạn"
+
+msgctxt "sidebarparagraph|hyphenation|page"
+msgid "Hyphenate Across Page"
+msgstr "Gạch nối qua trang"
+
+msgctxt "sidebarparagraph|hyphenation|spread"
+msgid "Hyphenate Across Spread"
+msgstr "Gạch nối qua trang đôi"
 
 msgctxt "sidebarparagraph|linebegin_label"
 msgid "At line begin:"
@@ -964,9 +3604,21 @@ msgctxt "sidebarparagraph|linebegin_label"
 msgid "Compound constituent:"
 msgstr "Thành phần từ ghép:"
 
+msgctxt "sidebarparagraph|linebegin_label"
+msgid "Word length:"
+msgstr "Độ dài từ:"
+
 msgctxt "sidebarparagraph|linebegin|tooltip_text"
 msgid "Characters at Line Begin"
 msgstr "Ký tự ở đầu dòng"
+
+msgctxt "sidebarparagraph|linebegin|tooltip_text"
+msgid "Line Break Between Words"
+msgstr "Ngắt dòng giữa các từ"
+
+msgctxt "sidebarparagraph|linebegin|tooltip_text"
+msgid "Maximum Consecutive Hyphenated Lines"
+msgstr "Số dòng có gạch nối liên tiếp tối đa"
 
 msgctxt "sidebarparagraph|lineend_label"
 msgid "At line end:"
@@ -984,6 +3636,10 @@ msgctxt "sidebarparagraph|lineend|tooltip_text"
 msgid "Compound Constituent Characters at Line End"
 msgstr "Ký tự thành phần từ ghép ở cuối dòng"
 
+msgctxt "sidebarparagraph|lineend|tooltip_text"
+msgid "Minimum Word Length"
+msgstr "Độ dài từ tối thiểu"
+
 msgctxt "sidebarparagraph|verticalalignment|tooltip_text"
 msgid "Vertical Alignment"
 msgstr "Căn dọc"
@@ -996,13 +3652,85 @@ msgctxt "sidebarpossize|arrangelabel"
 msgid "_Arrange:"
 msgstr "_Sắp xếp:"
 
+msgctxt "sidebarpossize|btnEditObject"
+msgid "Edit Object"
+msgstr "Sửa đối tượng"
+
+msgctxt "sidebarpossize|fliphorizontal|tooltip_text"
+msgid "Flip the selected object horizontally."
+msgstr "Lật đối tượng đã chọn theo chiều ngang."
+
+msgctxt "sidebarpossize|fliplabel"
+msgid "_Flip:"
+msgstr "_Lật:"
+
+msgctxt "sidebarpossize|flipvertical|tooltip_text"
+msgid "Flip the selected object vertically."
+msgstr "Lật đối tượng đã chọn theo chiều dọc."
+
+msgctxt "sidebarpossize|horizontalpos|tooltip_text"
+msgid "Enter the value for the horizontal position."
+msgstr "Nhập giá trị vị trí ngang."
+
+msgctxt "sidebarpossize|rotationlabel"
+msgid "_Rotation:"
+msgstr "_Xoay:"
+
 msgctxt "sidebarpossize|rotation|tooltip_text"
 msgid "Select the angle for rotation."
 msgstr "Chọn góc xoay."
 
+msgctxt "sidebarpossize|verticalpos|tooltip_text"
+msgid "Enter the value for the vertical position."
+msgstr "Nhập giá trị vị trí dọc."
+
+msgctxt "sidebarsoftedge|softedge"
+msgid "Soft Edge"
+msgstr "Cạnh mềm"
+
+msgctxt "sidebartextcolumns|colSpacing"
+msgid "Spacing between columns:"
+msgstr "Khoảng cách giữa các cột:"
+
+msgctxt "sidebartextcolumns|framePadding"
+msgid "Spacing to borders:"
+msgstr "Khoảng cách tới viền:"
+
+msgctxt "sidebartextglow|glow"
+msgid "Text Glow"
+msgstr "Chữ phát sáng"
+
+msgctxt "spotlightfeatures|label"
+msgid "Spotlight:"
+msgstr "Đèn chiếu:"
+
 msgctxt "stylemenu|edit"
 msgid "Edit Style..."
 msgstr "Sửa kiểu..."
+
+msgctxt "stylemenu|update"
+msgid "Update to Match Selection"
+msgstr "Cập nhật theo vùng chọn"
+
+msgctxt "surfacewindow|RID_SVXSTR_MATTE"
+msgid "_Matt"
+msgstr "_Mờ"
+
+msgctxt "surfacewindow|RID_SVXSTR_METAL"
+msgid "Me_tal (ODF)"
+msgstr "_Kim loại (ODF)"
+
+msgctxt "surfacewindow|RID_SVXSTR_METALMSO"
+msgid "Meta_l (MS-compatible)"
+msgstr "_Kim loại (tương thích MS)"
+
+msgctxt "surfacewindow|RID_SVXSTR_PLASTIC"
+msgid "_Plastic"
+msgstr "_Nhựa"
+
+msgctxt "surfacewindow|RID_SVXSTR_WIREFRAME"
+msgid "_Wire Frame"
+msgstr "_Khung dây"
 
 msgctxt "tablewindow|moreoptions"
 msgid "_More Options"
@@ -1015,6 +3743,26 @@ msgstr "Thêm tùy chọn"
 msgctxt "textcharacterspacingcontrol|label2"
 msgid "Custom Value"
 msgstr "Giá trị tự chọn"
+
+msgctxt "textcharacterspacingcontrol|last_custom"
+msgid "Last Custom Value"
+msgstr "Giá trị tự chọn gần nhất"
+
+msgctxt "textcharacterspacingcontrol|loose"
+msgid "Loose"
+msgstr "Thưa"
+
+msgctxt "textcharacterspacingcontrol|tight"
+msgid "Tight"
+msgstr "Chặt"
+
+msgctxt "textcharacterspacingcontrol|very_loose"
+msgid "Very Loose"
+msgstr "Rất thưa"
+
+msgctxt "textcharacterspacingcontrol|very_tight"
+msgid "Very Tight"
+msgstr "Rất chặt"
 
 msgctxt "textunderlinecontrol|moreoptions"
 msgid "_More Options..."
@@ -1051,6 +3799,30 @@ msgstr "Tối 1:"
 msgctxt "themecoloreditdialog|labelDark2"
 msgid "Dark 2:"
 msgstr "Tối 2:"
+
+msgctxt "themecoloreditdialog|labelFollowedHyperlink"
+msgid "Followed Hyperlink:"
+msgstr "Siêu liên kết đã xem:"
+
+msgctxt "themecoloreditdialog|labelHyperlink"
+msgid "Hyperlink:"
+msgstr "Siêu liên kết:"
+
+msgctxt "themecoloreditdialog|labelLight1"
+msgid "Light 1:"
+msgstr "Sáng 1:"
+
+msgctxt "themecoloreditdialog|labelLight2"
+msgid "Light 2:"
+msgstr "Sáng 2:"
+
+msgctxt "themedialog|Title"
+msgid "Theme"
+msgstr "Chủ đề"
+
+msgctxt "themedialog|Title"
+msgid "Theme Color Edit"
+msgstr "Sửa màu chủ đề"
 
 msgctxt "vertcenteralign|tooltip-text"
 msgid "Center Vertically"
