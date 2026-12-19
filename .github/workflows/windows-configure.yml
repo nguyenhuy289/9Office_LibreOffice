@@ -1,0 +1,45 @@
+name: Windows - chuan bi + configure
+
+# Chay build-windows.ps1 tren may Windows that cua GitHub den het buoc configure
+# (lay ma nguon, ap thuong hieu, autogen/configure trong WSL). Bat loi moi truong
+# truoc khi anh build that tren may minh. Buoc make (3-8 gio) khong chay o day.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - build-windows.ps1
+      - scripts/**
+      - windows/**
+      - branding/branding.json
+      - .github/workflows/windows-configure.yml
+
+jobs:
+  configure:
+    runs-on: windows-2022
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: WSL Ubuntu-24.04
+        uses: Vampire/setup-wsl@v7
+        with:
+          distribution: Ubuntu-24.04
+          use-cache: false
+
+      - name: build-windows.ps1 (fetch, brand, configure)
+        shell: powershell
+        run: |
+          .\build-windows.ps1 -Work D:\9o -Steps fetch,brand,configure -MinFreeGB 10
+          exit $LASTEXITCODE
+
+      - name: Luu nhat ky
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs
+          path: |
+            D:\9o\logs\
+            D:\9o\core\config.log
+            D:\9o\core\autogen.input
+            D:\9o\core\config_host.mk
+          if-no-files-found: ignore

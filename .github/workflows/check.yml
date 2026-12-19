@@ -1,0 +1,53 @@
+name: Kiem tra ban va
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  patch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Lay ma nguon LibreOffice (chi cac thu muc can sua)
+        run: |
+          TAG=$(python3 -c "import json;print(json.load(open('branding/branding.json'))['libreoffice']['tag'])")
+          git clone -q --depth 1 --branch "$TAG" --filter=blob:none --no-checkout https://github.com/LibreOffice/core lo
+          cd lo
+          git sparse-checkout init --no-cone
+          printf '%s\n' /configure.ac /officecfg/ /postprocess/ /i18nutil/source/utility/ /cui/source/dialogs/ \
+            /instsetoo_native/ /scp2/source/ooo/ /solenv/bin/modules/ /sysui/desktop/icons/ /vcl/win/src/ \
+            > .git/info/sparse-checkout
+          git checkout -q
+          git clone -q --depth 1 --branch "$TAG" --filter=blob:none --no-checkout https://github.com/LibreOffice/translations translations
+          cd translations && git sparse-checkout set --no-cone '/source/vi/' && git checkout -q
+
+      - name: Gop ban dich + ap thuong hieu (2 lan) + kiem tra
+        run: |
+          python3 scripts/merge_po.py --src lo
+          python3 scripts/apply_branding.py --src lo
+          python3 scripts/apply_branding.py --src lo | tail -n 1
+          python3 scripts/apply_branding.py --src lo --check | tail -n 1
+
+      - name: XML, Perl, PO, shell hop le
+        run: |
+          sudo apt-get install -y -q libxml2-utils gettext xsltproc >/dev/null
+          cd lo
+          git status --porcelain | awk '{print $2}' | grep -E '\.(xcu|xcs)$' | xargs -r -n1 xmllint --noout
+          perl -Isolenv/bin/modules -c solenv/bin/modules/installer/windows/msiglobal.pm
+          cd translations
+          git status --porcelain | awk '{print $2}' | grep '\.po$' | xargs -r -n1 msgfmt -c -o /dev/null
+          cd ../..
+          bash tests/validate_officecfg.sh lo
+          bash -n scripts/build.sh
+          bash -n scripts/setup_wsl.sh
+
+      - name: Cu phap PowerShell
+        shell: pwsh
+        run: |
+          $errs = $null
+          [void][System.Management.Automation.Language.Parser]::ParseFile("$PWD/build-windows.ps1", [ref]$null, [ref]$errs)
+          if ($errs) { $errs | ForEach-Object { Write-Host $_ }; exit 1 }
+          Write-Host "build-windows.ps1: OK"

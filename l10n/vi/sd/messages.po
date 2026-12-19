@@ -1,0 +1,66 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "TabbedDraw|labelViewMode"
+msgid "View Mode"
+msgstr "Chế độ xem"
+
+msgctxt "TabbedDraw|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|labelDrawFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|labelDrawCombination"
+msgid "Combination"
+msgstr "Kết hợp"
+
+msgctxt "TabbedDraw|labelObjectFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedDraw|label3DObject"
+msgid "3D Object"
+msgstr "Đối tượng 3D"
+
+msgctxt "TabbedDraw|label3DFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedImpress|labelDesignTheme"
+msgid "Color Theme"
+msgstr "Chủ đề màu"
+
+msgctxt "TabbedImpress|labelViewMode"
+msgid "View Mode"
+msgstr "Chế độ xem"
+
+msgctxt "TabbedImpress|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedImpress|labelDrawFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedImpress|labelDrawCombination"
+msgid "Combination"
+msgstr "Kết hợp"
+
+msgctxt "TabbedImpress|labelObjectFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedImpress|labelOutlineMode"
+msgid "View Mode"
+msgstr "Chế độ xem"
+
+msgctxt "TabbedImpress|label3DFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+

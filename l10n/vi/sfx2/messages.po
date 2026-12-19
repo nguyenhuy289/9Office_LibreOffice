@@ -1,0 +1,74 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "startcenter|clear_all"
+msgid "Clear Recent Documents"
+msgstr "Xóa danh sách tài liệu gần đây"
+
+msgctxt "startcenter|clear_unavailable"
+msgid "Clear Unavailable Files"
+msgstr "Xóa các tập tin không còn"
+
+msgctxt "startcenter|open_remote"
+msgid "Remote File_s"
+msgstr "Tập tin _từ xa"
+
+msgctxt "startcenter|create_label"
+msgid "Create:"
+msgstr "Tạo mới:"
+
+msgctxt "startcenter|calc_all"
+msgid "_Calc Spreadsheet"
+msgstr "_Bảng tính Calc"
+
+msgctxt "startcenter|impress_all"
+msgid "_Impress Presentation"
+msgstr "Trình _chiếu Impress"
+
+msgctxt "startcenter|draw_all"
+msgid "_Draw Drawing"
+msgstr "Bản _vẽ Draw"
+
+msgctxt "startcenter|math_all"
+msgid "_Math Formula"
+msgstr "Công thức _Math"
+
+msgctxt "startcenter|database_all"
+msgid "_Base Database"
+msgstr "Cơ sở _dữ liệu Base"
+
+msgctxt "startcenter|all_recent_label"
+msgid "Recent Files List"
+msgstr "Danh sách tập tin gần đây"
+
+msgctxt "startcenter|local_view_label"
+msgid "Templates List"
+msgstr "Danh sách mẫu"
+
+msgctxt "startcenter|filter_label"
+msgid "Filter:"
+msgstr "Lọc:"
+
+msgctxt "startcenter|filter_none"
+msgid "All Documents"
+msgstr "Tất cả tài liệu"
+
+msgctxt "startcenter|filter_writer"
+msgid "Text Documents"
+msgstr "Tài liệu văn bản"
+
+msgctxt "startcenter|donatetitle"
+msgid "%PRODUCTNAME is free software."
+msgstr "%PRODUCTNAME là phần mềm miễn phí."
+
+msgctxt "startcenter|donatetext"
+msgid "Please support the community that makes it!"
+msgstr "Hãy ủng hộ cộng đồng đã làm ra nó!"
+
+msgctxt "startcenter|donatelink"
+msgid "Click here to donate"
+msgstr "Bấm vào đây để đóng góp"
+

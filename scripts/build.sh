@@ -1,0 +1,154 @@
+#!/usr/bin/env bash
+# Build 9Office tu ma nguon LibreOffice tren Windows.
+# Chay trong Git Bash; build-windows.ps1 da kiem tra/cai du cong cu roi moi goi file nay:
+#   bash scripts/build.sh <WORK (vd C:\9office-lo)> <buoc: fetch,brand,configure,make,package | all>
+#
+# Cach build theo dung huong dan chinh thuc cua LibreOffice (.config/*.winget trong ma nguon):
+#   Visual Studio 2022 + Git Bash + WSL Ubuntu lam "helper" cho autogen/configure,
+#   make-4.2.1-msvc, pkgconf-2.4.3, Strawberry Perl portable.
+set -uo pipefail
+
+WORK_WIN="${1:?thieu duong dan WORK}"
+STEPS="${2:-all}"
+WORK="$(cygpath -u "$WORK_WIN")"
+WORK_M="$(cygpath -m "$WORK_WIN")"          # C:/9office-lo
+REPO="$WORK/9office"
+CORE="$WORK/core"
+DIST="$WORK/dist"
+LOGS="$WORK/logs"
+CFG="$REPO/branding/branding.json"
+DISTRO="Ubuntu-24.04"
+mkdir -p "$DIST" "$LOGS" "$WORK/externaltar"
+LOG="$LOGS/build-$(date +%Y%m%d-%H%M%S).log"
+
+cfg() {
+    perl -MJSON::PP -e 'local $/; open my $f, "<", $ARGV[0] or die "$!"; my $j = decode_json(<$f>);
+        my $v = $j; $v = $v->{$_} for split /\./, $ARGV[1]; print $v' "$CFG" "$1"
+}
+TAG="$(cfg libreoffice.tag)"
+VER="$(cfg libreoffice.version)"
+GITBASE="$(cfg libreoffice.git_base)"
+PRODUCT="$(cfg product.name)"
+VENDOR="$(cfg product.vendor)"
+UILANGS="$(cfg libreoffice.ui_langs)"
+SETUPNAME="$(cfg product.installer_name)"
+
+# PATH sach: chi cong cu build + Git Bash + Windows. Tranh dung nham perl/python/make/pkg-config
+# khac dang co tren may (Strawberry Perl he thong, Python 3.14, Cygwin...).
+export PATH="$WORK/tools/bin:/mingw64/bin:/usr/local/bin:/usr/bin:/bin:/c/Windows/system32:/c/Windows:/c/Windows/System32/Wbem:/c/Windows/System32/WindowsPowerShell/v1.0"
+# git: khong doi xuong dong (CRLF lam hong script), cho phep duong dan dai
+export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=core.autocrlf GIT_CONFIG_VALUE_0=false \
+       GIT_CONFIG_KEY_1=core.longpaths GIT_CONFIG_VALUE_1=true
+
+say()  { echo "== $*" | tee -a "$LOG"; }
+die()  { echo "[LOI] $*" | tee -a "$LOG"; echo "Nhat ky: $(cygpath -w "$LOG")"; exit 1; }
+want() { [ "$STEPS" = "all" ] || [[ ",$STEPS," == *",$1,"* ]]; }
+run()  { "$@" 2>&1 | tee -a "$LOG"; return "${PIPESTATUS[0]}"; }
+
+say "9Office $VER  |  WORK=$WORK_M  |  buoc: $STEPS"
+
+# ------------------------------------------------------------------ 1. lay ma nguon
+if want fetch; then
+    say "1/5 Lay ma nguon LibreOffice $TAG"
+    if [ ! -d "$CORE/.git" ]; then
+        run git clone --depth 1 --branch "$TAG" "$GITBASE/core.git" "$CORE" || die "clone core that bai (mang?) -- chay lai lenh la duoc"
+    fi
+    cur="$(git -C "$CORE" describe --tags --exact-match 2>/dev/null || true)"
+    if [ "$cur" != "$TAG" ]; then
+        say "core dang o '${cur:-?}', chuyen sang $TAG"
+        run git -C "$CORE" fetch --depth 1 origin tag "$TAG" || die "fetch $TAG that bai"
+        run git -C "$CORE" checkout -f "$TAG" || die "checkout $TAG that bai"
+    fi
+    git -C "$CORE" config core.autocrlf false
+    git -C "$CORE" config core.longpaths true
+    # translations: giao dien tieng Viet; dictionaries: tu dien chinh ta (co vi_VN)
+    run git -C "$CORE" submodule update --init --depth 1 --progress translations dictionaries \
+        || die "tai submodule translations/dictionaries that bai -- chay lai lenh la duoc"
+fi
+
+# ------------------------------------------------------------------ 2. thuong hieu + mac dinh
+if want brand; then
+    say "2/5 Ap thuong hieu 9Office"
+    rm -rf "$WORK/brand" && cp -r "$REPO/branding/brand" "$WORK/brand"
+    # ban dich tieng Viet bo sung (neu co)
+    if ! ( cd "$REPO" && run wsl.exe -d "$DISTRO" -- python3 scripts/merge_po.py --src ../core ); then
+        die "gop ban dich tieng Viet that bai"
+    fi
+    # apply_branding.py luon sua tu ban goc trong git (khong sua chong), chi ghi file thuc su thay doi
+    ( cd "$REPO" && run wsl.exe -d "$DISTRO" -- python3 scripts/apply_branding.py --src ../core ) \
+        || die "khong ap duoc thuong hieu (xem dong [LOI] o tren)"
+fi
+
+# ------------------------------------------------------------------ 3. configure
+if want configure; then
+    say "3/5 Cau hinh (autogen.sh chay trong WSL)"
+    # --with-branding phai la duong dan dang WSL (/mnt/c/...) vi configure kiem tra no ben trong WSL
+    drive="$(echo "${WORK_M:0:1}" | tr 'A-Z' 'a-z')"
+    BRAND_WSL="/mnt/$drive${WORK_M:2}/brand"
+    cat > "$CORE/autogen.input" <<EOF
+# Sinh tu dong boi 9Office/scripts/build.sh -- dung sua tay
+--host=x86_64-pc-cygwin
+--with-visual-studio=2022
+--disable-ccache
+--enable-python=fully-internal
+--without-lxml
+--disable-online-update
+--with-external-tar=$WORK_M/externaltar
+--with-strawberry-perl-portable=$WORK_M/tools/spp
+PKG_CONFIG=$WORK_M/tools/bin/pkgconf-2.4.3.exe
+--with-wsl-command=wsl.exe -d $DISTRO
+--without-java
+--without-junit
+--without-doxygen
+--disable-odk
+--without-dotnet
+--without-help
+--without-helppack-integration
+--with-myspell-dicts
+--with-lang=$UILANGS
+--with-theme=colibre colibre_dark colibre_svg colibre_dark_svg
+--with-package-format=msi
+--enable-release-build
+--with-product-name=$PRODUCT
+--with-vendor=$VENDOR
+--with-branding=$BRAND_WSL
+EOF
+    if [ -f "$CORE/config_host.mk" ] && cmp -s "$CORE/autogen.input" "$LOGS/autogen.input.last"; then
+        say "autogen.input khong doi, bo qua configure"
+    else
+        ( cd "$CORE" && run wsl.exe -d "$DISTRO" ./autogen.sh ) || die "configure that bai -- xem cac dong 'configure: error' o tren"
+        cp "$CORE/autogen.input" "$LOGS/autogen.input.last"
+    fi
+fi
+
+# ------------------------------------------------------------------ 4. make
+if want make; then
+    say "4/5 Bien dich (lau: 3-8 gio tuy may; ngat giua chung thi chay lai se lam tiep)"
+    [ -f "$CORE/config_host.mk" ] || die "chua configure"
+    ( cd "$CORE" && run make ) || {
+        echo
+        echo "---- 40 dong cuoi ----"; tail -n 40 "$LOG"
+        die "make that bai. Gui file nhat ky cho nguoi ho tro; sua xong chi can chay lai (khong build lai tu dau)"
+    }
+fi
+
+# ------------------------------------------------------------------ 5. dong goi
+if want package; then
+    say "5/5 Lay bo cai"
+    msi="$(ls -t "$CORE"/workdir/installation/"$PRODUCT"/msi/install/*/*.msi 2>/dev/null | head -n 1)"
+    [ -n "$msi" ] || die "khong thay file .msi trong workdir/installation/$PRODUCT/msi/install"
+    out_msi="$DIST/${PRODUCT}_${VER}_x64.msi"
+    cp -f "$msi" "$out_msi"
+    say "MSI: $(cygpath -w "$out_msi")"
+    if [ -n "${ISCC:-}" ] && [ -f "$(cygpath -u "$ISCC")" ]; then
+        MSYS_NO_PATHCONV=1 run "$(cygpath -u "$ISCC")" /Q \
+            "/DMsiFile=$(cygpath -w "$out_msi")" "/DAppVersion=$VER" "/DAppName=$PRODUCT" \
+            "/DOutName=$SETUPNAME" "/DUiLangs=en_US,$UILANGS" \
+            "/O$(cygpath -w "$DIST")" "$(cygpath -w "$REPO/installer/9Office_Setup.iss")" \
+            || die "Inno Setup dong goi exe that bai (file .msi van dung duoc)"
+        say "EXE: $(cygpath -w "$DIST/$SETUPNAME.exe")"
+    else
+        say "Khong co Inno Setup -> chi co file .msi (cai binh thuong bang cach bam dup)"
+    fi
+fi
+say "XONG"

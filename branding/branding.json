@@ -1,0 +1,64 @@
+{
+  "product": {
+    "name": "9Office",
+    "vendor": "Ngoc My Kim",
+    "tagline_vi": "Bộ ứng dụng văn phòng",
+    "website": "https://9pos.vn",
+    "source_url": "https://github.com/nguyenhuy289/9Office_LibreOffice",
+    "installer_name": "9Office_Setup"
+  },
+  "company": {
+    "name_vi": "Công ty TNHH Tổng hợp Ngọc Mỹ Kim",
+    "name_ascii": "Ngoc My Kim Co., Ltd.",
+    "address": "30 Bình An 7, Phường Hòa Cường, TP Đà Nẵng, Việt Nam"
+  },
+  "libreoffice": {
+    "tag": "libreoffice-26.8.3.1",
+    "version": "26.8.3.1",
+    "git_base": "https://github.com/LibreOffice",
+    "ui_langs": "vi",
+    "msi_upgrade_code": "{A7A1EE29-669A-4919-A445-A2C498885FFD}"
+  },
+  "defaults": {
+    "ui_locale": "vi",
+    "document_locale": "vi-VN",
+    "font": "Times New Roman",
+    "font_size_pt": 13,
+    "heading_size_pt": 14,
+    "caption_size_pt": 12,
+    "paper": "A4",
+    "save_formats": {
+      "writer": "MS Word 2007 XML",
+      "calc": "Calc MS Excel 2007 XML",
+      "impress": "Impress MS PowerPoint 2007 XML"
+    },
+    "tabbed_ui": true,
+    "disabled_commands": ["Donation", "GetInvolved", "SendFeedback", "QuestionAnswers"]
+  },
+  "colors": {
+    "gradient_start": "#A35BFF",
+    "gradient_end": "#6420D6",
+    "text_on_light": "#3B2A63",
+    "text_on_dark": "#FFFFFF",
+    "muted_on_light": "#6B6680",
+    "accent_soft": "#EDE3FF",
+    "progress_bar": "100,32,214",
+    "progress_frame": "214,204,240",
+    "progress_text": "59,42,99"
+  },
+  "apps": {
+    "writer":  {"from": "#3B82F6", "to": "#1D4ED8"},
+    "calc":    {"from": "#22C55E", "to": "#15803D"},
+    "impress": {"from": "#FB923C", "to": "#C2410C"},
+    "draw":    {"from": "#FBBF24", "to": "#B45309"},
+    "math":    {"from": "#64748B", "to": "#334155"},
+    "base":    {"from": "#F43F5E", "to": "#9F1239"},
+    "office":  {"from": "#A35BFF", "to": "#6420D6"}
+  },
+  "fonts": {
+    "mark": "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf",
+    "wordmark": "/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf",
+    "text": "/usr/share/fonts/opentype/inter/Inter-Medium.otf",
+    "text_regular": "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
+  }
+}

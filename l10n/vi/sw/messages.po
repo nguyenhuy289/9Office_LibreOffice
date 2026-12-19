@@ -1,0 +1,54 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "TabbedWriter|labelReviewTrackChanges"
+msgid "Track Changes"
+msgstr "Theo dõi thay đổi"
+
+msgctxt "TabbedWriter|labelReviewResolveChanges"
+msgid "Resolve Changes"
+msgstr "Duyệt thay đổi"
+
+msgctxt "TabbedWriter|labelViewMarks"
+msgid "Marks"
+msgstr "Dấu đánh dấu"
+
+msgctxt "TabbedWriter|labelViewWidgets"
+msgid "Widgets"
+msgstr "Thành phần hiển thị"
+
+msgctxt "TabbedWriter|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedWriter|labelImageAnchorWrap"
+msgid "Anchor & Wrap"
+msgstr "Neo & Bao chữ"
+
+msgctxt "TabbedWriter|labelDrawFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedWriter|labelDrawAnchorWrap"
+msgid "Anchor & Wrap"
+msgstr "Neo & Bao chữ"
+
+msgctxt "TabbedWriter|labelObjectFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedWriter|labelObjectAnchorWrap"
+msgid "Anchor & Wrap"
+msgstr "Neo & Bao chữ"
+
+msgctxt "TabbedWriter|labelMediaAnchorWrap"
+msgid "Anchor & Wrap"
+msgstr "Neo & Bao chữ"
+
+msgctxt "TabbedWriter|labelToolsMessage"
+msgid "Message"
+msgstr "Tin nhắn"
+

@@ -1,0 +1,42 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "TabbedCalc|labelLayoutPrintArea"
+msgid "Print Area"
+msgstr "Vùng in"
+
+msgctxt "TabbedCalc|labelDataExamination"
+msgid "Examination"
+msgstr "Kiểm tra"
+
+msgctxt "TabbedCalc|labelDataSubtotal"
+msgid "Subtotal"
+msgstr "Tổng phụ"
+
+msgctxt "TabbedCalc|labelFunctionsGoalSeeker"
+msgid "Goal Seeker"
+msgstr "Tìm mục tiêu"
+
+msgctxt "TabbedCalc|labelReviewTrackChanges"
+msgid "Track Changes"
+msgstr "Theo dõi thay đổi"
+
+msgctxt "TabbedCalc|labelViewFreeze"
+msgid "Freeze"
+msgstr "Cố định"
+
+msgctxt "TabbedCalc|labelImageFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedCalc|labelDrawFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
+msgctxt "TabbedCalc|labelObjectFillBorder"
+msgid "Fill & Border"
+msgstr "Nền & Viền"
+
