@@ -10,6 +10,7 @@ set -uo pipefail
 
 WORK_WIN="${1:?thieu duong dan WORK}"
 STEPS="${2:-all}"
+STEPS="$(echo "$STEPS" | tr ' ;' ',,')"
 WORK="$(cygpath -u "$WORK_WIN")"
 WORK_M="$(cygpath -m "$WORK_WIN")"          # C:/9office-lo
 REPO="$WORK/9office"
@@ -141,11 +142,14 @@ if want package; then
     cp -f "$msi" "$out_msi"
     say "MSI: $(cygpath -w "$out_msi")"
     if [ -n "${ISCC:-}" ] && [ -f "$(cygpath -u "$ISCC")" ]; then
-        MSYS_NO_PATHCONV=1 run "$(cygpath -u "$ISCC")" /Q \
+        iscc_u="$(cygpath -u "$ISCC")"
+        export MSYS_NO_PATHCONV=1   # khong de Git Bash doi "/DMsiFile=..." thanh duong dan
+        run "$iscc_u" /Q \
             "/DMsiFile=$(cygpath -w "$out_msi")" "/DAppVersion=$VER" "/DAppName=$PRODUCT" \
             "/DOutName=$SETUPNAME" "/DUiLangs=en_US,$UILANGS" \
             "/O$(cygpath -w "$DIST")" "$(cygpath -w "$REPO/installer/9Office_Setup.iss")" \
             || die "Inno Setup dong goi exe that bai (file .msi van dung duoc)"
+        unset MSYS_NO_PATHCONV
         say "EXE: $(cygpath -w "$DIST/$SETUPNAME.exe")"
     else
         say "Khong co Inno Setup -> chi co file .msi (cai binh thuong bang cach bam dup)"

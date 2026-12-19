@@ -21,7 +21,7 @@
 param(
     [string]$Work = "C:\9office-lo",
     [switch]$CheckOnly,
-    [string]$Steps = "all",
+    [string[]]$Steps = @("all"),
     [string]$InnoDir = "",
     [int]$MinFreeGB = 60
 )
@@ -330,8 +330,9 @@ Write-Host "Meo: them $Work vao danh sach loai tru cua Windows Defender de build
 if (-not ("W.P" -as [type])) { Add-Type -Namespace W -Name P -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);' }
 [void][W.P]::SetThreadExecutionState([uint32]2147483649)   # ES_CONTINUOUS | ES_SYSTEM_REQUIRED: khong cho may ngu khi dang build
 $env:ISCC = $iscc
+$stepList = (($Steps -join ",") -replace "\s+", "")   # -Steps a,b,c (PowerShell gui vao dang mang)
 $buildSh = "/" + $Work.Substring(0, 1).ToLower() + ($Work.Substring(2) -replace '\\', '/') + "/9office/scripts/build.sh"
-& $bash -lc "bash '$buildSh' '$Work' '$Steps'"
+& $bash -lc "bash '$buildSh' '$Work' '$stepList'"
 $rc = $LASTEXITCODE
 [void][W.P]::SetThreadExecutionState([uint32]2147483648)
 if ($rc -ne 0) { Write-Host "Build dung lai (ma $rc). Xem thong bao [LOI] o tren." -ForegroundColor Red; exit $rc }
