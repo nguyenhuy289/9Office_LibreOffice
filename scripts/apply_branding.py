@@ -221,6 +221,27 @@ def check_version():
         print("  [!] Khac phien ban -- van thu ap, neu co LOI thi can cap nhat scripts/apply_branding.py")
 
 
+def upstream_fixes():
+    """Ban va lay tu LibreOffice ban moi hon (bo sung cho 26.8.3)."""
+    print("== Ban va tu LibreOffice ban moi hon")
+    # tdf#174154 (commit 379f34e7, co trong 27.2): Git for Windows 2.56+ dung moi truong UCRT64
+    # (/ucrt64/bin) thay MINGW64 -> configure khong nhan ra che do WSL helper, bao
+    # "no Visual Studio 2022 installation found".
+    replace_once("configure.ac",
+                 "if test -n \"$WSL_DISTRO_NAME\" && $(echo $PATH |grep -q -e mingw64 -e clangarm64); then",
+                 "if test -n \"$WSL_DISTRO_NAME\" && $(echo $PATH |grep -q -e mingw64 -e ucrt64 -e clangarm64); then",
+                 "tdf#174154: nhan Git Bash UCRT64 (Git for Windows 2.56+)")
+    t = read("autogen.sh")
+    old = "$ENV{PATH} =~ /mingw64/"
+    if "mingw64|ucrt64" in t:
+        done("autogen.sh", "tdf#174154: nhan Git Bash UCRT64", False)
+    elif t.count(old) == 3:
+        write("autogen.sh", t.replace(old, "$ENV{PATH} =~ /mingw64|ucrt64/"))
+        done("autogen.sh", "tdf#174154: nhan Git Bash UCRT64 (3 cho)", True)
+    else:
+        fail("autogen.sh", "tdf#174154 -- tim thay %d cho '%s' (can 3)" % (t.count(old), old))
+
+
 def overlay():
     print("== Hinh anh (icon, anh bo cai MSI)")
     base = os.path.join(ROOT, "branding", "overlay")
@@ -410,6 +431,7 @@ def main():
     if not os.path.isfile(path("configure.ac")) or not os.path.isdir(path("officecfg")):
         sys.exit("Khong phai thu muc LibreOffice core: %s" % SRC)
     check_version()
+    upstream_fixes()
     overlay()
     ui_defaults()
     disabled_commands()

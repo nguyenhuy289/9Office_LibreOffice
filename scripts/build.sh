@@ -59,8 +59,8 @@ say "9Office $VER  |  WORK=$WORK_M  |  buoc: $STEPS"
 echo "git: ${GIT_EXE:-KHONG THAY}  |  $(git --version 2>/dev/null)" | tee -a "$LOG"
 echo "PATH: $PATH" >> "$LOG"
 case ":$PATH:" in
-    *mingw64*|*clangarm64*) ;;
-    *) echo "[!] PATH khong co thu muc mingw64 cua Git for Windows -- configure cua LibreOffice can no de nhan che do WSL helper" | tee -a "$LOG" ;;
+    *mingw64*|*ucrt64*|*clangarm64*) ;;
+    *) echo "[!] PATH khong co thu muc mingw64/ucrt64 cua Git for Windows -- configure cua LibreOffice can no de nhan che do WSL helper" | tee -a "$LOG" ;;
 esac
 
 # ------------------------------------------------------------------ 1. lay ma nguon
