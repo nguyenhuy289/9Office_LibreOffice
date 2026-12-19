@@ -14,6 +14,7 @@
     -Steps     fetch,brand,configure,make,package (mac dinh: all)
     -InnoDir   chon ban Inno Setup cu the de dong goi 9Office_Setup.exe (khong bat buoc)
     -MinFreeGB dung luong trong toi thieu khi bat dau (mac dinh 60)
+    -ResetWsl  go va cai lai Ubuntu-24.04 dang WSL1 neu khong khoi dong duoc (mat du lieu trong distro do)
 
   Cach build theo dung huong dan chinh thuc cua LibreOffice (.config/*.winget trong ma nguon):
   Visual Studio 2022 + Git Bash + WSL Ubuntu-24.04 + make-msvc + pkgconf + Strawberry Perl portable.
@@ -23,7 +24,8 @@ param(
     [switch]$CheckOnly,
     [string[]]$Steps = @("all"),
     [string]$InnoDir = "",
-    [int]$MinFreeGB = 60
+    [int]$MinFreeGB = 60,
+    [switch]$ResetWsl
 )
 # "Continue": Windows PowerShell 5.1 se dung script neu lenh ngoai (wsl, git...) ghi ra stderr khi dat "Stop"
 $ErrorActionPreference = "Continue"
@@ -137,15 +139,47 @@ $req = @(
 )
 function Get-VS {
     if (-not (Test-Path $vswhere)) { return $null }
-    $all = & $vswhere -products * -version "[17.0,18.0)" -format json | ConvertFrom-Json
-    if (-not $all) { return $null }
-    $inst = @($all)[0]
+    # Windows PowerShell 5.1: ConvertFrom-Json tra ca mang thanh 1 doi tuong -> trai phang lai
+    $raw = & $vswhere -products * -version "[17.0,18.0)" -format json | Out-String | ConvertFrom-Json
+    $all = @($raw | ForEach-Object { $_ })
+    if ($all.Count -eq 0) { return $null }
+    # uu tien ban da co C++ va da cai tron ven (isComplete)
+    $withCpp = @(& $vswhere -products * -version "[17.0,18.0)" -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath)
+    $inst = $all | Where-Object { ($withCpp -contains $_.installationPath) -and $_.isComplete } | Select-Object -First 1
+    if (-not $inst) { $inst = $all | Where-Object { $withCpp -contains $_.installationPath } | Select-Object -First 1 }
+    if (-not $inst) { $inst = $all[0] }
     $missing = @()
     foreach ($r in $req) {
-        $hit = & $vswhere -products * -version "[17.0,18.0)" -requires $r -property installationPath
-        if (-not $hit) { $missing += $r }
+        $hit = @(& $vswhere -products * -version "[17.0,18.0)" -requires $r -property installationPath)
+        if ($hit -notcontains $inst.installationPath) { $missing += $r }
     }
-    return [pscustomobject]@{ Path = $inst.installationPath; Name = $inst.displayName; Ver = $inst.catalog.productDisplayVersion; Missing = $missing }
+    return [pscustomobject]@{ Path = $inst.installationPath; Name = $inst.displayName; Ver = $inst.catalog.productDisplayVersion
+                              Complete = [bool]$inst.isComplete; Missing = $missing }
+}
+function Invoke-VSSetup([string]$verb, [string]$extra) {
+    # chay trinh cai Visual Studio bang quyen Admin (Windows hien UAC) va doi cai xong
+    $setup = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\setup.exe"
+    Wait-VSInstaller
+    Info "Visual Studio Installer: $verb $extra"
+    try {
+        $p = Start-Process -Wait -PassThru -Verb RunAs -FilePath $setup -ArgumentList "$verb --installPath `"$($vs.Path)`" $extra --passive --norestart"
+        Wait-VSInstaller
+        $why = @{ 1 = "loi chung"; 5007 = "bi chan boi chinh sach"; 8006 = "Visual Studio dang chay"; 1001 = "trinh cai dang chay"; 1003 = "trinh cai dang chay" }
+        if ($p.ExitCode -and $p.ExitCode -ne 3010) { Warn "Visual Studio Installer tra ve ma $($p.ExitCode) $($why[$p.ExitCode])" }
+    } catch { Warn "Khong chay duoc Visual Studio Installer (UAC bi tu choi?): $($_.Exception.Message)" }
+}
+function Close-VSFirst {
+    while (Get-Process devenv -ErrorAction SilentlyContinue) {
+        Warn "Visual Studio dang mo -- trinh cai KHONG them thanh phan duoc khi Visual Studio dang chay."
+        Read-Host "          Luu bai, dong het cua so Visual Studio roi nhan Enter" | Out-Null
+    }
+}
+function Show-VSLog {
+    $log = Get-ChildItem $env:TEMP -Filter "dd_setup_*_errors.log" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    if ($log -and $log.Length -gt 0) {
+        Info "Loi cua Visual Studio Installer ($($log.FullName)):"
+        Get-Content $log.FullName -Tail 8 | ForEach-Object { Info "  $_" }
+    }
 }
 $vs = Get-VS
 if ($vs -and $vs.Missing.Count -eq 0) { Ok "$($vs.Name) $($vs.Ver)" }
@@ -160,14 +194,34 @@ elseif ($CheckOnly) {
         Start-Process -Wait -FilePath $boot -ArgumentList "--config `"$vsconfig`" --passive --wait --norestart"
         Wait-VSInstaller
     } else {
-        Info "Them thanh phan cho $($vs.Name): $($vs.Missing -join ', ')"
-        $setup = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\setup.exe"
-        Start-Process -Wait -FilePath $setup -ArgumentList "modify --installPath `"$($vs.Path)`" --config `"$vsconfig`" --passive --norestart"
-        Wait-VSInstaller
+        Info "$($vs.Name) ($($vs.Path)) thieu: $($vs.Missing -join ', ')"
+        Close-VSFirst
+        # lan cai/cap nhat truoc bi dung giua chung -> phai resume truoc khi them thanh phan
+        if (-not $vs.Complete) { Invoke-VSSetup "resume" "" ; $vs = Get-VS }
+        $adds = ($vs.Missing | ForEach-Object { "--add $_" }) -join " "
+        Invoke-VSSetup "modify" $adds
+        $vs = Get-VS
+        if ($vs -and $vs.Missing.Count -gt 0) {
+            # ban Visual Studio/trinh cai cu khong them duoc -> cap nhat len ban moi nhat roi them lai
+            Info "Them khong duoc -> cap nhat Visual Studio len ban moi nhat roi thu lai (tai them vai GB)..."
+            Close-VSFirst
+            Invoke-VSSetup "update" ""
+            $vs = Get-VS
+            if ($vs -and $vs.Missing.Count -gt 0) {
+                $adds = ($vs.Missing | ForEach-Object { "--add $_" }) -join " "
+                Invoke-VSSetup "modify" $adds
+            }
+        }
     }
     $vs = Get-VS
     if ($vs -and $vs.Missing.Count -eq 0) { Ok "$($vs.Name) $($vs.Ver)" }
-    elseif ($vs) { Miss "Van thieu: $($vs.Missing -join ', ')"; Info "Mo Visual Studio Installer > Update (cap nhat ban moi) > chay lai script" }
+    elseif ($vs) {
+        Miss "Van thieu: $($vs.Missing -join ', ')"
+        Show-VSLog
+        Info "Them tay: mo Visual Studio Installer > $($vs.Name) > Modify > tab Individual components,"
+        Info "tim va danh dau: 'C++ 2022 Redistributable MSMs' va 'C++ Clang Compiler for Windows'"
+        Info "> Modify. Xong chay lai script."
+    }
     else { Miss "Cai Visual Studio 2022 chua xong (co the can khoi dong lai may)" }
 }
 
@@ -211,20 +265,78 @@ if (-not $wslOk) {
         if (-not $wslOk) { Miss "Cai WSL chua xong -- khoi dong lai may roi chay lai" }
     }
 }
+function Wsl-Try([string[]]$a) {
+    $o = (& wsl.exe @a 2>&1 | ForEach-Object { "$_" } | Out-String) -replace "`0", ""
+    return [pscustomobject]@{ Rc = $LASTEXITCODE; Out = $o.Trim() }
+}
+function Distro-Version {
+    # 0 = chua dang ky, 1 = WSL1, 2 = WSL2 (doc tu registry, khong can khoi dong distro)
+    $k = Get-ChildItem "HKCU:\Software\Microsoft\Windows\CurrentVersion\Lxss" -ErrorAction SilentlyContinue |
+         Where-Object { (Get-ItemProperty $_.PSPath -ErrorAction SilentlyContinue).DistributionName -eq $Distro } | Select-Object -First 1
+    if (-not $k) { return 0 }
+    $v = (Get-ItemProperty $k.PSPath).Version
+    if ($v) { return [int]$v } else { return 1 }
+}
+function Can-Start { return (Wsl-Try @("-d", $Distro, "-u", "root", "--", "true")) }
+function Register-Distro {
+    $r = Wsl-Try @("--install", "--no-launch", "-d", $Distro)
+    if ((Distro-Version) -eq 0) {
+        # ban Store cu: distro chi dang ky khi chay launcher lan dau
+        $launcher = Get-Command ubuntu2404.exe -ErrorAction SilentlyContinue
+        if ($launcher) { & $launcher.Source install --root 2>&1 | Out-Null }
+    }
+    return $r
+}
+function Enable-Wsl1 {
+    # WSL1 khong can ao hoa (Intel VT-x / AMD SVM); chi can thanh phan "Windows Subsystem for Linux"
+    Info "Bat thanh phan Windows Subsystem for Linux (WSL1) -- Windows se hoi quyen Admin..."
+    try {
+        $p = Start-Process -Wait -PassThru -Verb RunAs -WindowStyle Hidden -FilePath dism.exe `
+             -ArgumentList "/online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart"
+        return $p.ExitCode   # 0 = da bat (hoac da co), 3010 = can khoi dong lai
+    } catch { Warn "Khong bat duoc (UAC bi tu choi?)"; return -1 }
+}
 if ($wslOk) {
     $list = @(Wsl-Distros)
+    $fresh = $false
     if ($list -notcontains $Distro) {
         if ($CheckOnly) { Miss "Chua co $Distro trong WSL -- chay lai khong co -CheckOnly de tu cai" }
-        else {
-            Info "Cai $Distro..."
-            & wsl.exe --install --no-launch -d $Distro
-            if ((Wsl @("-d", $Distro, "-u", "root", "--", "true")) -ne 0) {
-                $launcher = Get-Command ubuntu2404.exe -ErrorAction SilentlyContinue
-                if ($launcher) { & $launcher.Source install --root }
-            }
-        }
+        else { Info "Cai $Distro..."; $null = Register-Distro; $fresh = $true }
     }
-    if ((Wsl @("-d", $Distro, "-u", "root", "--", "true")) -eq 0) {
+    $t = Can-Start
+    if ($t.Rc -ne 0 -and -not $CheckOnly) {
+        $ver = Distro-Version
+        Warn "$Distro khong khoi dong duoc$(if ($ver) { " (WSL$ver)" } else { ' (chua dang ky duoc)' }):"
+        ($t.Out -split "`n" | Where-Object { $_.Trim() } | Select-Object -First 4) | ForEach-Object { Info "  $($_.Trim())" }
+        # thuong do may chua bat ao hoa trong BIOS -> dung WSL1 (LibreOffice chi dung WSL de chay autogen/configure;
+        # WSL1 doc file o C:\ con nhanh hon WSL2)
+        Info "-> chuyen $Distro sang WSL1 (khong can bat ao hoa trong BIOS)"
+        $rc = Enable-Wsl1
+        if ($rc -eq 3010) {
+            Write-Host ""
+            Write-Host "Da bat WSL1. KHOI DONG LAI MAY roi chay lai script nay (cac phan da cai se khong cai lai)." -ForegroundColor Yellow
+            exit 2
+        }
+        if ($ver -eq 2) {
+            $c = Wsl-Try @("--set-version", $Distro, "1")
+            if ($c.Rc -eq 0) { $ver = 1 }
+            elseif ($fresh -or $ResetWsl) {
+                Info "Go $Distro (vua cai, chua co du lieu) de cai lai dang WSL1..."
+                $null = Wsl-Try @("--unregister", $Distro); $ver = 0
+            } else { Warn "Khong chuyen sang WSL1 duoc: $(($c.Out -split "`n")[0])" }
+        }
+        if ($ver -eq 0) {
+            # cai dang WSL1: tam dat mac dinh = 1, cai xong tra lai nhu cu
+            $lx = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Lxss"
+            $oldDef = (Get-ItemProperty $lx -Name DefaultVersion -ErrorAction SilentlyContinue).DefaultVersion
+            $null = Wsl-Try @("--set-default-version", "1")
+            Info "Cai $Distro dang WSL1..."
+            $null = Register-Distro
+            if ($oldDef -ne 1) { $null = Wsl-Try @("--set-default-version", "2") }
+        }
+        $t = Can-Start
+    }
+    if ($t.Rc -eq 0) {
         # user mac dinh: giu user anh da tao (neu co); distro moi (mac dinh root) -> tao user "ubuntu"
         $who = (& wsl.exe -d $Distro -- id -un 2>$null | Select-Object -Last 1)
         $pk = "for t in autoconf aclocal pkg-config gperf bison flex nasm zip python3; do command -v `$t >/dev/null || exit 1; done"
@@ -238,11 +350,17 @@ if ($wslOk) {
             $who = (& wsl.exe -d $Distro -- id -un 2>$null | Select-Object -Last 1)
             $ready = ($rc -eq 0) -and $who -and ($who -ne "root")
         }
-        if ($ready) { Ok "$Distro san sang (user $who)" }
+        if ($ready) { Ok "$Distro san sang (WSL$(Distro-Version), user $who)" }
         elseif ($who -eq "root") { Miss "$Distro dang chay bang root -- can user thuong (chay lai khong co -CheckOnly)" }
         else { Miss "$Distro chua du goi build (chay lai khong co -CheckOnly)" }
     } elseif ($list -contains $Distro -or -not $CheckOnly) {
-        Miss "Khong khoi dong duoc $Distro. Neu bao loi ao hoa: bat Virtualization trong BIOS, hoac chay: wsl --set-version $Distro 1"
+        Miss "Khong khoi dong duoc $Distro (WSL$(Distro-Version)): $((($t.Out -split "`n") | Where-Object { $_.Trim() } | Select-Object -First 1))"
+        if ((Distro-Version) -eq 2 -and -not $ResetWsl) {
+            Info "Neu $Distro chi dung de build 9Office: chay lai voi -ResetWsl (go va cai lai $Distro dang WSL1,"
+            Info "MAT du lieu ben trong $Distro). Hoac bat Virtualization (Intel VT-x / AMD SVM) trong BIOS."
+        } else {
+            Info "Mo PowerShell gui ket qua 2 lenh nay: wsl --status  va  wsl -l -v"
+        }
     }
 }
 

@@ -48,7 +48,9 @@ powershell -ExecutionPolicy Bypass -File .\build-windows.ps1 -CheckOnly
 powershell -ExecutionPolicy Bypass -File .\build-windows.ps1
 ```
 
-- Nếu script báo **"KHỞI ĐỘNG LẠI MÁY"** (lần đầu cài WSL): khởi động lại rồi chạy lại lệnh 2.
+- Nếu script báo **"KHỞI ĐỘNG LẠI MÁY"** (lần đầu cài WSL hoặc bật WSL1): khởi động lại rồi chạy lại lệnh 2.
+- Máy chưa bật ảo hóa trong BIOS (WSL2 không chạy): script tự chuyển Ubuntu-24.04 sang **WSL1**, không cần vào BIOS. Nếu Ubuntu-24.04 đã có sẵn dạng WSL2 mà không chuyển được, chạy lại với `-ResetWsl` (gỡ và cài lại Ubuntu-24.04, mất dữ liệu bên trong distro đó).
+- Visual Studio phải **đóng hết** khi script thêm thành phần C++ (script sẽ nhắc).
 - Lần đầu build mất **3–8 giờ** tùy máy. Bị ngắt giữa chừng (tắt máy, mất mạng) thì chạy lại lệnh 2 — build làm tiếp, không làm lại từ đầu.
 - Nên thêm `C:\9office-lo` vào danh sách loại trừ của Windows Defender, build nhanh hơn nhiều.
 - Nhật ký từng lần build: `C:\9office-lo\logs\build-*.log`.
