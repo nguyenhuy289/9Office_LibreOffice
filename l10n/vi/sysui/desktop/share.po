@@ -20,6 +20,10 @@ msgctxt "documents.ulf\nmaster-document\nLngText.text"
 msgid "OpenOffice.org 1.0 Master Document"
 msgstr "Tài liệu chủ OpenOffice.org 1.0"
 
+msgctxt "documents.ulf\noasis-master-document-template\nLngText.text"
+msgid "OpenDocument Master Document Template"
+msgstr "Mẫu tài liệu chủ OpenDocument"
+
 msgctxt "documents.ulf\npresentation\nLngText.text"
 msgid "OpenOffice.org 1.0 Presentation"
 msgstr "Trình chiếu OpenOffice.org 1.0"
@@ -43,4 +47,24 @@ msgstr "Tài liệu văn bản OpenOffice.org 1.0"
 msgctxt "documents.ulf\ntext-template\nLngText.text"
 msgid "OpenOffice.org 1.0 Text Document Template"
 msgstr "Mẫu tài liệu văn bản OpenOffice.org 1.0"
+
+msgctxt "launcher.ulf\nbase_Comment\nLngText.text"
+msgid "Manage databases, create queries and reports to track and manage your information."
+msgstr "Quản lý cơ sở dữ liệu, tạo truy vấn và báo cáo để theo dõi, quản lý thông tin."
+
+msgctxt "launcher.ulf\ncalc_Comment\nLngText.text"
+msgid "Perform calculations, analyze information and manage lists in spreadsheets."
+msgstr "Tính toán, phân tích thông tin và quản lý danh sách trong bảng tính."
+
+msgctxt "launcher.ulf\ndraw_Comment\nLngText.text"
+msgid "Create and edit drawings, flow charts and logos."
+msgstr "Tạo và sửa bản vẽ, lưu đồ và logo."
+
+msgctxt "launcher.ulf\nimpress_Comment\nLngText.text"
+msgid "Create and edit presentations for slideshows, meetings and Web pages."
+msgstr "Tạo và sửa trình chiếu cho buổi trình bày, cuộc họp và trang web."
+
+msgctxt "launcher.ulf\nwriter_Comment\nLngText.text"
+msgid "Create and edit text and graphics in letters, reports, documents and Web pages."
+msgstr "Tạo và sửa văn bản, hình ảnh trong thư, báo cáo, tài liệu và trang web."
 

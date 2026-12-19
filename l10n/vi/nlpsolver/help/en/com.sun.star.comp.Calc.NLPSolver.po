@@ -1,0 +1,74 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "Options.xhp\npar_id0503200917103832\nhelp.text"
+msgid "If <emph>enabled</emph>, an additional dialog is shown during the solving process which gives information about the current progress, the level of stagnation, the currently best known solution as well as the possibility, to stop or resume the solver."
+msgstr "Nếu <emph>bật</emph>, trong lúc giải sẽ hiện thêm một hộp thoại cho biết tiến độ hiện tại, mức độ trì trệ, lời giải tốt nhất hiện biết, đồng thời cho phép dừng hoặc tiếp tục bộ giải."
+
+msgctxt "Options.xhp\npar_id0603200910394212\nhelp.text"
+msgid "… sets the importance of the own memory (in particular the best reached point so far)."
+msgstr "… đặt mức quan trọng của bộ nhớ riêng (cụ thể là điểm tốt nhất đạt được tới giờ)."
+
+msgctxt "Options.xhp\npar_id0603200910394225\nhelp.text"
+msgid "… defines the speed at which the particles/individuals move towards each other."
+msgstr "… xác định tốc độ các hạt/cá thể tiến lại gần nhau."
+
+msgctxt "Options.xhp\npar_id060320091039424\nhelp.text"
+msgid "During crossover, the scaling factor decides about the “speed” of movement."
+msgstr "Khi lai ghép, hệ số co giãn quyết định “tốc độ” di chuyển."
+
+msgctxt "Options.xhp\npar_id0603200910394248\nhelp.text"
+msgid "Specifies the probability for an individual to choose the Differential Evolution strategy."
+msgstr "Đặt xác suất một cá thể chọn chiến lược tiến hóa vi phân."
+
+msgctxt "Options.xhp\npar_id060320091039425\nhelp.text"
+msgid "PS: Mutation Probability"
+msgstr "PS: xác suất đột biến"
+
+msgctxt "Options.xhp\npar_id0603200910394272\nhelp.text"
+msgid "… defines the probability, that instead of moving a component of the particle towards the best point, it randomly chooses a new value from the valid range for that variable."
+msgstr "… xác định xác suất thay vì đưa một thành phần của hạt về phía điểm tốt nhất, hạt sẽ chọn ngẫu nhiên giá trị mới trong phạm vi hợp lệ của biến đó."
+
+msgctxt "Options.xhp\npar_id0603200910394280\nhelp.text"
+msgid "… defines the probability of the individual being combined with the globally best point. If crossover is not used, the point is assembled from the own memory of the individual."
+msgstr "… xác định xác suất cá thể được kết hợp với điểm tốt nhất toàn cục. Nếu không lai ghép, điểm được tạo từ bộ nhớ riêng của cá thể."
+
+msgctxt "Options.xhp\npar_id0603200910394284\nhelp.text"
+msgid "… sets the importance of the global best point between all particles/individuals."
+msgstr "… đặt mức quan trọng của điểm tốt nhất toàn cục giữa mọi hạt/cá thể."
+
+msgctxt "Options.xhp\npar_id060320091040136\nhelp.text"
+msgid "… defines the amount of information to store in the public library. Each individual stores knowledge there and asks for information."
+msgstr "… xác định lượng thông tin lưu trong thư viện chung. Mỗi cá thể lưu kiến thức vào đó và hỏi thông tin từ đó."
+
+msgctxt "Usage.xhp\nhd_id0603200910430882\nhelp.text"
+msgid "Usage"
+msgstr "Cách dùng"
+
+msgctxt "Usage.xhp\npar_id0603200910430821\nhelp.text"
+msgid "There is also a list of constraints you can use to restrict the possible range of solutions or to penalize certain conditions. However, in case of the evolutionary solvers DEPS and SCO, these constraints are also used to specify bounds on the variables of the problem. Due to the random nature of the algorithms, it is <emph>highly recommended</emph> to do so and give upper (and in case \"Assume Non-Negative Variables\" is turned off also lower) bounds for all variables. They don't have to be near the actual solution (which is probably unknown) but should give a rough indication of the expected size (0 ≤ var ≤ 1 or maybe -1000000 ≤ var ≤ 1000000)."
+msgstr "Ngoài ra còn có danh sách ràng buộc dùng để giới hạn phạm vi lời giải hoặc phạt một số điều kiện. Với các bộ giải tiến hóa DEPS và SCO, ràng buộc còn dùng để chỉ định giới hạn cho các biến của bài toán. Do thuật toán mang tính ngẫu nhiên, <emph>rất nên</emph> làm vậy và đặt giới hạn trên (và nếu tắt \"Giả định biến không âm\" thì cả giới hạn dưới) cho mọi biến. Giới hạn không cần sát lời giải thực (thường chưa biết) nhưng nên cho biết độ lớn dự kiến (0 ≤ biến ≤ 1 hoặc có thể -1000000 ≤ biến ≤ 1000000)."
+
+msgctxt "Usage.xhp\npar_id0603200910430845\nhelp.text"
+msgid "Regardless whether you use DEPS or SCO, you start by going to <menuitem>Tools - Solver</menuitem> and set the Cell to be optimized, the direction to go (minimization, maximization) and the cells to be modified to reach the goal. Then you go to the Options and specify the solver to be used and if necessary adjust the according <link href=\"com.sun.star.comp.Calc.NLPSolver/Options.xhp\">parameters</link>."
+msgstr "Dù dùng DEPS hay SCO, trước hết vào <menuitem>Công cụ - Bộ giải</menuitem> và đặt ô cần tối ưu, hướng tối ưu (cực tiểu, cực đại) và các ô sẽ thay đổi để đạt mục tiêu. Sau đó vào Tùy chọn để chọn bộ giải và nếu cần, chỉnh các <link href=\"com.sun.star.comp.Calc.NLPSolver/Options.xhp\">tham số</link> tương ứng."
+
+msgctxt "Usage.xhp\npar_id0603200910430873\nhelp.text"
+msgid "Bounds are specified by selecting one or more variables (as range) on the left side and entering a numerical value (not a cell or a formula) on the right side. That way you can also choose one or more variables to be <emph>Integer</emph> or <emph>Binary</emph> only."
+msgstr "Giới hạn được chỉ định bằng cách chọn một hoặc nhiều biến (dạng phạm vi) ở bên trái và nhập giá trị số (không phải ô hay công thức) ở bên phải. Bằng cách này, bạn cũng có thể đặt một hoặc nhiều biến chỉ nhận giá trị <emph>nguyên</emph> hoặc <emph>nhị phân</emph>."
+
+msgctxt "Usage.xhp\ntit\nhelp.text"
+msgid "Usage"
+msgstr "Cách dùng"
+
+msgctxt "help.tree\n08\nhelp_section.text"
+msgid "Solver for Nonlinear Problems"
+msgstr "Bộ giải cho bài toán phi tuyến"
+
+msgctxt "help.tree\n0816\nnode.text"
+msgid "Solver for Nonlinear Problems"
+msgstr "Bộ giải cho bài toán phi tuyến"
+

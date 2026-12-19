@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "description.xml\ndispname\ndescription.text"
+msgid "Dutch spelling checker dictionary and hyphenation patterns"
+msgstr "Từ điển kiểm tra chính tả và mẫu gạch nối tiếng Hà Lan"
+

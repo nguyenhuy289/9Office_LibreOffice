@@ -3,6 +3,7 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 msgctxt "FLD_DOCINFO_CREATE"
 msgid "Created"
@@ -72,6 +73,22 @@ msgctxt "FMT_REF_WITH_UPPERCASE_HU_ARTICLE"
 msgid "Article A/Az + "
 msgstr "Article A/Az + "
 
+msgctxt "PageFooterContent|samecontentLB|extended_tip"
+msgid "Choose which pages in the document or section show the same footer content."
+msgstr "Chọn những trang nào trong tài liệu hoặc phần có cùng nội dung chân trang."
+
+msgctxt "PageFooterPanel|extended_tip|FooterMarginPreset"
+msgid "Select a margin preset for the footer."
+msgstr "Chọn mẫu lề có sẵn cho chân trang."
+
+msgctxt "PageFooterPanel|spacingpreset|extended_tip"
+msgid "Enter the amount of space that you want to maintain between the top edge of the footer and the bottom edge of the document text."
+msgstr "Nhập khoảng cách giữa mép trên chân trang và mép dưới văn bản tài liệu."
+
+msgctxt "PageHeaderPanel|extended_tip|footertoggle"
+msgid "Check the box to enable footers."
+msgstr "Đánh dấu ô để bật chân trang."
+
 msgctxt "RA_SALUTATION"
 msgid "Dear"
 msgstr "Kính gửi"
@@ -81,28 +98,812 @@ msgid "Hi"
 msgstr "Hi"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Char Set"
+msgstr "Bộ ký tự phông ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Char Set Asian"
+msgstr "Bộ ký tự phông ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Char Set Complex"
+msgstr "Bộ ký tự phông ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Family"
+msgstr "Họ phông ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Family Asian"
+msgstr "Họ phông ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Family Complex"
+msgstr "Họ phông ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Name"
+msgstr "Tên phông ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Name Asian"
+msgstr "Tên phông ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Name Complex"
+msgstr "Tên phông ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Pitch"
+msgstr "Bước phông ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Pitch Asian"
+msgstr "Bước phông ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Pitch Complex"
+msgstr "Bước phông ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Style Name"
+msgstr "Tên kiểu phông ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Style Name Asian"
+msgstr "Tên kiểu phông ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Font Style Name Complex"
+msgstr "Tên kiểu phông ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Height"
+msgstr "Chiều cao ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Height Asian"
+msgstr "Chiều cao ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Height Complex"
+msgstr "Chiều cao ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Interoperability Grab Bag"
+msgstr "Dữ liệu tương thích của ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Kerning"
+msgstr "Co khoảng cách ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Locale"
+msgstr "Vùng miền ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Locale Asian"
+msgstr "Vùng miền ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Locale Complex"
+msgstr "Vùng miền ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char No Hyphenation"
+msgstr "Ký tự không gạch nối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Overline"
+msgstr "Gạch trên ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Overline Color"
+msgstr "Màu gạch trên ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Overline Has Color"
+msgstr "Gạch trên ký tự có màu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Posture"
+msgstr "Tư thế ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Posture Asian"
+msgstr "Tư thế ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Posture Complex"
+msgstr "Tư thế ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Property Height"
+msgstr "Chiều cao thuộc tính ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Property Height Asian"
+msgstr "Chiều cao thuộc tính ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Property Height Complex"
+msgstr "Chiều cao thuộc tính ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Relief"
+msgstr "Nổi khối ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Right Border"
+msgstr "Viền phải ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Right Border Distance"
+msgstr "Khoảng cách viền phải ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Rotation"
+msgstr "Xoay ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Rotation is Fit To Line"
+msgstr "Xoay ký tự vừa dòng"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Scale Width"
+msgstr "Co giãn độ rộng ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Script Type Hint"
+msgstr "Gợi ý loại chữ viết của ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Shading Value"
+msgstr "Giá trị tô nền ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Shadow Format"
+msgstr "Định dạng bóng ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Shadowed"
+msgstr "Ký tự có bóng"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Strikeout"
+msgstr "Gạch ngang ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Style Name"
+msgstr "Tên kiểu ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Style Names"
+msgstr "Tên các kiểu ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Top Border"
+msgstr "Viền trên ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Top Border Distance"
+msgstr "Khoảng cách viền trên ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Transparence"
+msgstr "Độ trong suốt ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Underline"
+msgstr "Gạch chân ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Underline Color"
+msgstr "Màu gạch chân ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Underline Has Color"
+msgstr "Gạch chân ký tự có màu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Weight"
+msgstr "Độ đậm ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Weight Asian"
+msgstr "Độ đậm ký tự Á Đông"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Weight Complex"
+msgstr "Độ đậm ký tự phức tạp"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Char Word Mode"
+msgstr "Chế độ theo từ của ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Continuing Previous Tree"
+msgstr "Tiếp nối cây trước"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Display Name"
 msgstr "Tên hiển thị"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Document Index"
+msgstr "Chỉ mục tài liệu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Document Index Mark"
+msgstr "Dấu chỉ mục tài liệu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Drop Cap Char Style Name"
+msgstr "Tên kiểu ký tự chữ hoa lớn đầu đoạn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Drop Cap Format"
+msgstr "Định dạng chữ hoa lớn đầu đoạn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Drop Cap Whole Word"
+msgstr "Chữ hoa lớn đầu đoạn nguyên từ"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Background"
+msgstr "Nền tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap"
+msgstr "Ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Logical Size"
+msgstr "Kích thước logic ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Mode"
+msgstr "Chế độ ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Name"
+msgstr "Tên ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Offset X"
+msgstr "Độ lệch X ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Offset Y"
+msgstr "Độ lệch Y ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Position Offset X"
+msgstr "Độ lệch vị trí X ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Position Offset Y"
+msgstr "Độ lệch vị trí Y ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Rectangle Point"
+msgstr "Điểm chữ nhật ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Size X"
+msgstr "Kích thước X ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Size Y"
+msgstr "Kích thước Y ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Stretch"
+msgstr "Kéo giãn ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap Tile"
+msgstr "Lát ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Bitmap URL"
+msgstr "URL ảnh bitmap tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Color2"
+msgstr "Màu tô 2"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Gradient"
+msgstr "Chuyển sắc tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Gradient Name"
+msgstr "Tên chuyển sắc tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Gradient Step Count"
+msgstr "Số bước chuyển sắc tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Hatch"
+msgstr "Gạch mẫu tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Hatch Name"
+msgstr "Tên gạch mẫu tô"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Fill Style"
 msgstr "Kiểu tô"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Transparence"
+msgstr "Độ trong suốt tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Transparence Gradient"
+msgstr "Chuyển sắc trong suốt tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Fill Transparence Gradient Name"
+msgstr "Tên chuyển sắc trong suốt tô"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Follow Style"
+msgstr "Kiểu tiếp theo"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Hyperlink Events"
+msgstr "Sự kiện siêu liên kết"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Hyperlink Name"
+msgstr "Tên siêu liên kết"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Hyperlink Target"
+msgstr "Đích siêu liên kết"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Hyperlink URL"
+msgstr "URL siêu liên kết"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Is Auto Update"
+msgstr "Tự cập nhật"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Is Physical"
+msgstr "Là vật lý"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Left Border"
 msgstr "Viền trái"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Left Border Distance"
+msgstr "Khoảng cách viền trái"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "List Auto Format"
+msgstr "Tự định dạng danh sách"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "List Id"
+msgstr "Id danh sách"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "List Label String"
+msgstr "Chuỗi nhãn danh sách"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "List Style Name"
+msgstr "Tên kiểu danh sách"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Metadata Reference"
+msgstr "Tham chiếu siêu dữ liệu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Nested Text Content"
+msgstr "Nội dung văn bản lồng nhau"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Numbering Level"
+msgstr "Cấp đánh số"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Numbering Rules"
+msgstr "Quy tắc đánh số"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Numbering Start Value"
+msgstr "Giá trị bắt đầu đánh số"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Numbering is Number"
+msgstr "Đánh số là số"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Outline Content Visible"
+msgstr "Nội dung dàn ý hiển thị"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Outline Level"
 msgstr "Cấp dàn ý"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Page Desc Name"
+msgstr "Tên mô tả trang"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Page Number Offset"
+msgstr "Độ lệch số trang"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Page Style Name"
+msgstr "Tên kiểu trang"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Adjust"
+msgstr "Căn chỉnh đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Auto Style Name"
+msgstr "Tên kiểu tự động đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Auto Writing Mode"
+msgstr "Chế độ viết tự động đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Color"
+msgstr "Màu nền đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Graphic"
+msgstr "Ảnh nền đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Graphic Filter"
+msgstr "Bộ lọc ảnh nền đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Graphic Location"
+msgstr "Vị trí ảnh nền đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Graphic URL"
+msgstr "URL ảnh nền đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Back Transparent"
+msgstr "Nền đoạn văn trong suốt"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Bottom Margin"
+msgstr "Lề dưới đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Bottom Margin Relative"
+msgstr "Lề dưới đoạn văn tương đối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Chapter Numbering Level"
+msgstr "Cấp đánh số chương đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Composer"
+msgstr "Bộ soạn đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Conditional Style Name"
+msgstr "Tên kiểu có điều kiện đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Context Margin"
+msgstr "Lề ngữ cảnh đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Don’t split at beginning (lines)"
+msgstr "Đoạn văn không tách ở đầu (dòng)"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Don’t split at end (lines)"
+msgstr "Đoạn văn không tách ở cuối (dòng)"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Expand Single Word"
+msgstr "Đoạn văn giãn từ đơn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para First Line Indent"
+msgstr "Thụt lề dòng đầu đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para First Line Indent Relative"
+msgstr "Thụt lề dòng đầu đoạn văn tương đối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Column End Zone"
+msgstr "Vùng cuối cột gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Compound Min Leading Chars"
+msgstr "Số ký tự đầu tối thiểu từ ghép khi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Compound Min Trailing Chars"
+msgstr "Số ký tự cuối tối thiểu từ ghép khi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Keep"
+msgstr "Giữ gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Keep Line"
+msgstr "Giữ dòng gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Keep Type"
+msgstr "Kiểu giữ gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Max Hyphens"
+msgstr "Số gạch nối tối đa đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Min Leading Chars"
+msgstr "Số ký tự đầu tối thiểu khi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Min Trailing Chars"
+msgstr "Số ký tự cuối tối thiểu khi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Min Word Length"
+msgstr "Độ dài từ tối thiểu khi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation No Caps"
+msgstr "Không gạch nối chữ hoa đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation No Last Word"
+msgstr "Không gạch nối từ cuối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Page End Zone"
+msgstr "Vùng cuối trang gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Paragraph End Zone"
+msgstr "Vùng cuối đoạn gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Spread End Zone"
+msgstr "Vùng cuối trang đôi gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Hyphenation Zone"
+msgstr "Vùng gạch nối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Interop Grab Bag"
+msgstr "Dữ liệu tương thích đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Keep Together"
+msgstr "Giữ đoạn văn liền nhau"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Last Line Adjust"
+msgstr "Căn dòng cuối đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Left Margin"
+msgstr "Lề trái đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Left Margin Relative"
+msgstr "Lề trái đoạn văn tương đối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Letter Spacing Maximum"
+msgstr "Giãn cách chữ tối đa đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Letter Spacing Minimum"
+msgstr "Giãn cách chữ tối thiểu đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Line Number Count"
+msgstr "Đếm số dòng đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Line Number Start Value"
+msgstr "Giá trị bắt đầu số dòng đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Line Spacing"
+msgstr "Giãn dòng đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Register Mode Active"
+msgstr "Chế độ căn dòng đều trang đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Right Margin"
+msgstr "Lề phải đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Right Margin Relative"
+msgstr "Lề phải đoạn văn tương đối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Rsid"
+msgstr "Rsid đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Scale Width Maximum"
+msgstr "Co giãn độ rộng tối đa đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Scale Width Minimum"
+msgstr "Co giãn độ rộng tối thiểu đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Shadow Format"
+msgstr "Định dạng bóng đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Split"
+msgstr "Tách đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Style Name"
+msgstr "Tên kiểu đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Tab Stops"
+msgstr "Điểm dừng tab đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Top Margin"
+msgstr "Lề trên đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Top Margin Relative"
+msgstr "Lề trên đoạn văn tương đối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para User Defined Attributes"
+msgstr "Thuộc tính người dùng đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Vertical Alignment"
+msgstr "Căn dọc đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Word Spacing"
+msgstr "Giãn cách từ đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Word Spacing Maximum"
+msgstr "Giãn cách từ tối đa đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para Word Spacing Minimum"
+msgstr "Giãn cách từ tối thiểu đoạn văn"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Auto First Line Indent"
+msgstr "Đoạn văn tự thụt lề dòng đầu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Character Distance"
+msgstr "Đoạn văn có khoảng cách ký tự"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Connect Border"
+msgstr "Đoạn văn nối viền"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Forbidden Rules"
+msgstr "Đoạn văn áp quy tắc ký tự cấm"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Hanging Punctuation"
+msgstr "Đoạn văn treo dấu câu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Hyphenation"
+msgstr "Đoạn văn có gạch nối"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Para is Numbering Restart"
+msgstr "Đoạn văn bắt đầu lại đánh số"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Reference Mark"
+msgstr "Dấu tham chiếu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Right Border"
 msgstr "Viền phải"
 
 msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Right Border Distance"
+msgstr "Khoảng cách viền phải"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Rsid"
+msgstr "Rsid"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Ruby Adjust"
+msgstr "Căn chữ chú âm"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Ruby Char Style Name"
+msgstr "Tên kiểu ký tự chú âm"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Ruby Position"
+msgstr "Vị trí chú âm"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Ruby Text"
+msgstr "Chữ chú âm"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Ruby is Above"
+msgstr "Chú âm ở trên"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Style Interop Grab Bag"
+msgstr "Dữ liệu tương thích của kiểu"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Text Field"
+msgstr "Trường văn bản"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Text Paragraph"
+msgstr "Đoạn văn bản"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Text Section"
+msgstr "Phần văn bản"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Text Table"
+msgstr "Bảng văn bản"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Text User Defined Attributes"
+msgstr "Thuộc tính người dùng của văn bản"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
 msgid "Top Border"
 msgstr "Viền trên"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Top Border Distance"
+msgstr "Khoảng cách viền trên"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Unvisited Char Style Name"
+msgstr "Tên kiểu ký tự liên kết chưa xem"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Visited Char Style Name"
+msgstr "Tên kiểu ký tự liên kết đã xem"
+
+msgctxt "RID_ATTRIBUTE_NAMES_MAP"
+msgid "Writing Mode"
+msgstr "Chế độ viết"
 
 msgctxt "RID_SHELLRES_AUTOFMTSTRS"
 msgid "Add non breaking space"
@@ -122,7 +923,7 @@ msgstr "Tự động /nghiêng/"
 
 msgctxt "RID_SHELLRES_AUTOFMTSTRS"
 msgid "Automatic _underline_"
-msgstr "Tự động gạch_chân_"
+msgstr "Tự động _gạch chân_"
 
 msgctxt "RID_SHELLRES_AUTOFMTSTRS"
 msgid "Bullets replaced"
@@ -2280,6 +3081,10 @@ msgctxt "a11ycheckissuespanel|updateLinkButton"
 msgid "Click to update..."
 msgstr "Bấm để cập nhật..."
 
+msgctxt "abstractdialog|extended_tip|AbstractDialog"
+msgid "Copies the headings and a number of subsequent paragraphs in the active document to a new AutoAbstract text document. An AutoAbstract is useful for obtaining an overview of long documents."
+msgstr "Sao chép các tiêu đề và một số đoạn tiếp theo trong tài liệu hiện hoạt sang tài liệu văn bản Tự tóm tắt mới. Tự tóm tắt giúp nắm tổng quan các tài liệu dài."
+
 msgctxt "abstractdialog|label3"
 msgid "Paragraphs per level"
 msgstr "Số đoạn mỗi cấp"
@@ -2352,6 +3157,10 @@ msgctxt "annotationmenu|unresolvethread"
 msgid "Unresolve Thread"
 msgstr "Bỏ giải quyết luồng ghi chú"
 
+msgctxt "asciifilterdialog|extended_tip|includebom"
+msgid "For Unicode character set only, a byte order mark (BOM) is a sequence of bytes used to indicate Unicode encoding of a text file."
+msgstr "Chỉ với bộ ký tự Unicode, dấu thứ tự byte (BOM) là chuỗi byte cho biết bảng mã Unicode của tập tin văn bản."
+
 msgctxt "asciifilterdialog|fontft"
 msgid "Default fonts:"
 msgstr "Phông mặc định:"
@@ -2387,6 +3196,14 @@ msgstr "Xem trước khối địa chỉ"
 msgctxt "assignfieldsdialog|ST_MATCHESTO"
 msgid "Matches to field"
 msgstr "Khớp với trường"
+
+msgctxt "assignfieldsdialog|extended_tip|AssignFieldsDialog"
+msgid "Matches the logical field names of the layout dialog to the field names in your database when you create new address blocks or salutations."
+msgstr "Khớp tên trường logic trong hộp thoại bố cục với tên trường trong cơ sở dữ liệu khi tạo khối địa chỉ hoặc lời chào mới."
+
+msgctxt "assignfieldsdialog|extended_tip|FIELDS"
+msgid "Select a field name in your database for each logical address element."
+msgstr "Chọn tên trường trong cơ sở dữ liệu cho mỗi thành phần địa chỉ logic."
 
 msgctxt "assignstylesdialog|AssignStylesDialog"
 msgid "Assign Styles"
@@ -2448,9 +3265,49 @@ msgctxt "authenticationsettingsdialog|smtpafterpop"
 msgid "The outgoing mail server uses the same authentication as the _incoming mail server"
 msgstr "_Máy chủ thư gửi đi dùng cùng cách xác thực với máy chủ thư đến"
 
+msgctxt "autoformattable|extended_tip|AutoFormatTableDialog"
+msgid "Automatically applies formats to the current table, including fonts, shading, and borders."
+msgstr "Tự áp dụng định dạng cho bảng hiện tại, gồm phông, tô nền và viền."
+
+msgctxt "autoformattable|extended_tip|add"
+msgid "Adds a new table style to the list."
+msgstr "Thêm kiểu bảng mới vào danh sách."
+
+msgctxt "autoformattable|extended_tip|alignmentcb"
+msgid "Includes alignment settings in the selected table style."
+msgstr "Đưa thiết lập căn vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|bordercb"
+msgid "Includes border styles in the selected table style."
+msgstr "Đưa kiểu viền vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|fontcb"
+msgid "Includes font formatting in the selected table style."
+msgstr "Đưa định dạng phông vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|numformatcb"
+msgid "Includes number formats in the selected table style."
+msgstr "Đưa định dạng số vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|patterncb"
+msgid "Includes background styles in the selected table style."
+msgstr "Đưa kiểu nền vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|preview"
+msgid "Displays a preview of the current selection."
+msgstr "Hiện bản xem trước của vùng chọn hiện tại."
+
 msgctxt "autotext|categories"
 msgid "Cat_egories..."
 msgstr "_Loại..."
+
+msgctxt "autotext|extended_tip|import"
+msgid "Opens a dialog where you can select the 97/2000/XP Word document or template, containing the AutoText entries that you want to import."
+msgstr "Mở hộp thoại chọn tài liệu hoặc mẫu Word 97/2000/XP chứa các mục văn bản tự động muốn nhập."
+
+msgctxt "autotext|extended_tip|newtext"
+msgid "Creates a new AutoText entry only from the text in the selection that you made in the current document. Graphics, tables and other objects are not included. You must first enter a name before you see this command."
+msgstr "Tạo mục văn bản tự động mới chỉ từ văn bản trong vùng chọn hiện tại của tài liệu. Không gồm ảnh, bảng và đối tượng khác. Phải nhập tên trước khi thấy lệnh này."
 
 msgctxt "autotext|label1"
 msgid "Save Links Relative To"
@@ -2479,6 +3336,18 @@ msgstr "Nhảy tới hàng trong bảng thư mục tham khảo"
 msgctxt "bibliographyentry|BibliographyEntryDialog"
 msgid "Insert Citation"
 msgstr "Chèn trích dẫn"
+
+msgctxt "bibliographyentry|extended_tip|entryed"
+msgid "Select the short name of the bibliography record that you want to insert."
+msgstr "Chọn tên ngắn của bản ghi thư mục tham khảo muốn chèn."
+
+msgctxt "bibliographyentry|extended_tip|entrylb"
+msgid "Select the short name of the bibliography record that you want to insert."
+msgstr "Chọn tên ngắn của bản ghi thư mục tham khảo muốn chèn."
+
+msgctxt "bibliographyentry|extended_tip|frombibliography"
+msgid "Inserts a reference from the bibliography database."
+msgstr "Chèn tham chiếu từ cơ sở dữ liệu thư mục tham khảo."
 
 msgctxt "bibliographyentry|fromdocument"
 msgid "Document Content"
@@ -2556,9 +3425,21 @@ msgctxt "captionoptions|border_and_shadow"
 msgid "_Use border and shadow of selected object"
 msgstr "_Dùng viền và bóng của đối tượng đã chọn"
 
+msgctxt "captionoptions|extended_tip|caption_order"
+msgid "Place the caption number before or after the caption category."
+msgstr "Đặt số chú thích trước hoặc sau loại chú thích."
+
+msgctxt "captionoptions|extended_tip|level"
+msgid "Prepend the heading number of the first prior heading whose outline level is equal to or less than the selected outline level. For example, select “2” to display the heading number of the first prior heading with outline level 1 or outline level 2. If [None] is selected, no heading number is displayed."
+msgstr "Đặt trước số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn. Ví dụ, chọn “2” để hiện số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý 1 hoặc 2. Nếu chọn [None] thì không hiện số tiêu đề."
+
 msgctxt "captionoptions|extended_tip|separator"
 msgid "Enter the character to display between the heading number and the caption number."
 msgstr "Nhập ký tự hiện giữa số tiêu đề và số chú thích."
+
+msgctxt "captionoptions|extended_tip|style"
+msgid "Specifies the character style for the caption category and caption number."
+msgstr "Đặt kiểu ký tự cho loại và số chú thích."
 
 msgctxt "captionoptions|label1"
 msgid "Heading Number Before Caption Number"
@@ -2596,6 +3477,26 @@ msgctxt "captionoptions|tooltip_text|separator"
 msgid "Enter the character to display between the heading number and the caption number."
 msgstr "Nhập ký tự hiện giữa số tiêu đề và số chú thích."
 
+msgctxt "cardmediumpage|extended_tip|database"
+msgid "Select the database that you want to use as the data source for your label."
+msgstr "Chọn cơ sở dữ liệu muốn dùng làm nguồn dữ liệu cho nhãn."
+
+msgctxt "cardmediumpage|extended_tip|field"
+msgid "Select the database field that you want, and then click the arrow to the left of this box to insert the field into the Label text box."
+msgstr "Chọn trường cơ sở dữ liệu mong muốn, rồi bấm mũi tên bên trái ô này để chèn trường vào ô Văn bản nhãn."
+
+msgctxt "cardmediumpage|extended_tip|formatinfo"
+msgid "The paper type and the dimensions of the business card are displayed at the bottom of the Format area."
+msgstr "Loại giấy và kích thước danh thiếp hiện ở cuối vùng Định dạng."
+
+msgctxt "cardmediumpage|extended_tip|insert"
+msgid "Select the database field that you want, and then click the arrow to the left of this box to insert the field into the Label text box."
+msgstr "Chọn trường cơ sở dữ liệu mong muốn, rồi bấm mũi tên bên trái ô này để chèn trường vào ô Văn bản nhãn."
+
+msgctxt "cardmediumpage|extended_tip|type"
+msgid "Select the size format that you want to use. The available formats depend on the brand you selected in the Brand list. If you want to use a custom label format, select [User], and then click the Format tab to define the format."
+msgstr "Chọn khổ muốn dùng. Các khổ có sẵn tùy thương hiệu đã chọn trong danh sách Thương hiệu. Nếu muốn dùng khổ nhãn tùy chỉnh, chọn [User] rồi bấm thẻ Định dạng để định nghĩa khổ."
+
 msgctxt "cardmediumpage|label2"
 msgid "Label text:"
 msgstr "Văn bản nhãn:"
@@ -2624,6 +3525,14 @@ msgctxt "ccdialog|CCDialog"
 msgid "Copy To"
 msgstr "Sao chép tới"
 
+msgctxt "ccdialog|extended_tip|bcc"
+msgid "Enter the recipients of email blind copies, separated by a semicolon (;)."
+msgstr "Nhập người nhận bản sao ẩn email, phân cách bằng dấu chấm phẩy (;)."
+
+msgctxt "ccdialog|extended_tip|cc"
+msgid "Enter the recipients of email copies, separated by a semicolon (;)."
+msgstr "Nhập người nhận bản sao email, phân cách bằng dấu chấm phẩy (;)."
+
 msgctxt "ccdialog|label1"
 msgid "Send a Copy of This Mail To..."
 msgstr "Gửi bản sao thư này tới..."
@@ -2640,6 +3549,10 @@ msgctxt "ccdialog|label4"
 msgid "Note: Separate email addresses with a semicolon (;)."
 msgstr "Lưu ý: phân cách các địa chỉ email bằng dấu chấm phẩy (;)."
 
+msgctxt "characterproperties|extended_tip|reset"
+msgid "Revert any changes made on the tab shown here to the settings that were present when this dialog was opened."
+msgstr "Hoàn lại mọi thay đổi ở thẻ đang hiện về thiết lập lúc mở hộp thoại."
+
 msgctxt "columnpage|applytoft"
 msgid "_Apply to:"
 msgstr "Áp dụng cho (_A):"
@@ -2651,6 +3564,14 @@ msgstr "Đường phân cách"
 msgctxt "columnpage|label4"
 msgid "Width and Spacing"
 msgstr "Chiều rộng và giãn cách"
+
+msgctxt "columnwidth|extended_tip|column"
+msgid "Enter the column number of the column you want to change the width of."
+msgstr "Nhập số thứ tự của cột muốn đổi độ rộng."
+
+msgctxt "columnwidth|extended_tip|width"
+msgid "Enter the width that you want for the selected column(s)."
+msgstr "Nhập độ rộng muốn đặt cho các cột đã chọn."
 
 msgctxt "commentspanel|authorlabel"
 msgid "author"
@@ -2687,6 +3608,14 @@ msgstr "Giải quyết"
 msgctxt "commentspanel|timelabel"
 msgid "time"
 msgstr "giờ"
+
+msgctxt "conditionpage|extended_tip|apply"
+msgid "Click Apply to apply the selected Paragraph Style to the defined context."
+msgstr "Bấm Áp dụng để áp dụng kiểu đoạn văn đã chọn cho ngữ cảnh đã định."
+
+msgctxt "conditionpage|extended_tip|links"
+msgid "Here you can see the Writer predefined contexts, including outline levels 1 to 10, list levels 1 to 10, table header, table contents, section, border, footnote, header and footer."
+msgstr "Tại đây bạn thấy các ngữ cảnh định sẵn của Writer, gồm cấp dàn ý 1 tới 10, cấp danh sách 1 tới 10, tiêu đề bảng, nội dung bảng, phần, viền, cước chú, đầu trang và chân trang."
 
 msgctxt "conditionpage|filter"
 msgid " 1st List Level"
@@ -2844,6 +3773,42 @@ msgctxt "contextmenu|toggle_resolved"
 msgid "Toggle Resolved"
 msgstr "Bật/tắt đã giải quyết"
 
+msgctxt "converttexttable|extended_tip|dontsplitcb"
+msgid "Does not divide the table across pages."
+msgstr "Không chia bảng qua nhiều trang."
+
+msgctxt "converttexttable|extended_tip|headingcb"
+msgid "Formats the first row of the new table as a header."
+msgstr "Định dạng hàng đầu tiên của bảng mới thành tiêu đề."
+
+msgctxt "converttexttable|extended_tip|keepcolumn"
+msgid "Creates columns of equal width, regardless of the position of the column marker."
+msgstr "Tạo các cột có độ rộng bằng nhau, bất kể vị trí dấu phân cột."
+
+msgctxt "converttexttable|extended_tip|other"
+msgid "Converts the text to a table using the character that you type in the box as a column marker."
+msgstr "Chuyển văn bản thành bảng, dùng ký tự bạn gõ trong ô làm dấu phân cột."
+
+msgctxt "converttexttable|extended_tip|othered"
+msgid "Type the character that you want to use as a column marker."
+msgstr "Gõ ký tự muốn dùng làm dấu phân cột."
+
+msgctxt "converttexttable|extended_tip|paragraph"
+msgid "Converts the text to a table using paragraphs as column markers."
+msgstr "Chuyển văn bản thành bảng, dùng đoạn văn làm dấu phân cột."
+
+msgctxt "converttexttable|extended_tip|repeatheading"
+msgid "Repeats the table header on each page that the table spans."
+msgstr "Lặp lại tiêu đề bảng trên mỗi trang mà bảng kéo qua."
+
+msgctxt "converttexttable|extended_tip|semicolons"
+msgid "Converts the text to a table using semi-colons (;) as column markers."
+msgstr "Chuyển văn bản thành bảng, dùng dấu chấm phẩy (;) làm dấu phân cột."
+
+msgctxt "converttexttable|extended_tip|tabs"
+msgid "Converts the text to a table using tabs as column markers."
+msgstr "Chuyển văn bản thành bảng, dùng tab làm dấu phân cột."
+
 msgctxt "converttexttable|label1"
 msgid "Separate Text At"
 msgstr "Tách văn bản tại"
@@ -2859,6 +3824,10 @@ msgstr "Lặp lại tiêu đề"
 msgctxt "copyfielddialog|CopyFieldDialog"
 msgid "Copy field content"
 msgstr "Sao chép nội dung trường"
+
+msgctxt "copyfielddialog|extended_tip|value"
+msgid "Copy the contents of the field for reuse in other documents."
+msgstr "Sao chép nội dung trường để dùng lại trong tài liệu khác."
 
 msgctxt "copyfielddialog|label1"
 msgid "Field content"
@@ -2879,6 +3848,10 @@ msgstr "Danh sách địa chỉ mới"
 msgctxt "createaddresslist|VIEW_ENTRIES"
 msgid "Sho_w entry number"
 msgstr "_Hiện số mục"
+
+msgctxt "createaddresslist|extended_tip|CreateAddressList"
+msgid "Enter new addresses or edit the addresses for mail merge documents."
+msgstr "Nhập địa chỉ mới hoặc sửa địa chỉ cho tài liệu trộn thư."
 
 msgctxt "createauthorentry|label1"
 msgid "Entry Data"
@@ -2936,6 +3909,10 @@ msgctxt "dropcapspage|checkCB_WORD"
 msgid "_Whole word"
 msgstr "_Nguyên từ"
 
+msgctxt "dropcapspage|extended_tip|spinFLD_DROPCAPS"
+msgid "Enter the number of characters to convert to drop caps."
+msgstr "Nhập số ký tự chuyển thành chữ hoa lớn đầu đoạn."
+
 msgctxt "dropcapspage|labelFT_DROPCAPS"
 msgid "Number of _characters:"
 msgstr "_Số ký tự:"
@@ -2947,6 +3924,14 @@ msgstr "_Khoảng cách tới văn bản:"
 msgctxt "dropcapspage|labelTXT_LINES"
 msgid "_Lines:"
 msgstr "_Dòng:"
+
+msgctxt "dropdownfielddialog|extended_tip|edit"
+msgid "Displays the Edit Fields: Functions dialog, where you can edit the Input list."
+msgstr "Hiện hộp thoại Sửa trường: Hàm để sửa danh sách nhập."
+
+msgctxt "dropdownfielddialog|extended_tip|next"
+msgid "Closes the current Input list and displays the next, if available."
+msgstr "Đóng danh sách nhập hiện tại và hiện danh sách kế tiếp nếu có."
 
 msgctxt "dropdownformfielddialog|DropDownFormFieldDialog"
 msgid "Drop-down Form Field"
@@ -2964,6 +3949,22 @@ msgctxt "editfielddialog|edit_tip"
 msgid "Edit variable field content"
 msgstr "Sửa nội dung trường biến"
 
+msgctxt "editfielddialog|extended_tip|EditFieldDialog"
+msgid "Edit field contents."
+msgstr "Sửa nội dung trường."
+
+msgctxt "editfielddialog|extended_tip|edit"
+msgid "Edit field contents."
+msgstr "Sửa nội dung trường."
+
+msgctxt "editfielddialog|extended_tip|next"
+msgid "Edit field contents."
+msgstr "Sửa nội dung trường."
+
+msgctxt "editfielddialog|extended_tip|prev"
+msgid "Edit field contents."
+msgstr "Sửa nội dung trường."
+
 msgctxt "editfielddialog|next_tip"
 msgid "Next field of same type"
 msgstr "Trường cùng loại kế tiếp"
@@ -2976,9 +3977,81 @@ msgctxt "editsectiondialog|ddeft"
 msgid "DDE _Command"
 msgstr "_Lệnh DDE"
 
+msgctxt "editsectiondialog|extended_tip|EditSectionDialog"
+msgid "Sets the properties of the section."
+msgstr "Đặt thuộc tính của phần."
+
+msgctxt "editsectiondialog|extended_tip|condition"
+msgid "Enter the condition that must be met to hide the section."
+msgstr "Nhập điều kiện phải thỏa để ẩn phần."
+
+msgctxt "editsectiondialog|extended_tip|curname"
+msgid "Type a name for the new section."
+msgstr "Gõ tên cho phần mới."
+
+msgctxt "editsectiondialog|extended_tip|dde"
+msgid "Creates a DDE link. Select this check box, and then enter the DDE command that you want to use. The DDE option is only available if the Link check box is selected."
+msgstr "Tạo liên kết DDE. Đánh dấu ô này rồi nhập lệnh DDE muốn dùng. Tùy chọn DDE chỉ có khi đánh dấu ô Liên kết."
+
+msgctxt "editsectiondialog|extended_tip|file"
+msgid "Locate the file that you want to insert as a link, and then click Insert."
+msgstr "Tìm tập tin muốn chèn dạng liên kết rồi bấm Chèn."
+
+msgctxt "editsectiondialog|extended_tip|filename"
+msgid "Enter the path and the filename for the file that you want to insert, or click the Browse button to locate the file."
+msgstr "Nhập đường dẫn và tên tập tin muốn chèn, hoặc bấm nút Duyệt để tìm tập tin."
+
+msgctxt "editsectiondialog|extended_tip|hide"
+msgid "Hides and prevents the selected section from being printed."
+msgstr "Ẩn phần đã chọn và không cho in."
+
+msgctxt "editsectiondialog|extended_tip|link"
+msgid "Inserts the contents of another document or section from another document in the current section."
+msgstr "Chèn nội dung của tài liệu khác hoặc một phần của tài liệu khác vào phần hiện tại."
+
+msgctxt "editsectiondialog|extended_tip|password"
+msgid "Opens a dialog where you can change the current password."
+msgstr "Mở hộp thoại đổi mật khẩu hiện tại."
+
+msgctxt "editsectiondialog|extended_tip|protect"
+msgid "Prevents the selected section from being edited."
+msgstr "Ngăn sửa phần đã chọn."
+
+msgctxt "editsectiondialog|extended_tip|section"
+msgid "Select the section in the file that you want to insert as a link."
+msgstr "Chọn phần trong tập tin muốn chèn dạng liên kết."
+
+msgctxt "editsectiondialog|extended_tip|withpassword"
+msgid "Protects the selected section with a password. The password must have a minimum of 5 characters."
+msgstr "Bảo vệ phần đã chọn bằng mật khẩu. Mật khẩu phải có ít nhất 5 ký tự."
+
 msgctxt "editsectiondialog|label6"
 msgid "Write Protection"
 msgstr "Chống ghi"
+
+msgctxt "endnotepage|extended_tip|charanchorstylelb"
+msgid "Select the character style that you want to use for endnote anchors in the text area of your document."
+msgstr "Chọn kiểu ký tự dùng cho điểm neo chú thích cuối trong vùng văn bản."
+
+msgctxt "endnotepage|extended_tip|charstylelb"
+msgid "Select the character style that you want to use for the endnote numbers in the endnote area."
+msgstr "Chọn kiểu ký tự dùng cho số chú thích cuối trong vùng chú thích cuối."
+
+msgctxt "endnotepage|extended_tip|pagestylelb"
+msgid "Select the page style that you want to use for endnotes."
+msgstr "Chọn kiểu trang muốn dùng cho chú thích cuối."
+
+msgctxt "endnotepage|extended_tip|parastylelb"
+msgid "Select the paragraph style for the endnote text. Only special styles can be selected."
+msgstr "Chọn kiểu đoạn văn cho nội dung chú thích cuối. Chỉ chọn được các kiểu đặc biệt."
+
+msgctxt "envaddresspage|extended_tip|addredit"
+msgid "Enter the delivery address."
+msgstr "Nhập địa chỉ giao hàng."
+
+msgctxt "envaddresspage|extended_tip|senderedit"
+msgid "Includes a return address on the envelope. Select the Sender check box, and then enter the return address."
+msgstr "Thêm địa chỉ người gửi lên phong bì. Đánh dấu ô Người gửi rồi nhập địa chỉ người gửi."
 
 msgctxt "envformatpage|character1"
 msgid "C_haracter..."
@@ -2987,6 +4060,10 @@ msgstr "Ký tự..."
 msgctxt "envformatpage|character2"
 msgid "C_haracter..."
 msgstr "Ký tự..."
+
+msgctxt "envformatpage|extended_tip|format"
+msgid "Select the envelope size that you want, or select \"User Defined\", and then enter the width and the height of the custom size."
+msgstr "Chọn cỡ phong bì mong muốn, hoặc chọn \"Do người dùng định nghĩa\" rồi nhập chiều rộng và chiều cao."
 
 msgctxt "envformatpage|label5"
 msgid "from left"
@@ -3007,6 +4084,10 @@ msgstr "từ trên"
 msgctxt "envprinterpage|bottom"
 msgid "Print from _bottom"
 msgstr "_In từ dưới lên"
+
+msgctxt "envprinterpage|extended_tip|setup"
+msgid "Opens the Printer Setup dialog where you can define additional printer settings, such as paper format and orientation."
+msgstr "Mở hộp thoại Thiết lập máy in để đặt thêm thiết lập máy in, như khổ giấy và hướng giấy."
 
 msgctxt "envprinterpage|horicenterl|accessible_name"
 msgid "Horizontal Center"
@@ -3132,6 +4213,14 @@ msgctxt "envprinterpage|vertrightu|tooltip_text"
 msgid "Vertical Right"
 msgstr "Phải theo chiều dọc"
 
+msgctxt "exchangedatabases|extended_tip|availablelb"
+msgid "Lists the databases that are registered in Writer."
+msgstr "Liệt kê các cơ sở dữ liệu đã đăng ký trong Writer."
+
+msgctxt "exchangedatabases|extended_tip|browse"
+msgid "Opens the Open dialog to select a database file (*.odb). The selected file is added to the Available Databases list."
+msgstr "Mở hộp thoại Mở để chọn tập tin cơ sở dữ liệu (*.odb). Tập tin đã chọn được thêm vào danh sách Cơ sở dữ liệu có sẵn."
+
 msgctxt "exchangedatabases|label6"
 msgid "_Available Databases"
 msgstr "_Cơ sở dữ liệu có sẵn"
@@ -3224,9 +4313,313 @@ msgctxt "extended tips | url"
 msgid "Organization homepage"
 msgstr "Trang chủ của tổ chức"
 
+msgctxt "extended_tip|MailConfigPage"
+msgid "Specifies the user information and server settings for when you send form letters as email messages."
+msgstr "Đặt thông tin người dùng và thiết lập máy chủ khi gửi thư mẫu dạng email."
+
+msgctxt "extended_tip|OptCompatPage"
+msgid "Specifies compatibility settings for text documents. These options help in fine-tuning Writer when importing Microsoft Word documents."
+msgstr "Đặt thiết lập tương thích cho tài liệu văn bản. Các tùy chọn này giúp tinh chỉnh Writer khi nhập tài liệu Microsoft Word."
+
+msgctxt "extended_tip|OptFontTabPage"
+msgid "Specifies the settings for the basic fonts in your documents."
+msgstr "Đặt thiết lập phông cơ bản cho tài liệu."
+
+msgctxt "extended_tip|OptFormatAidsPage"
+msgid "In Writer text and HTML documents, defines the display for certain characters and for the direct cursor."
+msgstr "Trong tài liệu văn bản và HTML của Writer, xác định cách hiển thị một số ký tự và con trỏ trực tiếp."
+
+msgctxt "extended_tip|OptGeneralPage"
+msgid "Specifies general settings for text documents."
+msgstr "Đặt thiết lập chung cho tài liệu văn bản."
+
+msgctxt "extended_tip|OptRedLinePage"
+msgid "Defines the appearance of changes in the document."
+msgstr "Xác định diện mạo của thay đổi trong tài liệu."
+
+msgctxt "extended_tip|OptTablePage"
+msgid "Defines the attributes of tables in text documents."
+msgstr "Xác định thuộc tính của bảng trong tài liệu văn bản."
+
+msgctxt "extended_tip|address"
+msgid "Enter your email address for replies."
+msgstr "Nhập địa chỉ email nhận trả lời của bạn."
+
+msgctxt "extended_tip|always"
+msgid "Always updates links while loading a document, and only if the document is in a trusted file location or the global security level is Low (Not recommended)."
+msgstr "Luôn cập nhật liên kết khi tải tài liệu, nhưng chỉ khi tài liệu nằm ở vị trí tin cậy hoặc mức bảo mật chung là Thấp (không khuyến nghị)."
+
+msgctxt "extended_tip|authentication"
+msgid "Enables the authentication that is required to send email by SMTP."
+msgstr "Bật xác thực cần thiết để gửi email qua SMTP."
+
+msgctxt "extended_tip|bOptions"
+msgid "Opens the \"Accessibility options\" page."
+msgstr "Mở trang \"Tùy chọn trợ năng\"."
+
+msgctxt "extended_tip|blankpages"
+msgid "If this option is enabled, automatically-inserted blank pages are being printed. This is best if you are printing double-sided. For example, in a book, a \"chapter\" paragraph style has been set to always start with an odd numbered page. If the previous chapter ends on an odd page, Writer inserts an even numbered blank page. This option controls whether to print that even numbered page or not."
+msgstr "Nếu bật, các trang trống được tự chèn sẽ được in. Phù hợp khi in hai mặt. Ví dụ, trong một cuốn sách, kiểu đoạn văn \"chương\" được đặt luôn bắt đầu ở trang lẻ. Nếu chương trước kết thúc ở trang lẻ, Writer chèn một trang chẵn trống. Tùy chọn này quyết định có in trang chẵn đó hay không."
+
+msgctxt "extended_tip|bookmarks"
+msgid "Specifies whether bookmark positions are displayed on the screen."
+msgstr "Có hiện vị trí dấu trang trên màn hình hay không."
+
+msgctxt "extended_tip|border"
+msgid "Specifies that table cells have a border by default."
+msgstr "Ô bảng có viền theo mặc định."
+
+msgctxt "extended_tip|break"
+msgid "Displays all line breaks inserted with the Shift+Enter shortcut. These breaks create a new line, but do not start a new paragraph."
+msgstr "Hiện mọi ngắt dòng chèn bằng phím tắt Shift+Enter. Ngắt dòng tạo dòng mới nhưng không bắt đầu đoạn mới."
+
+msgctxt "extended_tip|brochure"
+msgid "Select the Brochure option to print your document in brochure format."
+msgstr "Chọn tùy chọn Sách nhỏ để in tài liệu dạng sách gấp."
+
+msgctxt "extended_tip|category"
+msgid "Specifies the category of the selected object."
+msgstr "Đặt loại của đối tượng đã chọn."
+
+msgctxt "extended_tip|changed"
+msgid "Defines how changes to text attributes are displayed in the document. These changes affect attributes such as bold, italic or underline."
+msgstr "Xác định cách hiện thay đổi thuộc tính văn bản trong tài liệu, như đậm, nghiêng hoặc gạch chân."
+
+msgctxt "extended_tip|changedcolor"
+msgid "You can also choose a color to display each type of recorded change. When you choose the condition \"By author\" in the list, the color is automatically determined by Writer, then modified to match to the author of each change."
+msgstr "Bạn cũng có thể chọn màu hiện cho mỗi loại thay đổi đã ghi. Khi chọn điều kiện \"Theo tác giả\" trong danh sách, màu được Writer tự xác định rồi điều chỉnh theo tác giả của từng thay đổi."
+
+msgctxt "extended_tip|colinsert"
+msgid "Specifies the default value for inserting columns."
+msgstr "Đặt giá trị mặc định khi chèn cột."
+
+msgctxt "extended_tip|colmove"
+msgid "Specifies the step size value when moving a column with the keyboard."
+msgstr "Đặt bước di chuyển khi dời cột bằng bàn phím."
+
+msgctxt "extended_tip|cursorinprot"
+msgid "Specifies that you can set the cursor in a protected area, but cannot make any changes."
+msgstr "Có thể đặt con trỏ trong vùng được bảo vệ nhưng không sửa được gì."
+
+msgctxt "extended_tip|cursoronoff"
+msgid "Activates the direct cursor."
+msgstr "Bật con trỏ trực tiếp."
+
+msgctxt "extended_tip|default"
+msgid "Click to use the current settings on this tab page as the default for further sessions with Writer."
+msgstr "Bấm để dùng thiết lập hiện tại ở thẻ này làm mặc định cho các phiên làm việc Writer sau."
+
+msgctxt "extended_tip|deleted"
+msgid "Specifies how changes in the document are displayed when text is deleted. If you record text deletions, the text is displayed with the selected attribute (for example, strikethrough) and is not deleted."
+msgstr "Đặt cách hiện thay đổi khi xóa văn bản. Nếu ghi phần xóa, văn bản hiện với thuộc tính đã chọn (ví dụ gạch ngang) và không bị xóa."
+
+msgctxt "extended_tip|deletedcolor"
+msgid "You can also choose a color to display each type of recorded change. When you choose the condition \"By author\" in the list, the color is automatically determined by Writer, then modified to match to the author of each change."
+msgstr "Bạn cũng có thể chọn màu hiện cho mỗi loại thay đổi đã ghi. Khi chọn điều kiện \"Theo tác giả\" trong danh sách, màu được Writer tự xác định rồi điều chỉnh theo tác giả của từng thay đổi."
+
+msgctxt "extended_tip|dontsplit"
+msgid "Specifies that tables are not split by any type of text flow break."
+msgstr "Bảng không bị tách bởi bất kỳ loại ngắt dòng chảy văn bản nào."
+
+msgctxt "extended_tip|enclosewithcharacters"
+msgid "Specifies that you can enclose selected text with parentheses, square brackets, curly braces or double/single quotation marks when pressing the respective key."
+msgstr "Có thể bao văn bản đã chọn bằng ngoặc đơn, ngoặc vuông, ngoặc nhọn hoặc dấu nháy đôi/đơn khi nhấn phím tương ứng."
+
+msgctxt "extended_tip|enclosewithcharacters"
+msgid "Specifies whether dragging and dropping selected text should be possible."
+msgstr "Có cho phép kéo thả văn bản đã chọn hay không."
+
+msgctxt "extended_tip|endpage"
+msgid "Print comments on a new page after the current page."
+msgstr "In ghi chú trên trang mới sau trang hiện tại."
+
+msgctxt "extended_tip|fix"
+msgid "Specifies that changes to a row or column only affect the corresponding adjacent area."
+msgstr "Thay đổi hàng hoặc cột chỉ ảnh hưởng vùng kề bên tương ứng."
+
+msgctxt "extended_tip|fixprop"
+msgid "Specifies that changes to a row or column have an effect on the entire table."
+msgstr "Thay đổi hàng hoặc cột ảnh hưởng tới cả bảng."
+
+msgctxt "extended_tip|graphics"
+msgid "Specifies whether the graphics of your text document are printed."
+msgstr "Có in ảnh trong tài liệu văn bản hay không."
+
+msgctxt "extended_tip|header"
+msgid "Specifies that the first row of the table is formatted with the \"Table heading\" Paragraph Style."
+msgstr "Hàng đầu của bảng được định dạng bằng kiểu đoạn văn \"Tiêu đề bảng\"."
+
+msgctxt "extended_tip|hiddentext"
+msgid "Displays text that uses the character format \"hidden\", when View - Formatting Marks is enabled."
+msgstr "Hiện văn bản dùng định dạng ký tự \"ẩn\" khi bật Xem - Dấu định dạng."
+
+msgctxt "extended_tip|hyphens"
+msgid "Specifies whether soft hyphens (called also as optional or discretionary hyphens) are displayed. These are hidden user-defined delimiters that you enter within a word by pressing Ctrl+Hyphen(-). Words with soft hyphens are only separated at the end of a line at the point where a soft hyphen has been inserted, irrespective of whether the automatic hyphenation is activated or deactivated."
+msgstr "Có hiện gạch nối mềm (còn gọi là gạch nối tùy chọn) hay không. Đây là dấu phân cách ẩn do người dùng chèn trong từ bằng Ctrl+Gạch nối(-). Từ có gạch nối mềm chỉ được tách ở cuối dòng tại chỗ chèn gạch nối mềm, bất kể có bật gạch nối tự động hay không."
+
+msgctxt "extended_tip|idxbox"
+msgid "Specifies the font used for indexes, alphabetical indexes, and tables of contents."
+msgstr "Đặt phông dùng cho chỉ mục, chỉ mục chữ cái và mục lục."
+
+msgctxt "extended_tip|insert"
+msgid "Specifies how changes in the document are displayed when text is inserted."
+msgstr "Đặt cách hiện thay đổi khi chèn văn bản."
+
+msgctxt "extended_tip|insertcolor"
+msgid "You can also choose a color to display each type of recorded change. When you choose the condition \"By author\" in the list, the color is automatically determined by Writer, then modified to match to the author of each change."
+msgstr "Bạn cũng có thể chọn màu hiện cho mỗi loại thay đổi đã ghi. Khi chọn điều kiện \"Theo tác giả\" trong danh sách, màu được Writer tự xác định rồi điều chỉnh theo tác giả của từng thay đổi."
+
+msgctxt "extended_tip|labelbox"
+msgid "Specifies the font used for the captions of images and tables."
+msgstr "Đặt phông dùng cho chú thích ảnh và bảng."
+
+msgctxt "extended_tip|leftpages"
+msgid "Specifies whether to print all left (even numbered) pages of the document."
+msgstr "Có in mọi trang trái (số chẵn) của tài liệu hay không."
+
+msgctxt "extended_tip|listbox"
+msgid "Specifies the fonts for lists and numbering and all derived styles."
+msgstr "Đặt phông cho danh sách, đánh số và mọi kiểu dẫn xuất."
+
+msgctxt "extended_tip|markcolor"
+msgid "Specifies the color for highlighting the changed lines in the text."
+msgstr "Đặt màu tô sáng các dòng đã thay đổi trong văn bản."
+
+msgctxt "extended_tip|markpos"
+msgid "Defines if and where changed lines in the document are marked."
+msgstr "Xác định có đánh dấu dòng thay đổi trong tài liệu hay không và đánh dấu ở đâu."
+
+msgctxt "extended_tip|metric"
+msgid "Specifies the unit of measurement for text documents."
+msgstr "Đặt đơn vị đo cho tài liệu văn bản."
+
+msgctxt "extended_tip|never"
+msgid "Links are never updated while loading a document."
+msgstr "Không bao giờ cập nhật liên kết khi tải tài liệu."
+
+msgctxt "extended_tip|nonbreak"
+msgid "Specifies that non-breaking spaces are shown as gray boxes. Non-breaking spaces are not broken at the end of a line and are entered with the Ctrl+Shift+Spacebar shortcut keys."
+msgstr "Dấu cách không ngắt hiện dạng ô xám. Dấu cách không ngắt không bị ngắt ở cuối dòng và được nhập bằng phím tắt Ctrl+Shift+Phím cách."
+
+msgctxt "extended_tip|numalignment"
+msgid "Specifies that numbers are always bottom right aligned in the cell."
+msgstr "Số luôn được căn dưới phải trong ô."
+
+msgctxt "extended_tip|numfmtformatting"
+msgid "If Number format recognition is not marked, only input in the format that has been set at the cell is accepted. Any other input resets the format to Text."
+msgstr "Nếu không đánh dấu Nhận dạng định dạng số, chỉ nhận dữ liệu đúng định dạng đã đặt cho ô. Dữ liệu khác sẽ đặt lại định dạng thành Văn bản."
+
+msgctxt "extended_tip|numformatting"
+msgid "Specifies that numbers in a text table are recognized and formatted as numbers."
+msgstr "Số trong bảng văn bản được nhận dạng và định dạng như số."
+
+msgctxt "extended_tip|onrequest"
+msgid "Updates links only on request while loading a document."
+msgstr "Chỉ cập nhật liên kết khi được yêu cầu lúc tải tài liệu."
+
+msgctxt "extended_tip|papertray"
+msgid "For printers with multiple trays, the \"Paper tray from printer settings\" option specifies whether the paper tray used is specified by the system settings of the printer."
+msgstr "Với máy in có nhiều khay, tùy chọn \"Khay giấy theo thiết lập máy in\" cho biết khay giấy dùng có theo thiết lập hệ thống của máy in hay không."
+
+msgctxt "extended_tip|paragraph"
+msgid "Specifies whether paragraph delimiters are displayed. The paragraph delimiters also contain paragraph format information."
+msgstr "Có hiện dấu phân đoạn hay không. Dấu phân đoạn cũng chứa thông tin định dạng đoạn văn."
+
+msgctxt "extended_tip|repeatheader"
+msgid "Specifies whether the table header is carried over onto the new page after a page break."
+msgstr "Có mang tiêu đề bảng sang trang mới sau ngắt trang hay không."
+
+msgctxt "extended_tip|replyto"
+msgid "Enter the address to use for email replies."
+msgstr "Nhập địa chỉ nhận email trả lời."
+
+msgctxt "extended_tip|replytocb"
+msgid "Uses the email address that you enter in the Reply address text box as the reply-to email address."
+msgstr "Dùng địa chỉ email nhập ở ô Địa chỉ trả lời làm địa chỉ nhận trả lời."
+
+msgctxt "extended_tip|rightpages"
+msgid "Specifies whether to print all right (odd numbered) pages of the document."
+msgstr "Có in mọi trang phải (số lẻ) của tài liệu hay không."
+
+msgctxt "extended_tip|rowinsert"
+msgid "Specifies the default value for inserting rows."
+msgstr "Đặt giá trị mặc định khi chèn hàng."
+
+msgctxt "extended_tip|rowmove"
+msgid "Specifies the step size value when moving a row with the keyboard."
+msgstr "Đặt bước di chuyển khi dời hàng bằng bàn phím."
+
+msgctxt "extended_tip|secure"
+msgid "When available, uses a secure connection to send emails."
+msgstr "Khi có thể, dùng kết nối bảo mật để gửi email."
+
+msgctxt "extended_tip|serverauthentication"
+msgid "Opens the Server Authentication dialog where you can specify the server authentication settings for secure email."
+msgstr "Mở hộp thoại Xác thực máy chủ để đặt thiết lập xác thực máy chủ cho email bảo mật."
+
+msgctxt "extended_tip|smtpafterpop"
+msgid "Select if you are required to first read your email before you can send email."
+msgstr "Chọn nếu bạn phải đọc email trước khi gửi được email."
+
+msgctxt "extended_tip|spaces"
+msgid "Specifies whether to represent every space in the text with a dot."
+msgstr "Có biểu diễn mỗi dấu cách trong văn bản bằng một dấu chấm hay không."
+
+msgctxt "extended_tip|squaremode"
+msgid "When this setting is enabled, the text grid will consist of interleaved phonetic-guide lines and lines of square boxes for writing CJK characters."
+msgstr "Khi bật, lưới chữ gồm các dòng chú âm xen kẽ với dòng ô vuông để viết ký tự CJK."
+
+msgctxt "extended_tip|standardbox"
+msgid "Specifies the font to be used for the Default Paragraph Style."
+msgstr "Đặt phông dùng cho Kiểu đoạn văn mặc định."
+
+msgctxt "extended_tip|tab"
+msgid "Specifies the spacing between the individual tab stops."
+msgstr "Đặt khoảng cách giữa các điểm dừng tab."
+
+msgctxt "extended_tip|tabs"
+msgid "Specifies that tab stops are displayed as small arrows."
+msgstr "Điểm dừng tab hiện dạng mũi tên nhỏ."
+
+msgctxt "extended_tip|titlebox"
+msgid "Specifies the font to be used for headings."
+msgstr "Đặt phông dùng cho tiêu đề."
+
+msgctxt "extended_tip|typingreplacesselection"
+msgid "Specifies whether typing replaces the selected text."
+msgstr "Gõ phím có thay văn bản đã chọn hay không."
+
+msgctxt "extended_tip|updatecharts"
+msgid "Specifies whether to automatically update charts. Whenever a Writer table cell value changes and the cursor leaves that cell, the chart that displays the cell value is updated automatically."
+msgstr "Có tự cập nhật đồ thị hay không. Mỗi khi giá trị ô bảng Writer thay đổi và con trỏ rời ô đó, đồ thị hiện giá trị ô sẽ tự cập nhật."
+
+msgctxt "extended_tip|updatefields"
+msgid "The contents of all fields are updated automatically whenever the screen contents are displayed as new. Even with this box unchecked, some fields are updated each time a special condition takes place."
+msgstr "Nội dung mọi trường được tự cập nhật mỗi khi nội dung màn hình được vẽ lại. Kể cả khi bỏ đánh dấu ô này, một số trường vẫn cập nhật mỗi khi có điều kiện đặc biệt."
+
+msgctxt "extended_tip|usecharunit"
+msgid "When this setting is enabled, the measurement units of indents and spacing on Format - Paragraph - Indents & Spacing tab will be character (ch) and line."
+msgstr "Khi bật, đơn vị đo thụt lề và giãn cách ở thẻ Định dạng - Đoạn văn - Thụt lề & giãn cách sẽ là ký tự (ch) và dòng."
+
+msgctxt "extended_tip|var"
+msgid "Specifies that changes to a row or column affect the table size."
+msgstr "Thay đổi hàng hoặc cột ảnh hưởng tới kích thước bảng."
+
 msgctxt "findentrydialog|FindEntryDialog"
 msgid "Find Entry"
 msgstr "Tìm mục"
+
+msgctxt "findentrydialog|extended_tip|FindEntryDialog"
+msgid "Searches for a record or recipient in the mail merge address list."
+msgstr "Tìm bản ghi hoặc người nhận trong danh sách địa chỉ trộn thư."
+
+msgctxt "findentrydialog|extended_tip|area"
+msgid "Select the data field where you want to search for the text."
+msgstr "Chọn trường dữ liệu muốn tìm văn bản."
+
+msgctxt "findentrydialog|extended_tip|findin"
+msgid "Restricts the search to one data field."
+msgstr "Giới hạn tìm kiếm trong một trường dữ liệu."
 
 msgctxt "findentrydialog|findin"
 msgid "Find _only in"
@@ -3235,6 +4628,18 @@ msgstr "_Chỉ tìm trong"
 msgctxt "flddbpage|browseft"
 msgid "Add database file"
 msgstr "Thêm tập tin cơ sở dữ liệu"
+
+msgctxt "flddbpage|extended_tip|browse"
+msgid "Opens the Open dialog where you can select a database file (*.odb). The selected file is added to the Databases Selection list."
+msgstr "Mở hộp thoại Mở để chọn tập tin cơ sở dữ liệu (*.odb). Tập tin đã chọn được thêm vào danh sách Chọn cơ sở dữ liệu."
+
+msgctxt "flddbpage|extended_tip|format"
+msgid "Lists the available user-defined formats."
+msgstr "Liệt kê các định dạng do người dùng định nghĩa."
+
+msgctxt "flddbpage|extended_tip|numformat"
+msgid "Lists the available user-defined formats."
+msgstr "Liệt kê các định dạng do người dùng định nghĩa."
 
 msgctxt "flddbpage|fromdatabasecb"
 msgid "From database"
@@ -3251,6 +4656,10 @@ msgstr "_Nội dung cố định"
 msgctxt "flddocumentpage|daysft"
 msgid "Offs_et in days"
 msgstr "Độ lệch theo ngày (_E)"
+
+msgctxt "flddocumentpage|extended_tip|level"
+msgid "Use this option to specify which heading before the field to display. The selected heading is the first one whose outline level is less than or equal to the specified value. For example, specifying “2” will display the first heading before the field with outline level 1 or outline level 2. Heading numbers can be enabled by using “Tools - Heading Numbering“."
+msgstr "Dùng tùy chọn này để chọn tiêu đề nào phía trước trường sẽ được hiện. Tiêu đề được chọn là tiêu đề đầu tiên có cấp dàn ý nhỏ hơn hoặc bằng giá trị chỉ định. Ví dụ, đặt “2” sẽ hiện tiêu đề gần nhất phía trước trường có cấp dàn ý 1 hoặc 2. Có thể bật đánh số tiêu đề bằng “Công cụ - Đánh số tiêu đề“."
 
 msgctxt "flddocumentpage|fixed"
 msgid "Fi_xed content"
@@ -3276,9 +4685,33 @@ msgctxt "fldfuncpage|cond2ft"
 msgid "Else"
 msgstr "Nếu không"
 
+msgctxt "fldfuncpage|extended_tip|cond1"
+msgid "Enter the text to display when the condition is met in the Then box, and the text to display when the condition is not met in the Else box."
+msgstr "Nhập văn bản hiện khi thỏa điều kiện ở ô Thì, và văn bản hiện khi không thỏa điều kiện ở ô Nếu không."
+
+msgctxt "fldfuncpage|extended_tip|cond2"
+msgid "Enter the text to display when the condition is met in the Then box, and the text to display when the condition is not met in the Else box."
+msgstr "Nhập văn bản hiện khi thỏa điều kiện ở ô Thì, và văn bản hiện khi không thỏa điều kiện ở ô Nếu không."
+
+msgctxt "fldfuncpage|extended_tip|macro"
+msgid "Opens the Macro Selector dialog, where you can choose the macro that will run when you click the selected field in the document."
+msgstr "Mở hộp thoại Chọn vĩ lệnh để chọn vĩ lệnh sẽ chạy khi bấm vào trường đã chọn trong tài liệu."
+
+msgctxt "fldfuncpage|extended_tip|value"
+msgid "Sets additional function parameters for fields. The type of parameter depends on the field type that you select."
+msgstr "Đặt thêm tham số hàm cho trường. Loại tham số tùy loại trường đã chọn."
+
 msgctxt "fldfuncpage|listitemft"
 msgid "Items on _list"
 msgstr "_Mục trong danh sách"
+
+msgctxt "fldrefpage|extended_tip|select"
+msgid "Lists the available fields for the field type selected in the “Type” list. To insert a field, click the field, select a format in the “Refer using” list, and then click “Insert”."
+msgstr "Liệt kê các trường có sẵn cho loại trường đã chọn trong danh sách “Loại”. Để chèn trường, bấm vào trường, chọn định dạng trong danh sách “Tham chiếu bằng”, rồi bấm “Chèn”."
+
+msgctxt "fldrefpage|extended_tip|selecttip"
+msgid "Lists the available fields for the field type selected in the “Type” list. To insert a field, click the field, select a format in the “Refer using” list, and then click “Insert”."
+msgstr "Liệt kê các trường có sẵn cho loại trường đã chọn trong danh sách “Loại”. Để chèn trường, bấm vào trường, chọn định dạng trong danh sách “Tham chiếu bằng”, rồi bấm “Chèn”."
 
 msgctxt "fldrefpage|label3"
 msgid "_Refer using:"
@@ -3296,9 +4729,41 @@ msgctxt "fldrefpage|tooltip_text|format"
 msgid "Select format for selected reference field."
 msgstr "Chọn định dạng cho trường tham chiếu đã chọn."
 
+msgctxt "fldvarpage|extended_tip|apply"
+msgid "Adds the user-defined field to the Select list."
+msgstr "Thêm trường do người dùng định nghĩa vào danh sách Chọn."
+
+msgctxt "fldvarpage|extended_tip|delete"
+msgid "Removes the user-defined field from the select list. You can only remove fields that are not used in the current document."
+msgstr "Gỡ trường do người dùng định nghĩa khỏi danh sách chọn. Chỉ gỡ được trường không dùng trong tài liệu hiện tại."
+
+msgctxt "fldvarpage|extended_tip|format"
+msgid "In the Format list, define if the value is inserted as text or as number."
+msgstr "Trong danh sách Định dạng, chọn chèn giá trị dạng văn bản hay dạng số."
+
+msgctxt "fldvarpage|extended_tip|invisible"
+msgid "Hides the field contents in the document."
+msgstr "Ẩn nội dung trường trong tài liệu."
+
+msgctxt "fldvarpage|extended_tip|level"
+msgid "Choose heading number to prepend to displayed field, where the number comes from the first prior heading whose outline level is equal to or less than the selected outline level. For example, select “2” to use the heading number of the first prior heading that has outline level 2 or less. If “None” is selected, no heading number is displayed. To use this option, heading numbers must be enabled. Use “Tools - Heading Numbering”."
+msgstr "Chọn số tiêu đề đặt trước trường hiển thị; số lấy từ tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn. Ví dụ, chọn “2” để dùng số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý 2 trở xuống. Nếu chọn “Không có”, không hiện số tiêu đề. Để dùng tùy chọn này, phải bật đánh số tiêu đề. Dùng “Công cụ - Đánh số tiêu đề”."
+
+msgctxt "fldvarpage|extended_tip|name"
+msgid "Type the name of the user-defined field  to create."
+msgstr "Gõ tên trường do người dùng định nghĩa cần tạo."
+
+msgctxt "fldvarpage|extended_tip|numformat"
+msgid "Click the format to apply to the selected field, or click \"Additional formats\" to define a custom format."
+msgstr "Bấm định dạng muốn áp dụng cho trường đã chọn, hoặc bấm \"Định dạng khác\" để định nghĩa định dạng tùy chỉnh."
+
 msgctxt "fldvarpage|extended_tip|separator"
 msgid "Enter the character to use as a separator between the heading number and the field number."
 msgstr "Nhập ký tự dùng làm dấu phân cách giữa số tiêu đề và số trường."
+
+msgctxt "fldvarpage|extended_tip|value"
+msgid "Enter the contents to add to a user-defined field."
+msgstr "Nhập nội dung thêm vào trường do người dùng định nghĩa."
 
 msgctxt "fldvarpage|invisible"
 msgid "Invisi_ble"
@@ -3336,6 +4801,50 @@ msgctxt "footendnotedialog|FootEndnoteDialog"
 msgid "Settings of Footnotes and Endnotes"
 msgstr "Thiết lập cước chú và chú thích cuối"
 
+msgctxt "footnoteareapage|extended_tip|FootnoteAreaPage"
+msgid "Specifies the layout options for footnotes, including the line that separates the footnote from the main body of document."
+msgstr "Đặt tùy chọn bố cục cho cước chú, gồm đường phân cách cước chú với thân văn bản chính."
+
+msgctxt "footnoteareapage|extended_tip|color"
+msgid "Select the color of the separator line."
+msgstr "Chọn màu đường phân cách."
+
+msgctxt "footnoteareapage|extended_tip|length"
+msgid "Enter the length of the separator line as a percentage of the page width area."
+msgstr "Nhập độ dài đường phân cách theo phần trăm chiều rộng vùng trang."
+
+msgctxt "footnoteareapage|extended_tip|maxheight"
+msgid "Sets a maximum height for the footnote area. Enable this option, then enter the height."
+msgstr "Đặt chiều cao tối đa cho vùng cước chú. Bật tùy chọn này rồi nhập chiều cao."
+
+msgctxt "footnoteareapage|extended_tip|maxheightpage"
+msgid "Automatically adjusts the height of the footnote area depending on the number of footnotes."
+msgstr "Tự chỉnh chiều cao vùng cước chú theo số cước chú."
+
+msgctxt "footnoteareapage|extended_tip|maxheightsb"
+msgid "Enter the maximum height for the footnote area."
+msgstr "Nhập chiều cao tối đa cho vùng cước chú."
+
+msgctxt "footnoteareapage|extended_tip|position"
+msgid "Select the horizontal alignment for the line that separates the main text from the footnote area."
+msgstr "Chọn cách căn ngang cho đường phân cách văn bản chính với vùng cước chú."
+
+msgctxt "footnoteareapage|extended_tip|spacetotext"
+msgid "Enter the amount of space to leave between the bottom page margin and the first line of text in the footnote area."
+msgstr "Nhập khoảng cách giữa lề dưới trang và dòng đầu tiên trong vùng cước chú."
+
+msgctxt "footnoteareapage|extended_tip|spacingtocontents"
+msgid "Enter the amount of space to leave between the separator line and the first line of the footnote area."
+msgstr "Nhập khoảng cách giữa đường phân cách và dòng đầu tiên của vùng cước chú."
+
+msgctxt "footnoteareapage|extended_tip|style"
+msgid "Select the formatting style for the separator line. If you do not want a separator line, choose \"None\"."
+msgstr "Chọn kiểu định dạng cho đường phân cách. Nếu không muốn có đường phân cách, chọn \"Không có\"."
+
+msgctxt "footnoteareapage|extended_tip|thickness"
+msgid "Select the thickness of the separator line."
+msgstr "Chọn độ dày đường phân cách."
+
 msgctxt "footnoteareapage|label1"
 msgid "Footnote Area"
 msgstr "Vùng cước chú"
@@ -3343,6 +4852,42 @@ msgstr "Vùng cước chú"
 msgctxt "footnoteareapage|label2"
 msgid "Separator Line"
 msgstr "Đường phân cách"
+
+msgctxt "footnotepage|extended_tip|FootnotePage"
+msgid "Specifies the formatting for footnotes."
+msgstr "Đặt định dạng cho cước chú."
+
+msgctxt "footnotepage|extended_tip|conted"
+msgid "Enter the text that you want to display when the footnotes are continued on the next page, for example, \"Continued on Page \". Writer automatically inserts the number of the following page."
+msgstr "Nhập văn bản muốn hiện khi cước chú được tiếp tục sang trang sau, ví dụ \"Xem tiếp trang \". Writer sẽ tự chèn số trang sau."
+
+msgctxt "footnotepage|extended_tip|contfromed"
+msgid "Enter the text that you want to display on the page where the footnotes are continued, for example, \"Continued from Page \". Writer automatically inserts the number of the previous page."
+msgstr "Nhập văn bản muốn hiện trên trang nơi cước chú được tiếp tục, ví dụ \"Tiếp theo trang \". Writer sẽ tự chèn số trang trước."
+
+msgctxt "footnotepage|extended_tip|countinglb"
+msgid "Select the numbering option for the footnotes."
+msgstr "Chọn tùy chọn đánh số cho cước chú."
+
+msgctxt "footnotepage|extended_tip|numberinglb"
+msgid "Select the numbering scheme that you want to use."
+msgstr "Chọn cách đánh số muốn dùng."
+
+msgctxt "footnotepage|extended_tip|pagestylelb"
+msgid "Select the page style that you want to use for footnotes."
+msgstr "Chọn kiểu trang muốn dùng cho cước chú."
+
+msgctxt "footnotepage|extended_tip|parastylelb"
+msgid "Select the paragraph style for the footnote text. Only special styles can be selected."
+msgstr "Chọn kiểu đoạn văn cho nội dung cước chú. Chỉ chọn được các kiểu đặc biệt."
+
+msgctxt "footnotepage|extended_tip|posdoccb"
+msgid "Displays footnotes at the end of the document as endnotes."
+msgstr "Hiện cước chú ở cuối tài liệu dạng chú thích cuối."
+
+msgctxt "footnotepage|extended_tip|pospagecb"
+msgid "Displays footnotes at the bottom of the page."
+msgstr "Hiện cước chú ở cuối trang."
 
 msgctxt "footnotepage|label12"
 msgid "Numbering char style"
@@ -3392,6 +4937,18 @@ msgctxt "footnotesendnotestabpage|endntnumfmt"
 msgid "_Custom format"
 msgstr "Định dạng tùy chỉnh (_C)"
 
+msgctxt "footnotesendnotestabpage|extended_tip|FootnotesEndnotesTabPage"
+msgid "Specifies where footnotes and endnotes are displayed as well as their numbering formats."
+msgstr "Đặt nơi hiện cước chú và chú thích cuối cùng định dạng đánh số của chúng."
+
+msgctxt "footnotesendnotestabpage|extended_tip|endnumviewbox"
+msgid "Select the numbering scheme for the endnotes."
+msgstr "Chọn cách đánh số cho chú thích cuối."
+
+msgctxt "footnotesendnotestabpage|extended_tip|ftnnumviewbox"
+msgid "Select the numbering scheme for the footnotes."
+msgstr "Chọn cách đánh số cho cước chú."
+
 msgctxt "footnotesendnotestabpage|ftnntattextend"
 msgid "Collec_t at end of text"
 msgstr "_Gom ở cuối văn bản"
@@ -3419,6 +4976,34 @@ msgstr "Trang trí"
 msgctxt "frmaddpage|description_label"
 msgid "Give a longer explanation of the content if it is too complex to be described briefly in “Text Alternative.”"
 msgstr "Giải thích chi tiết hơn nếu nội dung quá phức tạp để mô tả ngắn trong “Văn bản thay thế”."
+
+msgctxt "frmaddpage|extended_tip|FrameAddPage"
+msgid "Specifies properties for the selected object, graphic or frame."
+msgstr "Đặt thuộc tính cho đối tượng, ảnh hoặc khung đã chọn."
+
+msgctxt "frmaddpage|extended_tip|altname"
+msgid "Enter a short description of the essential details of the selected object for a person who cannot see the object. This text is available for use by assistive technologies. For images, this text is exported with an appropriate tag to HTML and PDF format."
+msgstr "Nhập mô tả ngắn về các chi tiết chính của đối tượng đã chọn cho người không nhìn thấy đối tượng. Văn bản này dùng được cho công nghệ hỗ trợ. Với ảnh, văn bản được xuất kèm thẻ phù hợp sang HTML và PDF."
+
+msgctxt "frmaddpage|extended_tip|decorative"
+msgid "The item is purely decorative, not part of the document content, and may be ignored by assistive technologies."
+msgstr "Mục này chỉ để trang trí, không thuộc nội dung tài liệu và công nghệ hỗ trợ có thể bỏ qua."
+
+msgctxt "frmaddpage|extended_tip|description"
+msgid "Enter a longer description of the object, especially if the object is too complex or contains too much detail to be described adequately with the short “Text Alternative.” This text is available for use by assistive technologies. For images, this text is exported with an appropriate tag to HTML and PDF format."
+msgstr "Nhập mô tả dài hơn về đối tượng, nhất là khi đối tượng quá phức tạp hoặc quá nhiều chi tiết để mô tả đủ bằng “Văn bản thay thế” ngắn. Văn bản này dùng được cho công nghệ hỗ trợ. Với ảnh, văn bản được xuất kèm thẻ phù hợp sang HTML và PDF."
+
+msgctxt "frmaddpage|extended_tip|next"
+msgid "Displays the frame that comes after the current frame in a linked sequence. To add or change the next link, select a frame from the list. If you are linking frames, the target frame must be empty."
+msgstr "Hiện khung đứng sau khung hiện tại trong chuỗi liên kết. Để thêm hoặc đổi liên kết kế tiếp, chọn một khung trong danh sách. Khi liên kết khung, khung đích phải trống."
+
+msgctxt "frmaddpage|extended_tip|prev"
+msgid "Displays the frame that comes before the current frame in a linked sequence. To add or change the previous link, select a frame from the list. If you are linking frames, the current frame and the target frame must be empty."
+msgstr "Hiện khung đứng trước khung hiện tại trong chuỗi liên kết. Để thêm hoặc đổi liên kết trước, chọn một khung trong danh sách. Khi liên kết khung, khung hiện tại và khung đích phải trống."
+
+msgctxt "frmaddpage|extended_tip|vertalign"
+msgid "Specifies the vertical alignment of the frame's content. Mainly it means text content, but it also affects tables and other objects anchored to the text area (anchored as character, to character or to paragraph), for example frames, graphics or drawings."
+msgstr "Đặt cách căn dọc nội dung khung. Chủ yếu là nội dung văn bản, nhưng cũng ảnh hưởng tới bảng và các đối tượng khác neo vào vùng văn bản (neo như ký tự, vào ký tự hoặc vào đoạn văn), ví dụ khung, ảnh hoặc bản vẽ."
 
 msgctxt "frmaddpage|label2"
 msgid "_Vertical alignment:"
@@ -3476,6 +5061,26 @@ msgctxt "frmtypepage|autowidthft"
 msgid "_Width (at least)"
 msgstr "_Chiều rộng (tối thiểu)"
 
+msgctxt "frmtypepage|extended_tip|protectcontent"
+msgid "Prevents changes to the contents of the selected item."
+msgstr "Ngăn thay đổi nội dung của mục đã chọn."
+
+msgctxt "frmtypepage|extended_tip|protectframe"
+msgid "Locks the position of the selected item in the current document."
+msgstr "Khóa vị trí của mục đã chọn trong tài liệu hiện tại."
+
+msgctxt "frmtypepage|extended_tip|protectsize"
+msgid "Locks the size of the selected item."
+msgstr "Khóa kích thước của mục đã chọn."
+
+msgctxt "frmtypepage|extended_tip|relheightrelation"
+msgid "Decides what 100% height means: either text area (excluding margins) or the entire page (including margins)."
+msgstr "Quyết định 100% chiều cao là gì: vùng văn bản (không gồm lề) hay cả trang (gồm lề)."
+
+msgctxt "frmtypepage|extended_tip|relwidthrelation"
+msgid "Decides what 100% width means: either text area (excluding margins) or the entire page (including margins)."
+msgstr "Quyết định 100% chiều rộng là gì: vùng văn bản (không gồm lề) hay cả trang (gồm lề)."
+
 msgctxt "frmtypepage|flysplit"
 msgid "Allow frame to split across pages"
 msgstr "Cho phép khung tách qua trang"
@@ -3495,6 +5100,14 @@ msgstr "_Tương đối với"
 msgctxt "frmurlpage|client"
 msgid "_Client-side image map"
 msgstr "_Bản đồ ảnh phía máy khách"
+
+msgctxt "frmurlpage|extended_tip|FrameURLPage"
+msgid "Specify the properties of the hyperlink for the selected graphic, frame or OLE object."
+msgstr "Đặt thuộc tính siêu liên kết cho ảnh, khung hoặc đối tượng OLE đã chọn."
+
+msgctxt "frmurlpage|extended_tip|frame"
+msgid "Specify the name of the frame where you want to open the targeted file."
+msgstr "Đặt tên khung nơi muốn mở tập tin đích."
 
 msgctxt "frmurlpage|label1"
 msgid "Link to"
@@ -3543,6 +5156,66 @@ msgstr "Áp dụng cho mọi lần xuất hiện khác"
 msgctxt "indexentry|applytoallcb|tooltip_text"
 msgid "Add an index entry to any other occurrences of the text selected into “Entry”."
 msgstr "Thêm mục chỉ mục cho mọi lần xuất hiện khác của văn bản đã chọn vào “Mục”."
+
+msgctxt "indexentry|extended_tip|IndexEntryDialog"
+msgid "Marks the selected text as index or table of contents entry. Edits the selected index entry."
+msgstr "Đánh dấu văn bản đã chọn làm mục chỉ mục hoặc mục lục. Sửa mục chỉ mục đã chọn."
+
+msgctxt "indexentry|extended_tip|applytoallcb"
+msgid "Add an index entry to any other occurrences of the text selected into “Entry”. For a modified entry, the match is conducted on the original selection, but the modified entry is inserted, and will appear in the index."
+msgstr "Thêm mục chỉ mục cho mọi lần xuất hiện khác của văn bản đã chọn vào “Mục”. Với mục đã sửa, việc so khớp dựa trên vùng chọn gốc nhưng mục đã sửa mới được chèn và hiện trong chỉ mục."
+
+msgctxt "indexentry|extended_tip|entryed"
+msgid "Displays the text that is selected in the document. If you want, you can enter a different word for the index entry. The selected text in the document is not changed."
+msgstr "Hiện văn bản đang chọn trong tài liệu. Nếu muốn, bạn có thể nhập từ khác cho mục chỉ mục. Văn bản đã chọn trong tài liệu không thay đổi."
+
+msgctxt "indexentry|extended_tip|first"
+msgid "Jumps to the previous index entry of the same type and with the same name in the document."
+msgstr "Nhảy tới mục chỉ mục trước cùng loại và cùng tên trong tài liệu."
+
+msgctxt "indexentry|extended_tip|key1cb"
+msgid "Makes the current selection a subentry of the word that you enter here. For example, if you select “cold”, and enter “weather” as the 1st key, the index entry will be “weather, cold”."
+msgstr "Đặt vùng chọn hiện tại làm mục con của từ bạn nhập ở đây. Ví dụ, nếu chọn “lạnh” và nhập “thời tiết” làm khóa 1, mục chỉ mục sẽ là “thời tiết, lạnh”."
+
+msgctxt "indexentry|extended_tip|key2cb"
+msgid "Makes the current selection a sub-subentry of the 1st key. For example, if you select “cold”, and enter “weather” as the 1st key and “winter” as the 2nd key, the index entry will be “weather, winter, cold”."
+msgstr "Đặt vùng chọn hiện tại làm mục con cấp hai của khóa 1. Ví dụ, nếu chọn “lạnh”, nhập “thời tiết” làm khóa 1 và “mùa đông” làm khóa 2, mục chỉ mục sẽ là “thời tiết, mùa đông, lạnh”."
+
+msgctxt "indexentry|extended_tip|last"
+msgid "Jumps to the next index entry of the same type and with the same name in the document."
+msgstr "Nhảy tới mục chỉ mục kế tiếp cùng loại và cùng tên trong tài liệu."
+
+msgctxt "indexentry|extended_tip|levelnf"
+msgid "Enter the index level for the entry. The index level determines the appearance of the entry, according to the settings for that level in the “Entries” tab and the “Styles” tab in the “Table of Contents, Index, or Bibliography” dialog. With default settings, a higher index level results in a greater indent for the entry in the generated index."
+msgstr "Nhập cấp chỉ mục cho mục. Cấp chỉ mục quyết định cách mục hiển thị, theo thiết lập của cấp đó ở thẻ “Mục” và thẻ “Kiểu” trong hộp thoại “Mục lục, chỉ mục hoặc thư mục tham khảo”. Với thiết lập mặc định, cấp chỉ mục cao hơn được thụt lề nhiều hơn trong chỉ mục được tạo."
+
+msgctxt "indexentry|extended_tip|mainentrycb"
+msgid "Makes the selected text the main entry in an alphabetical index."
+msgstr "Đặt văn bản đã chọn làm mục chính trong chỉ mục chữ cái."
+
+msgctxt "indexentry|extended_tip|next"
+msgid "Jumps to the next index entry of the same type in the document."
+msgstr "Nhảy tới mục chỉ mục kế tiếp cùng loại trong tài liệu."
+
+msgctxt "indexentry|extended_tip|phonetic0ed"
+msgid "Enter the phonetic reading for the corresponding entry. For example, if a Japanese Kanji word has more than one pronunciation, enter the correct pronunciation as a Katakana word. The Kanji word is then sorted according to the phonetic reading entry."
+msgstr "Nhập cách đọc phiên âm cho mục tương ứng. Ví dụ, nếu một từ Kanji tiếng Nhật có nhiều cách đọc, hãy nhập cách đọc đúng bằng chữ Katakana. Từ Kanji sẽ được sắp xếp theo cách đọc phiên âm đã nhập."
+
+msgctxt "indexentry|extended_tip|phonetic1ed"
+msgid "Enter the phonetic reading for the corresponding entry."
+msgstr "Nhập cách đọc phiên âm cho mục tương ứng."
+
+msgctxt "indexentry|extended_tip|phonetic2ed"
+msgid "Enter the phonetic reading for the corresponding entry."
+msgstr "Nhập cách đọc phiên âm cho mục tương ứng."
+
+msgctxt "indexentry|extended_tip|previous"
+msgid "Jumps to the previous index entry of the same type in the document."
+msgstr "Nhảy tới mục chỉ mục trước cùng loại trong tài liệu."
+
+msgctxt "indexentry|extended_tip|typecb"
+msgid "Select the index that you want to add the entry to."
+msgstr "Chọn chỉ mục muốn thêm mục vào."
 
 msgctxt "indexentry|first|tooltip_text"
 msgid "Previous entry (same name)"
@@ -3624,6 +5297,10 @@ msgctxt "inputfielddialog|InputFieldDialog"
 msgid "Review Fields"
 msgstr "Xem lại các trường"
 
+msgctxt "inputfielddialog|extended_tip|text"
+msgid "This box displays the name that you entered in the Reference box on the Functions or Variables tab of the Fields dialog. The box underneath displays the contents of the field."
+msgstr "Ô này hiện tên bạn đã nhập ở ô Tham chiếu trong thẻ Hàm hoặc Biến của hộp thoại Trường. Ô bên dưới hiện nội dung trường."
+
 msgctxt "inputfielddialog|inputfieldname"
 msgid "Reference:"
 msgstr "Tham chiếu:"
@@ -3639,6 +5316,114 @@ msgstr "Và logic"
 msgctxt "inputwinmenu|eq"
 msgid "Equal"
 msgstr "Bằng"
+
+msgctxt "inputwinmenu|extended_tip|acos"
+msgid "Calculates the arc cosine in radians."
+msgstr "Tính arccos theo radian."
+
+msgctxt "inputwinmenu|extended_tip|and"
+msgid "Tests for values matching the Boolean AND"
+msgstr "Kiểm tra giá trị thỏa phép AND logic"
+
+msgctxt "inputwinmenu|extended_tip|asin"
+msgid "Calculates the arc sine in radians."
+msgstr "Tính arcsin theo radian."
+
+msgctxt "inputwinmenu|extended_tip|atan"
+msgid "Calculates the arc tangent in radians."
+msgstr "Tính arctan theo radian."
+
+msgctxt "inputwinmenu|extended_tip|cos"
+msgid "Calculates the cosine in radians."
+msgstr "Tính cos theo radian."
+
+msgctxt "inputwinmenu|extended_tip|eq"
+msgid "Checks if selected values are equal."
+msgstr "Kiểm tra các giá trị đã chọn có bằng nhau không."
+
+msgctxt "inputwinmenu|extended_tip|functions"
+msgid "You can choose from the following trigonometric functions:"
+msgstr "Bạn có thể chọn các hàm lượng giác sau:"
+
+msgctxt "inputwinmenu|extended_tip|g"
+msgid "Tests for values greater than a specified value"
+msgstr "Kiểm tra giá trị lớn hơn giá trị chỉ định"
+
+msgctxt "inputwinmenu|extended_tip|geq"
+msgid "Tests for values greater than or equal to a specified value"
+msgstr "Kiểm tra giá trị lớn hơn hoặc bằng giá trị chỉ định"
+
+msgctxt "inputwinmenu|extended_tip|l"
+msgid "Tests for values less than a specified value"
+msgstr "Kiểm tra giá trị nhỏ hơn giá trị chỉ định"
+
+msgctxt "inputwinmenu|extended_tip|leq"
+msgid "Tests for values less than or equal to a specified value."
+msgstr "Kiểm tra giá trị nhỏ hơn hoặc bằng giá trị chỉ định."
+
+msgctxt "inputwinmenu|extended_tip|max"
+msgid "Calculates the maximum value in an area or a list."
+msgstr "Tính giá trị lớn nhất trong vùng hoặc danh sách."
+
+msgctxt "inputwinmenu|extended_tip|mean"
+msgid "Calculates the arithmetic mean of the values in an area or a list."
+msgstr "Tính trung bình cộng các giá trị trong vùng hoặc danh sách."
+
+msgctxt "inputwinmenu|extended_tip|min"
+msgid "Calculates the minimum value in an area or a list."
+msgstr "Tính giá trị nhỏ nhất trong vùng hoặc danh sách."
+
+msgctxt "inputwinmenu|extended_tip|neq"
+msgid "Tests for inequality between selected values."
+msgstr "Kiểm tra các giá trị đã chọn có khác nhau không."
+
+msgctxt "inputwinmenu|extended_tip|not"
+msgid "Tests for values matching the Boolean NOT"
+msgstr "Kiểm tra giá trị thỏa phép NOT logic"
+
+msgctxt "inputwinmenu|extended_tip|operators"
+msgid "You can insert various operators in your formula."
+msgstr "Bạn có thể chèn nhiều toán tử vào công thức."
+
+msgctxt "inputwinmenu|extended_tip|or"
+msgid "Tests for values matching the Boolean OR"
+msgstr "Kiểm tra giá trị thỏa phép OR logic"
+
+msgctxt "inputwinmenu|extended_tip|pow"
+msgid "Calculates the power of a number."
+msgstr "Tính lũy thừa của một số."
+
+msgctxt "inputwinmenu|extended_tip|round"
+msgid "Rounds a number to the specified decimal places."
+msgstr "Làm tròn số tới số chữ số thập phân chỉ định."
+
+msgctxt "inputwinmenu|extended_tip|sin"
+msgid "Calculates the sine in radians"
+msgstr "Tính sin theo radian"
+
+msgctxt "inputwinmenu|extended_tip|sqrt"
+msgid "Calculates the square root."
+msgstr "Tính căn bậc hai."
+
+msgctxt "inputwinmenu|extended_tip|statistics"
+msgid "You can choose from the following statistical functions:"
+msgstr "Bạn có thể chọn các hàm thống kê sau:"
+
+msgctxt "inputwinmenu|extended_tip|sum"
+msgid "Calculates the sum of the selected cells."
+msgstr "Tính tổng các ô đã chọn."
+
+msgctxt "inputwinmenu|extended_tip|tag"
+msgid "Calculates the tangent in radians."
+msgstr "Tính tan theo radian."
+
+msgctxt "inputwinmenu|extended_tip|xor"
+msgid "Tests for values matching the Boolean exclusive OR"
+msgstr "Kiểm tra giá trị thỏa phép OR loại trừ logic"
+
+msgctxt "inputwinmenu|extended_tip||"
+msgid "Separates the elements in a list."
+msgstr "Phân cách các phần tử trong danh sách."
 
 msgctxt "inputwinmenu|g"
 msgid "Greater"
@@ -3696,6 +5481,18 @@ msgctxt "insertbookmark|edittext"
 msgid "Edit Text"
 msgstr "Sửa văn bản"
 
+msgctxt "insertbookmark|extended_tip|InsertBookmarkDialog"
+msgid "Inserts a bookmark at the cursor position. You can then use the Navigator to quickly jump to the marked location at a later time."
+msgstr "Chèn dấu trang tại vị trí con trỏ. Sau đó bạn có thể dùng Bộ điều hướng để nhảy nhanh tới vị trí đã đánh dấu."
+
+msgctxt "insertbookmark|extended_tip|delete"
+msgid "To delete a bookmark, select the bookmark and click the Delete button. No confirmation dialog will follow."
+msgstr "Để xóa dấu trang, chọn dấu trang rồi bấm nút Xóa. Sẽ không có hộp thoại xác nhận."
+
+msgctxt "insertbookmark|extended_tip|name"
+msgid "Type the name of the bookmark that you want to create. Then press Insert."
+msgstr "Gõ tên dấu trang muốn tạo rồi nhấn Chèn."
+
 msgctxt "insertbookmark|goto"
 msgid "Go to"
 msgstr "Tới"
@@ -3736,6 +5533,26 @@ msgctxt "insertcaption|auto"
 msgid "Auto..."
 msgstr "Tự động..."
 
+msgctxt "insertcaption|extended_tip|InsertCaptionDialog"
+msgid "Adds a numbered caption to a selected image, table, chart, frame, or shape."
+msgstr "Thêm chú thích có đánh số cho ảnh, bảng, đồ thị, khung hoặc hình đã chọn."
+
+msgctxt "insertcaption|extended_tip|auto"
+msgid "Opens the Caption dialog. It has the same information as the dialog you get by menu %PRODUCTNAME Writer - AutoCaption in the Options dialog box."
+msgstr "Mở hộp thoại Chú thích. Có cùng thông tin như hộp thoại mở từ menu %PRODUCTNAME Writer - Tự chú thích trong hộp thoại Tùy chọn."
+
+msgctxt "insertcaption|extended_tip|category"
+msgid "Select the caption category, or type a name to create a new category. The category text appears before the caption number in the caption label. Each predefined caption category is formatted with a paragraph style of the same name."
+msgstr "Chọn loại chú thích, hoặc gõ tên để tạo loại mới. Văn bản loại hiện trước số chú thích trong nhãn chú thích. Mỗi loại chú thích định sẵn được định dạng bằng kiểu đoạn văn cùng tên."
+
+msgctxt "insertcaption|extended_tip|num_separator_edit"
+msgid "Enter optional text to appear after the caption number. Only available when “Numbering first” is selected for “Caption order” in Options."
+msgstr "Nhập văn bản tùy chọn hiện sau số chú thích. Chỉ có khi chọn “Đánh số trước” cho “Thứ tự chú thích” trong Tùy chọn."
+
+msgctxt "insertcaption|extended_tip|separator_edit"
+msgid "Enter optional text characters to appear after the caption category and number and before the caption text. The optional text characters are not inserted if no caption text is given."
+msgstr "Nhập ký tự tùy chọn hiện sau loại và số chú thích, trước nội dung chú thích. Ký tự tùy chọn không được chèn nếu không có nội dung chú thích."
+
 msgctxt "insertcaption|num_separator"
 msgid "After number:"
 msgstr "Sau số:"
@@ -3767,6 +5584,18 @@ msgstr "_Tự định dạng..."
 msgctxt "insertdbcolumnsdialog|columnname"
 msgid "Apply column _name"
 msgstr "Áp dụng tên cột (_N)"
+
+msgctxt "insertdbcolumnsdialog|extended_tip|oneright"
+msgid "Moves the selected database field into the Table column(s) list box."
+msgstr "Chuyển trường cơ sở dữ liệu đã chọn vào danh sách Cột bảng."
+
+msgctxt "insertdbcolumnsdialog|extended_tip|tabletxtcols"
+msgid "Select the database columns that you want to insert in the document."
+msgstr "Chọn các cột cơ sở dữ liệu muốn chèn vào tài liệu."
+
+msgctxt "insertdbcolumnsdialog|extended_tip|toedit"
+msgid "Moves the fields that you selected in the Database columns list box into the selection field."
+msgstr "Chuyển các trường đã chọn trong danh sách Cột cơ sở dữ liệu vào ô chọn."
 
 msgctxt "insertdbcolumnsdialog|fromdatabase"
 msgid "From _database"
@@ -3800,6 +5629,22 @@ msgctxt "insertfootnote|choosecharacter"
 msgid "Choose…"
 msgstr "Chọn…"
 
+msgctxt "insertfootnote|extended_tip|InsertFootnoteDialog"
+msgid "Inserts a footnote or an endnote in the document. The anchor for the note is inserted at the current cursor position."
+msgstr "Chèn cước chú hoặc chú thích cuối vào tài liệu. Điểm neo của chú thích được chèn tại vị trí con trỏ."
+
+msgctxt "insertfootnote|extended_tip|character"
+msgid "Choose this option to define a character or symbol for the current footnote."
+msgstr "Chọn tùy chọn này để đặt ký tự hoặc ký hiệu cho cước chú hiện tại."
+
+msgctxt "insertfootnote|extended_tip|characterentry"
+msgid "Choose this option to define a character or symbol for the current footnote."
+msgstr "Chọn tùy chọn này để đặt ký tự hoặc ký hiệu cho cước chú hiện tại."
+
+msgctxt "insertfootnote|extended_tip|choosecharacter"
+msgid "Inserts a special character as a footnote or endnote anchor."
+msgstr "Chèn ký tự đặc biệt làm điểm neo cước chú hoặc chú thích cuối."
+
 msgctxt "insertfootnote|next"
 msgid "Next footnote/endnote"
 msgstr "Cước chú/chú thích cuối kế tiếp"
@@ -3828,6 +5673,42 @@ msgctxt "inserttable|dontsplitcb"
 msgid "Don’t _split table over pages"
 msgstr "_Không tách bảng qua trang"
 
+msgctxt "inserttable|extended_tip|colspin"
+msgid "Enter the number of columns that you want in the table."
+msgstr "Nhập số cột muốn có trong bảng."
+
+msgctxt "inserttable|extended_tip|dontsplitcb"
+msgid "Prevents the table from spanning more than one page."
+msgstr "Ngăn bảng kéo dài qua nhiều trang."
+
+msgctxt "inserttable|extended_tip|formatlbinstable"
+msgid "Select a predefined style for the new table."
+msgstr "Chọn kiểu định sẵn cho bảng mới."
+
+msgctxt "inserttable|extended_tip|headercb"
+msgid "Includes a header row in the table."
+msgstr "Thêm hàng tiêu đề vào bảng."
+
+msgctxt "inserttable|extended_tip|nameedit"
+msgid "Enter a name for the table."
+msgstr "Nhập tên cho bảng."
+
+msgctxt "inserttable|extended_tip|previewinstable"
+msgid "Displays a preview of the current selection."
+msgstr "Hiện bản xem trước của vùng chọn hiện tại."
+
+msgctxt "inserttable|extended_tip|repeatcb"
+msgid "Repeats the header of the table at the top of each subsequent page if the table spans more than one page."
+msgstr "Lặp lại tiêu đề bảng ở đầu mỗi trang sau nếu bảng kéo qua nhiều trang."
+
+msgctxt "inserttable|extended_tip|repeatheaderspin"
+msgid "Select the number of rows that you want to use for the header."
+msgstr "Chọn số hàng muốn dùng làm tiêu đề."
+
+msgctxt "inserttable|extended_tip|rowspin"
+msgid "Enter the number of rows that you want in the table."
+msgstr "Nhập số hàng muốn có trong bảng."
+
 msgctxt "inserttable|lbwarning"
 msgid "Warning : Large tables may adversely affect performance and compatibility"
 msgstr "Cảnh báo: bảng lớn có thể ảnh hưởng xấu tới hiệu năng và tính tương thích"
@@ -3843,6 +5724,10 @@ msgstr "_Hàng tiêu đề:"
 msgctxt "labeldialog|cards"
 msgid "Business Cards"
 msgstr "Danh thiếp"
+
+msgctxt "labeldialog|extended_tip|LabelDialog"
+msgid "Allows you to create labels. Labels are created in a text document."
+msgstr "Cho phép tạo nhãn. Nhãn được tạo trong tài liệu văn bản."
 
 msgctxt "labelformatpage|label1"
 msgid "Hori_zontal pitch:"
@@ -3863,6 +5748,30 @@ msgstr "_Lề trên:"
 msgctxt "labelformatpage|label8"
 msgid "R_ows:"
 msgstr "Hàng:"
+
+msgctxt "labeloptionspage|extended_tip|cols"
+msgid "Select the column in which you want to place your single label or business card."
+msgstr "Chọn cột muốn đặt nhãn hoặc danh thiếp đơn."
+
+msgctxt "labeloptionspage|extended_tip|entirepage"
+msgid "Creates a full page of labels or business cards."
+msgstr "Tạo cả trang nhãn hoặc danh thiếp."
+
+msgctxt "labeloptionspage|extended_tip|rows"
+msgid "Select the row in which you want to place your single label or business card."
+msgstr "Chọn hàng muốn đặt nhãn hoặc danh thiếp đơn."
+
+msgctxt "labeloptionspage|extended_tip|setup"
+msgid "Opens the Printer Setup dialog."
+msgstr "Mở hộp thoại Thiết lập máy in."
+
+msgctxt "labeloptionspage|extended_tip|singlelabel"
+msgid "Prints a single label or business card on a page."
+msgstr "In một nhãn hoặc danh thiếp trên một trang."
+
+msgctxt "labeloptionspage|extended_tip|synchronize"
+msgid "Allows you to edit a single label or business card and updates the contents of the remaining labels or business cards on the page when you click the Synchronize Labels button."
+msgstr "Cho phép sửa một nhãn hoặc danh thiếp và cập nhật nội dung các nhãn hay danh thiếp còn lại trên trang khi bấm nút Đồng bộ nhãn."
 
 msgctxt "labeloptionspage|label1"
 msgid "Distribute"
@@ -3887,6 +5796,50 @@ msgstr "Đồng bộ nội dung (_Z)"
 msgctxt "linenumbering|every"
 msgid "Every:"
 msgstr "Mỗi:"
+
+msgctxt "linenumbering|extended_tip|blanklines"
+msgid "Includes empty paragraphs in the line count."
+msgstr "Tính cả đoạn trống khi đếm dòng."
+
+msgctxt "linenumbering|extended_tip|formatdropdown"
+msgid "Select the numbering scheme that you want to use."
+msgstr "Chọn cách đánh số muốn dùng."
+
+msgctxt "linenumbering|extended_tip|intervalspin"
+msgid "Enter the counting interval for the line numbers."
+msgstr "Nhập khoảng đếm cho số dòng."
+
+msgctxt "linenumbering|extended_tip|linesintextframes"
+msgid "Adds line numbers to text in frames. The numbering restarts in each frame, and is excluded from the line count in the main text area of the document."
+msgstr "Thêm số dòng cho văn bản trong khung. Đánh số bắt đầu lại ở mỗi khung và không tính vào số dòng của vùng văn bản chính."
+
+msgctxt "linenumbering|extended_tip|linesspin"
+msgid "Enter the number of lines to leave between the separators."
+msgstr "Nhập số dòng cách nhau giữa các dấu phân cách."
+
+msgctxt "linenumbering|extended_tip|positiondropdown"
+msgid "Select where you want the line numbers to appear."
+msgstr "Chọn nơi hiện số dòng."
+
+msgctxt "linenumbering|extended_tip|restarteverynewpage"
+msgid "Restarts line numbering at the top of each page in the document."
+msgstr "Bắt đầu lại đánh số dòng ở đầu mỗi trang của tài liệu."
+
+msgctxt "linenumbering|extended_tip|shownumbering"
+msgid "Adds line numbers to the current document."
+msgstr "Thêm số dòng cho tài liệu hiện tại."
+
+msgctxt "linenumbering|extended_tip|spacingspin"
+msgid "Enter the amount of space that you want to leave between the line numbers and the text."
+msgstr "Nhập khoảng cách giữa số dòng và văn bản."
+
+msgctxt "linenumbering|extended_tip|styledropdown"
+msgid "Select the character style that you want to use for the line numbers."
+msgstr "Chọn kiểu ký tự dùng cho số dòng."
+
+msgctxt "linenumbering|extended_tip|textentry"
+msgid "Enter the text that you want to use as a separator."
+msgstr "Nhập văn bản muốn dùng làm dấu phân cách."
 
 msgctxt "linenumbering|interval"
 msgid "Interval:"
@@ -3959,6 +5912,42 @@ msgstr "Tập tin đính kèm:"
 msgctxt "mailmerge|electronic"
 msgid "_Electronic"
 msgstr "Điện tử (_E)"
+
+msgctxt "mailmerge|extended_tip|MailmergeDialog"
+msgid "The Mail Merge dialog helps you in printing and saving form letters."
+msgstr "Hộp thoại Trộn thư giúp in và lưu thư mẫu."
+
+msgctxt "mailmerge|extended_tip|field"
+msgid "Uses the content of the selected database field as the file name for the form letter."
+msgstr "Dùng nội dung trường cơ sở dữ liệu đã chọn làm tên tập tin cho thư mẫu."
+
+msgctxt "mailmerge|extended_tip|fileformat"
+msgid "Select the file format to store the resulting document."
+msgstr "Chọn định dạng tập tin để lưu tài liệu kết quả."
+
+msgctxt "mailmerge|extended_tip|from"
+msgid "Specify the number of the first record to be printed."
+msgstr "Nhập số thứ tự bản ghi đầu tiên cần in."
+
+msgctxt "mailmerge|extended_tip|generate"
+msgid "Generate each file name from data contained in a database."
+msgstr "Tạo tên mỗi tập tin từ dữ liệu trong cơ sở dữ liệu."
+
+msgctxt "mailmerge|extended_tip|individualdocuments"
+msgid "Create one document for each data record."
+msgstr "Tạo một tài liệu cho mỗi bản ghi dữ liệu."
+
+msgctxt "mailmerge|extended_tip|rbfrom"
+msgid "Specify the number of the first record to be printed."
+msgstr "Nhập số thứ tự bản ghi đầu tiên cần in."
+
+msgctxt "mailmerge|extended_tip|singledocument"
+msgid "Create one big document containing all data records."
+msgstr "Tạo một tài liệu lớn chứa mọi bản ghi dữ liệu."
+
+msgctxt "mailmerge|extended_tip|to"
+msgid "Specify the number of the last record to be printed."
+msgstr "Nhập số thứ tự bản ghi cuối cùng cần in."
 
 msgctxt "mailmerge|fieldlabel"
 msgid "Field:"
@@ -4036,6 +6025,10 @@ msgctxt "mergeconnectdialog|new"
 msgid "_Create new connection"
 msgstr "_Tạo kết nối mới"
 
+msgctxt "mergetabledialog|extended_tip|MergeTableDialog"
+msgid "Combines two consecutive tables into a single table. The tables must be directly next to each other and not separated by an empty paragraph."
+msgstr "Gộp hai bảng liền nhau thành một bảng. Hai bảng phải nằm sát nhau, không cách bởi đoạn trống."
+
 msgctxt "mmaddressblockpage|address"
 msgid "_This document shall contain an address block"
 msgstr "_Tài liệu này sẽ có khối địa chỉ"
@@ -4059,6 +6052,14 @@ msgstr "Chọn danh sách địa chỉ khác..."
 msgctxt "mmaddressblockpage|documentindex"
 msgid "Document: %1"
 msgstr "Tài liệu: %1"
+
+msgctxt "mmaddressblockpage|extended_tip|MMAddressBlockPage"
+msgid "Specify the recipients for the mail merge document as well as the layout of the address block."
+msgstr "Chỉ định người nhận tài liệu trộn thư và bố cục khối địa chỉ."
+
+msgctxt "mmaddressblockpage|extended_tip|addresspreview"
+msgid "Shows a preview of the address block template filled with data."
+msgstr "Hiện bản xem trước của mẫu khối địa chỉ đã điền dữ liệu."
 
 msgctxt "mmaddressblockpage|hideempty"
 msgid "_Suppress lines with just empty fields"
@@ -4108,6 +6109,14 @@ msgctxt "mmlayoutpage|align"
 msgid "Align to text body"
 msgstr "Căn theo thân văn bản"
 
+msgctxt "mmlayoutpage|extended_tip|MMLayoutPage"
+msgid "Specify the position of the address blocks and salutations on the documents."
+msgstr "Đặt vị trí khối địa chỉ và lời chào trên tài liệu."
+
+msgctxt "mmlayoutpage|extended_tip|example"
+msgid "Provides a preview of the salutation positioning on the page."
+msgstr "Xem trước vị trí lời chào trên trang."
+
 msgctxt "mmlayoutpage|label1"
 msgid "Adjust Layout of Address Block and Salutation"
 msgstr "Điều chỉnh bố cục khối địa chỉ và lời chào"
@@ -4127,6 +6136,18 @@ msgstr "Thư email"
 msgctxt "mmmailbody|bodyft"
 msgid "Write your message here"
 msgstr "Viết thư của bạn ở đây"
+
+msgctxt "mmmailbody|extended_tip|MailBodyDialog"
+msgid "Type the message and the salutation for files that you send as email attachments."
+msgstr "Gõ nội dung thư và lời chào cho các tập tin gửi dạng đính kèm email."
+
+msgctxt "mmmailbody|extended_tip|bodymle"
+msgid "Enter the main text of the email."
+msgstr "Nhập nội dung chính của email."
+
+msgctxt "mmmailbody|extended_tip|greeting"
+msgid "Adds a salutation to the email."
+msgstr "Thêm lời chào vào email."
 
 msgctxt "mmmailbody|femalefi"
 msgid "Address list field indicating a female recipient"
@@ -4164,6 +6185,14 @@ msgctxt "mmoutputtypepage|emailft"
 msgid "Send email messages to a group of recipients. The email messages can contain a salutation. The email messages can be personalized for each recipient."
 msgstr "Gửi email tới một nhóm người nhận. Email có thể có lời chào và được cá nhân hóa cho từng người nhận."
 
+msgctxt "mmoutputtypepage|extended_tip|MMOutputTypePage"
+msgid "Specify the type of mail merge document to create."
+msgstr "Chọn loại tài liệu trộn thư cần tạo."
+
+msgctxt "mmoutputtypepage|extended_tip|email"
+msgid "Creates mail merge documents that you can send as an email message or an email attachment."
+msgstr "Tạo tài liệu trộn thư có thể gửi dạng email hoặc tệp đính kèm email."
+
 msgctxt "mmoutputtypepage|label1"
 msgid "What Type of Document Do You Want to Create?"
 msgstr "Bạn muốn tạo loại tài liệu nào?"
@@ -4183,6 +6212,54 @@ msgstr "_Tên tập tin đính kèm"
 msgctxt "mmresultemaildialog|copyto"
 msgid "_Copy to..."
 msgstr "_Sao chép tới..."
+
+msgctxt "mmresultemaildialog|extended_tip|MMResultEmailDialog"
+msgid "Sends the mail merge output as email messages to all or some recipients."
+msgstr "Gửi kết quả trộn thư dạng email cho mọi hoặc một số người nhận."
+
+msgctxt "mmresultemaildialog|extended_tip|attach"
+msgid "Shows the name of the attachment."
+msgstr "Hiện tên tập tin đính kèm."
+
+msgctxt "mmresultemaildialog|extended_tip|copyto"
+msgid "Opens the Copy To dialog where you can specify one or more CC or BCC addresses."
+msgstr "Mở hộp thoại Sao chép tới để chỉ định một hoặc nhiều địa chỉ CC hoặc BCC."
+
+msgctxt "mmresultemaildialog|extended_tip|from"
+msgid "Enter the number of the first record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi đầu tiên đưa vào trộn thư."
+
+msgctxt "mmresultemaildialog|extended_tip|fromrb"
+msgid "Selects a range of records starting at the record number in the From box and ending at the record number in the To box."
+msgstr "Chọn một dãy bản ghi bắt đầu từ số bản ghi ở ô Từ và kết thúc ở số bản ghi ở ô Tới."
+
+msgctxt "mmresultemaildialog|extended_tip|mailto"
+msgid "Select the database field that contains the email address of the recipient."
+msgstr "Chọn trường cơ sở dữ liệu chứa địa chỉ email người nhận."
+
+msgctxt "mmresultemaildialog|extended_tip|ok"
+msgid "Click to start sending emails."
+msgstr "Bấm để bắt đầu gửi email."
+
+msgctxt "mmresultemaildialog|extended_tip|sendallrb"
+msgid "Select to send emails to all recipients."
+msgstr "Chọn để gửi email cho mọi người nhận."
+
+msgctxt "mmresultemaildialog|extended_tip|sendas"
+msgid "Select the mail format for the email messages."
+msgstr "Chọn định dạng thư cho các email."
+
+msgctxt "mmresultemaildialog|extended_tip|sendassettings"
+msgid "Opens the E-Mail Message dialog where you can enter the email message for the mail merge files that are sent as attachments."
+msgstr "Mở hộp thoại Thư email để nhập nội dung email cho các tập tin trộn thư gửi dạng đính kèm."
+
+msgctxt "mmresultemaildialog|extended_tip|subject"
+msgid "Enter the subject line for the email messages."
+msgstr "Nhập tiêu đề cho các email."
+
+msgctxt "mmresultemaildialog|extended_tip|to"
+msgid "Enter the number of the last record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi cuối cùng đưa vào trộn thư."
 
 msgctxt "mmresultemaildialog|fromrb"
 msgid "_From"
@@ -4224,6 +6301,38 @@ msgctxt "mmresultprintdialog|MMResultPrintDialog"
 msgid "Print merged document"
 msgstr "In tài liệu đã trộn"
 
+msgctxt "mmresultprintdialog|extended_tip|MMResultPrintDialog"
+msgid "Prints the mail merge output for all or some recipients."
+msgstr "In kết quả trộn thư cho mọi hoặc một số người nhận."
+
+msgctxt "mmresultprintdialog|extended_tip|from"
+msgid "Enter the number of the first record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi đầu tiên đưa vào trộn thư."
+
+msgctxt "mmresultprintdialog|extended_tip|fromrb"
+msgid "Selects a range of records starting at the record number in the From box and ending at the record number in the To box."
+msgstr "Chọn một dãy bản ghi bắt đầu từ số bản ghi ở ô Từ và kết thúc ở số bản ghi ở ô Tới."
+
+msgctxt "mmresultprintdialog|extended_tip|ok"
+msgid "Prints the mail merge documents."
+msgstr "In tài liệu trộn thư."
+
+msgctxt "mmresultprintdialog|extended_tip|printallrb"
+msgid "Prints documents for all recipients."
+msgstr "In tài liệu cho mọi người nhận."
+
+msgctxt "mmresultprintdialog|extended_tip|printers"
+msgid "Select the printer."
+msgstr "Chọn máy in."
+
+msgctxt "mmresultprintdialog|extended_tip|printersettings"
+msgid "Changes the printer properties."
+msgstr "Đổi thuộc tính máy in."
+
+msgctxt "mmresultprintdialog|extended_tip|to"
+msgid "Enter the number of the last record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi cuối cùng đưa vào trộn thư."
+
 msgctxt "mmresultprintdialog|fromrb"
 msgid "_From"
 msgstr "_Từ"
@@ -4247,6 +6356,34 @@ msgstr "_Tới"
 msgctxt "mmresultsavedialog|MMResultSaveDialog"
 msgid "Save merged document"
 msgstr "Lưu tài liệu đã trộn"
+
+msgctxt "mmresultsavedialog|extended_tip|MMResultSaveDialog"
+msgid "Save the mail merge output to file."
+msgstr "Lưu kết quả trộn thư vào tập tin."
+
+msgctxt "mmresultsavedialog|extended_tip|from"
+msgid "Enter the number of the first record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi đầu tiên đưa vào trộn thư."
+
+msgctxt "mmresultsavedialog|extended_tip|fromrb"
+msgid "Selects a range of records starting at the record number in the From box and ending at the record number in the To box."
+msgstr "Chọn một dãy bản ghi bắt đầu từ số bản ghi ở ô Từ và kết thúc ở số bản ghi ở ô Tới."
+
+msgctxt "mmresultsavedialog|extended_tip|individualrb"
+msgid "Saves the merged document as a separate file for each recipient. The file names of the documents are constructed from the name that you enter, followed by an underscore, and the number of the current record."
+msgstr "Lưu tài liệu đã trộn thành từng tập tin riêng cho mỗi người nhận. Tên tập tin gồm tên bạn nhập, dấu gạch dưới và số thứ tự bản ghi hiện tại."
+
+msgctxt "mmresultsavedialog|extended_tip|ok"
+msgid "Saves the documents."
+msgstr "Lưu tài liệu."
+
+msgctxt "mmresultsavedialog|extended_tip|singlerb"
+msgid "Saves the merged document as a single file."
+msgstr "Lưu tài liệu đã trộn thành một tập tin."
+
+msgctxt "mmresultsavedialog|extended_tip|to"
+msgid "Enter the number of the last record to include in the mail merge."
+msgstr "Nhập số thứ tự bản ghi cuối cùng đưa vào trộn thư."
 
 msgctxt "mmresultsavedialog|fromrb"
 msgid "_From"
@@ -4279,6 +6416,10 @@ msgstr "_Khớp trường..."
 msgctxt "mmsalutationpage|documentindex"
 msgid "Document: %1"
 msgstr "Tài liệu: %1"
+
+msgctxt "mmsalutationpage|extended_tip|MMSalutationPage"
+msgid "Specify the properties for the salutation."
+msgstr "Đặt thuộc tính cho lời chào."
 
 msgctxt "mmsalutationpage|femalefi"
 msgid "Address list field indicating a female recipient"
@@ -4331,6 +6472,22 @@ msgstr "Nguồn dữ liệu của tài liệu hiện tại chưa được đăng
 msgctxt "mmselectpage|exchangedatabase"
 msgid "Exchange Databases..."
 msgstr "Đổi cơ sở dữ liệu..."
+
+msgctxt "mmselectpage|extended_tip|MMSelectPage"
+msgid "Specify the document that you want to use as a base for the mail merge document."
+msgstr "Chỉ định tài liệu muốn dùng làm cơ sở cho tài liệu trộn thư."
+
+msgctxt "mmselectpage|extended_tip|browsedoc"
+msgid "Locate the Writer document that you want to use, and then click Open."
+msgstr "Tìm tài liệu Writer muốn dùng rồi bấm Mở."
+
+msgctxt "mmselectpage|extended_tip|browsetemplate"
+msgid "Opens the New dialog to select a template."
+msgstr "Mở hộp thoại Mới để chọn mẫu."
+
+msgctxt "mmselectpage|extended_tip|exchangedatabase"
+msgid "Click to exchange the databases of your mail merge."
+msgstr "Bấm để đổi cơ sở dữ liệu của trộn thư."
 
 msgctxt "mmselectpage|label1"
 msgid "Select Starting Document for the Mail Merge"
@@ -4664,6 +6821,58 @@ msgctxt "navigatorpanel|documents|tooltip_text"
 msgid "Open Documents"
 msgstr "Tài liệu đang mở"
 
+msgctxt "navigatorpanel|extended_tip|anchor"
+msgid "Jumps between the footnote text and the footnote anchor."
+msgstr "Nhảy giữa nội dung cước chú và điểm neo cước chú."
+
+msgctxt "navigatorpanel|extended_tip|documents"
+msgid "Lists currently open documents."
+msgstr "Liệt kê các tài liệu đang mở."
+
+msgctxt "navigatorpanel|extended_tip|edit"
+msgid "Edit the contents of the component selected in the Navigator list. If the selection is a file, the file is opened for editing. If the selection is an index, the Index dialog is opened."
+msgstr "Sửa nội dung của thành phần đã chọn trong danh sách Bộ điều hướng. Nếu là tập tin, tập tin sẽ được mở để sửa. Nếu là chỉ mục, hộp thoại Chỉ mục sẽ mở."
+
+msgctxt "navigatorpanel|extended_tip|footer"
+msgid "Moves the cursor to the footer, or from the footer to the document text area."
+msgstr "Đưa con trỏ tới chân trang, hoặc từ chân trang về vùng văn bản tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|gotopage"
+msgid "Enter a page that you want to go to and press enter or use the buttons to move to the previous or next page."
+msgstr "Nhập trang muốn tới rồi nhấn Enter, hoặc dùng các nút để tới trang trước hoặc kế tiếp."
+
+msgctxt "navigatorpanel|extended_tip|header"
+msgid "Moves the cursor to the header, or from the header to the document text area."
+msgstr "Đưa con trỏ tới đầu trang, hoặc từ đầu trang về vùng văn bản tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|headings"
+msgid "Use this option to control what headings in the document structure are displayed in the Navigator window. Click the icon, and choose an outline level number. Any heading with an outline number less than or equal to the selected number will be displayed."
+msgstr "Dùng tùy chọn này để chọn tiêu đề nào trong cấu trúc tài liệu hiện trong cửa sổ Bộ điều hướng. Bấm biểu tượng rồi chọn số cấp dàn ý. Mọi tiêu đề có cấp dàn ý nhỏ hơn hoặc bằng số đã chọn sẽ được hiện."
+
+msgctxt "navigatorpanel|extended_tip|listbox"
+msgid "Shows or hides the Navigator list."
+msgstr "Hiện hoặc ẩn danh sách Bộ điều hướng."
+
+msgctxt "navigatorpanel|extended_tip|movedown"
+msgid "Moves the selection down one position in the Navigator list."
+msgstr "Chuyển vùng chọn xuống một vị trí trong danh sách Bộ điều hướng."
+
+msgctxt "navigatorpanel|extended_tip|moveup"
+msgid "Moves the selection up one position in the Navigator list."
+msgstr "Chuyển vùng chọn lên một vị trí trong danh sách Bộ điều hướng."
+
+msgctxt "navigatorpanel|extended_tip|reminder"
+msgid "Click here to set a reminder at the current cursor position. You can define up to five reminders. To jump to a reminder, click the Navigation icon, in the Navigation window click the Reminder icon, and then click the Previous or Next button."
+msgstr "Bấm vào đây để đặt lời nhắc tại vị trí con trỏ. Bạn có thể đặt tối đa năm lời nhắc. Để nhảy tới lời nhắc, bấm biểu tượng Điều hướng, trong cửa sổ Điều hướng bấm biểu tượng Lời nhắc, rồi bấm nút Trước hoặc Kế tiếp."
+
+msgctxt "navigatorpanel|extended_tip|root"
+msgid "Switches between the display of all categories in the Navigator and the selected category."
+msgstr "Chuyển giữa hiện mọi loại trong Bộ điều hướng và chỉ loại đã chọn."
+
+msgctxt "navigatorpanel|extended_tip|save"
+msgid "Saves a copy of the contents of the linked files in the master document. This ensures that the current contents are available when the linked files cannot be accessed."
+msgstr "Lưu bản sao nội dung các tập tin liên kết trong tài liệu chủ. Bảo đảm có nội dung hiện tại khi không truy cập được tập tin liên kết."
+
 msgctxt "navigatorpanel|globaltoggle|tooltip_text"
 msgid "Toggle Master View"
 msgstr "Bật/tắt khung xem chủ"
@@ -4808,6 +7017,14 @@ msgctxt "numberingnamedialog|entry"
 msgid "Enter name to identify the format to be saved."
 msgstr "Nhập tên để nhận biết định dạng cần lưu."
 
+msgctxt "numberingnamedialog|extended_tip|entry"
+msgid "Enter a name for the format being saved. Afterwards the name appears in the list shown by the Load/Save button."
+msgstr "Nhập tên cho định dạng cần lưu. Sau đó tên sẽ hiện trong danh sách của nút Tải/Lưu."
+
+msgctxt "numberingnamedialog|extended_tip|form"
+msgid "Shows the current saved format names."
+msgstr "Hiện tên các định dạng đã lưu."
+
 msgctxt "numberingnamedialog|grid1"
 msgid "Names of saved formats."
 msgstr "Tên các định dạng đã lưu."
@@ -4848,6 +7065,50 @@ msgctxt "numparapage|editnumstyle"
 msgid "Edit Style"
 msgstr "Sửa kiểu"
 
+msgctxt "numparapage|extended_tip|NumParaPage"
+msgid "Adds or removes Outline Level, List Style, and line numbering from the paragraph. You can also reset the numbering in a numbered list."
+msgstr "Thêm hoặc bỏ cấp dàn ý, kiểu danh sách và đánh số dòng của đoạn văn. Bạn cũng có thể đặt lại đánh số trong danh sách đánh số."
+
+msgctxt "numparapage|extended_tip|checkCB_COUNT_PARA"
+msgid "Includes the current paragraph in the line numbering."
+msgstr "Đưa đoạn hiện tại vào đánh số dòng."
+
+msgctxt "numparapage|extended_tip|checkCB_NEW_START"
+msgid "Restarts the numbering at the current paragraph."
+msgstr "Bắt đầu lại đánh số tại đoạn hiện tại."
+
+msgctxt "numparapage|extended_tip|checkCB_NUMBER_NEW_START"
+msgid "Select this check box, and then enter the number that you want to assign to the paragraph."
+msgstr "Đánh dấu ô này rồi nhập số muốn gán cho đoạn văn."
+
+msgctxt "numparapage|extended_tip|checkCB_RESTART_PARACOUNT"
+msgid "Restarts the line numbering at the current paragraph, or at the number that you enter."
+msgstr "Bắt đầu lại đánh số dòng tại đoạn hiện tại, hoặc từ số bạn nhập."
+
+msgctxt "numparapage|extended_tip|comboLB_LIST_LEVEL"
+msgid "Assigns a list level from 1 to 10 to the selected paragraphs or Paragraph Style."
+msgstr "Gán cấp danh sách từ 1 tới 10 cho các đoạn hoặc kiểu đoạn văn đã chọn."
+
+msgctxt "numparapage|extended_tip|comboLB_NUMBER_STYLE"
+msgid "Select the List Style that you want to apply to the paragraph."
+msgstr "Chọn kiểu danh sách muốn áp dụng cho đoạn văn."
+
+msgctxt "numparapage|extended_tip|comboLB_OUTLINE_LEVEL"
+msgid "Assigns an outline level from 1 to 10 to the selected paragraphs or Paragraph Style."
+msgstr "Gán cấp dàn ý từ 1 tới 10 cho các đoạn hoặc kiểu đoạn văn đã chọn."
+
+msgctxt "numparapage|extended_tip|editnumstyle"
+msgid "Edit the properties of the selected List Style."
+msgstr "Sửa thuộc tính của kiểu danh sách đã chọn."
+
+msgctxt "numparapage|extended_tip|spinNF_NEW_START"
+msgid "Enter the number that you want to assign to the paragraph."
+msgstr "Nhập số muốn gán cho đoạn văn."
+
+msgctxt "numparapage|extended_tip|spinNF_RESTART_PARA"
+msgid "Enter the number at which to restart the line numbering"
+msgstr "Nhập số dùng để bắt đầu lại đánh số dòng"
+
 msgctxt "numparapage|label2"
 msgid "Apply List Style"
 msgstr "Áp dụng kiểu danh sách"
@@ -4875,6 +7136,38 @@ msgstr "Đối tượng OLE"
 msgctxt "optcaptionpage|applyborder"
 msgid "Apply border and shadow"
 msgstr "Áp dụng viền và bóng"
+
+msgctxt "optcaptionpage|extended_tip|captionorder"
+msgid "Place the caption number before or after the caption category."
+msgstr "Đặt số chú thích trước hoặc sau loại chú thích."
+
+msgctxt "optcaptionpage|extended_tip|charstyle"
+msgid "Specifies the character style of the caption paragraph."
+msgstr "Đặt kiểu ký tự của đoạn chú thích."
+
+msgctxt "optcaptionpage|extended_tip|comboboxtext-entry"
+msgid "Choose the name for the caption of the object."
+msgstr "Chọn tên cho chú thích của đối tượng."
+
+msgctxt "optcaptionpage|extended_tip|level"
+msgid "The heading number of the first prior heading whose outline level is equal to or less than the selected outline level is displayed before the caption number. For example, select “2” to use the heading number of the first prior heading with outline level 1 or outline level 2. If [None] is selected, no heading number is displayed. Heading numbers must be enabled to use this option. Use “Tools - Heading Numbering.”"
+msgstr "Số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý nhỏ hơn hoặc bằng cấp đã chọn sẽ hiện trước số chú thích. Ví dụ, chọn “2” để dùng số tiêu đề của tiêu đề gần nhất phía trước có cấp dàn ý 1 hoặc 2. Nếu chọn [None] thì không hiện số tiêu đề. Phải bật đánh số tiêu đề để dùng tùy chọn này. Dùng “Công cụ - Đánh số tiêu đề”."
+
+msgctxt "optcaptionpage|extended_tip|numbering"
+msgid "Specifies the type of numbering required."
+msgstr "Đặt loại đánh số cần dùng."
+
+msgctxt "optcaptionpage|extended_tip|numseparator"
+msgid "For Numbering first option, defines the characters to be displayed between the caption number and the caption category."
+msgstr "Với tùy chọn Đánh số trước, xác định ký tự hiện giữa số chú thích và loại chú thích."
+
+msgctxt "optcaptionpage|extended_tip|position"
+msgid "Determines the position of the caption with respect to the object."
+msgstr "Xác định vị trí của chú thích so với đối tượng."
+
+msgctxt "optcaptionpage|extended_tip|separator"
+msgid "Enter optional characters to appear after the caption category and number, and before the caption contents."
+msgstr "Nhập ký tự tùy chọn hiện sau loại và số chú thích, trước nội dung chú thích."
 
 msgctxt "optcaptionpage|label1"
 msgid "Add captions automatically\nwhen inserting:"
@@ -4987,6 +7280,26 @@ msgstr "Phông cơ bản (%1)"
 msgctxt "optfonttabpage|list_label"
 msgid "_List:"
 msgstr "_Danh sách:"
+
+msgctxt "optformataidpage|extended_tip|cbSectionBoundaries"
+msgid "Displays the boundaries of sections and frames."
+msgstr "Hiện đường biên của phần và khung."
+
+msgctxt "optformataidpage|extended_tip|cbTableBoundaries"
+msgid "Displays the boundaries of table cells."
+msgstr "Hiện đường biên của ô bảng."
+
+msgctxt "optformataidpage|extended_tip|cbTextBoundaries"
+msgid "Displays the text object boundaries."
+msgstr "Hiện đường biên đối tượng chữ."
+
+msgctxt "optformataidpage|extended_tip|rbTextBoundariesCrop"
+msgid "Shows marks on the corners of the margins box."
+msgstr "Hiện dấu ở các góc của khung lề."
+
+msgctxt "optformataidpage|extended_tip|rbTextBoundariesFull"
+msgid "Shows a faint line indicating the page margins."
+msgstr "Hiện đường mờ cho biết lề trang."
 
 msgctxt "optformataidspage|allowdragdrop"
 msgid "Allow text to be dragged and dropped"
@@ -5276,9 +7589,37 @@ msgctxt "opttablepage|repeatheader"
 msgid "Re_peat on each page"
 msgstr "_Lặp lại trên mỗi trang"
 
+msgctxt "outlinenumberingpage|extended_tip|charstyle"
+msgid "Select the character style of the numbering character."
+msgstr "Chọn kiểu ký tự của ký tự đánh số."
+
+msgctxt "outlinenumberingpage|extended_tip|level"
+msgid "Click the outline level that you want to modify, then specify the numbering options for that level. Use “1-10” to apply the same setting for all outline levels."
+msgstr "Bấm cấp dàn ý muốn sửa, rồi đặt tùy chọn đánh số cho cấp đó. Dùng “1-10” để áp dụng cùng thiết lập cho mọi cấp dàn ý."
+
+msgctxt "outlinenumberingpage|extended_tip|numbering"
+msgid "Select the numbering scheme that you want to apply to the selected outline level."
+msgstr "Chọn cách đánh số muốn áp dụng cho cấp dàn ý đã chọn."
+
+msgctxt "outlinenumberingpage|extended_tip|prefix"
+msgid "Enter the text that you want to display before the heading number."
+msgstr "Nhập văn bản muốn hiện trước số tiêu đề."
+
+msgctxt "outlinenumberingpage|extended_tip|startat"
+msgid "Enter the number at which to start the numbering for the selected outline level."
+msgstr "Nhập số bắt đầu đánh số cho cấp dàn ý đã chọn."
+
 msgctxt "outlinenumberingpage|extended_tip|style"
 msgid "Select the paragraph style to assign to the selected outline level. Select [None] to skip the outline level."
 msgstr "Chọn kiểu đoạn văn gán cho cấp dàn ý đã chọn. Chọn [None] để bỏ qua cấp dàn ý."
+
+msgctxt "outlinenumberingpage|extended_tip|sublevelsnf"
+msgid "Select the number of outline levels to display in the heading number, where 1 starts at the current level, and increasing the value shows additional previous levels. For example, select “3” to display the current level and the two previous levels in the heading number."
+msgstr "Chọn số cấp dàn ý hiện trong số tiêu đề; 1 bắt đầu từ cấp hiện tại, tăng giá trị sẽ hiện thêm các cấp trước. Ví dụ, chọn “3” để hiện cấp hiện tại và hai cấp trước trong số tiêu đề."
+
+msgctxt "outlinenumberingpage|extended_tip|suffix"
+msgid "Enter the text that you want to display after the heading number."
+msgstr "Nhập văn bản muốn hiện sau số tiêu đề."
 
 msgctxt "outlinenumberingpage|label3"
 msgid "Paragraph style:"
@@ -5291,6 +7632,50 @@ msgstr "Chọn kiểu đoạn văn gán cho cấp dàn ý đã chọn. Chọn [N
 msgctxt "outlinenumbering|OutlineNumberingDialog"
 msgid "Heading Numbering"
 msgstr "Đánh số tiêu đề"
+
+msgctxt "outlinenumbering|extended_tip|OutlineNumberingDialog"
+msgid "Use this dialog to specify the numbering format for headings in the current document. For each outline level, you can assign a paragraph style and a numbering scheme. Use “1-10” to apply the same setting for all outline levels."
+msgstr "Dùng hộp thoại này để đặt định dạng đánh số tiêu đề cho tài liệu hiện tại. Với mỗi cấp dàn ý, bạn có thể gán một kiểu đoạn văn và một cách đánh số. Dùng “1-10” để áp dụng cùng thiết lập cho mọi cấp dàn ý."
+
+msgctxt "outlinenumbering|extended_tip|form1"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form2"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form3"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form4"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form5"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form6"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form7"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form8"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|form9"
+msgid "Select this predefined numbering format to be the numbering format for this document. It will overwrite the current settings."
+msgstr "Chọn định dạng đánh số định sẵn này làm định dạng đánh số cho tài liệu. Thiết lập hiện tại sẽ bị ghi đè."
+
+msgctxt "outlinenumbering|extended_tip|saveas"
+msgid "Opens a dialog box where you enter a name to identify the current settings. The name you enter will appear in the dropdown list when the Load/Save button is clicked, both in the current and in other documents. Click on the name to load the saved settings into a document."
+msgstr "Mở hộp thoại để nhập tên nhận biết thiết lập hiện tại. Tên sẽ hiện trong danh sách thả xuống khi bấm nút Tải/Lưu, ở tài liệu hiện tại và các tài liệu khác. Bấm vào tên để nạp thiết lập đã lưu vào tài liệu."
 
 msgctxt "outlinepositionpage|numfollowedby"
 msgid "Followed by:"
@@ -5348,21 +7733,41 @@ msgctxt "pageformatpanel|margin"
 msgid "Margins:"
 msgstr "Lề:"
 
+msgctxt "pageformatpanel|paperheight|extended_tip"
+msgid "Displays the height of the selected paper format. To define a custom format, enter a height here."
+msgstr "Hiện chiều cao của khổ giấy đã chọn. Để đặt khổ tùy chỉnh, nhập chiều cao ở đây."
+
 msgctxt "pageformatpanel|paperheight|tooltip_text"
 msgid "Paper Height"
 msgstr "Chiều cao giấy"
+
+msgctxt "pageformatpanel|paperorientation|extended_tip"
+msgid "Select paper orientation for display and print."
+msgstr "Chọn hướng giấy khi hiển thị và in."
 
 msgctxt "pageformatpanel|papersize|extended tip"
 msgid "Set page size. Use the Width and Height fields to set a custom page size"
 msgstr "Đặt khổ giấy. Dùng ô Chiều rộng và Chiều cao để đặt khổ tùy chỉnh"
 
+msgctxt "pageformatpanel|paperwidth|extended_tip"
+msgid "Displays the width of the selected paper format. To define a custom format, enter a width here."
+msgstr "Hiện chiều rộng của khổ giấy đã chọn. Để đặt khổ tùy chỉnh, nhập chiều rộng ở đây."
+
 msgctxt "pageformatpanel|paperwidth|tooltip_text"
 msgid "Paper Width"
 msgstr "Chiều rộng giấy"
 
+msgctxt "pageheaderpanel|headermarginpreset|extended_tip"
+msgid "Select a margin preset for the header."
+msgstr "Chọn mẫu lề có sẵn cho đầu trang."
+
 msgctxt "pageheaderpanel|headertoggle"
 msgid "Enable Header"
 msgstr "Bật đầu trang"
+
+msgctxt "pageheaderpanel|headertoggle|extended_tip"
+msgid "Check the box to enable headers."
+msgstr "Đánh dấu ô để bật đầu trang."
 
 msgctxt "pageheaderpanel|margins"
 msgid "Margins:"
@@ -5371,6 +7776,14 @@ msgstr "Lề:"
 msgctxt "pageheaderpanel|samecontent"
 msgid "Same Content:"
 msgstr "Nội dung giống nhau:"
+
+msgctxt "pageheaderpanel|samecontentLB|extended_tip"
+msgid "Choose which pages in the document or section show the same header content."
+msgstr "Chọn những trang nào trong tài liệu hoặc phần có cùng nội dung đầu trang."
+
+msgctxt "pageheaderpanel|spacingpreset|extended_tip"
+msgid "Enter the amount of space that you want to maintain between the bottom edge of the header and the top edge of the document text."
+msgstr "Nhập khoảng cách giữa mép dưới đầu trang và mép trên văn bản tài liệu."
 
 msgctxt "pagemargincontrol|last"
 msgid "Last Custom Value"
@@ -5392,6 +7805,26 @@ msgctxt "pagenumberdlg|PageNumberDialog"
 msgid "Page Number Wizard"
 msgstr "Trình hướng dẫn số trang"
 
+msgctxt "pagenumberdlg|extended_tip|fitintoexistingmarginsCheckbox"
+msgid "Reduce the margin so that adding the page number will not change the page layout"
+msgstr "Giảm lề để việc thêm số trang không làm đổi bố cục trang"
+
+msgctxt "pagenumberdlg|extended_tip|mirrorCheckbox"
+msgid "Creates separate left/right pages with mirrored page number placements"
+msgstr "Tạo trang trái/phải riêng với vị trí số trang đối xứng"
+
+msgctxt "pagenumberdlg|extended_tip|numfmtlb"
+msgid "Select a numbering scheme for the page numbering."
+msgstr "Chọn cách đánh số trang."
+
+msgctxt "pagenumberdlg|extended_tip|pagerangetotalCheckbox"
+msgid "Insert the total number of pages in the range lasting until the page numbering is modified."
+msgstr "Chèn tổng số trang trong phạm vi kéo dài tới khi cách đánh số trang thay đổi."
+
+msgctxt "pagenumberdlg|extended_tip|pagetotalCheckbox"
+msgid "Also insert the total number of pages"
+msgstr "Chèn cả tổng số trang"
+
 msgctxt "pagenumberdlg|fitintoexistingmarginsCheckbox"
 msgid "Fit into existing margins"
 msgstr "Vừa trong lề hiện có"
@@ -5412,6 +7845,14 @@ msgctxt "pagenumberdlg|positionCombo"
 msgid "Top of page (Header)"
 msgstr "Đầu trang (đầu trang)"
 
+msgctxt "pagenumbering|extended_tip|alignmentCombo"
+msgid "Align page number in page footer or header."
+msgstr "Căn số trang trong chân hoặc đầu trang."
+
+msgctxt "pagenumbering|extended_tip|positionCombo"
+msgid "Insert page number in footer."
+msgstr "Chèn số trang vào chân trang."
+
 msgctxt "pagesizecontrol|moreoptions"
 msgid "_More Options"
 msgstr "_Thêm tùy chọn"
@@ -5423,6 +7864,10 @@ msgstr "Thêm tùy chọn"
 msgctxt "pagestylepanel|lbbitmap|accessible_name"
 msgid "Background Image"
 msgstr "Ảnh nền"
+
+msgctxt "pagestylespanel|bgselect|extended_tip"
+msgid "Select a style for background of the document."
+msgstr "Chọn kiểu nền cho tài liệu."
 
 msgctxt "pagestylespanel|columnbox"
 msgid "1 Column"
@@ -5436,17 +7881,49 @@ msgctxt "pagestylespanel|columnbox"
 msgid "3 Columns"
 msgstr "3 cột"
 
+msgctxt "pagestylespanel|columnbox|extended_tip"
+msgid "Select the number of columns and the column layout for a page style. "
+msgstr "Chọn số cột và bố cục cột cho kiểu trang. "
+
 msgctxt "pagestylespanel|hatching|accessible_name"
 msgid "Background Hatching"
 msgstr "Gạch mẫu nền"
+
+msgctxt "pagestylespanel|layoutbox|extended_tip"
+msgid "Specify whether the current style should show odd pages, even pages, or both odd and even pages."
+msgstr "Đặt kiểu hiện tại áp dụng cho trang lẻ, trang chẵn hay cả hai."
 
 msgctxt "pagestylespanel|layoutlabel"
 msgid "Layout:"
 msgstr "Bố cục:"
 
+msgctxt "pagestylespanel|lbbitmap|extended_tip"
+msgid "Select an image to use as a background."
+msgstr "Chọn ảnh làm nền."
+
+msgctxt "pagestylespanel|lbcolor|extended_tip"
+msgid "Use the color picker to select a color."
+msgstr "Dùng bộ chọn màu để chọn màu."
+
+msgctxt "pagestylespanel|lbgradient|extended_tip"
+msgid "Use the color picker to select a second gradient color."
+msgstr "Dùng bộ chọn màu để chọn màu chuyển sắc thứ hai."
+
+msgctxt "pagestylespanel|lbhatching|extended_tip"
+msgid "Fills the page background with a hatching pattern."
+msgstr "Tô nền trang bằng mẫu gạch."
+
+msgctxt "pagestylespanel|numberbox|extended_tip"
+msgid "Select the page numbering format that you want to use for the current page style."
+msgstr "Chọn định dạng đánh số trang muốn dùng cho kiểu trang hiện tại."
+
 msgctxt "pagestylespanel|second_gradient_color|accessible_name"
 msgid "Second gradient color"
 msgstr "Màu chuyển sắc thứ hai"
+
+msgctxt "paradialog|extended_tip|reset"
+msgid "Revert any changes made on the tab shown here to the settings that were present when this dialog was opened."
+msgstr "Hoàn lại mọi thay đổi ở thẻ đang hiện về thiết lập lúc mở hộp thoại."
 
 msgctxt "picturepage|FT_ANGLEPRESETS"
 msgid "Default _settings:"
@@ -5455,6 +7932,30 @@ msgstr "_Thiết lập mặc định:"
 msgctxt "picturepage|allpages"
 msgid "On all pages"
 msgstr "Trên mọi trang"
+
+msgctxt "picturepage|extended_tip|PicturePage"
+msgid "Specify the flip and the link options for the selected image."
+msgstr "Đặt tùy chọn lật và liên kết cho ảnh đã chọn."
+
+msgctxt "picturepage|extended_tip|allpages"
+msgid "Flips the selected image horizontally on all pages."
+msgstr "Lật ngang ảnh đã chọn trên mọi trang."
+
+msgctxt "picturepage|extended_tip|hori"
+msgid "Flips the selected image horizontally."
+msgstr "Lật ngang ảnh đã chọn."
+
+msgctxt "picturepage|extended_tip|leftpages"
+msgid "Flips the selected image horizontally only on even pages."
+msgstr "Lật ngang ảnh đã chọn chỉ trên trang chẵn."
+
+msgctxt "picturepage|extended_tip|rightpages"
+msgid "Flips the selected image horizontally only on odd pages."
+msgstr "Lật ngang ảnh đã chọn chỉ trên trang lẻ."
+
+msgctxt "picturepage|extended_tip|vert"
+msgid "Flips the selected image vertically."
+msgstr "Lật dọc ảnh đã chọn."
 
 msgctxt "picturepage|label16"
 msgid "Image Information"
@@ -5467,6 +7968,22 @@ msgstr "Trên trang trái"
 msgctxt "picturepage|rightpages"
 msgid "On right pages"
 msgstr "Trên trang phải"
+
+msgctxt "printeroptions|extended_tip|autoblankpages"
+msgid "If this option is enabled automatically inserted blank pages are printed. This is best if you are printing double-sided. For example, in a book, a \"chapter\" paragraph style has been set to always start with an odd numbered page. If the previous chapter ends on an odd page, Writer inserts an even numbered blank page. This option controls whether to print that even numbered page."
+msgstr "Nếu bật, các trang trống được tự chèn sẽ được in. Phù hợp khi in hai mặt. Ví dụ, trong một cuốn sách, kiểu đoạn văn \"chương\" được đặt luôn bắt đầu ở trang lẻ. Nếu chương trước kết thúc ở trang lẻ, Writer chèn một trang chẵn trống. Tùy chọn này quyết định có in trang chẵn đó hay không."
+
+msgctxt "printeroptions|extended_tip|pagebackground"
+msgid "Specifies whether to print colors and objects that are inserted to the background of the page, which you have specified under Format - Page - Background."
+msgstr "Có in màu và đối tượng chèn vào nền trang đã đặt ở Định dạng - Trang - Nền hay không."
+
+msgctxt "printeroptions|extended_tip|pictures"
+msgid "Specifies whether the graphics and drawings or OLE objects of your text document are printed."
+msgstr "Có in ảnh, bản vẽ hoặc đối tượng OLE trong tài liệu văn bản hay không."
+
+msgctxt "printeroptions|extended_tip|writercomments"
+msgid "Specify where to print comments (if any)."
+msgstr "Đặt nơi in ghi chú (nếu có)."
 
 msgctxt "printeroptions|pictures"
 msgid "Images and other graphic objects"
@@ -5491,6 +8008,26 @@ msgstr "đang được chuẩn bị để in trên"
 msgctxt "printmonitordialog|saving"
 msgid "is being saved to"
 msgstr "đang được lưu vào"
+
+msgctxt "printoptionspage|extended_tip|background"
+msgid "Specifies whether to include colors and objects that are inserted to the background of the page style (Format - Page Style - Area) in the printed document."
+msgstr "Có in màu và đối tượng chèn vào nền của kiểu trang (Định dạng - Kiểu trang - Vùng) hay không."
+
+msgctxt "printoptionspage|extended_tip|end"
+msgid "Print comments on a new page at end of the document."
+msgstr "In ghi chú trên trang mới ở cuối tài liệu."
+
+msgctxt "printoptionspage|extended_tip|inmargins"
+msgid "Include the comments boxes on the margin of the page. The page contents is rendered to fit both contents and the comments boxes."
+msgstr "Gồm cả các khung ghi chú ở lề trang. Nội dung trang được thu nhỏ cho vừa cả nội dung và khung ghi chú."
+
+msgctxt "printoptionspage|extended_tip|none"
+msgid "Do not print document comments."
+msgstr "Không in ghi chú của tài liệu."
+
+msgctxt "printoptionspage|extended_tip|only"
+msgid "Only print the comments of your document."
+msgstr "Chỉ in ghi chú của tài liệu."
 
 msgctxt "printoptionspage|inmargins"
 msgid "In margins"
@@ -5584,6 +8121,18 @@ msgctxt "querysavelabeldialog|QuerySaveLabelDialog"
 msgid "Save label?"
 msgstr "Lưu nhãn?"
 
+msgctxt "quickfindpanel|extended_tip|moresearchoptions"
+msgid "Click here to show more search options."
+msgstr "Bấm vào đây để hiện thêm tùy chọn tìm kiếm."
+
+msgctxt "quickfindpanel|extended_tip|searchdialog"
+msgid "Click here to transfer the search to the Find and Replace dialog to set more search options."
+msgstr "Bấm vào đây để chuyển việc tìm sang hộp thoại Tìm và thay thế để đặt thêm tùy chọn."
+
+msgctxt "quickfindpanel|extended_tip|searchterm"
+msgid "Enter the text that you want to find, or select a previous search from the list."
+msgstr "Nhập văn bản cần tìm hoặc chọn lần tìm trước trong danh sách."
+
 msgctxt "quickfindpanel|moresearchoptions|accessible_name"
 msgid "Search Options"
 msgstr "Tùy chọn tìm kiếm"
@@ -5599,6 +8148,22 @@ msgstr "Tìm bằng Tìm và thay thế"
 msgctxt "quickfindpanel|searchdialog|tooltip_text"
 msgid "Search with Find and Replace"
 msgstr "Tìm bằng Tìm và thay thế"
+
+msgctxt "quickfindpanel|searchoptionsbox|extended_tip|comments"
+msgid "Allow search in comments."
+msgstr "Cho phép tìm trong ghi chú."
+
+msgctxt "quickfindpanel|searchoptionsbox|extended_tip|matchcase"
+msgid "Finds only exact case matches."
+msgstr "Chỉ tìm kết quả khớp chính xác chữ hoa thường."
+
+msgctxt "quickfindpanel|searchoptionsbox|extended_tip|regularexpressions"
+msgid "Search using regular expression."
+msgstr "Tìm bằng biểu thức chính quy."
+
+msgctxt "quickfindpanel|searchoptionsbox|extended_tip|wholewordsonly"
+msgid "Finds only whole words."
+msgstr "Chỉ tìm nguyên từ."
 
 msgctxt "quickfindpanel|searchoptionsbox|similarity"
 msgid "Similarity"
@@ -5688,6 +8253,54 @@ msgctxt "sectionpage|ddelabel"
 msgid "DDE _command"
 msgstr "_Lệnh DDE"
 
+msgctxt "sectionpage|extended_tip|SectionPage"
+msgid "Sets the properties of the section."
+msgstr "Đặt thuộc tính của phần."
+
+msgctxt "sectionpage|extended_tip|dde"
+msgid "Creates a DDE link. Select this check box, and then enter the DDE command that you want to use. The DDE option is only available if the Link check box is selected."
+msgstr "Tạo liên kết DDE. Đánh dấu ô này rồi nhập lệnh DDE muốn dùng. Tùy chọn DDE chỉ có khi đánh dấu ô Liên kết."
+
+msgctxt "sectionpage|extended_tip|filename"
+msgid "Enter the path and the filename for the file that you want to insert, or click the Browse button to locate the file."
+msgstr "Nhập đường dẫn và tên tập tin muốn chèn, hoặc bấm nút Duyệt để tìm tập tin."
+
+msgctxt "sectionpage|extended_tip|hide"
+msgid "Hides and prevents the selected section from being printed."
+msgstr "Ẩn phần đã chọn và không cho in."
+
+msgctxt "sectionpage|extended_tip|link"
+msgid "Inserts the contents of another document or section from another document in the current section."
+msgstr "Chèn nội dung của tài liệu khác hoặc một phần của tài liệu khác vào phần hiện tại."
+
+msgctxt "sectionpage|extended_tip|protect"
+msgid "Prevents the selected section from being edited."
+msgstr "Ngăn sửa phần đã chọn."
+
+msgctxt "sectionpage|extended_tip|section"
+msgid "Select the section in the file that you want to insert as a link."
+msgstr "Chọn phần trong tập tin muốn chèn dạng liên kết."
+
+msgctxt "sectionpage|extended_tip|sectionname"
+msgid "Type a name for the new section."
+msgstr "Gõ tên cho phần mới."
+
+msgctxt "sectionpage|extended_tip|selectfile"
+msgid "Locate the file that you want to insert as a link, and then click Insert."
+msgstr "Tìm tập tin muốn chèn dạng liên kết rồi bấm Chèn."
+
+msgctxt "sectionpage|extended_tip|selectpassword"
+msgid "Opens a dialog where you can change the current password."
+msgstr "Mở hộp thoại đổi mật khẩu hiện tại."
+
+msgctxt "sectionpage|extended_tip|withcond"
+msgid "Enter the condition that must be met to hide the section."
+msgstr "Nhập điều kiện phải thỏa để ẩn phần."
+
+msgctxt "sectionpage|extended_tip|withpassword"
+msgid "Protects the selected section with a password. The password must have a minimum of 5 characters."
+msgstr "Bảo vệ phần đã chọn bằng mật khẩu. Mật khẩu phải có ít nhất 5 ký tự."
+
 msgctxt "sectionpage|label2"
 msgid "Write Protection"
 msgstr "Chống ghi"
@@ -5707,6 +8320,10 @@ msgstr "Đổi bảng (_T)..."
 msgctxt "selectaddressdialog|desc"
 msgid "Select an address list. Click '%1' to select recipients from a different list. If you do not have an address list you can create one by clicking '%2'."
 msgstr "Chọn một danh sách địa chỉ. Bấm '%1' để chọn người nhận từ danh sách khác. Nếu chưa có danh sách địa chỉ, bạn có thể tạo bằng cách bấm '%2'."
+
+msgctxt "selectaddressdialog|extended_tip|SelectAddressDialog"
+msgid "Select the address list that you want to use for mail merge, then click OK."
+msgstr "Chọn danh sách địa chỉ muốn dùng cho trộn thư rồi bấm Đồng ý."
 
 msgctxt "selectaddressdialog|label2"
 msgid "Your recipients are currently selected from:"
@@ -5732,6 +8349,14 @@ msgctxt "selectblockdialog|dependent"
 msgid "Only _include the country/region if it is not:"
 msgstr "_Chỉ ghi quốc gia/vùng nếu không phải:"
 
+msgctxt "selectblockdialog|extended_tip|SelectBlockDialog"
+msgid "Select, edit, or delete an address block layout for mail merge."
+msgstr "Chọn, sửa hoặc xóa bố cục khối địa chỉ cho trộn thư."
+
+msgctxt "selectblockdialog|extended_tip|edit"
+msgid "Opens the Edit Address Block dialog where you can edit the selected address block layout."
+msgstr "Mở hộp thoại Sửa khối địa chỉ để sửa bố cục khối địa chỉ đã chọn."
+
 msgctxt "selectblockdialog|label1"
 msgid "_Select your preferred address block"
 msgstr "_Chọn khối địa chỉ bạn muốn"
@@ -5751,6 +8376,10 @@ msgstr "Đánh dấu chỉ mục"
 msgctxt "selecttabledialog|select"
 msgid "The file you have selected contains more than one table. Please select the table containing the address list you want to use."
 msgstr "Tập tin đã chọn có nhiều bảng. Hãy chọn bảng chứa danh sách địa chỉ muốn dùng."
+
+msgctxt "sidebarquickfind|extended_tip|searchfinds"
+msgid "Lists the positions in the document that the searched term is found."
+msgstr "Liệt kê các vị trí trong tài liệu có từ cần tìm."
 
 msgctxt "sidebartableedit|align_label"
 msgid "Right spacing:"
@@ -5812,6 +8441,70 @@ msgctxt "sortdialog|1"
 msgid "Sort Criteria"
 msgstr "Tiêu chí sắp xếp"
 
+msgctxt "sortdialog|extended_tip|colsb1"
+msgid "Enter the number of the table column that you want to use as a basis for sorting."
+msgstr "Nhập số thứ tự cột bảng muốn dùng làm cơ sở sắp xếp."
+
+msgctxt "sortdialog|extended_tip|colsb2"
+msgid "Enter the number of the table column that you want to use as a basis for sorting."
+msgstr "Nhập số thứ tự cột bảng muốn dùng làm cơ sở sắp xếp."
+
+msgctxt "sortdialog|extended_tip|colsb3"
+msgid "Enter the number of the table column that you want to use as a basis for sorting."
+msgstr "Nhập số thứ tự cột bảng muốn dùng làm cơ sở sắp xếp."
+
+msgctxt "sortdialog|extended_tip|columns"
+msgid "Sorts the columns in the table according to the current sort options."
+msgstr "Sắp xếp các cột trong bảng theo tùy chọn sắp xếp hiện tại."
+
+msgctxt "sortdialog|extended_tip|down1"
+msgid "Sorts in descending order (for example, 9, 8, 7 or z, y, x)."
+msgstr "Sắp xếp giảm dần (ví dụ 9, 8, 7 hoặc z, y, x)."
+
+msgctxt "sortdialog|extended_tip|down2"
+msgid "Sorts in descending order (for example, 9, 8, 7 or z, y, x)."
+msgstr "Sắp xếp giảm dần (ví dụ 9, 8, 7 hoặc z, y, x)."
+
+msgctxt "sortdialog|extended_tip|down3"
+msgid "Sorts in descending order (for example, 9, 8, 7 or z, y, x)."
+msgstr "Sắp xếp giảm dần (ví dụ 9, 8, 7 hoặc z, y, x)."
+
+msgctxt "sortdialog|extended_tip|key1"
+msgid "Specifies additional sorting criteria. You can also combine sort keys."
+msgstr "Đặt thêm tiêu chí sắp xếp. Bạn cũng có thể kết hợp các khóa sắp xếp."
+
+msgctxt "sortdialog|extended_tip|key2"
+msgid "Specifies additional sorting criteria. You can also combine sort keys."
+msgstr "Đặt thêm tiêu chí sắp xếp. Bạn cũng có thể kết hợp các khóa sắp xếp."
+
+msgctxt "sortdialog|extended_tip|key3"
+msgid "Specifies additional sorting criteria. You can also combine sort keys."
+msgstr "Đặt thêm tiêu chí sắp xếp. Bạn cũng có thể kết hợp các khóa sắp xếp."
+
+msgctxt "sortdialog|extended_tip|typelb1"
+msgid "Select the sorting option that you want to use."
+msgstr "Chọn tùy chọn sắp xếp muốn dùng."
+
+msgctxt "sortdialog|extended_tip|typelb2"
+msgid "Select the sorting option that you want to use."
+msgstr "Chọn tùy chọn sắp xếp muốn dùng."
+
+msgctxt "sortdialog|extended_tip|typelb3"
+msgid "Select the sorting option that you want to use."
+msgstr "Chọn tùy chọn sắp xếp muốn dùng."
+
+msgctxt "sortdialog|extended_tip|up1"
+msgid "Sorts in ascending order, (for example, 1, 2, 3 or a, b, c)."
+msgstr "Sắp xếp tăng dần (ví dụ 1, 2, 3 hoặc a, b, c)."
+
+msgctxt "sortdialog|extended_tip|up2"
+msgid "Sorts in ascending order, (for example, 1, 2, 3 or a, b, c)."
+msgstr "Sắp xếp tăng dần (ví dụ 1, 2, 3 hoặc a, b, c)."
+
+msgctxt "sortdialog|extended_tip|up3"
+msgid "Sorts in ascending order, (for example, 1, 2, 3 or a, b, c)."
+msgstr "Sắp xếp tăng dần (ví dụ 1, 2, 3 hoặc a, b, c)."
+
 msgctxt "spellmenu|accept"
 msgid "Accept Change"
 msgstr "Chấp nhận thay đổi"
@@ -5839,6 +8532,26 @@ msgstr "Thay đổi trước"
 msgctxt "spellmenu|reject"
 msgid "Reject Change"
 msgstr "Từ chối thay đổi"
+
+msgctxt "splittable|extended_tip|copyheading"
+msgid "Includes the first row of the original table as the first row of the second table."
+msgstr "Dùng hàng đầu của bảng gốc làm hàng đầu của bảng thứ hai."
+
+msgctxt "splittable|extended_tip|customheading"
+msgid "Inserts an additional header row in the second table."
+msgstr "Chèn thêm một hàng tiêu đề vào bảng thứ hai."
+
+msgctxt "splittable|extended_tip|customheadingapplystyle"
+msgid "Inserts a blank header row in the second table that is formatted with the style of the first row in the original table."
+msgstr "Chèn một hàng tiêu đề trống vào bảng thứ hai, định dạng theo kiểu của hàng đầu bảng gốc."
+
+msgctxt "splittable|extended_tip|noheading"
+msgid "Splits the table without copying the header row."
+msgstr "Tách bảng mà không sao chép hàng tiêu đề."
+
+msgctxt "statisticsinfopage|extended_tip|StatisticsInfoPage"
+msgid "Displays statistics for the current file."
+msgstr "Hiện thống kê cho tập tin hiện tại."
 
 msgctxt "statisticsinfopage|label31"
 msgid "OLE objects:"
@@ -5872,6 +8585,10 @@ msgctxt "statisticsinfopage|lineft"
 msgid "Lines:"
 msgstr "Dòng:"
 
+msgctxt "stringinput|extended_tip|edit"
+msgid "Enter a name for the new AutoFormat, and then click OK."
+msgstr "Nhập tên cho mẫu tự định dạng mới rồi bấm Đồng ý."
+
 msgctxt "subjectdialog|SubjectDialog"
 msgid "No Subject"
 msgstr "Không có tiêu đề thư"
@@ -5883,6 +8600,18 @@ msgstr "Bạn chưa nhập tiêu đề cho thư này."
 msgctxt "subjectdialog|textbuffer2"
 msgid "If you would like to provide one, please type it now."
 msgstr "Nếu muốn cung cấp, hãy nhập ngay bây giờ."
+
+msgctxt "tablecolumnpage|extended_tip|adaptcolumns"
+msgid "If possible, change in column width will be equal for each column."
+msgstr "Nếu có thể, độ rộng mỗi cột thay đổi như nhau."
+
+msgctxt "tablecolumnpage|extended_tip|adaptwidth"
+msgid "Reduces or increases table width with modified column width."
+msgstr "Giảm hoặc tăng độ rộng bảng theo độ rộng cột đã sửa."
+
+msgctxt "tablecolumnpage|extended_tip|space"
+msgid "Displays the amount of space that is available for adjusting the width of the columns. To set the width of the table, click the Table tab."
+msgstr "Hiện khoảng trống có thể dùng để chỉnh độ rộng cột. Để đặt độ rộng bảng, bấm thẻ Bảng."
 
 msgctxt "tablecolumnpage|spaceft"
 msgid "Remaining space:"
@@ -5920,6 +8649,18 @@ msgctxt "tablepreviewdialog|description"
 msgid "The list below shows the contents of: %1"
 msgstr "Danh sách dưới đây là nội dung của: %1"
 
+msgctxt "tabletextflowpage|extended_tip|headline"
+msgid "Repeats the table header on a new page when the table spans more than one page."
+msgstr "Lặp lại tiêu đề bảng trên trang mới khi bảng kéo qua nhiều trang."
+
+msgctxt "tabletextflowpage|extended_tip|repeatheadernf"
+msgid "Enter the number of rows to include in the header."
+msgstr "Nhập số hàng đưa vào phần tiêu đề."
+
+msgctxt "tabletextflowpage|extended_tip|textorientation"
+msgid "Select the orientation for the text in the cells."
+msgstr "Chọn hướng chữ trong ô."
+
 msgctxt "tabletextflowpage|headline"
 msgid "R_epeat header"
 msgstr "Lặp lại tiêu đề"
@@ -5943,6 +8684,10 @@ msgstr "Dọc (trên xuống dưới)"
 msgctxt "templatedialog16|TemplateDialog16"
 msgid "List Style"
 msgstr "Kiểu danh sách"
+
+msgctxt "templatedialog1|extended_tip|reset"
+msgid "Revert any changes made on the tab shown here to the settings that were present when this dialog was opened."
+msgstr "Hoàn lại mọi thay đổi ở thẻ đang hiện về thiết lập lúc mở hộp thoại."
 
 msgctxt "templatedialog2|TemplateDialog2"
 msgid "Paragraph Style"
@@ -5983,6 +8728,46 @@ msgstr "Không thành công"
 msgctxt "testmailsettings|textbuffer1"
 msgid "%PRODUCTNAME could not connect to the outgoing mail server. Check your system's settings and the settings in %PRODUCTNAME. Check the server name, the port and the secure connections settings"
 msgstr "%PRODUCTNAME không kết nối được máy chủ thư gửi đi. Hãy kiểm tra thiết lập hệ thống và thiết lập trong %PRODUCTNAME: tên máy chủ, cổng và kết nối bảo mật"
+
+msgctxt "textgridpage|extended_tip|TextGridPage"
+msgid "Adds a text grid to the current page style for Asian languages."
+msgstr "Thêm lưới chữ vào kiểu trang hiện tại cho ngôn ngữ Á Đông."
+
+msgctxt "textgridpage|extended_tip|checkCB_DISPLAY"
+msgid "Specifies if the text grid is to be displayed. "
+msgstr "Có hiện lưới chữ hay không. "
+
+msgctxt "textgridpage|extended_tip|checkCB_PRINT"
+msgid "Specifies the printing of the text grid."
+msgstr "Đặt cách in lưới chữ."
+
+msgctxt "textgridpage|extended_tip|checkCB_SNAPTOCHARS"
+msgid "Snaps to the edges of characters."
+msgstr "Bắt dính vào cạnh của ký tự."
+
+msgctxt "textgridpage|extended_tip|listLB_COLOR"
+msgid "Specifies the color options of the text grid."
+msgstr "Đặt tùy chọn màu của lưới chữ."
+
+msgctxt "textgridpage|extended_tip|radioRB_CHARSGRID"
+msgid "Adds lines and character grid for the current page style."
+msgstr "Thêm lưới dòng và ký tự cho kiểu trang hiện tại."
+
+msgctxt "textgridpage|extended_tip|radioRB_LINESGRID"
+msgid "Adds a line grid for the current page style."
+msgstr "Thêm lưới dòng cho kiểu trang hiện tại."
+
+msgctxt "textgridpage|extended_tip|radioRB_NOGRID"
+msgid "Removes the text grid of the current page style."
+msgstr "Gỡ lưới chữ khỏi kiểu trang hiện tại."
+
+msgctxt "textgridpage|extended_tip|spinMF_CHARWIDTH"
+msgid "Enter the character width for the grid with lines and characters."
+msgstr "Nhập độ rộng ký tự cho lưới dòng và ký tự."
+
+msgctxt "textgridpage|extended_tip|spinMF_RUBYSIZE"
+msgid "Enter the maximum font size for the Ruby text."
+msgstr "Nhập cỡ chữ tối đa cho chữ chú âm."
 
 msgctxt "textgridpage|labelFL_DISPLAY"
 msgid "Grid Display"
@@ -6027,6 +8812,50 @@ msgstr "Đặt số trang cho trang tiêu đề đầu tiên"
 msgctxt "titlepage|RB_DOCUMENT_START"
 msgid "Document start"
 msgstr "Đầu tài liệu"
+
+msgctxt "titlepage|extended_tip|CB_RESTART_NUMBERING"
+msgid "When checked, stop current numbering page count and restart numbering after the last inserted title page."
+msgstr "Khi đánh dấu, dừng đếm số trang hiện tại và bắt đầu lại đánh số sau trang tiêu đề cuối được chèn."
+
+msgctxt "titlepage|extended_tip|CB_SET_PAGE_NUMBER"
+msgid "When checked, set the page number for the first title page inserted."
+msgstr "Khi đánh dấu, đặt số trang cho trang tiêu đề đầu tiên được chèn."
+
+msgctxt "titlepage|extended_tip|DLG_TITLEPAGE"
+msgid "Insert title pages in your document."
+msgstr "Chèn trang tiêu đề vào tài liệu."
+
+msgctxt "titlepage|extended_tip|LB_PAGE_PROPERTIES"
+msgid "Select the page style from the available pages styles in the document."
+msgstr "Chọn kiểu trang trong các kiểu trang có sẵn của tài liệu."
+
+msgctxt "titlepage|extended_tip|NF_PAGE_COUNT"
+msgid "Set the number of title pages to insert."
+msgstr "Đặt số trang tiêu đề cần chèn."
+
+msgctxt "titlepage|extended_tip|NF_RESTART_NUMBERING"
+msgid "Set the page number of the page following the last title page."
+msgstr "Đặt số trang cho trang ngay sau trang tiêu đề cuối."
+
+msgctxt "titlepage|extended_tip|NF_SET_PAGE_NUMBER"
+msgid "Set the page number for the first title page."
+msgstr "Đặt số trang cho trang tiêu đề đầu tiên."
+
+msgctxt "titlepage|extended_tip|PB_PAGE_PROPERTIES"
+msgid "Click to edit the page style."
+msgstr "Bấm để sửa kiểu trang."
+
+msgctxt "titlepage|extended_tip|RB_DOCUMENT_START"
+msgid "The title pages are inserted before the first page of the document."
+msgstr "Trang tiêu đề được chèn trước trang đầu của tài liệu."
+
+msgctxt "titlepage|extended_tip|RB_PAGE_START"
+msgid "The title pages are inserted at the page specified by its current numbering."
+msgstr "Trang tiêu đề được chèn tại trang chỉ định theo cách đánh số hiện tại."
+
+msgctxt "titlepage|extended_tip|RB_USE_EXISTING_PAGES"
+msgid "Change the current page style to First Page and the following pages will have the Default Page Style."
+msgstr "Đổi kiểu trang hiện tại thành Trang đầu và các trang sau sẽ dùng Kiểu trang mặc định."
 
 msgctxt "titlepage|label6"
 msgid "Number of title pages:"
@@ -6084,9 +8913,101 @@ msgctxt "tocentriespage|entrytext|tooltip_text"
 msgid "Insert to include the text of the index entries generated from the settings in the “Type“ tab."
 msgstr "Chèn để đưa văn bản của các mục chỉ mục được tạo theo thiết lập ở thẻ “Loại”."
 
+msgctxt "tocentriespage|extended_tip|TocEntriesPage"
+msgid "Specify the format of the index or table entries. The appearance of this tab changes to reflect the type of index that you selected on the Type tab."
+msgstr "Đặt định dạng mục chỉ mục hoặc mục lục. Diện mạo thẻ này thay đổi theo loại chỉ mục đã chọn ở thẻ Loại."
+
+msgctxt "tocentriespage|extended_tip|all"
+msgid "Applies the current settings to all levels without closing the dialog."
+msgstr "Áp dụng thiết lập hiện tại cho mọi cấp mà không đóng hộp thoại."
+
 msgctxt "tocentriespage|extended_tip|chapterentry"
 msgid "Select the heading information to include in the index entry."
 msgstr "Chọn thông tin tiêu đề cần đưa vào mục chỉ mục."
+
+msgctxt "tocentriespage|extended_tip|chapterinfo"
+msgid "Insert to include heading number or contents. Select inserted icon to choose what information to display."
+msgstr "Chèn để đưa số hoặc nội dung tiêu đề. Chọn biểu tượng đã chèn để chọn thông tin hiển thị."
+
+msgctxt "tocentriespage|extended_tip|chapterinfo"
+msgid "Insert to include heading number or contents. The heading information comes from the heading immediately prior to the entry. Select the inserted icon to choose what information to display."
+msgstr "Chèn để đưa số hoặc nội dung tiêu đề. Thông tin tiêu đề lấy từ tiêu đề ngay trước mục. Chọn biểu tượng đã chèn để chọn thông tin hiển thị."
+
+msgctxt "tocentriespage|extended_tip|chapterno"
+msgid "Insert in the “Structure” to include the heading number or list number of the entry text in the generated index. To enable numbers for headings, choose “Tools - Heading Numbering“."
+msgstr "Chèn vào “Cấu trúc” để đưa số tiêu đề hoặc số danh sách của văn bản mục vào chỉ mục được tạo. Để bật đánh số tiêu đề, chọn “Công cụ - Đánh số tiêu đề“."
+
+msgctxt "tocentriespage|extended_tip|charstyle"
+msgid "Specify the character style for the selected part on the Structure line."
+msgstr "Đặt kiểu ký tự cho phần đã chọn trên dòng Cấu trúc."
+
+msgctxt "tocentriespage|extended_tip|down1cb"
+msgid "Sorts the citations in a descending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số giảm dần."
+
+msgctxt "tocentriespage|extended_tip|down2cb"
+msgid "Sorts the citations in a descending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số giảm dần."
+
+msgctxt "tocentriespage|extended_tip|down3cb"
+msgid "Sorts the citations in a descending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số giảm dần."
+
+msgctxt "tocentriespage|extended_tip|entryoutlinelevel"
+msgid "Enter the number of levels of the heading number or list number to show in the index. For example, select “2” to show the first two levels of the number. To enable numbers for headings, choose “Tools - Heading Numbering”."
+msgstr "Nhập số cấp của số tiêu đề hoặc số danh sách cần hiện trong chỉ mục. Ví dụ, chọn “2” để hiện hai cấp đầu của số. Để bật đánh số tiêu đề, chọn “Công cụ - Đánh số tiêu đề”."
+
+msgctxt "tocentriespage|extended_tip|entrytext"
+msgid "Insert in the \"Structure\" to include the text of the index entries generated from the settings in the \"Type\" tab."
+msgstr "Chèn vào \"Cấu trúc\" để đưa văn bản của các mục chỉ mục được tạo theo thiết lập ở thẻ \"Loại\"."
+
+msgctxt "tocentriespage|extended_tip|insert"
+msgid "Adds the reference code for the selected citation to the Structure line. Select an entry in the list, click in an empty box, and then click this button."
+msgstr "Thêm mã tham chiếu của trích dẫn đã chọn vào dòng Cấu trúc. Chọn một mục trong danh sách, bấm vào một ô trống rồi bấm nút này."
+
+msgctxt "tocentriespage|extended_tip|key1lb"
+msgid "Select the entry by which to sort the citations. This option is only available if you select the Content radio button in the Sort by area."
+msgstr "Chọn mục dùng để sắp xếp trích dẫn. Tùy chọn này chỉ có khi chọn nút Nội dung ở vùng Sắp xếp theo."
+
+msgctxt "tocentriespage|extended_tip|key2lb"
+msgid "Select the entry by which to sort the citations. This option is only available if you select the Content radio button in the Sort by area."
+msgstr "Chọn mục dùng để sắp xếp trích dẫn. Tùy chọn này chỉ có khi chọn nút Nội dung ở vùng Sắp xếp theo."
+
+msgctxt "tocentriespage|extended_tip|key3lb"
+msgid "Select the entry by which to sort the citations. This option is only available if you select the Content radio button in the Sort by area."
+msgstr "Chọn mục dùng để sắp xếp trích dẫn. Tùy chọn này chỉ có khi chọn nút Nội dung ở vùng Sắp xếp theo."
+
+msgctxt "tocentriespage|extended_tip|mainstyle"
+msgid "Specify the character style for the main entries in the alphabetical index. To convert an index entry into a main entry, click in front of the index field in the document and then choose Edit - Index Entry."
+msgstr "Đặt kiểu ký tự cho mục chính trong chỉ mục chữ cái. Để chuyển mục chỉ mục thành mục chính, bấm trước trường chỉ mục trong tài liệu rồi chọn Sửa - Mục chỉ mục."
+
+msgctxt "tocentriespage|extended_tip|numberformat"
+msgid "Select to show number with or without separator."
+msgstr "Chọn để hiện số có hoặc không có dấu phân cách."
+
+msgctxt "tocentriespage|extended_tip|reltostyle"
+msgid "Positions the tab stop relative to the \"before the text\" indent value defined in the paragraph style selected on the Styles tab. Otherwise the tab stop is positioned relative to the left text margin."
+msgstr "Định vị điểm dừng tab tương đối với giá trị thụt lề \"trước văn bản\" của kiểu đoạn văn đã chọn ở thẻ Kiểu. Nếu không, điểm dừng tab được định vị tương đối với lề trái văn bản."
+
+msgctxt "tocentriespage|extended_tip|sortcontents"
+msgid "Sorts the citations by the Sort keys that you specify, for example, by author or by year of publication."
+msgstr "Sắp xếp trích dẫn theo khóa sắp xếp chỉ định, ví dụ theo tác giả hoặc năm xuất bản."
+
+msgctxt "tocentriespage|extended_tip|sortpos"
+msgid "Sorts the citations according to the position of their references in the document."
+msgstr "Sắp xếp trích dẫn theo vị trí tham chiếu của chúng trong tài liệu."
+
+msgctxt "tocentriespage|extended_tip|up1cb"
+msgid "Sorts the citations in ascending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số tăng dần."
+
+msgctxt "tocentriespage|extended_tip|up2cb"
+msgid "Sorts the citations in ascending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số tăng dần."
+
+msgctxt "tocentriespage|extended_tip|up3cb"
+msgid "Sorts the citations in ascending alphanumerical order."
+msgstr "Sắp xếp trích dẫn theo thứ tự chữ-số tăng dần."
 
 msgctxt "tocentriespage|fillcharft"
 msgid "Fill character:"
@@ -6160,9 +9081,69 @@ msgctxt "tocindexpage|displayft"
 msgid "Display:"
 msgstr "Hiện:"
 
+msgctxt "tocindexpage|extended_tip|addstylescb"
+msgid "Includes the paragraph styles that you specify in the Assign Styles dialog as index entries. To select the paragraph styles that you want to include in the index, click the Assign Styles (...) button to the right of this box."
+msgstr "Dùng các kiểu đoạn văn chỉ định trong hộp thoại Gán kiểu làm mục chỉ mục. Để chọn kiểu đoạn văn đưa vào chỉ mục, bấm nút Gán kiểu (...) bên phải ô này."
+
+msgctxt "tocindexpage|extended_tip|brackets"
+msgid "Select the brackets used to enclose bibliography entries."
+msgstr "Chọn dấu ngoặc dùng để bao mục thư mục tham khảo."
+
+msgctxt "tocindexpage|extended_tip|casesens"
+msgid "Distinguishes between uppercase and lowercase letters in otherwise identical index entries. For Asian languages special handling applies."
+msgstr "Phân biệt chữ hoa và chữ thường trong các mục chỉ mục giống nhau. Với ngôn ngữ Á Đông, có cách xử lý riêng."
+
+msgctxt "tocindexpage|extended_tip|combinesame"
+msgid "Replaces identical index entries with a single entry that lists the page numbers where the entry occurs in the document. For example, the entries “View 10, View 43” are combined as “View 10, 43”."
+msgstr "Thay các mục chỉ mục giống nhau bằng một mục liệt kê các số trang có mục đó trong tài liệu. Ví dụ, các mục “Xem 10, Xem 43” được gộp thành “Xem 10, 43”."
+
+msgctxt "tocindexpage|extended_tip|fromframes"
+msgid "Includes frames in the index."
+msgstr "Đưa khung vào chỉ mục."
+
 msgctxt "tocindexpage|extended_tip|fromheadings"
 msgid "Creates the index from all paragraphs that have an outline level equal to or greater than “1”."
 msgstr "Tạo chỉ mục từ mọi đoạn có cấp dàn ý lớn hơn hoặc bằng “1”."
+
+msgctxt "tocindexpage|extended_tip|indexmarks"
+msgid "Choose this option to include any index entries inserted in the document for the selected index “Type”. Use “Insert - Table of Contents and Index - Index Entry” to insert index entries in the document."
+msgstr "Chọn tùy chọn này để đưa mọi mục chỉ mục đã chèn trong tài liệu cho “Loại” chỉ mục đã chọn. Dùng “Chèn - Mục lục và chỉ mục - Mục chỉ mục” để chèn mục chỉ mục vào tài liệu."
+
+msgctxt "tocindexpage|extended_tip|level"
+msgid "Enter the number of outline levels to include in the index. All headings are included that have an outline level less than or equal to the specified value."
+msgstr "Nhập số cấp dàn ý đưa vào chỉ mục. Mọi tiêu đề có cấp dàn ý nhỏ hơn hoặc bằng giá trị chỉ định đều được đưa vào."
+
+msgctxt "tocindexpage|extended_tip|parastyle"
+msgid "Select the paragraph style for which you want to create index entries."
+msgstr "Chọn kiểu đoạn văn muốn tạo mục chỉ mục."
+
+msgctxt "tocindexpage|extended_tip|readonly"
+msgid "Prevents the contents of the index from being changed."
+msgstr "Ngăn thay đổi nội dung chỉ mục."
+
+msgctxt "tocindexpage|extended_tip|styles"
+msgid "Opens the Assign Styles dialog, where you can select the paragraph styles to include in the index by choosing the outline level for where the style should be placed."
+msgstr "Mở hộp thoại Gán kiểu để chọn kiểu đoạn văn đưa vào chỉ mục, bằng cách chọn cấp dàn ý nơi đặt kiểu đó."
+
+msgctxt "tocindexpage|extended_tip|type"
+msgid "Select the type of index that you want to insert or edit."
+msgstr "Chọn loại chỉ mục muốn chèn hoặc sửa."
+
+msgctxt "tocindexpage|extended_tip|usedash"
+msgid "Replaces identical index entries that occur on consecutive pages with a single entry and the page range where the entry occurs. For example, the entries “View 10, View 11, View 12” are combined as “View 10-12”."
+msgstr "Thay các mục chỉ mục giống nhau ở các trang liên tiếp bằng một mục kèm phạm vi trang. Ví dụ, các mục “Xem 10, Xem 11, Xem 12” được gộp thành “Xem 10-12”."
+
+msgctxt "tocindexpage|extended_tip|useff"
+msgid "Replaces identical index entries that occur on the directly following page(s), with a single entry that lists the first page number and a “f” or “ff”. For example, the entries “View 10, View 11” are combined as “View 10f”, and “View 10, View 11, View 12” as “View 10ff”. Actual appearance depends on the locale setting, but can be overridden with Sort - Language."
+msgstr "Thay các mục chỉ mục giống nhau ở các trang ngay sau đó bằng một mục ghi số trang đầu kèm “f” hoặc “ff”. Ví dụ, các mục “Xem 10, Xem 11” được gộp thành “Xem 10f”, và “Xem 10, Xem 11, Xem 12” thành “Xem 10ff”. Cách hiện thực tế tùy thiết lập vùng miền, nhưng có thể ghi đè bằng Sắp xếp - Ngôn ngữ."
+
+msgctxt "tocindexpage|extended_tip|uselevel"
+msgid "Assign index level to table, graphic, frame, and OLE objects according to the outline level of the heading immediately prior to the object. For example, if “Tables” is selected, then each table in the document is assigned an index level that corresponds to the outline level of the first heading before the table (i.e., a table is assigned index level 3 if it follows a heading with outline level 3). With default settings, larger index levels are indented more in the Table of Contents. Use the “Entries” tab to customize the formatting and indentation for each index level."
+msgstr "Gán cấp chỉ mục cho bảng, ảnh, khung và đối tượng OLE theo cấp dàn ý của tiêu đề ngay trước đối tượng. Ví dụ, nếu chọn “Bảng”, mỗi bảng trong tài liệu được gán cấp chỉ mục ứng với cấp dàn ý của tiêu đề gần nhất phía trước (tức bảng nằm sau tiêu đề cấp dàn ý 3 sẽ có cấp chỉ mục 3). Với thiết lập mặc định, cấp chỉ mục lớn hơn được thụt lề nhiều hơn trong mục lục. Dùng thẻ “Mục” để tùy chỉnh định dạng và thụt lề cho từng cấp chỉ mục."
+
+msgctxt "tocindexpage|extended_tip|useparastyle"
+msgid "Include paragraphs that have the selected style applied in the index."
+msgstr "Đưa vào chỉ mục các đoạn có áp dụng kiểu đã chọn."
 
 msgctxt "tocindexpage|fromfile"
 msgid "_Concordance file"
@@ -6300,6 +9281,22 @@ msgctxt "tocindexpage|useparastyle"
 msgid "Create from additional paragraph style"
 msgstr "Tạo từ kiểu đoạn văn bổ sung"
 
+msgctxt "tocstylespage|extended_tip|assign"
+msgid "Assign the selected paragraph style to the selected index level."
+msgstr "Gán kiểu đoạn văn đã chọn cho cấp chỉ mục đã chọn."
+
+msgctxt "tocstylespage|extended_tip|edit"
+msgid "Open the Paragraph Style dialog for the selected paragraph style."
+msgstr "Mở hộp thoại Kiểu đoạn văn cho kiểu đoạn văn đã chọn."
+
+msgctxt "tocstylespage|extended_tip|levels"
+msgid "Select the index level to be assigned."
+msgstr "Chọn cấp chỉ mục cần gán."
+
+msgctxt "tocstylespage|extended_tip|styles"
+msgid "Select the paragraph style that you want to assign to the selected index level, then click the Assign (<) button."
+msgstr "Chọn kiểu đoạn văn muốn gán cho cấp chỉ mục đã chọn, rồi bấm nút Gán (<)."
+
 msgctxt "tocstylespage|label1"
 msgid "_Levels"
 msgstr "_Cấp"
@@ -6319,6 +9316,10 @@ msgstr "Cuộn sang phải"
 msgctxt "tokenwidget|right|tooltip_text"
 msgid "Scroll right"
 msgstr "Cuộn sang phải"
+
+msgctxt "viewoptionspage|extended_tip|suboutlinelevelsascontent"
+msgid "Displays the folding buttons of the outline sub levels."
+msgstr "Hiện nút thu gọn của các cấp con dàn ý."
 
 msgctxt "viewoptionspage|measureunitlabel"
 msgid "Measurement unit:"
@@ -6360,6 +9361,30 @@ msgctxt "warnhiddensectiondialog|WarnHiddenSectionDialog"
 msgid "Would you like to delete the hidden section(s)?"
 msgstr "Bạn có muốn xóa các phần bị ẩn không?"
 
+msgctxt "watermarkdialog|extended_tip|Angle"
+msgid "Select the rotation angle for the watermark. The text will be rotated by this angle in counterclockwise direction."
+msgstr "Chọn góc xoay cho hình mờ. Chữ sẽ được xoay theo góc này ngược chiều kim đồng hồ."
+
+msgctxt "watermarkdialog|extended_tip|Color"
+msgid "Select a color from the drop-down box."
+msgstr "Chọn màu trong danh sách thả xuống."
+
+msgctxt "watermarkdialog|extended_tip|FontBox"
+msgid "Select the font from the list."
+msgstr "Chọn phông trong danh sách."
+
+msgctxt "watermarkdialog|extended_tip|TextInput"
+msgid "Enter the watermark text to be displayed as image in the page background."
+msgstr "Nhập chữ hình mờ hiện dạng ảnh trên nền trang."
+
+msgctxt "watermarkdialog|extended_tip|Transparency"
+msgid "Select the transparency level for the watermark. A 0% value produces an opaque watermark and a value of 100% is totally transparent (invisible)."
+msgstr "Chọn độ trong suốt cho hình mờ. 0% cho hình mờ đục hoàn toàn, 100% là trong suốt hoàn toàn (không nhìn thấy)."
+
+msgctxt "watermarkdialog|extended_tip|WatermarkDialog"
+msgid "Insert a watermark text in the current page style background."
+msgstr "Chèn chữ hình mờ vào nền của kiểu trang hiện tại."
+
 msgctxt "wordcount|cjkcharsft"
 msgid "Asian characters and Korean words"
 msgstr "Ký tự Á Đông và từ tiếng Hàn"
@@ -6372,9 +9397,53 @@ msgctxt "wordcount|standardizedpages"
 msgid "Standardized pages"
 msgstr "Trang chuẩn"
 
+msgctxt "wrapdialog|extended_tip|WrapDialog"
+msgid "Specify the way you want text to wrap around an object."
+msgstr "Đặt cách văn bản bao quanh đối tượng."
+
 msgctxt "wrappage|anchoronly"
 msgid "_First paragraph"
 msgstr "Đoạn đầu tiên (_F)"
+
+msgctxt "wrappage|extended_tip|WrapPage"
+msgid "Specify the way you want text to wrap around an object."
+msgstr "Đặt cách văn bản bao quanh đối tượng."
+
+msgctxt "wrappage|extended_tip|after"
+msgid "Wraps text on the right side of the object if there is enough space."
+msgstr "Bao chữ bên phải đối tượng nếu đủ chỗ."
+
+msgctxt "wrappage|extended_tip|anchoronly"
+msgid "Starts a new paragraph below the object after you press Enter."
+msgstr "Bắt đầu đoạn mới bên dưới đối tượng sau khi nhấn Enter."
+
+msgctxt "wrappage|extended_tip|before"
+msgid "Wraps text on the left side of the object if there is enough space."
+msgstr "Bao chữ bên trái đối tượng nếu đủ chỗ."
+
+msgctxt "wrappage|extended_tip|none"
+msgid "Places the object on a separate line in the document. The Text in the document appears above and below the object, but not on the sides of the object."
+msgstr "Đặt đối tượng trên một dòng riêng trong tài liệu. Văn bản hiện phía trên và dưới đối tượng, không hiện hai bên."
+
+msgctxt "wrappage|extended_tip|optimal"
+msgid "Automatically wraps text to the left, to the right, or on all four sides of the border frame of the object. If the distance between the object and the page margin is less than 2 cm, the text is not wrapped."
+msgstr "Tự bao chữ bên trái, bên phải hoặc cả bốn phía khung viền của đối tượng. Nếu khoảng cách giữa đối tượng và lề trang nhỏ hơn 2 cm, chữ sẽ không bao."
+
+msgctxt "wrappage|extended_tip|outline"
+msgid "Wraps text around the shape of the object. This option is not available for the Through wrap type, or for frames."
+msgstr "Bao chữ theo hình dạng đối tượng. Không có với kiểu bao chữ Xuyên qua hoặc với khung."
+
+msgctxt "wrappage|extended_tip|parallel"
+msgid "Wraps text on all four sides of the border frame of the object."
+msgstr "Bao chữ cả bốn phía khung viền của đối tượng."
+
+msgctxt "wrappage|extended_tip|through"
+msgid "Places the object in front of the text."
+msgstr "Đặt đối tượng trước văn bản."
+
+msgctxt "wrappage|extended_tip|transparent"
+msgid "Moves the selected object to the background. This option is only available if you selected the Through wrap type."
+msgstr "Đưa đối tượng đã chọn ra sau nền. Tùy chọn này chỉ có khi chọn kiểu bao chữ Xuyên qua."
 
 msgctxt "wrappage|none"
 msgid "_Wrap Off"
@@ -6392,6 +9461,14 @@ msgctxt "wrappage|transparent"
 msgid "In bac_kground"
 msgstr "Ở nền (_K)"
 
+msgctxt "zoomdialog|extended_tip|zoomlatest"
+msgid "Uses the zoom setting that was stored in the document, or for new documents, the last one manually applied."
+msgstr "Dùng thiết lập thu phóng lưu trong tài liệu, hoặc với tài liệu mới, thiết lập áp dụng thủ công gần nhất."
+
+msgctxt "zoomdialog|extended_tip|zoompreferred"
+msgid "Applies preferred zoom settings, overriding any values stored in documents."
+msgstr "Áp dụng thiết lập thu phóng ưu tiên, ghi đè giá trị lưu trong tài liệu."
+
 msgctxt "zoomdialog|zoomcustom"
 msgid "Custom: "
 msgstr "Tùy chỉnh: "
@@ -6403,4 +9480,49 @@ msgstr "Dùng thiết lập tài liệu gần nhất"
 msgctxt "zoomdialog|zoompreferred"
 msgid "Use preferred values"
 msgstr "Dùng giá trị ưu tiên"
+
+msgctxt "STR_WORDCOUNT_WORDARG"
+msgid "$1 word"
+msgid_plural "$1 words"
+msgstr[0] "$1 từ"
+
+msgctxt "STR_WORDCOUNT_CHARARG"
+msgid "$1 character"
+msgid_plural "$1 characters"
+msgstr[0] "$1 ký tự"
+
+msgctxt "STR_WORDCOUNT_WORDARG_NO_SELECTION"
+msgid "$1 word"
+msgid_plural "$1 words"
+msgstr[0] "$1 từ"
+
+msgctxt "STR_WORDCOUNT_CHARARG_NO_SELECTION"
+msgid "$1 character"
+msgid_plural "$1 characters"
+msgstr[0] "$1 ký tự"
+
+msgctxt "STR_UNDO_TABS"
+msgid "One tab"
+msgid_plural "$1 tabs"
+msgstr[0] "$1 tab"
+
+msgctxt "STR_UNDO_NLS"
+msgid "One line break"
+msgid_plural "$1 line breaks"
+msgstr[0] "$1 ngắt dòng"
+
+msgctxt "STR_CHAPTERS"
+msgid "chapter"
+msgid_plural "chapters"
+msgstr[0] "chương"
+
+msgctxt "STR_SEARCH_KEY_FOUND_TIMES"
+msgid "One match found."
+msgid_plural "%1 results"
+msgstr[0] "%1 kết quả"
+
+msgctxt "STR_SEARCH_KEY_FOUND_XOFN"
+msgid "One match found."
+msgid_plural "Result %1 of %2"
+msgstr[0] "Kết quả %1 trên %2"
 

@@ -1,0 +1,14 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "macinstall.ulf\nIdentifyQText\nLngText.text"
+msgid "Installation failed; most likely your account does not have the necessary privileges."
+msgstr "Cài đặt không thành công; có thể tài khoản của bạn không đủ quyền."
+
+msgctxt "macinstall.ulf\nInstallCompleteText2\nLngText.text"
+msgid "Call '[PRODUCTNAME] - Preferences - Languages and Locales - General' to change the user interface language."
+msgstr "Vào '[PRODUCTNAME] - Tùy thích - Ngôn ngữ và vùng miền - Chung' để đổi ngôn ngữ giao diện."
+

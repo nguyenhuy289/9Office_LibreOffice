@@ -1,0 +1,4694 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "emoji.ulf\n2ND_PLACE_MEDAL\nLngText.text"
+msgid "silver"
+msgstr "silver"
+
+msgctxt "emoji.ulf\n3RD_PLACE_MEDAL\nLngText.text"
+msgid "bronze"
+msgstr "bronze"
+
+msgctxt "emoji.ulf\nADMISSION_TICKETS\nLngText.text"
+msgid "ticket2"
+msgstr "ticket2"
+
+msgctxt "emoji.ulf\nADULT\nLngText.text"
+msgid "adult"
+msgstr "adult"
+
+msgctxt "emoji.ulf\nAERIAL_TRAMWAY\nLngText.text"
+msgid "aerial tramway"
+msgstr "aerial tramway"
+
+msgctxt "emoji.ulf\nAIRPLANE\nLngText.text"
+msgid "airplane"
+msgstr "airplane"
+
+msgctxt "emoji.ulf\nAIRPLANE_ARRIVING\nLngText.text"
+msgid "arrival"
+msgstr "arrival"
+
+msgctxt "emoji.ulf\nAIRPLANE_DEPARTURE\nLngText.text"
+msgid "departure"
+msgstr "departure"
+
+msgctxt "emoji.ulf\nALEMBIC\nLngText.text"
+msgid "alembic"
+msgstr "alembic"
+
+msgctxt "emoji.ulf\nALIEN_MONSTER\nLngText.text"
+msgid "alien2"
+msgstr "alien2"
+
+msgctxt "emoji.ulf\nAMBULANCE\nLngText.text"
+msgid "ambulance"
+msgstr "ambulance"
+
+msgctxt "emoji.ulf\nAMERICAN_FOOTBALL\nLngText.text"
+msgid "football"
+msgstr "football"
+
+msgctxt "emoji.ulf\nAMPHORA\nLngText.text"
+msgid "amphora"
+msgstr "amphora"
+
+msgctxt "emoji.ulf\nANCHOR\nLngText.text"
+msgid "anchor"
+msgstr "anchor"
+
+msgctxt "emoji.ulf\nANGER_SYMBOL\nLngText.text"
+msgid "anger"
+msgstr "anger"
+
+msgctxt "emoji.ulf\nANGRY_FACE\nLngText.text"
+msgid "angry"
+msgstr "angry"
+
+msgctxt "emoji.ulf\nANGUISHED_FACE\nLngText.text"
+msgid "anguished"
+msgstr "anguished"
+
+msgctxt "emoji.ulf\nANT\nLngText.text"
+msgid "ant"
+msgstr "ant"
+
+msgctxt "emoji.ulf\nANTENNA_WITH_BARS\nLngText.text"
+msgid "signal strength"
+msgstr "signal strength"
+
+msgctxt "emoji.ulf\nARTICULATED_LORRY\nLngText.text"
+msgid "lorry"
+msgstr "lorry"
+
+msgctxt "emoji.ulf\nARTIST_PALETTE\nLngText.text"
+msgid "art"
+msgstr "art"
+
+msgctxt "emoji.ulf\nASTONISHED_FACE\nLngText.text"
+msgid "astonished"
+msgstr "astonished"
+
+msgctxt "emoji.ulf\nATHLETIC_SHOE\nLngText.text"
+msgid "shoe2"
+msgstr "shoe2"
+
+msgctxt "emoji.ulf\nATOM_SYMBOL\nLngText.text"
+msgid "atom"
+msgstr "atom"
+
+msgctxt "emoji.ulf\nAUBERGINE\nLngText.text"
+msgid "eggplant"
+msgstr "eggplant"
+
+msgctxt "emoji.ulf\nAUTOMATED_TELLER_MACHINE\nLngText.text"
+msgid "atm"
+msgstr "atm"
+
+msgctxt "emoji.ulf\nAUTOMOBILE\nLngText.text"
+msgid "car"
+msgstr "car"
+
+msgctxt "emoji.ulf\nAVOCADO\nLngText.text"
+msgid "avocado"
+msgstr "avocado"
+
+msgctxt "emoji.ulf\nBABY\nLngText.text"
+msgid "baby"
+msgstr "baby"
+
+msgctxt "emoji.ulf\nBABY_ANGEL\nLngText.text"
+msgid "angel"
+msgstr "angel"
+
+msgctxt "emoji.ulf\nBABY_BOTTLE\nLngText.text"
+msgid "baby bottle"
+msgstr "baby bottle"
+
+msgctxt "emoji.ulf\nBABY_CHICK\nLngText.text"
+msgid "chick2"
+msgstr "chick2"
+
+msgctxt "emoji.ulf\nBABY_SYMBOL\nLngText.text"
+msgid "baby2"
+msgstr "baby2"
+
+msgctxt "emoji.ulf\nBACK_OF_ENVELOPE\nLngText.text"
+msgid "envelope3"
+msgstr "envelope3"
+
+msgctxt "emoji.ulf\nBACON\nLngText.text"
+msgid "bacon"
+msgstr "bacon"
+
+msgctxt "emoji.ulf\nBACTRIAN_CAMEL\nLngText.text"
+msgid "camel2"
+msgstr "camel2"
+
+msgctxt "emoji.ulf\nBADMINTON_RACQUET_AND_SHUTTLECOCK\nLngText.text"
+msgid "badminton"
+msgstr "badminton"
+
+msgctxt "emoji.ulf\nBAGGAGE_CLAIM\nLngText.text"
+msgid "baggage"
+msgstr "baggage"
+
+msgctxt "emoji.ulf\nBAGUETTE_BREAD\nLngText.text"
+msgid "bread2"
+msgstr "bread2"
+
+msgctxt "emoji.ulf\nBALLOON\nLngText.text"
+msgid "balloon"
+msgstr "balloon"
+
+msgctxt "emoji.ulf\nBALLOT_BOX_WITH_BALLOT\nLngText.text"
+msgid "ballot"
+msgstr "ballot"
+
+msgctxt "emoji.ulf\nBALLOT_BOX_WITH_BOLD_CHECK\nLngText.text"
+msgid "checkbox5"
+msgstr "checkbox5"
+
+msgctxt "emoji.ulf\nBALLOT_BOX_WITH_BOLD_SCRIPT_X\nLngText.text"
+msgid "checkbox4"
+msgstr "checkbox4"
+
+msgctxt "emoji.ulf\nBALLOT_BOX_WITH_SCRIPT_X\nLngText.text"
+msgid "checkbox6"
+msgstr "checkbox6"
+
+msgctxt "emoji.ulf\nBALLOT_SCRIPT_X\nLngText.text"
+msgid "check mark4"
+msgstr "check mark4"
+
+msgctxt "emoji.ulf\nBANANA\nLngText.text"
+msgid "banana"
+msgstr "banana"
+
+msgctxt "emoji.ulf\nBANK\nLngText.text"
+msgid "bank"
+msgstr "bank"
+
+msgctxt "emoji.ulf\nBANKNOTE_WITH_DOLLAR_SIGN\nLngText.text"
+msgid "dollar2"
+msgstr "dollar2"
+
+msgctxt "emoji.ulf\nBANKNOTE_WITH_EURO_SIGN\nLngText.text"
+msgid "euro2"
+msgstr "euro2"
+
+msgctxt "emoji.ulf\nBANKNOTE_WITH_POUND_SIGN\nLngText.text"
+msgid "pound2"
+msgstr "pound2"
+
+msgctxt "emoji.ulf\nBANKNOTE_WITH_YEN_SIGN\nLngText.text"
+msgid "yen2"
+msgstr "yen2"
+
+msgctxt "emoji.ulf\nBARBER_POLE\nLngText.text"
+msgid "barber"
+msgstr "barber"
+
+msgctxt "emoji.ulf\nBAR_CHART\nLngText.text"
+msgid "chart3"
+msgstr "chart3"
+
+msgctxt "emoji.ulf\nBASEBALL\nLngText.text"
+msgid "baseball"
+msgstr "baseball"
+
+msgctxt "emoji.ulf\nBASKETBALL_AND_HOOP\nLngText.text"
+msgid "basketball"
+msgstr "basketball"
+
+msgctxt "emoji.ulf\nBAT\nLngText.text"
+msgid "bat"
+msgstr "bat"
+
+msgctxt "emoji.ulf\nBATH\nLngText.text"
+msgid "bath"
+msgstr "bath"
+
+msgctxt "emoji.ulf\nBATHTUB\nLngText.text"
+msgid "bathtub"
+msgstr "bathtub"
+
+msgctxt "emoji.ulf\nBATTERY\nLngText.text"
+msgid "battery"
+msgstr "battery"
+
+msgctxt "emoji.ulf\nBEACH_WITH_UMBRELLA\nLngText.text"
+msgid "beach"
+msgstr "beach"
+
+msgctxt "emoji.ulf\nBEAMED_ASCENDING_MUSICAL_NOTES\nLngText.text"
+msgid "notes4"
+msgstr "notes4"
+
+msgctxt "emoji.ulf\nBEAMED_DESCENDING_MUSICAL_NOTES\nLngText.text"
+msgid "notes3"
+msgstr "notes3"
+
+msgctxt "emoji.ulf\nBEAMED_EIGHTH_NOTES\nLngText.text"
+msgid "notes"
+msgstr "notes"
+
+msgctxt "emoji.ulf\nBEAMED_SIXTEENTH_NOTES\nLngText.text"
+msgid "notes2"
+msgstr "notes2"
+
+msgctxt "emoji.ulf\nBEARDED_PERSON\nLngText.text"
+msgid "beard"
+msgstr "beard"
+
+msgctxt "emoji.ulf\nBEAR_FACE\nLngText.text"
+msgid "bear"
+msgstr "bear"
+
+msgctxt "emoji.ulf\nBEATING_HEART\nLngText.text"
+msgid "heartbeat"
+msgstr "heartbeat"
+
+msgctxt "emoji.ulf\nBED\nLngText.text"
+msgid "bed"
+msgstr "bed"
+
+msgctxt "emoji.ulf\nBEER_MUG\nLngText.text"
+msgid "beer"
+msgstr "beer"
+
+msgctxt "emoji.ulf\nBELL\nLngText.text"
+msgid "bell"
+msgstr "bell"
+
+msgctxt "emoji.ulf\nBELLHOP_BELL\nLngText.text"
+msgid "bell2"
+msgstr "bell2"
+
+msgctxt "emoji.ulf\nBELL_WITH_CANCELLATION_STROKE\nLngText.text"
+msgid "no bell"
+msgstr "no bell"
+
+msgctxt "emoji.ulf\nBENTO_BOX\nLngText.text"
+msgid "bento"
+msgstr "bento"
+
+msgctxt "emoji.ulf\nBICYCLE\nLngText.text"
+msgid "bike"
+msgstr "bike"
+
+msgctxt "emoji.ulf\nBICYCLIST\nLngText.text"
+msgid "bicyclist"
+msgstr "bicyclist"
+
+msgctxt "emoji.ulf\nBIKINI\nLngText.text"
+msgid "bikini"
+msgstr "bikini"
+
+msgctxt "emoji.ulf\nBILLED_CAP\nLngText.text"
+msgid "cap"
+msgstr "cap"
+
+msgctxt "emoji.ulf\nBILLIARDS\nLngText.text"
+msgid "billiards"
+msgstr "billiards"
+
+msgctxt "emoji.ulf\nBIRD\nLngText.text"
+msgid "bird"
+msgstr "bird"
+
+msgctxt "emoji.ulf\nBIRTHDAY_CAKE\nLngText.text"
+msgid "birthday"
+msgstr "birthday"
+
+msgctxt "emoji.ulf\nBITCOIN_SIGN\nLngText.text"
+msgid "bitcoin"
+msgstr "bitcoin"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_BISHOP\nLngText.text"
+msgid "black bishop"
+msgstr "black bishop"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_KING\nLngText.text"
+msgid "black king"
+msgstr "black king"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_KNIGHT\nLngText.text"
+msgid "black knight"
+msgstr "black knight"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_PAWN\nLngText.text"
+msgid "black pawn"
+msgstr "black pawn"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_QUEEN\nLngText.text"
+msgid "black queen"
+msgstr "black queen"
+
+msgctxt "emoji.ulf\nBLACK_CHESS_ROOK\nLngText.text"
+msgid "black rook"
+msgstr "black rook"
+
+msgctxt "emoji.ulf\nBLACK_CIRCLE_FOR_RECORD\nLngText.text"
+msgid "record"
+msgstr "record"
+
+msgctxt "emoji.ulf\nBLACK_CLUB_SUIT\nLngText.text"
+msgid "clubs"
+msgstr "clubs"
+
+msgctxt "emoji.ulf\nBLACK_CROSS_ON_SHIELD\nLngText.text"
+msgid "shield2"
+msgstr "shield2"
+
+msgctxt "emoji.ulf\nBLACK_DIAMOND_SUIT\nLngText.text"
+msgid "diamonds"
+msgstr "diamonds"
+
+msgctxt "emoji.ulf\nBLACK_DOWN_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "down5"
+msgstr "down5"
+
+msgctxt "emoji.ulf\nBLACK_DROPLET\nLngText.text"
+msgid "droplet2"
+msgstr "droplet2"
+
+msgctxt "emoji.ulf\nBLACK_FLAG\nLngText.text"
+msgid "flag3"
+msgstr "flag3"
+
+msgctxt "emoji.ulf\nBLACK_FOLDER\nLngText.text"
+msgid "folder5"
+msgstr "folder5"
+
+msgctxt "emoji.ulf\nBLACK_HARD_SHELL_FLOPPY_DISK\nLngText.text"
+msgid "floppy4"
+msgstr "floppy4"
+
+msgctxt "emoji.ulf\nBLACK_HEART\nLngText.text"
+msgid "black heart"
+msgstr "black heart"
+
+msgctxt "emoji.ulf\nBLACK_HEART_SUIT\nLngText.text"
+msgid "hearts"
+msgstr "hearts"
+
+msgctxt "emoji.ulf\nBLACK_HEXAGON\nLngText.text"
+msgid "hexagon2"
+msgstr "hexagon2"
+
+msgctxt "emoji.ulf\nBLACK_LARGE_CIRCLE\nLngText.text"
+msgid "large circle2"
+msgstr "large circle2"
+
+msgctxt "emoji.ulf\nBLACK_LARGE_SQUARE\nLngText.text"
+msgid "large square2"
+msgstr "large square2"
+
+msgctxt "emoji.ulf\nBLACK_LEFT_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "left5"
+msgstr "left5"
+
+msgctxt "emoji.ulf\nBLACK_NIB\nLngText.text"
+msgid "nib2"
+msgstr "nib2"
+
+msgctxt "emoji.ulf\nBLACK_PENNANT\nLngText.text"
+msgid "pennant"
+msgstr "pennant"
+
+msgctxt "emoji.ulf\nBLACK_PENTAGON\nLngText.text"
+msgid "pentagon2"
+msgstr "pentagon2"
+
+msgctxt "emoji.ulf\nBLACK_PUSHPIN\nLngText.text"
+msgid "tack"
+msgstr "tack"
+
+msgctxt "emoji.ulf\nBLACK_RIGHT_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "right6"
+msgstr "right6"
+
+msgctxt "emoji.ulf\nBLACK_ROSETTE\nLngText.text"
+msgid "rosette2"
+msgstr "rosette2"
+
+msgctxt "emoji.ulf\nBLACK_SCISSORS\nLngText.text"
+msgid "scissors"
+msgstr "scissors"
+
+msgctxt "emoji.ulf\nBLACK_SKULL_AND_CROSSBONES\nLngText.text"
+msgid "pirate"
+msgstr "pirate"
+
+msgctxt "emoji.ulf\nBLACK_SMALL_STAR\nLngText.text"
+msgid "small star2"
+msgstr "small star2"
+
+msgctxt "emoji.ulf\nBLACK_SPADE_SUIT\nLngText.text"
+msgid "spades"
+msgstr "spades"
+
+msgctxt "emoji.ulf\nBLACK_SQUARE_BUTTON\nLngText.text"
+msgid "button2"
+msgstr "button2"
+
+msgctxt "emoji.ulf\nBLACK_SQUARE_FOR_STOP\nLngText.text"
+msgid "stop2"
+msgstr "stop2"
+
+msgctxt "emoji.ulf\nBLACK_TOUCHTONE_TELEPHONE\nLngText.text"
+msgid "phone4"
+msgstr "phone4"
+
+msgctxt "emoji.ulf\nBLACK_TRUCK\nLngText.text"
+msgid "truck"
+msgstr "truck"
+
+msgctxt "emoji.ulf\nBLACK_UNIVERSAL_RECYCLING_SYMBOL\nLngText.text"
+msgid "recycling2"
+msgstr "recycling2"
+
+msgctxt "emoji.ulf\nBLACK_UP_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "up5"
+msgstr "up5"
+
+msgctxt "emoji.ulf\nBLOSSOM\nLngText.text"
+msgid "blossom"
+msgstr "blossom"
+
+msgctxt "emoji.ulf\nBLOWFISH\nLngText.text"
+msgid "fish3"
+msgstr "fish3"
+
+msgctxt "emoji.ulf\nBOAR\nLngText.text"
+msgid "boar"
+msgstr "boar"
+
+msgctxt "emoji.ulf\nBOMB\nLngText.text"
+msgid "bomb"
+msgstr "bomb"
+
+msgctxt "emoji.ulf\nBOOK\nLngText.text"
+msgid "book"
+msgstr "book"
+
+msgctxt "emoji.ulf\nBOOKMARK\nLngText.text"
+msgid "bookmark2"
+msgstr "bookmark2"
+
+msgctxt "emoji.ulf\nBOOKMARK_TABS\nLngText.text"
+msgid "bookmark"
+msgstr "bookmark"
+
+msgctxt "emoji.ulf\nBOOKS\nLngText.text"
+msgid "books"
+msgstr "books"
+
+msgctxt "emoji.ulf\nBOTTLE_WITH_POPPING_CORK\nLngText.text"
+msgid "party4"
+msgstr "party4"
+
+msgctxt "emoji.ulf\nBOUQUET\nLngText.text"
+msgid "bouquet"
+msgstr "bouquet"
+
+msgctxt "emoji.ulf\nBOUQUET_OF_FLOWERS\nLngText.text"
+msgid "bouquet2"
+msgstr "bouquet2"
+
+msgctxt "emoji.ulf\nBOWLING\nLngText.text"
+msgid "bowling"
+msgstr "bowling"
+
+msgctxt "emoji.ulf\nBOWL_WITH_SPOON\nLngText.text"
+msgid "bowl"
+msgstr "bowl"
+
+msgctxt "emoji.ulf\nBOW_AND_ARROW\nLngText.text"
+msgid "bow"
+msgstr "bow"
+
+msgctxt "emoji.ulf\nBOXING_GLOVE\nLngText.text"
+msgid "boxing"
+msgstr "boxing"
+
+msgctxt "emoji.ulf\nBOY\nLngText.text"
+msgid "boy"
+msgstr "boy"
+
+msgctxt "emoji.ulf\nBOYS_SYMBOL\nLngText.text"
+msgid "boys"
+msgstr "boys"
+
+msgctxt "emoji.ulf\nBRAIN\nLngText.text"
+msgid "brain"
+msgstr "brain"
+
+msgctxt "emoji.ulf\nBREAD\nLngText.text"
+msgid "bread"
+msgstr "bread"
+
+msgctxt "emoji.ulf\nBREAST-FEEDING\nLngText.text"
+msgid "baby3"
+msgstr "baby3"
+
+msgctxt "emoji.ulf\nBRIDE_WITH_VEIL\nLngText.text"
+msgid "bride"
+msgstr "bride"
+
+msgctxt "emoji.ulf\nBRIDGE_AT_NIGHT\nLngText.text"
+msgid "bridge"
+msgstr "bridge"
+
+msgctxt "emoji.ulf\nBRIEFCASE\nLngText.text"
+msgid "briefcase"
+msgstr "briefcase"
+
+msgctxt "emoji.ulf\nBROCCOLI\nLngText.text"
+msgid "broccoli"
+msgstr "broccoli"
+
+msgctxt "emoji.ulf\nBROKEN_HEART\nLngText.text"
+msgid "broken heart"
+msgstr "broken heart"
+
+msgctxt "emoji.ulf\nBUG\nLngText.text"
+msgid "bug"
+msgstr "bug"
+
+msgctxt "emoji.ulf\nBUILDING_CONSTRUCTION\nLngText.text"
+msgid "crane"
+msgstr "crane"
+
+msgctxt "emoji.ulf\nBULLHORN\nLngText.text"
+msgid "bullhorn"
+msgstr "bullhorn"
+
+msgctxt "emoji.ulf\nBULLHORN_WITH_SOUND_WAVES\nLngText.text"
+msgid "bullhorn2"
+msgstr "bullhorn2"
+
+msgctxt "emoji.ulf\nBURRITO\nLngText.text"
+msgid "burrito"
+msgstr "burrito"
+
+msgctxt "emoji.ulf\nBUS\nLngText.text"
+msgid "bus"
+msgstr "bus"
+
+msgctxt "emoji.ulf\nBUSTS_IN_SILHOUETTE\nLngText.text"
+msgid "busts"
+msgstr "busts"
+
+msgctxt "emoji.ulf\nBUST_IN_SILHOUETTE\nLngText.text"
+msgid "bust"
+msgstr "bust"
+
+msgctxt "emoji.ulf\nBUS_STOP\nLngText.text"
+msgid "busstop"
+msgstr "busstop"
+
+msgctxt "emoji.ulf\nBUTTERFLY\nLngText.text"
+msgid "butterfly"
+msgstr "butterfly"
+
+msgctxt "emoji.ulf\nCACTUS\nLngText.text"
+msgid "cactus"
+msgstr "cactus"
+
+msgctxt "emoji.ulf\nCALENDAR\nLngText.text"
+msgid "calendar"
+msgstr "calendar"
+
+msgctxt "emoji.ulf\nCALL_ME_HAND\nLngText.text"
+msgid "call"
+msgstr "call"
+
+msgctxt "emoji.ulf\nCAMERA\nLngText.text"
+msgid "camera"
+msgstr "camera"
+
+msgctxt "emoji.ulf\nCAMPING\nLngText.text"
+msgid "camping"
+msgstr "camping"
+
+msgctxt "emoji.ulf\nCANCELLATION_X\nLngText.text"
+msgid "cancel"
+msgstr "cancel"
+
+msgctxt "emoji.ulf\nCANCER\nLngText.text"
+msgid "cancer"
+msgstr "cancer"
+
+msgctxt "emoji.ulf\nCANDLE\nLngText.text"
+msgid "candle"
+msgstr "candle"
+
+msgctxt "emoji.ulf\nCANDY\nLngText.text"
+msgid "candy"
+msgstr "candy"
+
+msgctxt "emoji.ulf\nCANNED_FOOD\nLngText.text"
+msgid "can"
+msgstr "can"
+
+msgctxt "emoji.ulf\nCANOE\nLngText.text"
+msgid "canoe"
+msgstr "canoe"
+
+msgctxt "emoji.ulf\nCARD_FILE_BOX\nLngText.text"
+msgid "box"
+msgstr "box"
+
+msgctxt "emoji.ulf\nCARD_INDEX\nLngText.text"
+msgid "card index"
+msgstr "card index"
+
+msgctxt "emoji.ulf\nCAROUSEL_HORSE\nLngText.text"
+msgid "fair2"
+msgstr "fair2"
+
+msgctxt "emoji.ulf\nCARP_STREAMER\nLngText.text"
+msgid "flags2"
+msgstr "flags2"
+
+msgctxt "emoji.ulf\nCARROT\nLngText.text"
+msgid "carrot"
+msgstr "carrot"
+
+msgctxt "emoji.ulf\nCAR_SLIDING\nLngText.text"
+msgid "sliding car"
+msgstr "sliding car"
+
+msgctxt "emoji.ulf\nCAT\nLngText.text"
+msgid "cat"
+msgstr "cat"
+
+msgctxt "emoji.ulf\nCAT_FACE\nLngText.text"
+msgid "cat2"
+msgstr "cat2"
+
+msgctxt "emoji.ulf\nCAT_FACE_WITH_TEARS_OF_JOY\nLngText.text"
+msgid "joy cat"
+msgstr "joy cat"
+
+msgctxt "emoji.ulf\nCAT_FACE_WITH_WRY_SMILE\nLngText.text"
+msgid "smirk cat"
+msgstr "smirk cat"
+
+msgctxt "emoji.ulf\nCELTIC_CROSS\nLngText.text"
+msgid "Celtic cross"
+msgstr "Celtic cross"
+
+msgctxt "emoji.ulf\nCHAINS\nLngText.text"
+msgid "chains"
+msgstr "chains"
+
+msgctxt "emoji.ulf\nCHART_WITH_DOWNWARDS_TREND\nLngText.text"
+msgid "chart2"
+msgstr "chart2"
+
+msgctxt "emoji.ulf\nCHART_WITH_UPWARDS_TREND_AND_YEN_SIGN\nLngText.text"
+msgid "chart4"
+msgstr "chart4"
+
+msgctxt "emoji.ulf\nCHECK_MARK\nLngText.text"
+msgid "check mark"
+msgstr "check mark"
+
+msgctxt "emoji.ulf\nCHEERING_MEGAPHONE\nLngText.text"
+msgid "mega"
+msgstr "mega"
+
+msgctxt "emoji.ulf\nCHEESE_WEDGE\nLngText.text"
+msgid "cheese"
+msgstr "cheese"
+
+msgctxt "emoji.ulf\nCHEQUERED_FLAG\nLngText.text"
+msgid "race"
+msgstr "race"
+
+msgctxt "emoji.ulf\nCHERRIES\nLngText.text"
+msgid "cherry"
+msgstr "cherry"
+
+msgctxt "emoji.ulf\nCHERRY_BLOSSOM\nLngText.text"
+msgid "blossom2"
+msgstr "blossom2"
+
+msgctxt "emoji.ulf\nCHESTNUT\nLngText.text"
+msgid "chestnut"
+msgstr "chestnut"
+
+msgctxt "emoji.ulf\nCHICKEN\nLngText.text"
+msgid "chicken"
+msgstr "chicken"
+
+msgctxt "emoji.ulf\nCHILD\nLngText.text"
+msgid "child"
+msgstr "child"
+
+msgctxt "emoji.ulf\nCHILDREN_CROSSING\nLngText.text"
+msgid "crosswalk"
+msgstr "crosswalk"
+
+msgctxt "emoji.ulf\nCHIPMUNK\nLngText.text"
+msgid "chipmunk"
+msgstr "chipmunk"
+
+msgctxt "emoji.ulf\nCHOCOLATE_BAR\nLngText.text"
+msgid "chocolate"
+msgstr "chocolate"
+
+msgctxt "emoji.ulf\nCHOPSTICKS\nLngText.text"
+msgid "chopsticks"
+msgstr "chopsticks"
+
+msgctxt "emoji.ulf\nCHRISTMAS_TREE\nLngText.text"
+msgid "christmas"
+msgstr "christmas"
+
+msgctxt "emoji.ulf\nCHURCH\nLngText.text"
+msgid "church"
+msgstr "church"
+
+msgctxt "emoji.ulf\nCINEMA\nLngText.text"
+msgid "cinema"
+msgstr "cinema"
+
+msgctxt "emoji.ulf\nCIRCLED_INFORMATION_SOURCE\nLngText.text"
+msgid "information3"
+msgstr "information3"
+
+msgctxt "emoji.ulf\nCIRCUS_TENT\nLngText.text"
+msgid "circus"
+msgstr "circus"
+
+msgctxt "emoji.ulf\nCITYSCAPE\nLngText.text"
+msgid "city"
+msgstr "city"
+
+msgctxt "emoji.ulf\nCITYSCAPE_AT_DUSK\nLngText.text"
+msgid "sunset"
+msgstr "sunset"
+
+msgctxt "emoji.ulf\nCLAMSHELL_MOBILE_PHONE\nLngText.text"
+msgid "mobile2"
+msgstr "mobile2"
+
+msgctxt "emoji.ulf\nCLAPPER_BOARD\nLngText.text"
+msgid "clapper"
+msgstr "clapper"
+
+msgctxt "emoji.ulf\nCLAPPING_HANDS_SIGN\nLngText.text"
+msgid "clap"
+msgstr "clap"
+
+msgctxt "emoji.ulf\nCLASSICAL_BUILDING\nLngText.text"
+msgid "museum"
+msgstr "museum"
+
+msgctxt "emoji.ulf\nCLINKING_BEER_MUGS\nLngText.text"
+msgid "beer2"
+msgstr "beer2"
+
+msgctxt "emoji.ulf\nCLINKING_GLASSES\nLngText.text"
+msgid "party3"
+msgstr "party3"
+
+msgctxt "emoji.ulf\nCLIPBOARD\nLngText.text"
+msgid "clipboard"
+msgstr "clipboard"
+
+msgctxt "emoji.ulf\nCLOCKWISE_RIGHT_AND_LEFT_SEMICIRCLE_ARROWS\nLngText.text"
+msgid "arrows"
+msgstr "arrows"
+
+msgctxt "emoji.ulf\nCLOSED_BOOK\nLngText.text"
+msgid "book2"
+msgstr "book2"
+
+msgctxt "emoji.ulf\nCLOSED_LOCK_WITH_KEY\nLngText.text"
+msgid "lock3"
+msgstr "lock3"
+
+msgctxt "emoji.ulf\nCLOSED_MAILBOX_WITH_LOWERED_FLAG\nLngText.text"
+msgid "mailbox"
+msgstr "mailbox"
+
+msgctxt "emoji.ulf\nCLOSED_MAILBOX_WITH_RAISED_FLAG\nLngText.text"
+msgid "mailbox2"
+msgstr "mailbox2"
+
+msgctxt "emoji.ulf\nCLOSED_UMBRELLA\nLngText.text"
+msgid "umbrella2"
+msgstr "umbrella2"
+
+msgctxt "emoji.ulf\nCLOUD_WITH_LIGHTNING\nLngText.text"
+msgid "lightning"
+msgstr "lightning"
+
+msgctxt "emoji.ulf\nCLOUD_WITH_RAIN\nLngText.text"
+msgid "storm"
+msgstr "storm"
+
+msgctxt "emoji.ulf\nCLOUD_WITH_SNOW\nLngText.text"
+msgid "snow"
+msgstr "snow"
+
+msgctxt "emoji.ulf\nCLOUD_WITH_TORNADO\nLngText.text"
+msgid "tornado"
+msgstr "tornado"
+
+msgctxt "emoji.ulf\nCLOWN_FACE\nLngText.text"
+msgid "clown"
+msgstr "clown"
+
+msgctxt "emoji.ulf\nCOAT\nLngText.text"
+msgid "coat"
+msgstr "coat"
+
+msgctxt "emoji.ulf\nCOCKTAIL_GLASS\nLngText.text"
+msgid "cocktail"
+msgstr "cocktail"
+
+msgctxt "emoji.ulf\nCOCONUT\nLngText.text"
+msgid "coconut"
+msgstr "coconut"
+
+msgctxt "emoji.ulf\nCOFFIN\nLngText.text"
+msgid "coffin"
+msgstr "coffin"
+
+msgctxt "emoji.ulf\nCOLLISION_SYMBOL\nLngText.text"
+msgid "boom"
+msgstr "boom"
+
+msgctxt "emoji.ulf\nCOMPRESSION\nLngText.text"
+msgid "clamp"
+msgstr "clamp"
+
+msgctxt "emoji.ulf\nCONFETTI_BALL\nLngText.text"
+msgid "party2"
+msgstr "party2"
+
+msgctxt "emoji.ulf\nCONFOUNDED_FACE\nLngText.text"
+msgid "confounded"
+msgstr "confounded"
+
+msgctxt "emoji.ulf\nCONFUSED_FACE\nLngText.text"
+msgid "confused"
+msgstr "confused"
+
+msgctxt "emoji.ulf\nCONSTRUCTION_SIGN\nLngText.text"
+msgid "construction"
+msgstr "construction"
+
+msgctxt "emoji.ulf\nCONSTRUCTION_WORKER\nLngText.text"
+msgid "worker"
+msgstr "worker"
+
+msgctxt "emoji.ulf\nCONTROL_KNOBS\nLngText.text"
+msgid "control"
+msgstr "control"
+
+msgctxt "emoji.ulf\nCONVENIENCE_STORE\nLngText.text"
+msgid "store"
+msgstr "store"
+
+msgctxt "emoji.ulf\nCOOKED_RICE\nLngText.text"
+msgid "rice"
+msgstr "rice"
+
+msgctxt "emoji.ulf\nCOOKIE\nLngText.text"
+msgid "cookie"
+msgstr "cookie"
+
+msgctxt "emoji.ulf\nCOOKING\nLngText.text"
+msgid "cooking"
+msgstr "cooking"
+
+msgctxt "emoji.ulf\nCOUCH_AND_LAMP\nLngText.text"
+msgid "couch"
+msgstr "couch"
+
+msgctxt "emoji.ulf\nCOUPLE_WITH_HEART\nLngText.text"
+msgid "couple4"
+msgstr "couple4"
+
+msgctxt "emoji.ulf\nCOW\nLngText.text"
+msgid "cow"
+msgstr "cow"
+
+msgctxt "emoji.ulf\nCOWBOY_HAT_FACE\nLngText.text"
+msgid "cowboy"
+msgstr "cowboy"
+
+msgctxt "emoji.ulf\nCOW_FACE\nLngText.text"
+msgid "cow2"
+msgstr "cow2"
+
+msgctxt "emoji.ulf\nCRAB\nLngText.text"
+msgid "crab"
+msgstr "crab"
+
+msgctxt "emoji.ulf\nCREDIT_CARD\nLngText.text"
+msgid "credit card"
+msgstr "credit card"
+
+msgctxt "emoji.ulf\nCRESCENT_MOON\nLngText.text"
+msgid "crescent moon"
+msgstr "crescent moon"
+
+msgctxt "emoji.ulf\nCRICKET\nLngText.text"
+msgid "cricket2"
+msgstr "cricket2"
+
+msgctxt "emoji.ulf\nCRICKET_BAT_AND_BALL\nLngText.text"
+msgid "cricket"
+msgstr "cricket"
+
+msgctxt "emoji.ulf\nCROCODILE\nLngText.text"
+msgid "crocodile"
+msgstr "crocodile"
+
+msgctxt "emoji.ulf\nCROISSANT\nLngText.text"
+msgid "croissant"
+msgstr "croissant"
+
+msgctxt "emoji.ulf\nCROSSED_FINGERS\nLngText.text"
+msgid "good luck"
+msgstr "good luck"
+
+msgctxt "emoji.ulf\nCROSSED_FLAGS\nLngText.text"
+msgid "flags"
+msgstr "flags"
+
+msgctxt "emoji.ulf\nCROSSED_SWORDS\nLngText.text"
+msgid "swords"
+msgstr "swords"
+
+msgctxt "emoji.ulf\nCROWN\nLngText.text"
+msgid "crown"
+msgstr "crown"
+
+msgctxt "emoji.ulf\nCRYING_CAT_FACE\nLngText.text"
+msgid "crying cat"
+msgstr "crying cat"
+
+msgctxt "emoji.ulf\nCRYING_FACE\nLngText.text"
+msgid "cry"
+msgstr "cry"
+
+msgctxt "emoji.ulf\nCRYSTAL_BALL\nLngText.text"
+msgid "crystal ball"
+msgstr "crystal ball"
+
+msgctxt "emoji.ulf\nCUCUMBER\nLngText.text"
+msgid "cucumber"
+msgstr "cucumber"
+
+msgctxt "emoji.ulf\nCUP_WITH_STRAW\nLngText.text"
+msgid "drink"
+msgstr "drink"
+
+msgctxt "emoji.ulf\nCURLING_STONE\nLngText.text"
+msgid "curling"
+msgstr "curling"
+
+msgctxt "emoji.ulf\nCURLY_LOOP\nLngText.text"
+msgid "loop"
+msgstr "loop"
+
+msgctxt "emoji.ulf\nCURRENCY_EXCHANGE\nLngText.text"
+msgid "exchange"
+msgstr "exchange"
+
+msgctxt "emoji.ulf\nCURRY_AND_RICE\nLngText.text"
+msgid "curry"
+msgstr "curry"
+
+msgctxt "emoji.ulf\nCUSTARD\nLngText.text"
+msgid "custard"
+msgstr "custard"
+
+msgctxt "emoji.ulf\nCUSTOMS\nLngText.text"
+msgid "customs"
+msgstr "customs"
+
+msgctxt "emoji.ulf\nCUT_OF_MEAT\nLngText.text"
+msgid "steak"
+msgstr "steak"
+
+msgctxt "emoji.ulf\nCYCLONE\nLngText.text"
+msgid "cyclone"
+msgstr "cyclone"
+
+msgctxt "emoji.ulf\nDAGGER_KNIFE\nLngText.text"
+msgid "knife2"
+msgstr "knife2"
+
+msgctxt "emoji.ulf\nDANCER\nLngText.text"
+msgid "dancer"
+msgstr "dancer"
+
+msgctxt "emoji.ulf\nDANGO\nLngText.text"
+msgid "dango"
+msgstr "dango"
+
+msgctxt "emoji.ulf\nDARK_SUNGLASSES\nLngText.text"
+msgid "sunglasses"
+msgstr "sunglasses"
+
+msgctxt "emoji.ulf\nDASH_SYMBOL\nLngText.text"
+msgid "dash"
+msgstr "dash"
+
+msgctxt "emoji.ulf\nDECIDUOUS_TREE\nLngText.text"
+msgid "tree"
+msgstr "tree"
+
+msgctxt "emoji.ulf\nDECREASE_FONT_SIZE_SYMBOL\nLngText.text"
+msgid "font"
+msgstr "font"
+
+msgctxt "emoji.ulf\nDEER\nLngText.text"
+msgid "deer"
+msgstr "deer"
+
+msgctxt "emoji.ulf\nDELIVERY_TRUCK\nLngText.text"
+msgid "truck2"
+msgstr "truck2"
+
+msgctxt "emoji.ulf\nDEPARTMENT_STORE\nLngText.text"
+msgid "store2"
+msgstr "store2"
+
+msgctxt "emoji.ulf\nDERELICT_HOUSE_BUILDING\nLngText.text"
+msgid "house3"
+msgstr "house3"
+
+msgctxt "emoji.ulf\nDESERT\nLngText.text"
+msgid "desert"
+msgstr "desert"
+
+msgctxt "emoji.ulf\nDESERT_ISLAND\nLngText.text"
+msgid "island"
+msgstr "island"
+
+msgctxt "emoji.ulf\nDESKTOP_COMPUTER\nLngText.text"
+msgid "computer2"
+msgstr "computer2"
+
+msgctxt "emoji.ulf\nDESKTOP_WINDOW\nLngText.text"
+msgid "window"
+msgstr "window"
+
+msgctxt "emoji.ulf\nDIAMOND_SHAPE_WITH_A_DOT_INSIDE\nLngText.text"
+msgid "cuteness"
+msgstr "cuteness"
+
+msgctxt "emoji.ulf\nDIESEL_LOCOMOTIVE\nLngText.text"
+msgid "locomotive2"
+msgstr "locomotive2"
+
+msgctxt "emoji.ulf\nDIE_FACE-1\nLngText.text"
+msgid "dice1"
+msgstr "dice1"
+
+msgctxt "emoji.ulf\nDIE_FACE-2\nLngText.text"
+msgid "dice2"
+msgstr "dice2"
+
+msgctxt "emoji.ulf\nDIE_FACE-3\nLngText.text"
+msgid "dice3"
+msgstr "dice3"
+
+msgctxt "emoji.ulf\nDIE_FACE-4\nLngText.text"
+msgid "dice4"
+msgstr "dice4"
+
+msgctxt "emoji.ulf\nDIE_FACE-5\nLngText.text"
+msgid "dice5"
+msgstr "dice5"
+
+msgctxt "emoji.ulf\nDIE_FACE-6\nLngText.text"
+msgid "dice6"
+msgstr "dice6"
+
+msgctxt "emoji.ulf\nDIRECT_HIT\nLngText.text"
+msgid "hit"
+msgstr "hit"
+
+msgctxt "emoji.ulf\nDISAPPOINTED_BUT_RELIEVED_FACE\nLngText.text"
+msgid "disappointed relieved"
+msgstr "disappointed relieved"
+
+msgctxt "emoji.ulf\nDISAPPOINTED_FACE\nLngText.text"
+msgid "disappointed"
+msgstr "disappointed"
+
+msgctxt "emoji.ulf\nDIVORCE_SYMBOL\nLngText.text"
+msgid "divorce"
+msgstr "divorce"
+
+msgctxt "emoji.ulf\nDIZZY_FACE\nLngText.text"
+msgid "dizzy face"
+msgstr "dizzy face"
+
+msgctxt "emoji.ulf\nDIZZY_SYMBOL\nLngText.text"
+msgid "dizzy"
+msgstr "dizzy"
+
+msgctxt "emoji.ulf\nDOCUMENT_WITH_PICTURE\nLngText.text"
+msgid "document3"
+msgstr "document3"
+
+msgctxt "emoji.ulf\nDOCUMENT_WITH_TEXT\nLngText.text"
+msgid "document2"
+msgstr "document2"
+
+msgctxt "emoji.ulf\nDOCUMENT_WITH_TEXT_AND_PICTURE\nLngText.text"
+msgid "document4"
+msgstr "document4"
+
+msgctxt "emoji.ulf\nDOES_NOT_DIVIDE\nLngText.text"
+msgid "does not divide"
+msgstr "does not divide"
+
+msgctxt "emoji.ulf\nDOG\nLngText.text"
+msgid "dog"
+msgstr "dog"
+
+msgctxt "emoji.ulf\nDOG_FACE\nLngText.text"
+msgid "dog2"
+msgstr "dog2"
+
+msgctxt "emoji.ulf\nDOLPHIN\nLngText.text"
+msgid "dolphin"
+msgstr "dolphin"
+
+msgctxt "emoji.ulf\nDOMINO_TILE_HORIZONTAL-06-05\nLngText.text"
+msgid "domino"
+msgstr "domino"
+
+msgctxt "emoji.ulf\nDOOR\nLngText.text"
+msgid "door"
+msgstr "door"
+
+msgctxt "emoji.ulf\nDOUBLE_CURLY_LOOP\nLngText.text"
+msgid "loop2"
+msgstr "loop2"
+
+msgctxt "emoji.ulf\nDOUBLE_VERTICAL_BAR\nLngText.text"
+msgid "pause"
+msgstr "pause"
+
+msgctxt "emoji.ulf\nDOUGHNUT\nLngText.text"
+msgid "doughnut"
+msgstr "doughnut"
+
+msgctxt "emoji.ulf\nDOVE_OF_PEACE\nLngText.text"
+msgid "dove"
+msgstr "dove"
+
+msgctxt "emoji.ulf\nDO_NOT_LITTER_SYMBOL\nLngText.text"
+msgid "do not litter"
+msgstr "do not litter"
+
+msgctxt "emoji.ulf\nDRAGON\nLngText.text"
+msgid "dragon"
+msgstr "dragon"
+
+msgctxt "emoji.ulf\nDRAGON_FACE\nLngText.text"
+msgid "dragon2"
+msgstr "dragon2"
+
+msgctxt "emoji.ulf\nDRESS\nLngText.text"
+msgid "dress"
+msgstr "dress"
+
+msgctxt "emoji.ulf\nDROMEDARY_CAMEL\nLngText.text"
+msgid "camel"
+msgstr "camel"
+
+msgctxt "emoji.ulf\nDROOLING_FACE\nLngText.text"
+msgid "drool"
+msgstr "drool"
+
+msgctxt "emoji.ulf\nDROPLET\nLngText.text"
+msgid "droplet"
+msgstr "droplet"
+
+msgctxt "emoji.ulf\nDRUM_WITH_DRUMSTICKS\nLngText.text"
+msgid "drum2"
+msgstr "drum2"
+
+msgctxt "emoji.ulf\nDUCK\nLngText.text"
+msgid "duck"
+msgstr "duck"
+
+msgctxt "emoji.ulf\nDUMPLING\nLngText.text"
+msgid "dumpling"
+msgstr "dumpling"
+
+msgctxt "emoji.ulf\nDVD\nLngText.text"
+msgid "dvd"
+msgstr "dvd"
+
+msgctxt "emoji.ulf\nE-MAIL_SYMBOL\nLngText.text"
+msgid "e-mail"
+msgstr "e-mail"
+
+msgctxt "emoji.ulf\nEAGLE\nLngText.text"
+msgid "eagle"
+msgstr "eagle"
+
+msgctxt "emoji.ulf\nEAR\nLngText.text"
+msgid "ear"
+msgstr "ear"
+
+msgctxt "emoji.ulf\nEARTH_GLOBE_AMERICAS\nLngText.text"
+msgid "globe2"
+msgstr "globe2"
+
+msgctxt "emoji.ulf\nEARTH_GLOBE_ASIA-AUSTRALIA\nLngText.text"
+msgid "globe3"
+msgstr "globe3"
+
+msgctxt "emoji.ulf\nEARTH_GLOBE_EUROPE-AFRICA\nLngText.text"
+msgid "globe"
+msgstr "globe"
+
+msgctxt "emoji.ulf\nEAR_OF_MAIZE\nLngText.text"
+msgid "corn"
+msgstr "corn"
+
+msgctxt "emoji.ulf\nEAR_OF_RICE\nLngText.text"
+msgid "grass"
+msgstr "grass"
+
+msgctxt "emoji.ulf\nEGG\nLngText.text"
+msgid "egg"
+msgstr "egg"
+
+msgctxt "emoji.ulf\nEIGHTH_NOTE\nLngText.text"
+msgid "note2"
+msgstr "note2"
+
+msgctxt "emoji.ulf\nEIGHTH_REST\nLngText.text"
+msgid "eighth rest"
+msgstr "eighth rest"
+
+msgctxt "emoji.ulf\nELECTRIC_LIGHT_BULB\nLngText.text"
+msgid "bulb"
+msgstr "bulb"
+
+msgctxt "emoji.ulf\nELECTRIC_PLUG\nLngText.text"
+msgid "plug"
+msgstr "plug"
+
+msgctxt "emoji.ulf\nELECTRIC_TORCH\nLngText.text"
+msgid "flashlight"
+msgstr "flashlight"
+
+msgctxt "emoji.ulf\nELEPHANT\nLngText.text"
+msgid "elephant"
+msgstr "elephant"
+
+msgctxt "emoji.ulf\nELF\nLngText.text"
+msgid "elf"
+msgstr "elf"
+
+msgctxt "emoji.ulf\nEMOJI_MODIFIER_FITZPATRICK_TYPE-1-2\nLngText.text"
+msgid "skin1"
+msgstr "skin1"
+
+msgctxt "emoji.ulf\nEMOJI_MODIFIER_FITZPATRICK_TYPE-3\nLngText.text"
+msgid "skin2"
+msgstr "skin2"
+
+msgctxt "emoji.ulf\nEMOJI_MODIFIER_FITZPATRICK_TYPE-4\nLngText.text"
+msgid "skin3"
+msgstr "skin3"
+
+msgctxt "emoji.ulf\nEMOJI_MODIFIER_FITZPATRICK_TYPE-5\nLngText.text"
+msgid "skin4"
+msgstr "skin4"
+
+msgctxt "emoji.ulf\nEMOJI_MODIFIER_FITZPATRICK_TYPE-6\nLngText.text"
+msgid "skin5"
+msgstr "skin5"
+
+msgctxt "emoji.ulf\nEMPTY_DOCUMENT\nLngText.text"
+msgid "empty document"
+msgstr "empty document"
+
+msgctxt "emoji.ulf\nEMPTY_NOTE\nLngText.text"
+msgid "empty note"
+msgstr "empty note"
+
+msgctxt "emoji.ulf\nEMPTY_NOTE_PAD\nLngText.text"
+msgid "empty note pad"
+msgstr "empty note pad"
+
+msgctxt "emoji.ulf\nEMPTY_PAGE\nLngText.text"
+msgid "empty page"
+msgstr "empty page"
+
+msgctxt "emoji.ulf\nEMPTY_PAGES\nLngText.text"
+msgid "empty pages"
+msgstr "empty pages"
+
+msgctxt "emoji.ulf\nENVELOPE\nLngText.text"
+msgid "envelope"
+msgstr "envelope"
+
+msgctxt "emoji.ulf\nENVELOPE_WITH_DOWNWARDS_ARROW_ABOVE\nLngText.text"
+msgid "envelope8"
+msgstr "envelope8"
+
+msgctxt "emoji.ulf\nENVELOPE_WITH_LIGHTNING\nLngText.text"
+msgid "envelope5"
+msgstr "envelope5"
+
+msgctxt "emoji.ulf\nEUROPEAN_CASTLE\nLngText.text"
+msgid "castle"
+msgstr "castle"
+
+msgctxt "emoji.ulf\nEUROPEAN_POST_OFFICE\nLngText.text"
+msgid "post office"
+msgstr "post office"
+
+msgctxt "emoji.ulf\nEVERGREEN_TREE\nLngText.text"
+msgid "pine"
+msgstr "pine"
+
+msgctxt "emoji.ulf\nEXPRESSIONLESS_FACE\nLngText.text"
+msgid "expressionless"
+msgstr "expressionless"
+
+msgctxt "emoji.ulf\nEXTRATERRESTRIAL_ALIEN\nLngText.text"
+msgid "alien"
+msgstr "alien"
+
+msgctxt "emoji.ulf\nEYE\nLngText.text"
+msgid "eye"
+msgstr "eye"
+
+msgctxt "emoji.ulf\nEYEGLASSES\nLngText.text"
+msgid "eyeglasses"
+msgstr "eyeglasses"
+
+msgctxt "emoji.ulf\nEYES\nLngText.text"
+msgid "eyes"
+msgstr "eyes"
+
+msgctxt "emoji.ulf\nFACE_MASSAGE\nLngText.text"
+msgid "massage"
+msgstr "massage"
+
+msgctxt "emoji.ulf\nFACE_SAVOURING_DELICIOUS_FOOD\nLngText.text"
+msgid "yum"
+msgstr "yum"
+
+msgctxt "emoji.ulf\nFACE_SCREAMING_IN_FEAR\nLngText.text"
+msgid "scream"
+msgstr "scream"
+
+msgctxt "emoji.ulf\nFACE_THROWING_A_KISS\nLngText.text"
+msgid "kiss2"
+msgstr "kiss2"
+
+msgctxt "emoji.ulf\nFACE_WITHOUT_MOUTH\nLngText.text"
+msgid "no mouth"
+msgstr "no mouth"
+
+msgctxt "emoji.ulf\nFACE_WITH_COLD_SWEAT\nLngText.text"
+msgid "sweat"
+msgstr "sweat"
+
+msgctxt "emoji.ulf\nFACE_WITH_FINGER_COVERING_CLOSED_LIPS\nLngText.text"
+msgid "hush"
+msgstr "hush"
+
+msgctxt "emoji.ulf\nFACE_WITH_HEAD-BANDAGE\nLngText.text"
+msgid "bandage"
+msgstr "bandage"
+
+msgctxt "emoji.ulf\nFACE_WITH_LOOK_OF_TRIUMPH\nLngText.text"
+msgid "triumph"
+msgstr "triumph"
+
+msgctxt "emoji.ulf\nFACE_WITH_MEDICAL_MASK\nLngText.text"
+msgid "mask"
+msgstr "mask"
+
+msgctxt "emoji.ulf\nFACE_WITH_MONOCLE\nLngText.text"
+msgid "monocle"
+msgstr "monocle"
+
+msgctxt "emoji.ulf\nFACE_WITH_NO_GOOD_GESTURE\nLngText.text"
+msgid "no good"
+msgstr "no good"
+
+msgctxt "emoji.ulf\nFACE_WITH_OK_GESTURE\nLngText.text"
+msgid "ok3"
+msgstr "ok3"
+
+msgctxt "emoji.ulf\nFACE_WITH_ONE_EYEBROW_RAISED\nLngText.text"
+msgid "eyebrow"
+msgstr "eyebrow"
+
+msgctxt "emoji.ulf\nFACE_WITH_OPEN_MOUTH\nLngText.text"
+msgid "open mouth"
+msgstr "open mouth"
+
+msgctxt "emoji.ulf\nFACE_WITH_OPEN_MOUTH_AND_COLD_SWEAT\nLngText.text"
+msgid "cold sweat"
+msgstr "cold sweat"
+
+msgctxt "emoji.ulf\nFACE_WITH_OPEN_MOUTH_VOMITING\nLngText.text"
+msgid "vomit"
+msgstr "vomit"
+
+msgctxt "emoji.ulf\nFACE_WITH_ROLLING_EYES\nLngText.text"
+msgid "eye roll"
+msgstr "eye roll"
+
+msgctxt "emoji.ulf\nFACE_WITH_STUCK-OUT_TONGUE\nLngText.text"
+msgid "tongue2"
+msgstr "tongue2"
+
+msgctxt "emoji.ulf\nFACE_WITH_STUCK-OUT_TONGUE_AND_TIGHTLY-CLOSED_EYES\nLngText.text"
+msgid "tongue4"
+msgstr "tongue4"
+
+msgctxt "emoji.ulf\nFACE_WITH_STUCK-OUT_TONGUE_AND_WINKING_EYE\nLngText.text"
+msgid "tongue3"
+msgstr "tongue3"
+
+msgctxt "emoji.ulf\nFACE_WITH_TEARS_OF_JOY\nLngText.text"
+msgid "joy"
+msgstr "joy"
+
+msgctxt "emoji.ulf\nFACE_WITH_THERMOMETER\nLngText.text"
+msgid "thermometer2"
+msgstr "thermometer2"
+
+msgctxt "emoji.ulf\nFACTORY\nLngText.text"
+msgid "factory"
+msgstr "factory"
+
+msgctxt "emoji.ulf\nFAIRY\nLngText.text"
+msgid "fairy"
+msgstr "fairy"
+
+msgctxt "emoji.ulf\nFALLEN_LEAF\nLngText.text"
+msgid "leaf2"
+msgstr "leaf2"
+
+msgctxt "emoji.ulf\nFAMILY\nLngText.text"
+msgid "family"
+msgstr "family"
+
+msgctxt "emoji.ulf\nFATHER_CHRISTMAS\nLngText.text"
+msgid "santa"
+msgstr "santa"
+
+msgctxt "emoji.ulf\nFAX_ICON\nLngText.text"
+msgid "fax2"
+msgstr "fax2"
+
+msgctxt "emoji.ulf\nFAX_MACHINE\nLngText.text"
+msgid "fax"
+msgstr "fax"
+
+msgctxt "emoji.ulf\nFEARFUL_FACE\nLngText.text"
+msgid "fearful"
+msgstr "fearful"
+
+msgctxt "emoji.ulf\nFERRIS_WHEEL\nLngText.text"
+msgid "fair"
+msgstr "fair"
+
+msgctxt "emoji.ulf\nFERRY\nLngText.text"
+msgid "ferry"
+msgstr "ferry"
+
+msgctxt "emoji.ulf\nFIELD_HOCKEY_STICK_AND_BALL\nLngText.text"
+msgid "hockey2"
+msgstr "hockey2"
+
+msgctxt "emoji.ulf\nFILE_CABINET\nLngText.text"
+msgid "cabinet"
+msgstr "cabinet"
+
+msgctxt "emoji.ulf\nFILE_FOLDER\nLngText.text"
+msgid "folder"
+msgstr "folder"
+
+msgctxt "emoji.ulf\nFILM_FRAMES\nLngText.text"
+msgid "film"
+msgstr "film"
+
+msgctxt "emoji.ulf\nFILM_PROJECTOR\nLngText.text"
+msgid "projector"
+msgstr "projector"
+
+msgctxt "emoji.ulf\nFIRE\nLngText.text"
+msgid "fire"
+msgstr "fire"
+
+msgctxt "emoji.ulf\nFIREWORKS\nLngText.text"
+msgid "fireworks"
+msgstr "fireworks"
+
+msgctxt "emoji.ulf\nFIREWORK_SPARKLER\nLngText.text"
+msgid "sparkler"
+msgstr "sparkler"
+
+msgctxt "emoji.ulf\nFIRE_ENGINE\nLngText.text"
+msgid "fire engine"
+msgstr "fire engine"
+
+msgctxt "emoji.ulf\nFIRST_QUARTER_MOON_SYMBOL\nLngText.text"
+msgid "first quarter"
+msgstr "first quarter"
+
+msgctxt "emoji.ulf\nFIRST_QUARTER_MOON_WITH_FACE\nLngText.text"
+msgid "moon"
+msgstr "moon"
+
+msgctxt "emoji.ulf\nFISH\nLngText.text"
+msgid "fish"
+msgstr "fish"
+
+msgctxt "emoji.ulf\nFISHING_POLE_AND_FISH\nLngText.text"
+msgid "fishing"
+msgstr "fishing"
+
+msgctxt "emoji.ulf\nFISH_CAKE_WITH_SWIRL_DESIGN\nLngText.text"
+msgid "fish cake"
+msgstr "fish cake"
+
+msgctxt "emoji.ulf\nFISTED_HAND_SIGN\nLngText.text"
+msgid "fist2"
+msgstr "fist2"
+
+msgctxt "emoji.ulf\nFLAG_IN_HOLE\nLngText.text"
+msgid "golf2"
+msgstr "golf2"
+
+msgctxt "emoji.ulf\nFLEUR-DE-LIS\nLngText.text"
+msgid "fleur de lis"
+msgstr "fleur de lis"
+
+msgctxt "emoji.ulf\nFLEXED_BICEPS\nLngText.text"
+msgid "muscle"
+msgstr "muscle"
+
+msgctxt "emoji.ulf\nFLOPPY_DISK\nLngText.text"
+msgid "floppy"
+msgstr "floppy"
+
+msgctxt "emoji.ulf\nFLOWER\nLngText.text"
+msgid "flower"
+msgstr "flower"
+
+msgctxt "emoji.ulf\nFLOWER_PLAYING_CARDS\nLngText.text"
+msgid "cards"
+msgstr "cards"
+
+msgctxt "emoji.ulf\nFLUSHED_FACE\nLngText.text"
+msgid "flushed"
+msgstr "flushed"
+
+msgctxt "emoji.ulf\nFLYING_ENVELOPE\nLngText.text"
+msgid "envelope6"
+msgstr "envelope6"
+
+msgctxt "emoji.ulf\nFLYING_SAUCER\nLngText.text"
+msgid "ufo"
+msgstr "ufo"
+
+msgctxt "emoji.ulf\nFOG\nLngText.text"
+msgid "fog"
+msgstr "fog"
+
+msgctxt "emoji.ulf\nFOGGY\nLngText.text"
+msgid "foggy"
+msgstr "foggy"
+
+msgctxt "emoji.ulf\nFOLDER\nLngText.text"
+msgid "folder3"
+msgstr "folder3"
+
+msgctxt "emoji.ulf\nFOOTPRINTS\nLngText.text"
+msgid "footprints"
+msgstr "footprints"
+
+msgctxt "emoji.ulf\nFORK_AND_KNIFE\nLngText.text"
+msgid "restaurant"
+msgstr "restaurant"
+
+msgctxt "emoji.ulf\nFORK_AND_KNIFE_WITH_PLATE\nLngText.text"
+msgid "plate"
+msgstr "plate"
+
+msgctxt "emoji.ulf\nFORTUNE_COOKIE\nLngText.text"
+msgid "cookie2"
+msgstr "cookie2"
+
+msgctxt "emoji.ulf\nFOUNTAIN\nLngText.text"
+msgid "fountain"
+msgstr "fountain"
+
+msgctxt "emoji.ulf\nFOUR_LEAF_CLOVER\nLngText.text"
+msgid "clover"
+msgstr "clover"
+
+msgctxt "emoji.ulf\nFOX_FACE\nLngText.text"
+msgid "fox"
+msgstr "fox"
+
+msgctxt "emoji.ulf\nFRAME_WITH_PICTURE\nLngText.text"
+msgid "picture"
+msgstr "picture"
+
+msgctxt "emoji.ulf\nFRAME_WITH_TILES\nLngText.text"
+msgid "frame2"
+msgstr "frame2"
+
+msgctxt "emoji.ulf\nFRENCH_FRIES\nLngText.text"
+msgid "fries"
+msgstr "fries"
+
+msgctxt "emoji.ulf\nFRIED_SHRIMP\nLngText.text"
+msgid "fried shrimp"
+msgstr "fried shrimp"
+
+msgctxt "emoji.ulf\nFROG_FACE\nLngText.text"
+msgid "frog"
+msgstr "frog"
+
+msgctxt "emoji.ulf\nFRONT-FACING_BABY_CHICK\nLngText.text"
+msgid "chick3"
+msgstr "chick3"
+
+msgctxt "emoji.ulf\nFROWNING_FACE_WITH_OPEN_MOUTH\nLngText.text"
+msgid "frowning"
+msgstr "frowning"
+
+msgctxt "emoji.ulf\nFUEL_PUMP\nLngText.text"
+msgid "fuelpump"
+msgstr "fuelpump"
+
+msgctxt "emoji.ulf\nFULL_MOON_SYMBOL\nLngText.text"
+msgid "full moon"
+msgstr "full moon"
+
+msgctxt "emoji.ulf\nFULL_MOON_WITH_FACE\nLngText.text"
+msgid "full moon2"
+msgstr "full moon2"
+
+msgctxt "emoji.ulf\nFUNERAL_URN\nLngText.text"
+msgid "urn"
+msgstr "urn"
+
+msgctxt "emoji.ulf\nGAME_DIE\nLngText.text"
+msgid "dice"
+msgstr "dice"
+
+msgctxt "emoji.ulf\nGEAR\nLngText.text"
+msgid "gear"
+msgstr "gear"
+
+msgctxt "emoji.ulf\nGEM_STONE\nLngText.text"
+msgid "gem"
+msgstr "gem"
+
+msgctxt "emoji.ulf\nGENIE\nLngText.text"
+msgid "genie"
+msgstr "genie"
+
+msgctxt "emoji.ulf\nGHOST\nLngText.text"
+msgid "ghost"
+msgstr "ghost"
+
+msgctxt "emoji.ulf\nGIRAFFE\nLngText.text"
+msgid "giraffe"
+msgstr "giraffe"
+
+msgctxt "emoji.ulf\nGIRL\nLngText.text"
+msgid "girl"
+msgstr "girl"
+
+msgctxt "emoji.ulf\nGIRLS_SYMBOL\nLngText.text"
+msgid "girls"
+msgstr "girls"
+
+msgctxt "emoji.ulf\nGLASS_OF_MILK\nLngText.text"
+msgid "milk"
+msgstr "milk"
+
+msgctxt "emoji.ulf\nGLOBE_WITH_MERIDIANS\nLngText.text"
+msgid "globe4"
+msgstr "globe4"
+
+msgctxt "emoji.ulf\nGLOVES\nLngText.text"
+msgid "gloves"
+msgstr "gloves"
+
+msgctxt "emoji.ulf\nGLOWING_STAR\nLngText.text"
+msgid "star3"
+msgstr "star3"
+
+msgctxt "emoji.ulf\nGOAL_NET\nLngText.text"
+msgid "soccer2"
+msgstr "soccer2"
+
+msgctxt "emoji.ulf\nGOAT\nLngText.text"
+msgid "goat"
+msgstr "goat"
+
+msgctxt "emoji.ulf\nGOLFER\nLngText.text"
+msgid "golf"
+msgstr "golf"
+
+msgctxt "emoji.ulf\nGORILLA\nLngText.text"
+msgid "gorilla"
+msgstr "gorilla"
+
+msgctxt "emoji.ulf\nGRADUATION_CAP\nLngText.text"
+msgid "graduation"
+msgstr "graduation"
+
+msgctxt "emoji.ulf\nGRAPES\nLngText.text"
+msgid "grapes"
+msgstr "grapes"
+
+msgctxt "emoji.ulf\nGREEN_APPLE\nLngText.text"
+msgid "green apple"
+msgstr "green apple"
+
+msgctxt "emoji.ulf\nGREEN_SALAD\nLngText.text"
+msgid "salad"
+msgstr "salad"
+
+msgctxt "emoji.ulf\nGRIMACING_FACE\nLngText.text"
+msgid "grimacing"
+msgstr "grimacing"
+
+msgctxt "emoji.ulf\nGRINNING_CAT_FACE_WITH_SMILING_EYES\nLngText.text"
+msgid "smile cat"
+msgstr "smile cat"
+
+msgctxt "emoji.ulf\nGRINNING_FACE\nLngText.text"
+msgid "grinning"
+msgstr "grinning"
+
+msgctxt "emoji.ulf\nGRINNING_FACE_WITH_ONE_LARGE_AND_ONE_SMALL_EYE\nLngText.text"
+msgid "zany"
+msgstr "zany"
+
+msgctxt "emoji.ulf\nGRINNING_FACE_WITH_SMILING_EYES\nLngText.text"
+msgid "grin"
+msgstr "grin"
+
+msgctxt "emoji.ulf\nGRINNING_FACE_WITH_STAR_EYES\nLngText.text"
+msgid "excited"
+msgstr "excited"
+
+msgctxt "emoji.ulf\nGROWING_HEART\nLngText.text"
+msgid "heartpulse"
+msgstr "heartpulse"
+
+msgctxt "emoji.ulf\nGUARDSMAN\nLngText.text"
+msgid "guard"
+msgstr "guard"
+
+msgctxt "emoji.ulf\nGUITAR\nLngText.text"
+msgid "guitar"
+msgstr "guitar"
+
+msgctxt "emoji.ulf\nHAIRCUT\nLngText.text"
+msgid "haircut"
+msgstr "haircut"
+
+msgctxt "emoji.ulf\nHALF_REST\nLngText.text"
+msgid "half rest"
+msgstr "half rest"
+
+msgctxt "emoji.ulf\nHAMBURGER\nLngText.text"
+msgid "hamburger"
+msgstr "hamburger"
+
+msgctxt "emoji.ulf\nHAMMER\nLngText.text"
+msgid "hammer"
+msgstr "hammer"
+
+msgctxt "emoji.ulf\nHAMMER_AND_PICK\nLngText.text"
+msgid "hammer and pick"
+msgstr "hammer and pick"
+
+msgctxt "emoji.ulf\nHAMMER_AND_WRENCH\nLngText.text"
+msgid "hammer and wrench"
+msgstr "hammer and wrench"
+
+msgctxt "emoji.ulf\nHAMSTER_FACE\nLngText.text"
+msgid "hamster"
+msgstr "hamster"
+
+msgctxt "emoji.ulf\nHANDBAG\nLngText.text"
+msgid "handbag"
+msgstr "handbag"
+
+msgctxt "emoji.ulf\nHANDSHAKE\nLngText.text"
+msgid "handshake"
+msgstr "handshake"
+
+msgctxt "emoji.ulf\nHAPPY_PERSON_RAISING_ONE_HAND\nLngText.text"
+msgid "happiness"
+msgstr "happiness"
+
+msgctxt "emoji.ulf\nHARD_DISK\nLngText.text"
+msgid "hard disk"
+msgstr "hard disk"
+
+msgctxt "emoji.ulf\nHATCHING_CHICK\nLngText.text"
+msgid "chick"
+msgstr "chick"
+
+msgctxt "emoji.ulf\nHEADPHONE\nLngText.text"
+msgid "headphone"
+msgstr "headphone"
+
+msgctxt "emoji.ulf\nHEAR-NO-EVIL_MONKEY\nLngText.text"
+msgid "hear no evil"
+msgstr "hear no evil"
+
+msgctxt "emoji.ulf\nHEART_DECORATION\nLngText.text"
+msgid "heart decoration"
+msgstr "heart decoration"
+
+msgctxt "emoji.ulf\nHEART_WITH_ARROW\nLngText.text"
+msgid "love"
+msgstr "love"
+
+msgctxt "emoji.ulf\nHEART_WITH_RIBBON\nLngText.text"
+msgid "gift heart"
+msgstr "gift heart"
+
+msgctxt "emoji.ulf\nHEART_WITH_TIP_ON_THE_LEFT\nLngText.text"
+msgid "heart2"
+msgstr "heart2"
+
+msgctxt "emoji.ulf\nHEAVY_BLACK_HEART\nLngText.text"
+msgid "heart"
+msgstr "heart"
+
+msgctxt "emoji.ulf\nHEAVY_CHECK_MARK\nLngText.text"
+msgid "check mark2"
+msgstr "check mark2"
+
+msgctxt "emoji.ulf\nHEAVY_DOLLAR_SIGN\nLngText.text"
+msgid "heavy dollar sign"
+msgstr "heavy dollar sign"
+
+msgctxt "emoji.ulf\nHEAVY_GREEK_CROSS\nLngText.text"
+msgid "Greek cross"
+msgstr "Greek cross"
+
+msgctxt "emoji.ulf\nHEAVY_LATIN_CROSS\nLngText.text"
+msgid "Latin cross3"
+msgstr "Latin cross3"
+
+msgctxt "emoji.ulf\nHEAVY_MULTIPLICATION_X\nLngText.text"
+msgid "times2"
+msgstr "times2"
+
+msgctxt "emoji.ulf\nHEDGEHOG\nLngText.text"
+msgid "hedgehog"
+msgstr "hedgehog"
+
+msgctxt "emoji.ulf\nHELICOPTER\nLngText.text"
+msgid "helicopter"
+msgstr "helicopter"
+
+msgctxt "emoji.ulf\nHELMET_WITH_WHITE_CROSS\nLngText.text"
+msgid "helmet"
+msgstr "helmet"
+
+msgctxt "emoji.ulf\nHERB\nLngText.text"
+msgid "herb"
+msgstr "herb"
+
+msgctxt "emoji.ulf\nHIBISCUS\nLngText.text"
+msgid "hibiscus"
+msgstr "hibiscus"
+
+msgctxt "emoji.ulf\nHIGH-HEELED_SHOE\nLngText.text"
+msgid "shoe3"
+msgstr "shoe3"
+
+msgctxt "emoji.ulf\nHIGH-SPEED_TRAIN\nLngText.text"
+msgid "train2"
+msgstr "train2"
+
+msgctxt "emoji.ulf\nHIGH-SPEED_TRAIN_WITH_BULLET_NOSE\nLngText.text"
+msgid "train3"
+msgstr "train3"
+
+msgctxt "emoji.ulf\nHIGH_BRIGHTNESS_SYMBOL\nLngText.text"
+msgid "brightness2"
+msgstr "brightness2"
+
+msgctxt "emoji.ulf\nHIGH_VOLTAGE_SIGN\nLngText.text"
+msgid "zap"
+msgstr "zap"
+
+msgctxt "emoji.ulf\nHOCHO\nLngText.text"
+msgid "knife"
+msgstr "knife"
+
+msgctxt "emoji.ulf\nHOLE\nLngText.text"
+msgid "hole"
+msgstr "hole"
+
+msgctxt "emoji.ulf\nHONEYBEE\nLngText.text"
+msgid "bee"
+msgstr "bee"
+
+msgctxt "emoji.ulf\nHONEY_POT\nLngText.text"
+msgid "honey"
+msgstr "honey"
+
+msgctxt "emoji.ulf\nHORIZONTAL_TRAFFIC_LIGHT\nLngText.text"
+msgid "traffic light"
+msgstr "traffic light"
+
+msgctxt "emoji.ulf\nHORSE\nLngText.text"
+msgid "horse"
+msgstr "horse"
+
+msgctxt "emoji.ulf\nHORSE_FACE\nLngText.text"
+msgid "horse2"
+msgstr "horse2"
+
+msgctxt "emoji.ulf\nHORSE_RACING\nLngText.text"
+msgid "horse3"
+msgstr "horse3"
+
+msgctxt "emoji.ulf\nHOSPITAL\nLngText.text"
+msgid "hospital"
+msgstr "hospital"
+
+msgctxt "emoji.ulf\nHOTEL\nLngText.text"
+msgid "hotel"
+msgstr "hotel"
+
+msgctxt "emoji.ulf\nHOT_DOG\nLngText.text"
+msgid "hot dog"
+msgstr "hot dog"
+
+msgctxt "emoji.ulf\nHOT_PEPPER\nLngText.text"
+msgid "pepper"
+msgstr "pepper"
+
+msgctxt "emoji.ulf\nHOT_SPRINGS\nLngText.text"
+msgid "hot springs"
+msgstr "hot springs"
+
+msgctxt "emoji.ulf\nHOUSE_BUILDING\nLngText.text"
+msgid "house"
+msgstr "house"
+
+msgctxt "emoji.ulf\nHOUSE_BUILDINGS\nLngText.text"
+msgid "houses"
+msgstr "houses"
+
+msgctxt "emoji.ulf\nHOUSE_WITH_GARDEN\nLngText.text"
+msgid "house2"
+msgstr "house2"
+
+msgctxt "emoji.ulf\nHUGGING_FACE\nLngText.text"
+msgid "hugging"
+msgstr "hugging"
+
+msgctxt "emoji.ulf\nHUSHED_FACE\nLngText.text"
+msgid "hushed"
+msgstr "hushed"
+
+msgctxt "emoji.ulf\nICE_CREAM\nLngText.text"
+msgid "ice cream"
+msgstr "ice cream"
+
+msgctxt "emoji.ulf\nICE_HOCKEY_STICK_AND_PUCK\nLngText.text"
+msgid "hockey"
+msgstr "hockey"
+
+msgctxt "emoji.ulf\nICE_SKATE\nLngText.text"
+msgid "skate"
+msgstr "skate"
+
+msgctxt "emoji.ulf\nIMP\nLngText.text"
+msgid "imp"
+msgstr "imp"
+
+msgctxt "emoji.ulf\nINBOX_TRAY\nLngText.text"
+msgid "tray2"
+msgstr "tray2"
+
+msgctxt "emoji.ulf\nINCOMING_ENVELOPE\nLngText.text"
+msgid "envelope7"
+msgstr "envelope7"
+
+msgctxt "emoji.ulf\nINCREASE_FONT_SIZE_SYMBOL\nLngText.text"
+msgid "font2"
+msgstr "font2"
+
+msgctxt "emoji.ulf\nINFORMATION_DESK_PERSON\nLngText.text"
+msgid "information2"
+msgstr "information2"
+
+msgctxt "emoji.ulf\nINPUT_SYMBOL_FOR_LATIN_LETTERS\nLngText.text"
+msgid "abc"
+msgstr "abc"
+
+msgctxt "emoji.ulf\nIZAKAYA_LANTERN\nLngText.text"
+msgid "lantern"
+msgstr "lantern"
+
+msgctxt "emoji.ulf\nI_LOVE_YOU_HAND_SIGN\nLngText.text"
+msgid "love2"
+msgstr "love2"
+
+msgctxt "emoji.ulf\nJACK-O-LANTERN\nLngText.text"
+msgid "halloween"
+msgstr "halloween"
+
+msgctxt "emoji.ulf\nJAPANESE_CASTLE\nLngText.text"
+msgid "castle2"
+msgstr "castle2"
+
+msgctxt "emoji.ulf\nJAPANESE_DOLLS\nLngText.text"
+msgid "dolls"
+msgstr "dolls"
+
+msgctxt "emoji.ulf\nJAPANESE_GOBLIN\nLngText.text"
+msgid "goblin"
+msgstr "goblin"
+
+msgctxt "emoji.ulf\nJAPANESE_OGRE\nLngText.text"
+msgid "ogre"
+msgstr "ogre"
+
+msgctxt "emoji.ulf\nJAPANESE_POST_OFFICE\nLngText.text"
+msgid "post office2"
+msgstr "post office2"
+
+msgctxt "emoji.ulf\nJAPANESE_SYMBOL_FOR_BEGINNER\nLngText.text"
+msgid "beginner"
+msgstr "beginner"
+
+msgctxt "emoji.ulf\nJEANS\nLngText.text"
+msgid "jeans"
+msgstr "jeans"
+
+msgctxt "emoji.ulf\nJOYSTICK\nLngText.text"
+msgid "joystick"
+msgstr "joystick"
+
+msgctxt "emoji.ulf\nKAABA\nLngText.text"
+msgid "Kaaba"
+msgstr "Kaaba"
+
+msgctxt "emoji.ulf\nKEY\nLngText.text"
+msgid "key"
+msgstr "key"
+
+msgctxt "emoji.ulf\nKEYBOARD_AND_MOUSE\nLngText.text"
+msgid "keyboard3"
+msgstr "keyboard3"
+
+msgctxt "emoji.ulf\nKIMONO\nLngText.text"
+msgid "kimono"
+msgstr "kimono"
+
+msgctxt "emoji.ulf\nKISS\nLngText.text"
+msgid "kiss"
+msgstr "kiss"
+
+msgctxt "emoji.ulf\nKISSING_CAT_FACE_WITH_CLOSED_EYES\nLngText.text"
+msgid "kissing cat"
+msgstr "kissing cat"
+
+msgctxt "emoji.ulf\nKISSING_FACE\nLngText.text"
+msgid "kissing"
+msgstr "kissing"
+
+msgctxt "emoji.ulf\nKISSING_FACE_WITH_CLOSED_EYES\nLngText.text"
+msgid "kiss4"
+msgstr "kiss4"
+
+msgctxt "emoji.ulf\nKISSING_FACE_WITH_SMILING_EYES\nLngText.text"
+msgid "kiss3"
+msgstr "kiss3"
+
+msgctxt "emoji.ulf\nKISS_MARK\nLngText.text"
+msgid "kiss mark"
+msgstr "kiss mark"
+
+msgctxt "emoji.ulf\nKIWI_FRUIT\nLngText.text"
+msgid "kiwi"
+msgstr "kiwi"
+
+msgctxt "emoji.ulf\nKOALA\nLngText.text"
+msgid "koala"
+msgstr "koala"
+
+msgctxt "emoji.ulf\nLADY_BEETLE\nLngText.text"
+msgid "ladybug"
+msgstr "ladybug"
+
+msgctxt "emoji.ulf\nLAST_QUARTER_MOON_SYMBOL\nLngText.text"
+msgid "last quarter"
+msgstr "last quarter"
+
+msgctxt "emoji.ulf\nLAST_QUARTER_MOON_WITH_FACE\nLngText.text"
+msgid "moon2"
+msgstr "moon2"
+
+msgctxt "emoji.ulf\nLATIN_CROSS\nLngText.text"
+msgid "Latin cross"
+msgstr "Latin cross"
+
+msgctxt "emoji.ulf\nLATIN_SMALL_LIGATURE_FF\nLngText.text"
+msgid "ff"
+msgstr "ff"
+
+msgctxt "emoji.ulf\nLATIN_SMALL_LIGATURE_FFI\nLngText.text"
+msgid "ffi"
+msgstr "ffi"
+
+msgctxt "emoji.ulf\nLATIN_SMALL_LIGATURE_FFL\nLngText.text"
+msgid "ffl"
+msgstr "ffl"
+
+msgctxt "emoji.ulf\nLATIN_SMALL_LIGATURE_FI\nLngText.text"
+msgid "fi"
+msgstr "fi"
+
+msgctxt "emoji.ulf\nLATIN_SMALL_LIGATURE_FL\nLngText.text"
+msgid "fl"
+msgstr "fl"
+
+msgctxt "emoji.ulf\nLEAF_FLUTTERING_IN_WIND\nLngText.text"
+msgid "leaf3"
+msgstr "leaf3"
+
+msgctxt "emoji.ulf\nLEDGER\nLngText.text"
+msgid "ledger"
+msgstr "ledger"
+
+msgctxt "emoji.ulf\nLEFT-FACING_FIST\nLngText.text"
+msgid "fist3"
+msgstr "fist3"
+
+msgctxt "emoji.ulf\nLEFT-POINTING_MAGNIFYING_GLASS\nLngText.text"
+msgid "mag"
+msgstr "mag"
+
+msgctxt "emoji.ulf\nLEFT_ANGER_BUBBLE\nLngText.text"
+msgid "bubble8"
+msgstr "bubble8"
+
+msgctxt "emoji.ulf\nLEFT_HAND_TELEPHONE_RECEIVER\nLngText.text"
+msgid "receiver2"
+msgstr "receiver2"
+
+msgctxt "emoji.ulf\nLEFT_LUGGAGE\nLngText.text"
+msgid "left luggage"
+msgstr "left luggage"
+
+msgctxt "emoji.ulf\nLEFT_SPEECH_BUBBLE\nLngText.text"
+msgid "bubble"
+msgstr "bubble"
+
+msgctxt "emoji.ulf\nLEFT_THOUGHT_BUBBLE\nLngText.text"
+msgid "bubble7"
+msgstr "bubble7"
+
+msgctxt "emoji.ulf\nLEFT_WRITING_HAND\nLngText.text"
+msgid "writing2"
+msgstr "writing2"
+
+msgctxt "emoji.ulf\nLEMON\nLngText.text"
+msgid "lemon"
+msgstr "lemon"
+
+msgctxt "emoji.ulf\nLEOPARD\nLngText.text"
+msgid "leopard"
+msgstr "leopard"
+
+msgctxt "emoji.ulf\nLEVEL_SLIDER\nLngText.text"
+msgid "slider"
+msgstr "slider"
+
+msgctxt "emoji.ulf\nLIGHTNING_MOOD\nLngText.text"
+msgid "lightning2"
+msgstr "lightning2"
+
+msgctxt "emoji.ulf\nLIGHTNING_MOOD_BUBBLE\nLngText.text"
+msgid "bubble6"
+msgstr "bubble6"
+
+msgctxt "emoji.ulf\nLIGHT_CHECK_MARK\nLngText.text"
+msgid "check mark5"
+msgstr "check mark5"
+
+msgctxt "emoji.ulf\nLIGHT_RAIL\nLngText.text"
+msgid "light rail"
+msgstr "light rail"
+
+msgctxt "emoji.ulf\nLINKED_PAPERCLIPS\nLngText.text"
+msgid "paperclip2"
+msgstr "paperclip2"
+
+msgctxt "emoji.ulf\nLINK_SYMBOL\nLngText.text"
+msgid "link"
+msgstr "link"
+
+msgctxt "emoji.ulf\nLION_FACE\nLngText.text"
+msgid "lion"
+msgstr "lion"
+
+msgctxt "emoji.ulf\nLIPS\nLngText.text"
+msgid "lips"
+msgstr "lips"
+
+msgctxt "emoji.ulf\nLIPSTICK\nLngText.text"
+msgid "lipstick"
+msgstr "lipstick"
+
+msgctxt "emoji.ulf\nLIZARD\nLngText.text"
+msgid "lizard"
+msgstr "lizard"
+
+msgctxt "emoji.ulf\nLOCK\nLngText.text"
+msgid "lock"
+msgstr "lock"
+
+msgctxt "emoji.ulf\nLOCK_WITH_INK_PEN\nLngText.text"
+msgid "lock2"
+msgstr "lock2"
+
+msgctxt "emoji.ulf\nLOLLIPOP\nLngText.text"
+msgid "lollipop"
+msgstr "lollipop"
+
+msgctxt "emoji.ulf\nLOUDLY_CRYING_FACE\nLngText.text"
+msgid "sob"
+msgstr "sob"
+
+msgctxt "emoji.ulf\nLOVE_HOTEL\nLngText.text"
+msgid "hotel2"
+msgstr "hotel2"
+
+msgctxt "emoji.ulf\nLOVE_LETTER\nLngText.text"
+msgid "love letter"
+msgstr "love letter"
+
+msgctxt "emoji.ulf\nLOWER_BLADE_SCISSORS\nLngText.text"
+msgid "scissors4"
+msgstr "scissors4"
+
+msgctxt "emoji.ulf\nLOWER_LEFT_BALLPOINT_PEN\nLngText.text"
+msgid "pen"
+msgstr "pen"
+
+msgctxt "emoji.ulf\nLOWER_LEFT_CRAYON\nLngText.text"
+msgid "crayon"
+msgstr "crayon"
+
+msgctxt "emoji.ulf\nLOWER_LEFT_FOUNTAIN_PEN\nLngText.text"
+msgid "pen2"
+msgstr "pen2"
+
+msgctxt "emoji.ulf\nLOWER_LEFT_PAINTBRUSH\nLngText.text"
+msgid "paintbrush"
+msgstr "paintbrush"
+
+msgctxt "emoji.ulf\nLOWER_LEFT_PENCIL\nLngText.text"
+msgid "pencil4"
+msgstr "pencil4"
+
+msgctxt "emoji.ulf\nLOWER_RIGHT_PENCIL\nLngText.text"
+msgid "pencil"
+msgstr "pencil"
+
+msgctxt "emoji.ulf\nLOWER_RIGHT_SHADOWED_WHITE_CIRCLE\nLngText.text"
+msgid "circle3"
+msgstr "circle3"
+
+msgctxt "emoji.ulf\nLOW_BRIGHTNESS_SYMBOL\nLngText.text"
+msgid "brightness"
+msgstr "brightness"
+
+msgctxt "emoji.ulf\nLYING_FACE\nLngText.text"
+msgid "liar"
+msgstr "liar"
+
+msgctxt "emoji.ulf\nMAGE\nLngText.text"
+msgid "mage"
+msgstr "mage"
+
+msgctxt "emoji.ulf\nMAHJONG_TILE_RED_DRAGON\nLngText.text"
+msgid "mahjong"
+msgstr "mahjong"
+
+msgctxt "emoji.ulf\nMALTESE_CROSS\nLngText.text"
+msgid "Maltese cross"
+msgstr "Maltese cross"
+
+msgctxt "emoji.ulf\nMAN\nLngText.text"
+msgid "man"
+msgstr "man"
+
+msgctxt "emoji.ulf\nMANS_SHOE\nLngText.text"
+msgid "shoe"
+msgstr "shoe"
+
+msgctxt "emoji.ulf\nMANTELPIECE_CLOCK\nLngText.text"
+msgid "clock"
+msgstr "clock"
+
+msgctxt "emoji.ulf\nMAN_AND_WOMAN_HOLDING_HANDS\nLngText.text"
+msgid "couple"
+msgstr "couple"
+
+msgctxt "emoji.ulf\nMAN_DANCING\nLngText.text"
+msgid "dancer2"
+msgstr "dancer2"
+
+msgctxt "emoji.ulf\nMAN_IN_BUSINESS_SUIT_LEVITATING\nLngText.text"
+msgid "suit"
+msgstr "suit"
+
+msgctxt "emoji.ulf\nMAN_IN_TUXEDO\nLngText.text"
+msgid "groom"
+msgstr "groom"
+
+msgctxt "emoji.ulf\nMAN_WITH_GUA_PI_MAO\nLngText.text"
+msgid "hat2"
+msgstr "hat2"
+
+msgctxt "emoji.ulf\nMAN_WITH_TURBAN\nLngText.text"
+msgid "turban"
+msgstr "turban"
+
+msgctxt "emoji.ulf\nMAPLE_LEAF\nLngText.text"
+msgid "leaf"
+msgstr "leaf"
+
+msgctxt "emoji.ulf\nMARRIAGE_SYMBOL\nLngText.text"
+msgid "marriage"
+msgstr "marriage"
+
+msgctxt "emoji.ulf\nMARTIAL_ARTS_UNIFORM\nLngText.text"
+msgid "judo"
+msgstr "judo"
+
+msgctxt "emoji.ulf\nMAXIMIZE\nLngText.text"
+msgid "maximize"
+msgstr "maximize"
+
+msgctxt "emoji.ulf\nMEAT_ON_BONE\nLngText.text"
+msgid "meat"
+msgstr "meat"
+
+msgctxt "emoji.ulf\nMEDIUM_BLACK_CIRCLE\nLngText.text"
+msgid "black circle"
+msgstr "black circle"
+
+msgctxt "emoji.ulf\nMEDIUM_WHITE_CIRCLE\nLngText.text"
+msgid "white circle"
+msgstr "white circle"
+
+msgctxt "emoji.ulf\nMELON\nLngText.text"
+msgid "melon"
+msgstr "melon"
+
+msgctxt "emoji.ulf\nMEMO\nLngText.text"
+msgid "memo"
+msgstr "memo"
+
+msgctxt "emoji.ulf\nMENORAH_WITH_NINE_BRANCHES\nLngText.text"
+msgid "menorah"
+msgstr "menorah"
+
+msgctxt "emoji.ulf\nMENS_SYMBOL\nLngText.text"
+msgid "mens"
+msgstr "mens"
+
+msgctxt "emoji.ulf\nMERPERSON\nLngText.text"
+msgid "merperson"
+msgstr "merperson"
+
+msgctxt "emoji.ulf\nMETRO\nLngText.text"
+msgid "metro"
+msgstr "metro"
+
+msgctxt "emoji.ulf\nMICROPHONE\nLngText.text"
+msgid "microphone"
+msgstr "microphone"
+
+msgctxt "emoji.ulf\nMICROSCOPE\nLngText.text"
+msgid "microscope"
+msgstr "microscope"
+
+msgctxt "emoji.ulf\nMILITARY_MEDAL\nLngText.text"
+msgid "medal2"
+msgstr "medal2"
+
+msgctxt "emoji.ulf\nMILKY_WAY\nLngText.text"
+msgid "milky way"
+msgstr "milky way"
+
+msgctxt "emoji.ulf\nMINIBUS\nLngText.text"
+msgid "minibus"
+msgstr "minibus"
+
+msgctxt "emoji.ulf\nMINIDISC\nLngText.text"
+msgid "md"
+msgstr "md"
+
+msgctxt "emoji.ulf\nMINIMIZE\nLngText.text"
+msgid "minimize"
+msgstr "minimize"
+
+msgctxt "emoji.ulf\nMOBILE_PHONE\nLngText.text"
+msgid "mobile"
+msgstr "mobile"
+
+msgctxt "emoji.ulf\nMOBILE_PHONE_OFF\nLngText.text"
+msgid "mobile phone off"
+msgstr "mobile phone off"
+
+msgctxt "emoji.ulf\nMOBILE_PHONE_WITH_RIGHTWARDS_ARROW_AT_LEFT\nLngText.text"
+msgid "calling"
+msgstr "calling"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_ALPHA\nLngText.text"
+msgid "^alpha"
+msgstr "^alpha"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_BETA\nLngText.text"
+msgid "^beta"
+msgstr "^beta"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_CHI\nLngText.text"
+msgid "^chi"
+msgstr "^chi"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_DELTA\nLngText.text"
+msgid "^delta"
+msgstr "^delta"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_GREEK_GAMMA\nLngText.text"
+msgid "^gamma"
+msgstr "^gamma"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_GREEK_PHI\nLngText.text"
+msgid "^phi"
+msgstr "^phi"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_IOTA\nLngText.text"
+msgid "^iota"
+msgstr "^iota"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_OPEN_E\nLngText.text"
+msgid "^epsilon"
+msgstr "^epsilon"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_PHI\nLngText.text"
+msgid "^Phi"
+msgstr "^Phi"
+
+msgctxt "emoji.ulf\nMODIFIER_LETTER_SMALL_THETA\nLngText.text"
+msgid "^theta"
+msgstr "^theta"
+
+msgctxt "emoji.ulf\nMONEY-MOUTH_FACE\nLngText.text"
+msgid "money3"
+msgstr "money3"
+
+msgctxt "emoji.ulf\nMONEY_BAG\nLngText.text"
+msgid "money2"
+msgstr "money2"
+
+msgctxt "emoji.ulf\nMONEY_WITH_WINGS\nLngText.text"
+msgid "money"
+msgstr "money"
+
+msgctxt "emoji.ulf\nMONKEY\nLngText.text"
+msgid "monkey"
+msgstr "monkey"
+
+msgctxt "emoji.ulf\nMONKEY_FACE\nLngText.text"
+msgid "monkey2"
+msgstr "monkey2"
+
+msgctxt "emoji.ulf\nMONORAIL\nLngText.text"
+msgid "monorail"
+msgstr "monorail"
+
+msgctxt "emoji.ulf\nMOOD_BUBBLE\nLngText.text"
+msgid "bubble9"
+msgstr "bubble9"
+
+msgctxt "emoji.ulf\nMOON_VIEWING_CEREMONY\nLngText.text"
+msgid "rice scene"
+msgstr "rice scene"
+
+msgctxt "emoji.ulf\nMOSQUE\nLngText.text"
+msgid "mosque"
+msgstr "mosque"
+
+msgctxt "emoji.ulf\nMOTORWAY\nLngText.text"
+msgid "motorway"
+msgstr "motorway"
+
+msgctxt "emoji.ulf\nMOTOR_BOAT\nLngText.text"
+msgid "motor boat"
+msgstr "motor boat"
+
+msgctxt "emoji.ulf\nMOTOR_SCOOTER\nLngText.text"
+msgid "scooter2"
+msgstr "scooter2"
+
+msgctxt "emoji.ulf\nMOUNTAIN\nLngText.text"
+msgid "mountain"
+msgstr "mountain"
+
+msgctxt "emoji.ulf\nMOUNTAIN_BICYCLIST\nLngText.text"
+msgid "bicyclist2"
+msgstr "bicyclist2"
+
+msgctxt "emoji.ulf\nMOUNTAIN_CABLEWAY\nLngText.text"
+msgid "mountain cableway"
+msgstr "mountain cableway"
+
+msgctxt "emoji.ulf\nMOUNTAIN_RAILWAY\nLngText.text"
+msgid "mountain railway"
+msgstr "mountain railway"
+
+msgctxt "emoji.ulf\nMOUNT_FUJI\nLngText.text"
+msgid "Fuji"
+msgstr "Fuji"
+
+msgctxt "emoji.ulf\nMOUSE\nLngText.text"
+msgid "mouse"
+msgstr "mouse"
+
+msgctxt "emoji.ulf\nMOUSE_FACE\nLngText.text"
+msgid "mouse2"
+msgstr "mouse2"
+
+msgctxt "emoji.ulf\nMOUTH\nLngText.text"
+msgid "mouth"
+msgstr "mouth"
+
+msgctxt "emoji.ulf\nMOVIE_CAMERA\nLngText.text"
+msgid "movie camera"
+msgstr "movie camera"
+
+msgctxt "emoji.ulf\nMOYAI\nLngText.text"
+msgid "statue"
+msgstr "statue"
+
+msgctxt "emoji.ulf\nMRS._CLAUS\nLngText.text"
+msgid "mrs. claus"
+msgstr "mrs. claus"
+
+msgctxt "emoji.ulf\nMULTIPLE_MUSICAL_NOTES\nLngText.text"
+msgid "music"
+msgstr "music"
+
+msgctxt "emoji.ulf\nMUSHROOM\nLngText.text"
+msgid "mushroom"
+msgstr "mushroom"
+
+msgctxt "emoji.ulf\nMUSICAL_KEYBOARD\nLngText.text"
+msgid "piano"
+msgstr "piano"
+
+msgctxt "emoji.ulf\nMUSICAL_KEYBOARD_WITH_JACKS\nLngText.text"
+msgid "synthesizer"
+msgstr "synthesizer"
+
+msgctxt "emoji.ulf\nMUSICAL_NOTE\nLngText.text"
+msgid "music2"
+msgstr "music2"
+
+msgctxt "emoji.ulf\nMUSICAL_SCORE\nLngText.text"
+msgid "score"
+msgstr "score"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_DOUBLE_FLAT\nLngText.text"
+msgid "double flat"
+msgstr "double flat"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_DOUBLE_SHARP\nLngText.text"
+msgid "double sharp"
+msgstr "double sharp"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_EIGHTH_NOTE\nLngText.text"
+msgid "eighth note"
+msgstr "eighth note"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_G_CLEF\nLngText.text"
+msgid "clef"
+msgstr "clef"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_HALF_NOTE\nLngText.text"
+msgid "half note"
+msgstr "half note"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_QUARTER_NOTE\nLngText.text"
+msgid "quarter note"
+msgstr "quarter note"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_SIXTEENTH_NOTE\nLngText.text"
+msgid "sixteenth note"
+msgstr "sixteenth note"
+
+msgctxt "emoji.ulf\nMUSICAL_SYMBOL_WHOLE_NOTE\nLngText.text"
+msgid "whole note"
+msgstr "whole note"
+
+msgctxt "emoji.ulf\nMUSIC_FLAT_SIGN\nLngText.text"
+msgid "flat"
+msgstr "flat"
+
+msgctxt "emoji.ulf\nMUSIC_NATURAL_SIGN\nLngText.text"
+msgid "natural"
+msgstr "natural"
+
+msgctxt "emoji.ulf\nMUSIC_SHARP_SIGN\nLngText.text"
+msgid "sharp"
+msgstr "sharp"
+
+msgctxt "emoji.ulf\nNAIL_POLISH\nLngText.text"
+msgid "nail care"
+msgstr "nail care"
+
+msgctxt "emoji.ulf\nNAME_BADGE\nLngText.text"
+msgid "name"
+msgstr "name"
+
+msgctxt "emoji.ulf\nNATIONAL_PARK\nLngText.text"
+msgid "park"
+msgstr "park"
+
+msgctxt "emoji.ulf\nNAUSEATED_FACE\nLngText.text"
+msgid "nausea"
+msgstr "nausea"
+
+msgctxt "emoji.ulf\nNECKTIE\nLngText.text"
+msgid "necktie"
+msgstr "necktie"
+
+msgctxt "emoji.ulf\nNERD_FACE\nLngText.text"
+msgid "nerd"
+msgstr "nerd"
+
+msgctxt "emoji.ulf\nNEUTRAL_FACE\nLngText.text"
+msgid "neutral face"
+msgstr "neutral face"
+
+msgctxt "emoji.ulf\nNEWSPAPER\nLngText.text"
+msgid "newspaper"
+msgstr "newspaper"
+
+msgctxt "emoji.ulf\nNEW_MOON_SYMBOL\nLngText.text"
+msgid "new moon"
+msgstr "new moon"
+
+msgctxt "emoji.ulf\nNEW_MOON_WITH_FACE\nLngText.text"
+msgid "new moon2"
+msgstr "new moon2"
+
+msgctxt "emoji.ulf\nNIGHT_WITH_STARS\nLngText.text"
+msgid "night"
+msgstr "night"
+
+msgctxt "emoji.ulf\nNON-POTABLE_WATER_SYMBOL\nLngText.text"
+msgid "non-potable water"
+msgstr "non-potable water"
+
+msgctxt "emoji.ulf\nNORTHEAST-POINTING_AIRPLANE\nLngText.text"
+msgid "airplane6"
+msgstr "airplane6"
+
+msgctxt "emoji.ulf\nNOSE\nLngText.text"
+msgid "nose"
+msgstr "nose"
+
+msgctxt "emoji.ulf\nNOTCHED_LEFT_SEMICIRCLE_WITH_THREE_DOTS\nLngText.text"
+msgid "feast"
+msgstr "feast"
+
+msgctxt "emoji.ulf\nNOTCHED_RIGHT_SEMICIRCLE_WITH_THREE_DOTS\nLngText.text"
+msgid "feast2"
+msgstr "feast2"
+
+msgctxt "emoji.ulf\nNOTEBOOK\nLngText.text"
+msgid "notebook"
+msgstr "notebook"
+
+msgctxt "emoji.ulf\nNOTEBOOK_WITH_DECORATIVE_COVER\nLngText.text"
+msgid "notebook2"
+msgstr "notebook2"
+
+msgctxt "emoji.ulf\nNOTE_PAGE\nLngText.text"
+msgid "note page"
+msgstr "note page"
+
+msgctxt "emoji.ulf\nNO_BICYCLES\nLngText.text"
+msgid "no bicycles"
+msgstr "no bicycles"
+
+msgctxt "emoji.ulf\nNO_ENTRY\nLngText.text"
+msgid "no entry"
+msgstr "no entry"
+
+msgctxt "emoji.ulf\nNO_ENTRY_SIGN\nLngText.text"
+msgid "no entry sign"
+msgstr "no entry sign"
+
+msgctxt "emoji.ulf\nNO_MOBILE_PHONES\nLngText.text"
+msgid "no mobile"
+msgstr "no mobile"
+
+msgctxt "emoji.ulf\nNO_ONE_UNDER_EIGHTEEN_SYMBOL\nLngText.text"
+msgid "underage"
+msgstr "underage"
+
+msgctxt "emoji.ulf\nNO_PEDESTRIANS\nLngText.text"
+msgid "no pedestrians"
+msgstr "no pedestrians"
+
+msgctxt "emoji.ulf\nNO_PIRACY\nLngText.text"
+msgid "no piracy"
+msgstr "no piracy"
+
+msgctxt "emoji.ulf\nNO_SMOKING_SYMBOL\nLngText.text"
+msgid "no smoking"
+msgstr "no smoking"
+
+msgctxt "emoji.ulf\nNUT_AND_BOLT\nLngText.text"
+msgid "nut and bolt"
+msgstr "nut and bolt"
+
+msgctxt "emoji.ulf\nOCTAGONAL_SIGN\nLngText.text"
+msgid "stop"
+msgstr "stop"
+
+msgctxt "emoji.ulf\nOCTOPUS\nLngText.text"
+msgid "octopus"
+msgstr "octopus"
+
+msgctxt "emoji.ulf\nODEN\nLngText.text"
+msgid "oden"
+msgstr "oden"
+
+msgctxt "emoji.ulf\nOFFICE_BUILDING\nLngText.text"
+msgid "office"
+msgstr "office"
+
+msgctxt "emoji.ulf\nOIL_DRUM\nLngText.text"
+msgid "drum"
+msgstr "drum"
+
+msgctxt "emoji.ulf\nOLDER_ADULT\nLngText.text"
+msgid "old"
+msgstr "old"
+
+msgctxt "emoji.ulf\nOLDER_MAN\nLngText.text"
+msgid "older man"
+msgstr "older man"
+
+msgctxt "emoji.ulf\nOLDER_WOMAN\nLngText.text"
+msgid "older woman"
+msgstr "older woman"
+
+msgctxt "emoji.ulf\nOLD_KEY\nLngText.text"
+msgid "key2"
+msgstr "key2"
+
+msgctxt "emoji.ulf\nOM_SYMBOL\nLngText.text"
+msgid "om"
+msgstr "om"
+
+msgctxt "emoji.ulf\nONCOMING_AUTOMOBILE\nLngText.text"
+msgid "car2"
+msgstr "car2"
+
+msgctxt "emoji.ulf\nONCOMING_BUS\nLngText.text"
+msgid "bus2"
+msgstr "bus2"
+
+msgctxt "emoji.ulf\nONCOMING_FIRE_ENGINE\nLngText.text"
+msgid "fire engine2"
+msgstr "fire engine2"
+
+msgctxt "emoji.ulf\nONCOMING_POLICE_CAR\nLngText.text"
+msgid "police car2"
+msgstr "police car2"
+
+msgctxt "emoji.ulf\nONCOMING_TAXI\nLngText.text"
+msgid "taxi2"
+msgstr "taxi2"
+
+msgctxt "emoji.ulf\nONE_BUTTON_MOUSE\nLngText.text"
+msgid "mouse5"
+msgstr "mouse5"
+
+msgctxt "emoji.ulf\nOPEN_BOOK\nLngText.text"
+msgid "book3"
+msgstr "book3"
+
+msgctxt "emoji.ulf\nOPEN_FILE_FOLDER\nLngText.text"
+msgid "folder2"
+msgstr "folder2"
+
+msgctxt "emoji.ulf\nOPEN_FOLDER\nLngText.text"
+msgid "folder4"
+msgstr "folder4"
+
+msgctxt "emoji.ulf\nOPEN_HANDS_SIGN\nLngText.text"
+msgid "open hands"
+msgstr "open hands"
+
+msgctxt "emoji.ulf\nOPEN_LOCK\nLngText.text"
+msgid "unlock"
+msgstr "unlock"
+
+msgctxt "emoji.ulf\nOPEN_MAILBOX_WITH_LOWERED_FLAG\nLngText.text"
+msgid "mailbox4"
+msgstr "mailbox4"
+
+msgctxt "emoji.ulf\nOPEN_MAILBOX_WITH_RAISED_FLAG\nLngText.text"
+msgid "mailbox3"
+msgstr "mailbox3"
+
+msgctxt "emoji.ulf\nOPHIUCHUS\nLngText.text"
+msgid "ophiuchus"
+msgstr "ophiuchus"
+
+msgctxt "emoji.ulf\nOPTICAL_DISC\nLngText.text"
+msgid "cd"
+msgstr "cd"
+
+msgctxt "emoji.ulf\nOPTICAL_DISC_ICON\nLngText.text"
+msgid "optical disc"
+msgstr "optical disc"
+
+msgctxt "emoji.ulf\nORANGE_HEART\nLngText.text"
+msgid "orange heart"
+msgstr "orange heart"
+
+msgctxt "emoji.ulf\nOUTBOX_TRAY\nLngText.text"
+msgid "tray"
+msgstr "tray"
+
+msgctxt "emoji.ulf\nOUTLINED_GREEK_CROSS\nLngText.text"
+msgid "Greek cross2"
+msgstr "Greek cross2"
+
+msgctxt "emoji.ulf\nOVERLAP\nLngText.text"
+msgid "overlap"
+msgstr "overlap"
+
+msgctxt "emoji.ulf\nOWL\nLngText.text"
+msgid "owl"
+msgstr "owl"
+
+msgctxt "emoji.ulf\nOX\nLngText.text"
+msgid "ox"
+msgstr "ox"
+
+msgctxt "emoji.ulf\nPACKAGE\nLngText.text"
+msgid "package"
+msgstr "package"
+
+msgctxt "emoji.ulf\nPAGE\nLngText.text"
+msgid "page2"
+msgstr "page2"
+
+msgctxt "emoji.ulf\nPAGER\nLngText.text"
+msgid "pager"
+msgstr "pager"
+
+msgctxt "emoji.ulf\nPAGES\nLngText.text"
+msgid "pages"
+msgstr "pages"
+
+msgctxt "emoji.ulf\nPAGE_WITH_CIRCLED_TEXT\nLngText.text"
+msgid "page4"
+msgstr "page4"
+
+msgctxt "emoji.ulf\nPAGE_WITH_CURL\nLngText.text"
+msgid "page3"
+msgstr "page3"
+
+msgctxt "emoji.ulf\nPALMS_UP_TOGETHER\nLngText.text"
+msgid "palm2"
+msgstr "palm2"
+
+msgctxt "emoji.ulf\nPALM_TREE\nLngText.text"
+msgid "palm"
+msgstr "palm"
+
+msgctxt "emoji.ulf\nPANCAKES\nLngText.text"
+msgid "pancakes"
+msgstr "pancakes"
+
+msgctxt "emoji.ulf\nPANDA_FACE\nLngText.text"
+msgid "panda"
+msgstr "panda"
+
+msgctxt "emoji.ulf\nPAPERCLIP\nLngText.text"
+msgid "paperclip"
+msgstr "paperclip"
+
+msgctxt "emoji.ulf\nPARTY_POPPER\nLngText.text"
+msgid "party"
+msgstr "party"
+
+msgctxt "emoji.ulf\nPASSENGER_SHIP\nLngText.text"
+msgid "ship2"
+msgstr "ship2"
+
+msgctxt "emoji.ulf\nPASSPORT_CONTROL\nLngText.text"
+msgid "passport"
+msgstr "passport"
+
+msgctxt "emoji.ulf\nPEACH\nLngText.text"
+msgid "peach"
+msgstr "peach"
+
+msgctxt "emoji.ulf\nPEANUTS\nLngText.text"
+msgid "peanuts"
+msgstr "peanuts"
+
+msgctxt "emoji.ulf\nPEAR\nLngText.text"
+msgid "pear"
+msgstr "pear"
+
+msgctxt "emoji.ulf\nPEDESTRIAN\nLngText.text"
+msgid "walking"
+msgstr "walking"
+
+msgctxt "emoji.ulf\nPENCIL\nLngText.text"
+msgid "pencil2"
+msgstr "pencil2"
+
+msgctxt "emoji.ulf\nPENGUIN\nLngText.text"
+msgid "penguin"
+msgstr "penguin"
+
+msgctxt "emoji.ulf\nPENSIVE_FACE\nLngText.text"
+msgid "pensive"
+msgstr "pensive"
+
+msgctxt "emoji.ulf\nPENTAGRAM\nLngText.text"
+msgid "pentagram"
+msgstr "pentagram"
+
+msgctxt "emoji.ulf\nPEN_OVER_STAMPED_ENVELOPE\nLngText.text"
+msgid "envelope4"
+msgstr "envelope4"
+
+msgctxt "emoji.ulf\nPEOPLE_WRESTLING\nLngText.text"
+msgid "wrestling"
+msgstr "wrestling"
+
+msgctxt "emoji.ulf\nPERFORMING_ARTS\nLngText.text"
+msgid "theatre"
+msgstr "theatre"
+
+msgctxt "emoji.ulf\nPERMANENT_PAPER\nLngText.text"
+msgid "permanent paper"
+msgstr "permanent paper"
+
+msgctxt "emoji.ulf\nPERSEVERING_FACE\nLngText.text"
+msgid "persevere"
+msgstr "persevere"
+
+msgctxt "emoji.ulf\nPERSONAL_COMPUTER\nLngText.text"
+msgid "computer"
+msgstr "computer"
+
+msgctxt "emoji.ulf\nPERSON_BOWING_DEEPLY\nLngText.text"
+msgid "prostration"
+msgstr "prostration"
+
+msgctxt "emoji.ulf\nPERSON_CARTWHEELING\nLngText.text"
+msgid "gymnast"
+msgstr "gymnast"
+
+msgctxt "emoji.ulf\nPERSON_CLIMBING\nLngText.text"
+msgid "climber"
+msgstr "climber"
+
+msgctxt "emoji.ulf\nPERSON_FACEPALMING\nLngText.text"
+msgid "facepalm"
+msgstr "facepalm"
+
+msgctxt "emoji.ulf\nPERSON_FENCING\nLngText.text"
+msgid "fencer"
+msgstr "fencer"
+
+msgctxt "emoji.ulf\nPERSON_FROWNING\nLngText.text"
+msgid "person frowning"
+msgstr "person frowning"
+
+msgctxt "emoji.ulf\nPERSON_IN_LOTUS_POSITION\nLngText.text"
+msgid "yoga"
+msgstr "yoga"
+
+msgctxt "emoji.ulf\nPERSON_IN_STEAMY_ROOM\nLngText.text"
+msgid "sauna"
+msgstr "sauna"
+
+msgctxt "emoji.ulf\nPERSON_JUGGLING\nLngText.text"
+msgid "juggling"
+msgstr "juggling"
+
+msgctxt "emoji.ulf\nPERSON_PLAYING_HANDBALL\nLngText.text"
+msgid "handball"
+msgstr "handball"
+
+msgctxt "emoji.ulf\nPERSON_PLAYING_WATER_POLO\nLngText.text"
+msgid "water polo"
+msgstr "water polo"
+
+msgctxt "emoji.ulf\nPERSON_RAISING_BOTH_HANDS_IN_CELEBRATION\nLngText.text"
+msgid "celebration"
+msgstr "celebration"
+
+msgctxt "emoji.ulf\nPERSON_SHRUGGING\nLngText.text"
+msgid "shrugging"
+msgstr "shrugging"
+
+msgctxt "emoji.ulf\nPERSON_WITH_BALL\nLngText.text"
+msgid "ball"
+msgstr "ball"
+
+msgctxt "emoji.ulf\nPERSON_WITH_BLOND_HAIR\nLngText.text"
+msgid "blond hair"
+msgstr "blond hair"
+
+msgctxt "emoji.ulf\nPERSON_WITH_FOLDED_HANDS\nLngText.text"
+msgid "pray"
+msgstr "pray"
+
+msgctxt "emoji.ulf\nPERSON_WITH_HEADSCARF\nLngText.text"
+msgid "headscarf"
+msgstr "headscarf"
+
+msgctxt "emoji.ulf\nPERSON_WITH_POUTING_FACE\nLngText.text"
+msgid "person pouting"
+msgstr "person pouting"
+
+msgctxt "emoji.ulf\nPICK\nLngText.text"
+msgid "pick"
+msgstr "pick"
+
+msgctxt "emoji.ulf\nPIE\nLngText.text"
+msgid "pie"
+msgstr "pie"
+
+msgctxt "emoji.ulf\nPIG\nLngText.text"
+msgid "pig"
+msgstr "pig"
+
+msgctxt "emoji.ulf\nPIG_FACE\nLngText.text"
+msgid "pig2"
+msgstr "pig2"
+
+msgctxt "emoji.ulf\nPIG_NOSE\nLngText.text"
+msgid "pig nose"
+msgstr "pig nose"
+
+msgctxt "emoji.ulf\nPILE_OF_POO\nLngText.text"
+msgid "poo"
+msgstr "poo"
+
+msgctxt "emoji.ulf\nPILL\nLngText.text"
+msgid "pill"
+msgstr "pill"
+
+msgctxt "emoji.ulf\nPINEAPPLE\nLngText.text"
+msgid "pineapple"
+msgstr "pineapple"
+
+msgctxt "emoji.ulf\nPINE_DECORATION\nLngText.text"
+msgid "bamboo"
+msgstr "bamboo"
+
+msgctxt "emoji.ulf\nPISTOL\nLngText.text"
+msgid "pistol"
+msgstr "pistol"
+
+msgctxt "emoji.ulf\nPLACE_OF_WORSHIP\nLngText.text"
+msgid "worship"
+msgstr "worship"
+
+msgctxt "emoji.ulf\nPLAYING_CARD_ACE_OF_SPADES\nLngText.text"
+msgid "ace"
+msgstr "ace"
+
+msgctxt "emoji.ulf\nPLAYING_CARD_BLACK_JOKER\nLngText.text"
+msgid "joker"
+msgstr "joker"
+
+msgctxt "emoji.ulf\nPLAYING_CARD_JACK_OF_SPADES\nLngText.text"
+msgid "jack"
+msgstr "jack"
+
+msgctxt "emoji.ulf\nPLAYING_CARD_KING_OF_SPADES\nLngText.text"
+msgid "king"
+msgstr "king"
+
+msgctxt "emoji.ulf\nPLAYING_CARD_QUEEN_OF_SPADES\nLngText.text"
+msgid "queen"
+msgstr "queen"
+
+msgctxt "emoji.ulf\nPOCKET_CALCULATOR\nLngText.text"
+msgid "calculator"
+msgstr "calculator"
+
+msgctxt "emoji.ulf\nPOLICE_CAR\nLngText.text"
+msgid "police car"
+msgstr "police car"
+
+msgctxt "emoji.ulf\nPOLICE_CARS_REVOLVING_LIGHT\nLngText.text"
+msgid "rotating light"
+msgstr "rotating light"
+
+msgctxt "emoji.ulf\nPOLICE_OFFICER\nLngText.text"
+msgid "cop"
+msgstr "cop"
+
+msgctxt "emoji.ulf\nPOODLE\nLngText.text"
+msgid "poodle"
+msgstr "poodle"
+
+msgctxt "emoji.ulf\nPOPCORN\nLngText.text"
+msgid "popcorn"
+msgstr "popcorn"
+
+msgctxt "emoji.ulf\nPORTABLE_STEREO\nLngText.text"
+msgid "stereo"
+msgstr "stereo"
+
+msgctxt "emoji.ulf\nPOSTAL_HORN\nLngText.text"
+msgid "horn"
+msgstr "horn"
+
+msgctxt "emoji.ulf\nPOSTBOX\nLngText.text"
+msgid "postbox"
+msgstr "postbox"
+
+msgctxt "emoji.ulf\nPOTABLE_WATER_SYMBOL\nLngText.text"
+msgid "potable water"
+msgstr "potable water"
+
+msgctxt "emoji.ulf\nPOTATO\nLngText.text"
+msgid "potato"
+msgstr "potato"
+
+msgctxt "emoji.ulf\nPOT_OF_FOOD\nLngText.text"
+msgid "stew"
+msgstr "stew"
+
+msgctxt "emoji.ulf\nPOUCH\nLngText.text"
+msgid "pouch"
+msgstr "pouch"
+
+msgctxt "emoji.ulf\nPOULTRY_LEG\nLngText.text"
+msgid "poultry leg"
+msgstr "poultry leg"
+
+msgctxt "emoji.ulf\nPOUTING_CAT_FACE\nLngText.text"
+msgid "pouting cat"
+msgstr "pouting cat"
+
+msgctxt "emoji.ulf\nPOUTING_FACE\nLngText.text"
+msgid "rage"
+msgstr "rage"
+
+msgctxt "emoji.ulf\nPRAYER_BEADS\nLngText.text"
+msgid "beads"
+msgstr "beads"
+
+msgctxt "emoji.ulf\nPREGNANT_WOMAN\nLngText.text"
+msgid "pregnant"
+msgstr "pregnant"
+
+msgctxt "emoji.ulf\nPRETZEL\nLngText.text"
+msgid "pretzel"
+msgstr "pretzel"
+
+msgctxt "emoji.ulf\nPRINCE\nLngText.text"
+msgid "prince"
+msgstr "prince"
+
+msgctxt "emoji.ulf\nPRINCESS\nLngText.text"
+msgid "princess"
+msgstr "princess"
+
+msgctxt "emoji.ulf\nPRINTER\nLngText.text"
+msgid "printer"
+msgstr "printer"
+
+msgctxt "emoji.ulf\nPRINTER_ICON\nLngText.text"
+msgid "printer2"
+msgstr "printer2"
+
+msgctxt "emoji.ulf\nPROHIBITED_SIGN\nLngText.text"
+msgid "prohibited"
+msgstr "prohibited"
+
+msgctxt "emoji.ulf\nPUBLIC_ADDRESS_LOUDSPEAKER\nLngText.text"
+msgid "loudspeaker"
+msgstr "loudspeaker"
+
+msgctxt "emoji.ulf\nPURSE\nLngText.text"
+msgid "purse"
+msgstr "purse"
+
+msgctxt "emoji.ulf\nPUSHPIN\nLngText.text"
+msgid "pushpin"
+msgstr "pushpin"
+
+msgctxt "emoji.ulf\nPUT_LITTER_IN_ITS_PLACE_SYMBOL\nLngText.text"
+msgid "litter"
+msgstr "litter"
+
+msgctxt "emoji.ulf\nQUARTER_NOTE\nLngText.text"
+msgid "note"
+msgstr "note"
+
+msgctxt "emoji.ulf\nQUARTER_REST\nLngText.text"
+msgid "quarter rest"
+msgstr "quarter rest"
+
+msgctxt "emoji.ulf\nRABBIT\nLngText.text"
+msgid "rabbit"
+msgstr "rabbit"
+
+msgctxt "emoji.ulf\nRABBIT_FACE\nLngText.text"
+msgid "rabbit2"
+msgstr "rabbit2"
+
+msgctxt "emoji.ulf\nRACING_CAR\nLngText.text"
+msgid "car4"
+msgstr "car4"
+
+msgctxt "emoji.ulf\nRACING_MOTORCYCLE\nLngText.text"
+msgid "motorcycle"
+msgstr "motorcycle"
+
+msgctxt "emoji.ulf\nRADIO\nLngText.text"
+msgid "radio"
+msgstr "radio"
+
+msgctxt "emoji.ulf\nRADIO_BUTTON\nLngText.text"
+msgid "radio button"
+msgstr "radio button"
+
+msgctxt "emoji.ulf\nRAILWAY_CAR\nLngText.text"
+msgid "railway car"
+msgstr "railway car"
+
+msgctxt "emoji.ulf\nRAILWAY_TRACK\nLngText.text"
+msgid "track"
+msgstr "track"
+
+msgctxt "emoji.ulf\nRAIN\nLngText.text"
+msgid "rain2"
+msgstr "rain2"
+
+msgctxt "emoji.ulf\nRAINBOW\nLngText.text"
+msgid "rainbow"
+msgstr "rainbow"
+
+msgctxt "emoji.ulf\nRAISED_BACK_OF_HAND\nLngText.text"
+msgid "hand4"
+msgstr "hand4"
+
+msgctxt "emoji.ulf\nRAISED_FIST\nLngText.text"
+msgid "fist"
+msgstr "fist"
+
+msgctxt "emoji.ulf\nRAISED_HAND\nLngText.text"
+msgid "hand"
+msgstr "hand"
+
+msgctxt "emoji.ulf\nRAISED_HAND_WITH_FINGERS_SPLAYED\nLngText.text"
+msgid "hand2"
+msgstr "hand2"
+
+msgctxt "emoji.ulf\nRAISED_HAND_WITH_PART_BETWEEN_MIDDLE_AND_RING_FINGERS\nLngText.text"
+msgid "spock"
+msgstr "spock"
+
+msgctxt "emoji.ulf\nRAM\nLngText.text"
+msgid "ram"
+msgstr "ram"
+
+msgctxt "emoji.ulf\nRAT\nLngText.text"
+msgid "rat"
+msgstr "rat"
+
+msgctxt "emoji.ulf\nRECREATIONAL_VEHICLE\nLngText.text"
+msgid "car3"
+msgstr "car3"
+
+msgctxt "emoji.ulf\nRECYCLED_PAPER\nLngText.text"
+msgid "recycled paper"
+msgstr "recycled paper"
+
+msgctxt "emoji.ulf\nRED_APPLE\nLngText.text"
+msgid "apple"
+msgstr "apple"
+
+msgctxt "emoji.ulf\nRELIEVED_FACE\nLngText.text"
+msgid "relieved"
+msgstr "relieved"
+
+msgctxt "emoji.ulf\nREMINDER_RIBBON\nLngText.text"
+msgid "ribbon"
+msgstr "ribbon"
+
+msgctxt "emoji.ulf\nRESTROOM\nLngText.text"
+msgid "restroom"
+msgstr "restroom"
+
+msgctxt "emoji.ulf\nREVERSED_HAND_WITH_MIDDLE_FINGER_EXTENDED\nLngText.text"
+msgid "finger"
+msgstr "finger"
+
+msgctxt "emoji.ulf\nREVERSED_RAISED_HAND_WITH_FINGERS_SPLAYED\nLngText.text"
+msgid "hand3"
+msgstr "hand3"
+
+msgctxt "emoji.ulf\nREVERSED_THUMBS_DOWN_SIGN\nLngText.text"
+msgid "no2"
+msgstr "no2"
+
+msgctxt "emoji.ulf\nREVERSED_THUMBS_UP_SIGN\nLngText.text"
+msgid "yes2"
+msgstr "yes2"
+
+msgctxt "emoji.ulf\nREVERSED_VICTORY_HAND\nLngText.text"
+msgid "victory2"
+msgstr "victory2"
+
+msgctxt "emoji.ulf\nREVOLVING_HEARTS\nLngText.text"
+msgid "revolving hearts"
+msgstr "revolving hearts"
+
+msgctxt "emoji.ulf\nRHINOCEROS\nLngText.text"
+msgid "rhinoceros"
+msgstr "rhinoceros"
+
+msgctxt "emoji.ulf\nRIBBON\nLngText.text"
+msgid "ribbon2"
+msgstr "ribbon2"
+
+msgctxt "emoji.ulf\nRICE_BALL\nLngText.text"
+msgid "rice ball"
+msgstr "rice ball"
+
+msgctxt "emoji.ulf\nRICE_CRACKER\nLngText.text"
+msgid "rice cracker"
+msgstr "rice cracker"
+
+msgctxt "emoji.ulf\nRIGHT-FACING_FIST\nLngText.text"
+msgid "fist4"
+msgstr "fist4"
+
+msgctxt "emoji.ulf\nRIGHT-POINTING_MAGNIFYING_GLASS\nLngText.text"
+msgid "mag2"
+msgstr "mag2"
+
+msgctxt "emoji.ulf\nRIGHT_ANGER_BUBBLE\nLngText.text"
+msgid "bubble4"
+msgstr "bubble4"
+
+msgctxt "emoji.ulf\nRIGHT_HAND_TELEPHONE_RECEIVER\nLngText.text"
+msgid "receiver3"
+msgstr "receiver3"
+
+msgctxt "emoji.ulf\nRIGHT_SPEAKER\nLngText.text"
+msgid "speaker3"
+msgstr "speaker3"
+
+msgctxt "emoji.ulf\nRIGHT_SPEAKER_WITH_ONE_SOUND_WAVE\nLngText.text"
+msgid "speaker2"
+msgstr "speaker2"
+
+msgctxt "emoji.ulf\nRIGHT_SPEAKER_WITH_THREE_SOUND_WAVES\nLngText.text"
+msgid "speaker4"
+msgstr "speaker4"
+
+msgctxt "emoji.ulf\nRIGHT_SPEECH_BUBBLE\nLngText.text"
+msgid "bubble10"
+msgstr "bubble10"
+
+msgctxt "emoji.ulf\nRIGHT_THOUGHT_BUBBLE\nLngText.text"
+msgid "bubble5"
+msgstr "bubble5"
+
+msgctxt "emoji.ulf\nRING\nLngText.text"
+msgid "ring"
+msgstr "ring"
+
+msgctxt "emoji.ulf\nRINGING_BELL\nLngText.text"
+msgid "bell3"
+msgstr "bell3"
+
+msgctxt "emoji.ulf\nROASTED_SWEET_POTATO\nLngText.text"
+msgid "sweet potato"
+msgstr "sweet potato"
+
+msgctxt "emoji.ulf\nROBOT_FACE\nLngText.text"
+msgid "robot"
+msgstr "robot"
+
+msgctxt "emoji.ulf\nROCKET\nLngText.text"
+msgid "rocket"
+msgstr "rocket"
+
+msgctxt "emoji.ulf\nROLLED-UP_NEWSPAPER\nLngText.text"
+msgid "newspaper2"
+msgstr "newspaper2"
+
+msgctxt "emoji.ulf\nROLLER_COASTER\nLngText.text"
+msgid "roller coaster"
+msgstr "roller coaster"
+
+msgctxt "emoji.ulf\nROLLING_ON_THE_FLOOR_LAUGHING\nLngText.text"
+msgid "lol"
+msgstr "lol"
+
+msgctxt "emoji.ulf\nROOSTER\nLngText.text"
+msgid "rooster"
+msgstr "rooster"
+
+msgctxt "emoji.ulf\nROSE\nLngText.text"
+msgid "rose"
+msgstr "rose"
+
+msgctxt "emoji.ulf\nROSETTE\nLngText.text"
+msgid "rosette"
+msgstr "rosette"
+
+msgctxt "emoji.ulf\nROUND_PUSHPIN\nLngText.text"
+msgid "round pushpin"
+msgstr "round pushpin"
+
+msgctxt "emoji.ulf\nROWBOAT\nLngText.text"
+msgid "rowboat"
+msgstr "rowboat"
+
+msgctxt "emoji.ulf\nRUGBY_FOOTBALL\nLngText.text"
+msgid "rugby football"
+msgstr "rugby football"
+
+msgctxt "emoji.ulf\nRUNNER\nLngText.text"
+msgid "runner"
+msgstr "runner"
+
+msgctxt "emoji.ulf\nRUNNING_SHIRT_WITH_SASH\nLngText.text"
+msgid "shirt2"
+msgstr "shirt2"
+
+msgctxt "emoji.ulf\nSAILBOAT\nLngText.text"
+msgid "sailboat"
+msgstr "sailboat"
+
+msgctxt "emoji.ulf\nSAKE_BOTTLE_AND_CUP\nLngText.text"
+msgid "sake"
+msgstr "sake"
+
+msgctxt "emoji.ulf\nSANDWICH\nLngText.text"
+msgid "sandwich"
+msgstr "sandwich"
+
+msgctxt "emoji.ulf\nSATELLITE\nLngText.text"
+msgid "satellite"
+msgstr "satellite"
+
+msgctxt "emoji.ulf\nSATELLITE_ANTENNA\nLngText.text"
+msgid "antenna"
+msgstr "antenna"
+
+msgctxt "emoji.ulf\nSAUROPOD\nLngText.text"
+msgid "dinosaur"
+msgstr "dinosaur"
+
+msgctxt "emoji.ulf\nSAXOPHONE\nLngText.text"
+msgid "saxophone"
+msgstr "saxophone"
+
+msgctxt "emoji.ulf\nSCALES\nLngText.text"
+msgid "scales"
+msgstr "scales"
+
+msgctxt "emoji.ulf\nSCARF\nLngText.text"
+msgid "scarf"
+msgstr "scarf"
+
+msgctxt "emoji.ulf\nSCHOOL\nLngText.text"
+msgid "school"
+msgstr "school"
+
+msgctxt "emoji.ulf\nSCHOOL_SATCHEL\nLngText.text"
+msgid "school satchel"
+msgstr "school satchel"
+
+msgctxt "emoji.ulf\nSCOOTER\nLngText.text"
+msgid "scooter"
+msgstr "scooter"
+
+msgctxt "emoji.ulf\nSCORPION\nLngText.text"
+msgid "scorpion"
+msgstr "scorpion"
+
+msgctxt "emoji.ulf\nSCREEN\nLngText.text"
+msgid "screen"
+msgstr "screen"
+
+msgctxt "emoji.ulf\nSCROLL\nLngText.text"
+msgid "scroll"
+msgstr "scroll"
+
+msgctxt "emoji.ulf\nSEAT\nLngText.text"
+msgid "seat"
+msgstr "seat"
+
+msgctxt "emoji.ulf\nSEE-NO-EVIL_MONKEY\nLngText.text"
+msgid "see no evil"
+msgstr "see no evil"
+
+msgctxt "emoji.ulf\nSEEDLING\nLngText.text"
+msgid "seedling"
+msgstr "seedling"
+
+msgctxt "emoji.ulf\nSELFIE\nLngText.text"
+msgid "selfie"
+msgstr "selfie"
+
+msgctxt "emoji.ulf\nSERIOUS_FACE_WITH_SYMBOLS_COVERING_MOUTH\nLngText.text"
+msgid "cursing"
+msgstr "cursing"
+
+msgctxt "emoji.ulf\nSHALLOW_PAN_OF_FOOD\nLngText.text"
+msgid "food"
+msgstr "food"
+
+msgctxt "emoji.ulf\nSHARK\nLngText.text"
+msgid "shark"
+msgstr "shark"
+
+msgctxt "emoji.ulf\nSHAVED_ICE\nLngText.text"
+msgid "shaved ice"
+msgstr "shaved ice"
+
+msgctxt "emoji.ulf\nSHEEP\nLngText.text"
+msgid "sheep"
+msgstr "sheep"
+
+msgctxt "emoji.ulf\nSHIELD\nLngText.text"
+msgid "shield"
+msgstr "shield"
+
+msgctxt "emoji.ulf\nSHIP\nLngText.text"
+msgid "ship"
+msgstr "ship"
+
+msgctxt "emoji.ulf\nSHOCKED_FACE_WITH_EXPLODING_HEAD\nLngText.text"
+msgid "shocked"
+msgstr "shocked"
+
+msgctxt "emoji.ulf\nSHOOTING_STAR\nLngText.text"
+msgid "star4"
+msgstr "star4"
+
+msgctxt "emoji.ulf\nSHOPPING_BAGS\nLngText.text"
+msgid "shop"
+msgstr "shop"
+
+msgctxt "emoji.ulf\nSHOPPING_TROLLEY\nLngText.text"
+msgid "cart"
+msgstr "cart"
+
+msgctxt "emoji.ulf\nSHORTCAKE\nLngText.text"
+msgid "cake"
+msgstr "cake"
+
+msgctxt "emoji.ulf\nSHOWER\nLngText.text"
+msgid "shower"
+msgstr "shower"
+
+msgctxt "emoji.ulf\nSHRIMP\nLngText.text"
+msgid "shrimp"
+msgstr "shrimp"
+
+msgctxt "emoji.ulf\nSIDEWAYS_BLACK_DOWN_POINTING_INDEX\nLngText.text"
+msgid "down6"
+msgstr "down6"
+
+msgctxt "emoji.ulf\nSIDEWAYS_BLACK_LEFT_POINTING_INDEX\nLngText.text"
+msgid "left4"
+msgstr "left4"
+
+msgctxt "emoji.ulf\nSIDEWAYS_BLACK_RIGHT_POINTING_INDEX\nLngText.text"
+msgid "right4"
+msgstr "right4"
+
+msgctxt "emoji.ulf\nSIDEWAYS_BLACK_UP_POINTING_INDEX\nLngText.text"
+msgid "up4"
+msgstr "up4"
+
+msgctxt "emoji.ulf\nSIDEWAYS_WHITE_DOWN_POINTING_INDEX\nLngText.text"
+msgid "down3"
+msgstr "down3"
+
+msgctxt "emoji.ulf\nSIDEWAYS_WHITE_LEFT_POINTING_INDEX\nLngText.text"
+msgid "left6"
+msgstr "left6"
+
+msgctxt "emoji.ulf\nSIDEWAYS_WHITE_RIGHT_POINTING_INDEX\nLngText.text"
+msgid "right5"
+msgstr "right5"
+
+msgctxt "emoji.ulf\nSIDEWAYS_WHITE_UP_POINTING_INDEX\nLngText.text"
+msgid "up3"
+msgstr "up3"
+
+msgctxt "emoji.ulf\nSIGN_OF_THE_HORNS\nLngText.text"
+msgid "horns"
+msgstr "horns"
+
+msgctxt "emoji.ulf\nSILHOUETTE_OF_JAPAN\nLngText.text"
+msgid "Japan"
+msgstr "Japan"
+
+msgctxt "emoji.ulf\nSKIER\nLngText.text"
+msgid "skier"
+msgstr "skier"
+
+msgctxt "emoji.ulf\nSKI_AND_SKI_BOOT\nLngText.text"
+msgid "ski"
+msgstr "ski"
+
+msgctxt "emoji.ulf\nSKULL\nLngText.text"
+msgid "skull"
+msgstr "skull"
+
+msgctxt "emoji.ulf\nSLED\nLngText.text"
+msgid "sled"
+msgstr "sled"
+
+msgctxt "emoji.ulf\nSLEEPING_ACCOMMODATION\nLngText.text"
+msgid "sleep"
+msgstr "sleep"
+
+msgctxt "emoji.ulf\nSLEEPING_FACE\nLngText.text"
+msgid "sleeping"
+msgstr "sleeping"
+
+msgctxt "emoji.ulf\nSLEEPING_SYMBOL\nLngText.text"
+msgid "zzz"
+msgstr "zzz"
+
+msgctxt "emoji.ulf\nSLEEPY_FACE\nLngText.text"
+msgid "sleepy"
+msgstr "sleepy"
+
+msgctxt "emoji.ulf\nSLEUTH_OR_SPY\nLngText.text"
+msgid "detective"
+msgstr "detective"
+
+msgctxt "emoji.ulf\nSLICE_OF_PIZZA\nLngText.text"
+msgid "pizza"
+msgstr "pizza"
+
+msgctxt "emoji.ulf\nSLIGHTLY_FROWNING_FACE\nLngText.text"
+msgid "frowning2"
+msgstr "frowning2"
+
+msgctxt "emoji.ulf\nSLIGHTLY_SMILING_FACE\nLngText.text"
+msgid "smiling3"
+msgstr "smiling3"
+
+msgctxt "emoji.ulf\nSLOT_MACHINE\nLngText.text"
+msgid "slot machine"
+msgstr "slot machine"
+
+msgctxt "emoji.ulf\nSMALL_AIRPLANE\nLngText.text"
+msgid "airplane2"
+msgstr "airplane2"
+
+msgctxt "emoji.ulf\nSMILING_CAT_FACE_WITH_HEART-SHAPED_EYES\nLngText.text"
+msgid "heart eyes cat"
+msgstr "heart eyes cat"
+
+msgctxt "emoji.ulf\nSMILING_CAT_FACE_WITH_OPEN_MOUTH\nLngText.text"
+msgid "smiley cat"
+msgstr "smiley cat"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_HALO\nLngText.text"
+msgid "innocent"
+msgstr "innocent"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_HEART-SHAPED_EYES\nLngText.text"
+msgid "heart eyes"
+msgstr "heart eyes"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_HORNS\nLngText.text"
+msgid "smiling imp"
+msgstr "smiling imp"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_OPEN_MOUTH\nLngText.text"
+msgid "smiley"
+msgstr "smiley"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_OPEN_MOUTH_AND_COLD_SWEAT\nLngText.text"
+msgid "sweat smile"
+msgstr "sweat smile"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_OPEN_MOUTH_AND_SMILING_EYES\nLngText.text"
+msgid "smile"
+msgstr "smile"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_OPEN_MOUTH_AND_TIGHTLY-CLOSED_EYES\nLngText.text"
+msgid "laugh"
+msgstr "laugh"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_SMILING_EYES\nLngText.text"
+msgid "blush"
+msgstr "blush"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_SMILING_EYES_AND_HAND_COVERING_MOUTH\nLngText.text"
+msgid "smiling4"
+msgstr "smiling4"
+
+msgctxt "emoji.ulf\nSMILING_FACE_WITH_SUNGLASSES\nLngText.text"
+msgid "sunglasses2"
+msgstr "sunglasses2"
+
+msgctxt "emoji.ulf\nSMIRKING_FACE\nLngText.text"
+msgid "smirk"
+msgstr "smirk"
+
+msgctxt "emoji.ulf\nSMOKING_SYMBOL\nLngText.text"
+msgid "smoking"
+msgstr "smoking"
+
+msgctxt "emoji.ulf\nSNAIL\nLngText.text"
+msgid "snail"
+msgstr "snail"
+
+msgctxt "emoji.ulf\nSNAKE\nLngText.text"
+msgid "snake"
+msgstr "snake"
+
+msgctxt "emoji.ulf\nSNEEZING_FACE\nLngText.text"
+msgid "sneeze"
+msgstr "sneeze"
+
+msgctxt "emoji.ulf\nSNOWBOARDER\nLngText.text"
+msgid "snowboarder"
+msgstr "snowboarder"
+
+msgctxt "emoji.ulf\nSNOWFLAKE\nLngText.text"
+msgid "snowflake"
+msgstr "snowflake"
+
+msgctxt "emoji.ulf\nSNOWMAN_WITHOUT_SNOW\nLngText.text"
+msgid "snowman2"
+msgstr "snowman2"
+
+msgctxt "emoji.ulf\nSNOW_CAPPED_MOUNTAIN\nLngText.text"
+msgid "mountain2"
+msgstr "mountain2"
+
+msgctxt "emoji.ulf\nSOCCER_BALL\nLngText.text"
+msgid "soccer"
+msgstr "soccer"
+
+msgctxt "emoji.ulf\nSOCKS\nLngText.text"
+msgid "socks"
+msgstr "socks"
+
+msgctxt "emoji.ulf\nSOFT_ICE_CREAM\nLngText.text"
+msgid "icecream"
+msgstr "icecream"
+
+msgctxt "emoji.ulf\nSOFT_SHELL_FLOPPY_DISK\nLngText.text"
+msgid "floppy2"
+msgstr "floppy2"
+
+msgctxt "emoji.ulf\nSPAGHETTI\nLngText.text"
+msgid "spaghetti"
+msgstr "spaghetti"
+
+msgctxt "emoji.ulf\nSPARKLE\nLngText.text"
+msgid "sparkle"
+msgstr "sparkle"
+
+msgctxt "emoji.ulf\nSPARKLES\nLngText.text"
+msgid "sparkles"
+msgstr "sparkles"
+
+msgctxt "emoji.ulf\nSPARKLING_HEART\nLngText.text"
+msgid "sparkling heart"
+msgstr "sparkling heart"
+
+msgctxt "emoji.ulf\nSPEAK-NO-EVIL_MONKEY\nLngText.text"
+msgid "speak no evil"
+msgstr "speak no evil"
+
+msgctxt "emoji.ulf\nSPEAKER\nLngText.text"
+msgid "speaker"
+msgstr "speaker"
+
+msgctxt "emoji.ulf\nSPEAKER_WITH_CANCELLATION_STROKE\nLngText.text"
+msgid "mute"
+msgstr "mute"
+
+msgctxt "emoji.ulf\nSPEAKER_WITH_ONE_SOUND_WAVE\nLngText.text"
+msgid "sound"
+msgstr "sound"
+
+msgctxt "emoji.ulf\nSPEAKER_WITH_THREE_SOUND_WAVES\nLngText.text"
+msgid "loud sound"
+msgstr "loud sound"
+
+msgctxt "emoji.ulf\nSPEAKING_HEAD_IN_SILHOUETTE\nLngText.text"
+msgid "head"
+msgstr "head"
+
+msgctxt "emoji.ulf\nSPEECH_BALLOON\nLngText.text"
+msgid "speech balloon"
+msgstr "speech balloon"
+
+msgctxt "emoji.ulf\nSPEEDBOAT\nLngText.text"
+msgid "speedboat"
+msgstr "speedboat"
+
+msgctxt "emoji.ulf\nSPIDER\nLngText.text"
+msgid "spider"
+msgstr "spider"
+
+msgctxt "emoji.ulf\nSPIDER_WEB\nLngText.text"
+msgid "web"
+msgstr "web"
+
+msgctxt "emoji.ulf\nSPIRAL_CALENDAR_PAD\nLngText.text"
+msgid "calendar3"
+msgstr "calendar3"
+
+msgctxt "emoji.ulf\nSPIRAL_NOTE_PAD\nLngText.text"
+msgid "notepad"
+msgstr "notepad"
+
+msgctxt "emoji.ulf\nSPIRAL_SHELL\nLngText.text"
+msgid "shell"
+msgstr "shell"
+
+msgctxt "emoji.ulf\nSPLASHING_SWEAT_SYMBOL\nLngText.text"
+msgid "sweat drops"
+msgstr "sweat drops"
+
+msgctxt "emoji.ulf\nSPOON\nLngText.text"
+msgid "spoon"
+msgstr "spoon"
+
+msgctxt "emoji.ulf\nSPORTS_MEDAL\nLngText.text"
+msgid "medal"
+msgstr "medal"
+
+msgctxt "emoji.ulf\nSPOUTING_WHALE\nLngText.text"
+msgid "whale"
+msgstr "whale"
+
+msgctxt "emoji.ulf\nSQUID\nLngText.text"
+msgid "squid"
+msgstr "squid"
+
+msgctxt "emoji.ulf\nSTADIUM\nLngText.text"
+msgid "stadium"
+msgstr "stadium"
+
+msgctxt "emoji.ulf\nSTAFF_OF_AESCULAPIUS\nLngText.text"
+msgid "medical"
+msgstr "medical"
+
+msgctxt "emoji.ulf\nSTAFF_OF_HERMES\nLngText.text"
+msgid "staff"
+msgstr "staff"
+
+msgctxt "emoji.ulf\nSTAMPED_ENVELOPE\nLngText.text"
+msgid "envelope2"
+msgstr "envelope2"
+
+msgctxt "emoji.ulf\nSTAR_OF_DAVID\nLngText.text"
+msgid "star of David"
+msgstr "star of David"
+
+msgctxt "emoji.ulf\nSTATION\nLngText.text"
+msgid "station"
+msgstr "station"
+
+msgctxt "emoji.ulf\nSTATUE_OF_LIBERTY\nLngText.text"
+msgid "liberty"
+msgstr "liberty"
+
+msgctxt "emoji.ulf\nSTEAMING_BOWL\nLngText.text"
+msgid "ramen"
+msgstr "ramen"
+
+msgctxt "emoji.ulf\nSTEAM_LOCOMOTIVE\nLngText.text"
+msgid "locomotive"
+msgstr "locomotive"
+
+msgctxt "emoji.ulf\nSTOCK_CHART\nLngText.text"
+msgid "chart5"
+msgstr "chart5"
+
+msgctxt "emoji.ulf\nSTRAWBERRY\nLngText.text"
+msgid "strawberry"
+msgstr "strawberry"
+
+msgctxt "emoji.ulf\nSTUDIO_MICROPHONE\nLngText.text"
+msgid "microphone2"
+msgstr "microphone2"
+
+msgctxt "emoji.ulf\nSTUFFED_FLATBREAD\nLngText.text"
+msgid "flatbread"
+msgstr "flatbread"
+
+msgctxt "emoji.ulf\nSUNFLOWER\nLngText.text"
+msgid "sunflower"
+msgstr "sunflower"
+
+msgctxt "emoji.ulf\nSUNRISE\nLngText.text"
+msgid "sunrise"
+msgstr "sunrise"
+
+msgctxt "emoji.ulf\nSUNRISE_OVER_MOUNTAINS\nLngText.text"
+msgid "sunrise2"
+msgstr "sunrise2"
+
+msgctxt "emoji.ulf\nSUNSET_OVER_BUILDINGS\nLngText.text"
+msgid "sunrise3"
+msgstr "sunrise3"
+
+msgctxt "emoji.ulf\nSUN_BEHIND_CLOUD\nLngText.text"
+msgid "cloud2"
+msgstr "cloud2"
+
+msgctxt "emoji.ulf\nSUN_WITH_FACE\nLngText.text"
+msgid "sun"
+msgstr "sun"
+
+msgctxt "emoji.ulf\nSURFER\nLngText.text"
+msgid "surfer"
+msgstr "surfer"
+
+msgctxt "emoji.ulf\nSUSHI\nLngText.text"
+msgid "sushi"
+msgstr "sushi"
+
+msgctxt "emoji.ulf\nSUSPENSION_RAILWAY\nLngText.text"
+msgid "suspension railway"
+msgstr "suspension railway"
+
+msgctxt "emoji.ulf\nSWIMMER\nLngText.text"
+msgid "swimmer"
+msgstr "swimmer"
+
+msgctxt "emoji.ulf\nSYMBOL_FOR_MARKS_CHAPTER\nLngText.text"
+msgid "marks chapter"
+msgstr "marks chapter"
+
+msgctxt "emoji.ulf\nSYNAGOGUE\nLngText.text"
+msgid "synagogue"
+msgstr "synagogue"
+
+msgctxt "emoji.ulf\nSYRINGE\nLngText.text"
+msgid "syringe"
+msgstr "syringe"
+
+msgctxt "emoji.ulf\nT-REX\nLngText.text"
+msgid "dinosaur2"
+msgstr "dinosaur2"
+
+msgctxt "emoji.ulf\nT-SHIRT\nLngText.text"
+msgid "shirt"
+msgstr "shirt"
+
+msgctxt "emoji.ulf\nTABLE_TENNIS_PADDLE_AND_BALL\nLngText.text"
+msgid "ping pong"
+msgstr "ping pong"
+
+msgctxt "emoji.ulf\nTACO\nLngText.text"
+msgid "taco"
+msgstr "taco"
+
+msgctxt "emoji.ulf\nTAKEOUT_BOX\nLngText.text"
+msgid "takeout"
+msgstr "takeout"
+
+msgctxt "emoji.ulf\nTANABATA_TREE\nLngText.text"
+msgid "tanabata tree"
+msgstr "tanabata tree"
+
+msgctxt "emoji.ulf\nTANGERINE\nLngText.text"
+msgid "tangerine"
+msgstr "tangerine"
+
+msgctxt "emoji.ulf\nTAPE_CARTRIDGE\nLngText.text"
+msgid "cartridge"
+msgstr "cartridge"
+
+msgctxt "emoji.ulf\nTAXI\nLngText.text"
+msgid "taxi"
+msgstr "taxi"
+
+msgctxt "emoji.ulf\nTEACUP_WITHOUT_HANDLE\nLngText.text"
+msgid "tea"
+msgstr "tea"
+
+msgctxt "emoji.ulf\nTEAR-OFF_CALENDAR\nLngText.text"
+msgid "calendar2"
+msgstr "calendar2"
+
+msgctxt "emoji.ulf\nTELEPHONE_LOCATION\nLngText.text"
+msgid "telephone"
+msgstr "telephone"
+
+msgctxt "emoji.ulf\nTELEPHONE_ON_TOP_OF_MODEM\nLngText.text"
+msgid "modem"
+msgstr "modem"
+
+msgctxt "emoji.ulf\nTELEPHONE_RECEIVER\nLngText.text"
+msgid "receiver"
+msgstr "receiver"
+
+msgctxt "emoji.ulf\nTELEPHONE_RECEIVER_WITH_PAGE\nLngText.text"
+msgid "receiver4"
+msgstr "receiver4"
+
+msgctxt "emoji.ulf\nTELESCOPE\nLngText.text"
+msgid "telescope"
+msgstr "telescope"
+
+msgctxt "emoji.ulf\nTELEVISION\nLngText.text"
+msgid "tv"
+msgstr "tv"
+
+msgctxt "emoji.ulf\nTENNIS_RACQUET_AND_BALL\nLngText.text"
+msgid "tennis"
+msgstr "tennis"
+
+msgctxt "emoji.ulf\nTENT\nLngText.text"
+msgid "tent"
+msgstr "tent"
+
+msgctxt "emoji.ulf\nTHERMOMETER\nLngText.text"
+msgid "thermometer"
+msgstr "thermometer"
+
+msgctxt "emoji.ulf\nTHINKING_FACE\nLngText.text"
+msgid "thinking"
+msgstr "thinking"
+
+msgctxt "emoji.ulf\nTHOUGHT_BALLOON\nLngText.text"
+msgid "thought balloon"
+msgstr "thought balloon"
+
+msgctxt "emoji.ulf\nTHREE_BUTTON_MOUSE\nLngText.text"
+msgid "mouse3"
+msgstr "mouse3"
+
+msgctxt "emoji.ulf\nTHREE_NETWORKED_COMPUTERS\nLngText.text"
+msgid "network"
+msgstr "network"
+
+msgctxt "emoji.ulf\nTHREE_RAYS_ABOVE\nLngText.text"
+msgid "rays3"
+msgstr "rays3"
+
+msgctxt "emoji.ulf\nTHREE_RAYS_BELOW\nLngText.text"
+msgid "rays2"
+msgstr "rays2"
+
+msgctxt "emoji.ulf\nTHREE_RAYS_LEFT\nLngText.text"
+msgid "rays"
+msgstr "rays"
+
+msgctxt "emoji.ulf\nTHREE_RAYS_RIGHT\nLngText.text"
+msgid "rays4"
+msgstr "rays4"
+
+msgctxt "emoji.ulf\nTHREE_SPEECH_BUBBLES\nLngText.text"
+msgid "bubble3"
+msgstr "bubble3"
+
+msgctxt "emoji.ulf\nTHUMBS_DOWN_SIGN\nLngText.text"
+msgid "no"
+msgstr "no"
+
+msgctxt "emoji.ulf\nTHUNDER_CLOUD_AND_RAIN\nLngText.text"
+msgid "cloud3"
+msgstr "cloud3"
+
+msgctxt "emoji.ulf\nTICKET\nLngText.text"
+msgid "ticket"
+msgstr "ticket"
+
+msgctxt "emoji.ulf\nTIGER\nLngText.text"
+msgid "tiger"
+msgstr "tiger"
+
+msgctxt "emoji.ulf\nTIGER_FACE\nLngText.text"
+msgid "tiger2"
+msgstr "tiger2"
+
+msgctxt "emoji.ulf\nTIRED_FACE\nLngText.text"
+msgid "tired face"
+msgstr "tired face"
+
+msgctxt "emoji.ulf\nTOILET\nLngText.text"
+msgid "toilet"
+msgstr "toilet"
+
+msgctxt "emoji.ulf\nTOKYO_TOWER\nLngText.text"
+msgid "tower"
+msgstr "tower"
+
+msgctxt "emoji.ulf\nTOMATO\nLngText.text"
+msgid "tomato"
+msgstr "tomato"
+
+msgctxt "emoji.ulf\nTONGUE\nLngText.text"
+msgid "tongue"
+msgstr "tongue"
+
+msgctxt "emoji.ulf\nTOP_HAT\nLngText.text"
+msgid "top hat"
+msgstr "top hat"
+
+msgctxt "emoji.ulf\nTRACKBALL\nLngText.text"
+msgid "trackball"
+msgstr "trackball"
+
+msgctxt "emoji.ulf\nTRACTOR\nLngText.text"
+msgid "tractor"
+msgstr "tractor"
+
+msgctxt "emoji.ulf\nTRAIN\nLngText.text"
+msgid "train"
+msgstr "train"
+
+msgctxt "emoji.ulf\nTRAM\nLngText.text"
+msgid "tram"
+msgstr "tram"
+
+msgctxt "emoji.ulf\nTRAM_CAR\nLngText.text"
+msgid "tram2"
+msgstr "tram2"
+
+msgctxt "emoji.ulf\nTRIANGLE_WITH_ROUNDED_CORNERS\nLngText.text"
+msgid "triangle3"
+msgstr "triangle3"
+
+msgctxt "emoji.ulf\nTRIANGULAR_FLAG_ON_POST\nLngText.text"
+msgid "triangular flag"
+msgstr "triangular flag"
+
+msgctxt "emoji.ulf\nTRIANGULAR_RULER\nLngText.text"
+msgid "ruler2"
+msgstr "ruler2"
+
+msgctxt "emoji.ulf\nTRIDENT_EMBLEM\nLngText.text"
+msgid "trident"
+msgstr "trident"
+
+msgctxt "emoji.ulf\nTROLLEYBUS\nLngText.text"
+msgid "trolleybus"
+msgstr "trolleybus"
+
+msgctxt "emoji.ulf\nTROPHY\nLngText.text"
+msgid "trophy"
+msgstr "trophy"
+
+msgctxt "emoji.ulf\nTROPICAL_DRINK\nLngText.text"
+msgid "drink2"
+msgstr "drink2"
+
+msgctxt "emoji.ulf\nTROPICAL_FISH\nLngText.text"
+msgid "fish2"
+msgstr "fish2"
+
+msgctxt "emoji.ulf\nTRUMPET\nLngText.text"
+msgid "trumpet"
+msgstr "trumpet"
+
+msgctxt "emoji.ulf\nTULIP\nLngText.text"
+msgid "tulip"
+msgstr "tulip"
+
+msgctxt "emoji.ulf\nTUMBLER_GLASS\nLngText.text"
+msgid "glass3"
+msgstr "glass3"
+
+msgctxt "emoji.ulf\nTURKEY\nLngText.text"
+msgid "turkey"
+msgstr "turkey"
+
+msgctxt "emoji.ulf\nTURNED_OK_HAND_SIGN\nLngText.text"
+msgid "ok2"
+msgstr "ok2"
+
+msgctxt "emoji.ulf\nTURTLE\nLngText.text"
+msgid "turtle"
+msgstr "turtle"
+
+msgctxt "emoji.ulf\nTWO_BUTTON_MOUSE\nLngText.text"
+msgid "mouse4"
+msgstr "mouse4"
+
+msgctxt "emoji.ulf\nTWO_HEARTS\nLngText.text"
+msgid "two hearts"
+msgstr "two hearts"
+
+msgctxt "emoji.ulf\nTWO_MEN_HOLDING_HANDS\nLngText.text"
+msgid "couple2"
+msgstr "couple2"
+
+msgctxt "emoji.ulf\nTWO_SPEECH_BUBBLES\nLngText.text"
+msgid "bubble2"
+msgstr "bubble2"
+
+msgctxt "emoji.ulf\nTWO_WOMEN_HOLDING_HANDS\nLngText.text"
+msgid "couple3"
+msgstr "couple3"
+
+msgctxt "emoji.ulf\nUMBRELLA_ON_GROUND\nLngText.text"
+msgid "umbrella3"
+msgstr "umbrella3"
+
+msgctxt "emoji.ulf\nUNAMUSED_FACE\nLngText.text"
+msgid "unamused"
+msgstr "unamused"
+
+msgctxt "emoji.ulf\nUNICORN_FACE\nLngText.text"
+msgid "unicorn"
+msgstr "unicorn"
+
+msgctxt "emoji.ulf\nUNIVERSAL_RECYCLING_SYMBOL\nLngText.text"
+msgid "recycling"
+msgstr "recycling"
+
+msgctxt "emoji.ulf\nUP-POINTING_AIRPLANE\nLngText.text"
+msgid "airplane3"
+msgstr "airplane3"
+
+msgctxt "emoji.ulf\nUP-POINTING_MILITARY_AIRPLANE\nLngText.text"
+msgid "airplane5"
+msgstr "airplane5"
+
+msgctxt "emoji.ulf\nUP-POINTING_SMALL_AIRPLANE\nLngText.text"
+msgid "airplane4"
+msgstr "airplane4"
+
+msgctxt "emoji.ulf\nUPPER_BLADE_SCISSORS\nLngText.text"
+msgid "scissors3"
+msgstr "scissors3"
+
+msgctxt "emoji.ulf\nUPPER_RIGHT_PENCIL\nLngText.text"
+msgid "pencil3"
+msgstr "pencil3"
+
+msgctxt "emoji.ulf\nUPPER_RIGHT_SHADOWED_WHITE_CIRCLE\nLngText.text"
+msgid "circle4"
+msgstr "circle4"
+
+msgctxt "emoji.ulf\nUPSIDE-DOWN_FACE\nLngText.text"
+msgid "upside-down"
+msgstr "upside-down"
+
+msgctxt "emoji.ulf\nVAMPIRE\nLngText.text"
+msgid "vampire"
+msgstr "vampire"
+
+msgctxt "emoji.ulf\nVERTICAL_TRAFFIC_LIGHT\nLngText.text"
+msgid "traffic light2"
+msgstr "traffic light2"
+
+msgctxt "emoji.ulf\nVIBRATION_MODE\nLngText.text"
+msgid "vibration mode"
+msgstr "vibration mode"
+
+msgctxt "emoji.ulf\nVICTORY_HAND\nLngText.text"
+msgid "victory"
+msgstr "victory"
+
+msgctxt "emoji.ulf\nVIDEOCASSETTE\nLngText.text"
+msgid "vhs"
+msgstr "vhs"
+
+msgctxt "emoji.ulf\nVIDEO_CAMERA\nLngText.text"
+msgid "video camera"
+msgstr "video camera"
+
+msgctxt "emoji.ulf\nVIDEO_GAME\nLngText.text"
+msgid "video game"
+msgstr "video game"
+
+msgctxt "emoji.ulf\nVIOLIN\nLngText.text"
+msgid "violin"
+msgstr "violin"
+
+msgctxt "emoji.ulf\nVOLCANO\nLngText.text"
+msgid "volcano"
+msgstr "volcano"
+
+msgctxt "emoji.ulf\nVOLLEYBALL\nLngText.text"
+msgid "volleyball"
+msgstr "volleyball"
+
+msgctxt "emoji.ulf\nWANING_CRESCENT_MOON_SYMBOL\nLngText.text"
+msgid "waning crescent moon"
+msgstr "waning crescent moon"
+
+msgctxt "emoji.ulf\nWANING_GIBBOUS_MOON_SYMBOL\nLngText.text"
+msgid "waning gibbous moon"
+msgstr "waning gibbous moon"
+
+msgctxt "emoji.ulf\nWARNING_SIGN\nLngText.text"
+msgid "warning"
+msgstr "warning"
+
+msgctxt "emoji.ulf\nWASTEBASKET\nLngText.text"
+msgid "wastebasket"
+msgstr "wastebasket"
+
+msgctxt "emoji.ulf\nWATERMELON\nLngText.text"
+msgid "watermelon"
+msgstr "watermelon"
+
+msgctxt "emoji.ulf\nWATER_BUFFALO\nLngText.text"
+msgid "water buffalo"
+msgstr "water buffalo"
+
+msgctxt "emoji.ulf\nWATER_CLOSET\nLngText.text"
+msgid "toilet2"
+msgstr "toilet2"
+
+msgctxt "emoji.ulf\nWATER_WAVE\nLngText.text"
+msgid "ocean"
+msgstr "ocean"
+
+msgctxt "emoji.ulf\nWAVING_BLACK_FLAG\nLngText.text"
+msgid "flag"
+msgstr "flag"
+
+msgctxt "emoji.ulf\nWAVING_HAND_SIGN\nLngText.text"
+msgid "wave"
+msgstr "wave"
+
+msgctxt "emoji.ulf\nWAVING_WHITE_FLAG\nLngText.text"
+msgid "flag2"
+msgstr "flag2"
+
+msgctxt "emoji.ulf\nWAXING_CRESCENT_MOON_SYMBOL\nLngText.text"
+msgid "waxing crescent moon"
+msgstr "waxing crescent moon"
+
+msgctxt "emoji.ulf\nWAXING_GIBBOUS_MOON_SYMBOL\nLngText.text"
+msgid "waxing gibbous moon"
+msgstr "waxing gibbous moon"
+
+msgctxt "emoji.ulf\nWEARY_CAT_FACE\nLngText.text"
+msgid "scream cat"
+msgstr "scream cat"
+
+msgctxt "emoji.ulf\nWEARY_FACE\nLngText.text"
+msgid "weary"
+msgstr "weary"
+
+msgctxt "emoji.ulf\nWEDDING\nLngText.text"
+msgid "wedding"
+msgstr "wedding"
+
+msgctxt "emoji.ulf\nWEIGHT_LIFTER\nLngText.text"
+msgid "weight lifter"
+msgstr "weight lifter"
+
+msgctxt "emoji.ulf\nWHALE\nLngText.text"
+msgid "whale2"
+msgstr "whale2"
+
+msgctxt "emoji.ulf\nWHEELCHAIR_SYMBOL\nLngText.text"
+msgid "wheelchair"
+msgstr "wheelchair"
+
+msgctxt "emoji.ulf\nWHITE_CHESS_BISHOP\nLngText.text"
+msgid "white bishop"
+msgstr "white bishop"
+
+msgctxt "emoji.ulf\nWHITE_CHESS_KNIGHT\nLngText.text"
+msgid "white knight"
+msgstr "white knight"
+
+msgctxt "emoji.ulf\nWHITE_CHESS_PAWN\nLngText.text"
+msgid "white pawn"
+msgstr "white pawn"
+
+msgctxt "emoji.ulf\nWHITE_CLUB_SUIT\nLngText.text"
+msgid "clubs2"
+msgstr "clubs2"
+
+msgctxt "emoji.ulf\nWHITE_DIAMOND_SUIT\nLngText.text"
+msgid "diamonds2"
+msgstr "diamonds2"
+
+msgctxt "emoji.ulf\nWHITE_DOWN_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "down2"
+msgstr "down2"
+
+msgctxt "emoji.ulf\nWHITE_DOWN_POINTING_LEFT_HAND_INDEX\nLngText.text"
+msgid "down4"
+msgstr "down4"
+
+msgctxt "emoji.ulf\nWHITE_FLAG\nLngText.text"
+msgid "flag4"
+msgstr "flag4"
+
+msgctxt "emoji.ulf\nWHITE_FLOWER\nLngText.text"
+msgid "white flower"
+msgstr "white flower"
+
+msgctxt "emoji.ulf\nWHITE_HARD_SHELL_FLOPPY_DISK\nLngText.text"
+msgid "floppy3"
+msgstr "floppy3"
+
+msgctxt "emoji.ulf\nWHITE_HEART_SUIT\nLngText.text"
+msgid "hearts2"
+msgstr "hearts2"
+
+msgctxt "emoji.ulf\nWHITE_HEAVY_CHECK_MARK\nLngText.text"
+msgid "check mark3"
+msgstr "check mark3"
+
+msgctxt "emoji.ulf\nWHITE_HEXAGON\nLngText.text"
+msgid "hexagon"
+msgstr "hexagon"
+
+msgctxt "emoji.ulf\nWHITE_LARGE_SQUARE\nLngText.text"
+msgid "large square"
+msgstr "large square"
+
+msgctxt "emoji.ulf\nWHITE_LATIN_CROSS\nLngText.text"
+msgid "Latin cross2"
+msgstr "Latin cross2"
+
+msgctxt "emoji.ulf\nWHITE_LEFT_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "left2"
+msgstr "left2"
+
+msgctxt "emoji.ulf\nWHITE_MEDIUM_STAR\nLngText.text"
+msgid "medium star"
+msgstr "medium star"
+
+msgctxt "emoji.ulf\nWHITE_NIB\nLngText.text"
+msgid "nib"
+msgstr "nib"
+
+msgctxt "emoji.ulf\nWHITE_PENNANT\nLngText.text"
+msgid "pennant2"
+msgstr "pennant2"
+
+msgctxt "emoji.ulf\nWHITE_PENTAGON\nLngText.text"
+msgid "pentagon"
+msgstr "pentagon"
+
+msgctxt "emoji.ulf\nWHITE_RIGHT_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "right2"
+msgstr "right2"
+
+msgctxt "emoji.ulf\nWHITE_SCISSORS\nLngText.text"
+msgid "scissors2"
+msgstr "scissors2"
+
+msgctxt "emoji.ulf\nWHITE_SMALL_STAR\nLngText.text"
+msgid "small star"
+msgstr "small star"
+
+msgctxt "emoji.ulf\nWHITE_SPADE_SUIT\nLngText.text"
+msgid "spades2"
+msgstr "spades2"
+
+msgctxt "emoji.ulf\nWHITE_SUN\nLngText.text"
+msgid "sun2"
+msgstr "sun2"
+
+msgctxt "emoji.ulf\nWHITE_SUN_BEHIND_CLOUD\nLngText.text"
+msgid "cloudy2"
+msgstr "cloudy2"
+
+msgctxt "emoji.ulf\nWHITE_SUN_BEHIND_CLOUD_WITH_RAIN\nLngText.text"
+msgid "rainy"
+msgstr "rainy"
+
+msgctxt "emoji.ulf\nWHITE_SUN_WITH_SMALL_CLOUD\nLngText.text"
+msgid "cloudy"
+msgstr "cloudy"
+
+msgctxt "emoji.ulf\nWHITE_TOUCHTONE_TELEPHONE\nLngText.text"
+msgid "phone3"
+msgstr "phone3"
+
+msgctxt "emoji.ulf\nWHITE_UP_POINTING_BACKHAND_INDEX\nLngText.text"
+msgid "up2"
+msgstr "up2"
+
+msgctxt "emoji.ulf\nWHOLE_REST\nLngText.text"
+msgid "whole rest"
+msgstr "whole rest"
+
+msgctxt "emoji.ulf\nWILTED_FLOWER\nLngText.text"
+msgid "flower2"
+msgstr "flower2"
+
+msgctxt "emoji.ulf\nWIND_BLOWING_FACE\nLngText.text"
+msgid "wind"
+msgstr "wind"
+
+msgctxt "emoji.ulf\nWIND_CHIME\nLngText.text"
+msgid "wind chime"
+msgstr "wind chime"
+
+msgctxt "emoji.ulf\nWINE_GLASS\nLngText.text"
+msgid "glass"
+msgstr "glass"
+
+msgctxt "emoji.ulf\nWINKING_FACE\nLngText.text"
+msgid "wink"
+msgstr "wink"
+
+msgctxt "emoji.ulf\nWIRED_KEYBOARD\nLngText.text"
+msgid "keyboard2"
+msgstr "keyboard2"
+
+msgctxt "emoji.ulf\nWOLF_FACE\nLngText.text"
+msgid "wolf"
+msgstr "wolf"
+
+msgctxt "emoji.ulf\nWOMAN\nLngText.text"
+msgid "woman"
+msgstr "woman"
+
+msgctxt "emoji.ulf\nWOMANS_BOOTS\nLngText.text"
+msgid "boot"
+msgstr "boot"
+
+msgctxt "emoji.ulf\nWOMANS_CLOTHES\nLngText.text"
+msgid "clothes"
+msgstr "clothes"
+
+msgctxt "emoji.ulf\nWOMANS_HAT\nLngText.text"
+msgid "hat"
+msgstr "hat"
+
+msgctxt "emoji.ulf\nWOMANS_SANDAL\nLngText.text"
+msgid "sandal"
+msgstr "sandal"
+
+msgctxt "emoji.ulf\nWOMAN_WITH_BUNNY_EARS\nLngText.text"
+msgid "bunny ears"
+msgstr "bunny ears"
+
+msgctxt "emoji.ulf\nWOMENS_SYMBOL\nLngText.text"
+msgid "womens"
+msgstr "womens"
+
+msgctxt "emoji.ulf\nWORLD_MAP\nLngText.text"
+msgid "map"
+msgstr "map"
+
+msgctxt "emoji.ulf\nWORRIED_FACE\nLngText.text"
+msgid "worried"
+msgstr "worried"
+
+msgctxt "emoji.ulf\nWRAPPED_PRESENT\nLngText.text"
+msgid "gift"
+msgstr "gift"
+
+msgctxt "emoji.ulf\nWRENCH\nLngText.text"
+msgid "wrench"
+msgstr "wrench"
+
+msgctxt "emoji.ulf\nWRITING_HAND\nLngText.text"
+msgid "writing"
+msgstr "writing"
+
+msgctxt "emoji.ulf\nZEBRA\nLngText.text"
+msgid "zebra"
+msgstr "zebra"
+
+msgctxt "emoji.ulf\nZIPPER-MOUTH_FACE\nLngText.text"
+msgid "zipper"
+msgstr "zipper"
+
+msgctxt "emoji.ulf\nZOMBIE\nLngText.text"
+msgid "zombie"
+msgstr "zombie"
+

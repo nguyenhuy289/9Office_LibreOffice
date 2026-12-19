@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "addons.xcu\n.Addons.AddonUI.OfficeMenuBarMerging.org.openoffice.Office.addon.FrenchDictionarySwitcher.S1.MenuItems.M1\nTitle\nvalue.text"
+msgid "French spelling dictionaries…"
+msgstr "Từ điển chính tả tiếng Pháp…"
+

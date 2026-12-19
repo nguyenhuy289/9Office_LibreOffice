@@ -48,9 +48,21 @@ msgctxt "digitalsignaturesdialog|start_certmanager"
 msgid "GPG Certificate Manager"
 msgstr "Trình quản lý chứng nhận GPG"
 
+msgctxt "extended_tip|high"
+msgid "Only signed macros or macros from a trusted file location are allowed to run. Macros signed with untrusted certificates will require confirmation to run, when located in untrusted file locations. Trusted certificates and trusted file locations can be set on the Trusted Sources tab page."
+msgstr "Chỉ cho chạy vĩ lệnh đã ký hoặc vĩ lệnh từ vị trí tin cậy. Vĩ lệnh ký bằng chứng nhận không tin cậy sẽ cần xác nhận mới chạy được khi nằm ở vị trí không tin cậy. Có thể đặt chứng nhận và vị trí tin cậy ở thẻ Nguồn tin cậy."
+
 msgctxt "securitylevelpage|high"
 msgid "H_igh.\nOnly signed macros and macros from trusted file locations are executed.\nUnsigned macros are disabled."
 msgstr "Cao.\nChỉ chạy vĩ lệnh đã ký và vĩ lệnh từ vị trí tin cậy.\nVĩ lệnh chưa ký bị tắt."
+
+msgctxt "selectcertificatedialog|extended_tip|reloadcert"
+msgid "Reload the list of certificates."
+msgstr "Tải lại danh sách chứng nhận."
+
+msgctxt "selectcertificatedialog|extended_tip|searchbox"
+msgid "Search for certificate by issuer name or email."
+msgstr "Tìm chứng nhận theo tên đơn vị cấp hoặc email."
 
 msgctxt "selectcertificatedialog|reloadcert"
 msgid "Reload Certificates"

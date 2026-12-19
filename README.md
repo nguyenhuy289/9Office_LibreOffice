@@ -82,10 +82,10 @@ Lỗi đã bắt được nhờ chạy thử trên Windows thật: Git for Windo
 
 Giao diện tiếng Việt của LibreOffice 26.8 mới dịch khoảng **62%** (Writer ~38%), nên còn nhiều chữ tiếng Anh. Ở bước `brand`, 9Office tự bổ sung:
 
-1. Bản dịch tay trong `l10n/vi/` (cùng cấu trúc với `translations/source/vi/` của LibreOffice) — hiện có Start Center và các nhóm còn thiếu trên giao diện Tab.
+1. Bản dịch bổ sung trong `l10n/vi/` (cùng cấu trúc với `translations/source/vi/` của LibreOffice): ~11.700 chuỗi — menu, thanh tab, hộp thoại, thanh bên, chú giải mở rộng, bộ lọc/định dạng tập tin, trộn thư, cơ sở dữ liệu, công thức, bộ cài MSI.
 2. Dùng lại bản dịch có sẵn cho những câu giống hệt đã được dịch ở module khác (~3.450 chuỗi), giữ thống nhất thuật ngữ.
 
-Sau hai bước này giao diện đạt khoảng **70%** tiếng Việt; còn ~12.000 chuỗi (phần lớn là hộp thoại ít dùng) cần dịch tiếp.
+Sau hai bước này giao diện đạt **~99%** tiếng Việt (Writer, Calc, Impress, hộp thoại chung đều gần đủ). Phần cố ý giữ tiếng Anh: tên hàm Calc (giống Excel), từ khóa emoji của Tự sửa (`:apple:`…), lệnh LibreLogo và vài chuỗi chỉ có ký hiệu.
 
 **Dịch thêm sau khi đã build:** không cần build lại từ đầu. Kéo bản dịch mới về (`git pull`) rồi chạy:
 

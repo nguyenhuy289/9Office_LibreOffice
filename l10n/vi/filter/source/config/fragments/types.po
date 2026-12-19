@@ -1,0 +1,86 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "MS_Excel_2007_VBA_XML.xcu\nMS Excel 2007 VBA XML\nUIName\nvalue.text"
+msgid "Microsoft Excel 2007 VBA XML"
+msgstr "Microsoft Excel 2007 VBA XML"
+
+msgctxt "MS_Excel_2007_XML.xcu\nMS Excel 2007 XML\nUIName\nvalue.text"
+msgid "Excel 2007"
+msgstr "Excel 2007"
+
+msgctxt "MS_Excel_2007_XML_Template.xcu\nMS Excel 2007 XML Template\nUIName\nvalue.text"
+msgid "Excel 2007 Template"
+msgstr "Mẫu Excel 2007"
+
+msgctxt "MS_PowerPoint_2007_XML.xcu\nMS PowerPoint 2007 XML\nUIName\nvalue.text"
+msgid "PowerPoint 2007–365"
+msgstr "PowerPoint 2007–365"
+
+msgctxt "MS_PowerPoint_2007_XML_AutoPlay.xcu\nMS PowerPoint 2007 XML AutoPlay\nUIName\nvalue.text"
+msgid "PowerPoint 2007–365"
+msgstr "PowerPoint 2007–365"
+
+msgctxt "MS_PowerPoint_2007_XML_Template.xcu\nMS PowerPoint 2007 XML Template\nUIName\nvalue.text"
+msgid "PowerPoint 2007–365 Template"
+msgstr "Mẫu PowerPoint 2007–365"
+
+msgctxt "MS_PowerPoint_2007_XML_VBA.xcu\nMS PowerPoint 2007 XML VBA\nUIName\nvalue.text"
+msgid "PowerPoint 2007–365 VBA"
+msgstr "PowerPoint 2007–365 VBA"
+
+msgctxt "StarBaseReport.xcu\nStarBaseReport\nUIName\nvalue.text"
+msgid "OpenDocument Database Report"
+msgstr "Báo cáo cơ sở dữ liệu OpenDocument"
+
+msgctxt "StarBaseReportChart.xcu\nStarBaseReportChart\nUIName\nvalue.text"
+msgid "StarOffice XML (Base) Report Chart 9"
+msgstr "Đồ thị báo cáo StarOffice XML (Base) 9"
+
+msgctxt "calc_Gnumeric.xcu\nGnumeric XML\nUIName\nvalue.text"
+msgid "Gnumeric Spreadsheet"
+msgstr "Bảng tính Gnumeric"
+
+msgctxt "calc_OOXML.xcu\nOffice Open XML Spreadsheet\nUIName\nvalue.text"
+msgid "Excel 2010–365 Spreadsheet"
+msgstr "Bảng tính Excel 2010–365"
+
+msgctxt "calc_OOXML_Template.xcu\nOffice Open XML Spreadsheet Template\nUIName\nvalue.text"
+msgid "Excel 2010–365 Spreadsheet Template"
+msgstr "Mẫu bảng tính Excel 2010–365"
+
+msgctxt "calc_OOXML_VBA.xcu\nOffice Open XML Spreadsheet VBA\nUIName\nvalue.text"
+msgid "Excel XML VBA"
+msgstr "Excel XML VBA"
+
+msgctxt "calc_Parquet.xcu\nApache Parquet\nUIName\nvalue.text"
+msgid "Apache Parquet"
+msgstr "Apache Parquet"
+
+msgctxt "impress_OOXML_Presentation_AutoPlay.xcu\nOffice Open XML Presentation AutoPlay\nUIName\nvalue.text"
+msgid "Office Open XML Presentation AutoPlay"
+msgstr "Trình chiếu Office Open XML tự chạy"
+
+msgctxt "writer_MS_Word_2003_XML.xcu\nwriter_MS_Word_2003_XML\nUIName\nvalue.text"
+msgid "Word 2003 XML"
+msgstr "Word 2003 XML"
+
+msgctxt "writer_MS_Word_2007_XML.xcu\nwriter_MS_Word_2007\nUIName\nvalue.text"
+msgid "Word 2007"
+msgstr "Word 2007"
+
+msgctxt "writer_MS_Word_2007_XML_Template.xcu\nwriter_MS_Word_2007_Template\nUIName\nvalue.text"
+msgid "Word 2007 Template"
+msgstr "Mẫu Word 2007"
+
+msgctxt "writer_MS_Word_2007_XML_VBA.xcu\nwriter_MS_Word_2007_VBA\nUIName\nvalue.text"
+msgid "Word 2007 VBA"
+msgstr "Word 2007 VBA"
+
+msgctxt "writerglobal8_template.xcu\nwriterglobal8_template\nUIName\nvalue.text"
+msgid "Writer 8 Master Document Template"
+msgstr "Mẫu tài liệu chủ Writer 8"
+

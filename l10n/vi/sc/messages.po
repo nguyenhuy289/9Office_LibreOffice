@@ -3,6 +3,7 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 msgctxt "SCSTR_ACTIVE"
 msgid "active"
@@ -1280,6 +1281,10 @@ msgctxt "advancedfilterdialog|unique"
 msgid "_No duplications"
 msgstr "_Không trùng lặp"
 
+msgctxt "aggregatefunctionentry|extended_tip|ed_columns"
+msgid "Column index in the database range."
+msgstr "Chỉ số cột trong phạm vi cơ sở dữ liệu."
+
 msgctxt "aggregatefunctionentry|max"
 msgid "Maximum Value"
 msgstr "Giá trị lớn nhất"
@@ -1299,6 +1304,10 @@ msgstr "Phân tích phương sai (ANOVA)"
 msgctxt "analysisofvariancedialog|alpha-label"
 msgid "Alpha:"
 msgstr "Alpha:"
+
+msgctxt "analysisofvariancedialog|extended_tip|AnalysisOfVarianceDialog"
+msgid "Produces the analysis of variance (ANOVA) of a given data set"
+msgstr "Phân tích phương sai (ANOVA) cho tập dữ liệu đã cho"
 
 msgctxt "analysisofvariancedialog|input-range-label"
 msgid "Input range:"
@@ -1327,6 +1336,18 @@ msgstr "Số hàng mỗi mẫu:"
 msgctxt "autoformattable|autofitcb"
 msgid "A_utoFit width and height"
 msgstr "Tự vừa chiều rộng và chiều cao"
+
+msgctxt "autoformattable|extended_tip|add"
+msgid "Allows you to add the current formatting of a range of at least 4 x 4 cells to the list of predefined AutoFormats."
+msgstr "Cho phép thêm định dạng hiện tại của một phạm vi ít nhất 4 x 4 ô vào danh sách mẫu tự định dạng định sẵn."
+
+msgctxt "autoformattable|extended_tip|preview"
+msgid "Displays a preview of the current selection."
+msgstr "Hiện bản xem trước của vùng chọn hiện tại."
+
+msgctxt "autoformattable|extended_tip|rename"
+msgid "Opens a dialog where you can change the name of the selected AutoFormat."
+msgstr "Mở hộp thoại đổi tên mẫu tự định dạng đã chọn."
 
 msgctxt "autosum|stdev"
 msgid "Stdev"
@@ -1364,6 +1385,10 @@ msgctxt "chisquaretestdialog|ChiSquareTestDialog"
 msgid "Chi Square Test"
 msgstr "Kiểm định khi bình phương"
 
+msgctxt "chisquaretestdialog|extended_tip|ChiSquareTestDialog"
+msgid "Calculates the Chi-square test of a data sample."
+msgstr "Tính kiểm định khi bình phương cho một mẫu dữ liệu."
+
 msgctxt "chisquaretestdialog|input-range-label"
 msgid "Input range:"
 msgstr "Phạm vi đầu vào:"
@@ -1387,6 +1412,30 @@ msgstr "Quản lý định dạng có điều kiện"
 msgctxt "condformatmanager|STR_HEADER_FIRST_CONDITION"
 msgid "First Condition"
 msgstr "Điều kiện thứ nhất"
+
+msgctxt "condformatmanager|extended_tip|CONTAINER"
+msgid "The Conditional Formats list displays the active conditional formatting rules set in the current spreadsheet."
+msgstr "Danh sách Định dạng có điều kiện hiện các quy tắc định dạng có điều kiện đang áp dụng trong bảng tính hiện tại."
+
+msgctxt "condformatmanager|extended_tip|CondFormatManager"
+msgid "This dialog allows you to see all the conditional formatting defined in the spreadsheet."
+msgstr "Hộp thoại này cho phép xem mọi định dạng có điều kiện đã định nghĩa trong bảng tính."
+
+msgctxt "condformatmanager|extended_tip|add"
+msgid "Here you can add, edit or remove one or several conditional formattings."
+msgstr "Tại đây bạn có thể thêm, sửa hoặc gỡ một hoặc nhiều định dạng có điều kiện."
+
+msgctxt "condformatmanager|extended_tip|edit"
+msgid "Here you can add, edit or remove one or several conditional formattings."
+msgstr "Tại đây bạn có thể thêm, sửa hoặc gỡ một hoặc nhiều định dạng có điều kiện."
+
+msgctxt "condformatmanager|extended_tip|remove"
+msgid "Here you can add, edit or remove one or several conditional formattings."
+msgstr "Tại đây bạn có thể thêm, sửa hoặc gỡ một hoặc nhiều định dạng có điều kiện."
+
+msgctxt "conditionaleasydialog|extended_tip|entryNumber2"
+msgid "Enter the second value of the range for comparison and formatting."
+msgstr "Nhập giá trị thứ hai của phạm vi để so sánh và định dạng."
 
 msgctxt "conditionaleasydialog|label"
 msgid "Apply cell style"
@@ -1632,6 +1681,26 @@ msgctxt "conditionalformatdialog|ConditionalFormatDialog"
 msgid "Conditional Formatting for"
 msgstr "Định dạng có điều kiện cho"
 
+msgctxt "conditionalformatdialog|extended_tip|ConditionalFormatDialog"
+msgid "Choose Conditional Formatting to define format styles depending on certain conditions."
+msgstr "Chọn Định dạng có điều kiện để định nghĩa kiểu định dạng tùy theo điều kiện."
+
+msgctxt "conditionalformatdialog|extended_tip|add"
+msgid "Here you can add, edit or remove one or several conditional formattings."
+msgstr "Tại đây bạn có thể thêm, sửa hoặc gỡ một hoặc nhiều định dạng có điều kiện."
+
+msgctxt "conditionalformatdialog|extended_tip|down"
+msgid "Decrease priority of the selected condition."
+msgstr "Giảm mức ưu tiên của điều kiện đã chọn."
+
+msgctxt "conditionalformatdialog|extended_tip|list"
+msgid "List of the conditions defined for the cell range in order of evaluation."
+msgstr "Danh sách điều kiện định nghĩa cho phạm vi ô theo thứ tự đánh giá."
+
+msgctxt "conditionalformatdialog|extended_tip|up"
+msgid "Increase priority of the selected condition."
+msgstr "Tăng mức ưu tiên của điều kiện đã chọn."
+
 msgctxt "conditionalformatdialog|ftassign"
 msgid "Range:"
 msgstr "Phạm vi:"
@@ -1643,6 +1712,18 @@ msgstr "Điều kiện"
 msgctxt "conditionaliconset|listbox"
 msgid "Percentile"
 msgstr "Phân vị"
+
+msgctxt "conditioneasydialog|extended_tip|entryNumber"
+msgid "Enter the first value of the range or text for comparison and formatting."
+msgstr "Nhập giá trị đầu của phạm vi hoặc văn bản để so sánh và định dạng."
+
+msgctxt "conditioneasydialog|extended_tip|entryRange"
+msgid "Range of cells for conditional formatting."
+msgstr "Phạm vi ô cho định dạng có điều kiện."
+
+msgctxt "conditioneasydialog|extended_tip|themeCombo"
+msgid "Cell style to apply when conditions are met."
+msgstr "Kiểu ô áp dụng khi thỏa điều kiện."
 
 msgctxt "conflictsdialog|ConflictsDialog"
 msgid "Resolve Conflicts"
@@ -1679,6 +1760,14 @@ msgstr "Nhãn cột"
 msgctxt "consolidatedialog|byrow"
 msgid "_Row labels"
 msgstr "_Nhãn hàng"
+
+msgctxt "consolidatedialog|extended_tip|eddataarea"
+msgid "Specifies the cell range that you want to consolidate with the cell ranges listed in the Consolidation ranges box. Select a cell range in a sheet, and then click Add. You can also select the name of a predefined cell from the Source data range list."
+msgstr "Chỉ định phạm vi ô muốn hợp nhất với các phạm vi ô liệt kê trong ô Phạm vi hợp nhất. Chọn phạm vi ô trên trang tính rồi bấm Thêm. Bạn cũng có thể chọn tên ô định sẵn trong danh sách Phạm vi dữ liệu nguồn."
+
+msgctxt "consolidatedialog|extended_tip|lbdataarea"
+msgid "Specifies the cell range that you want to consolidate with the cell ranges listed in the Consolidation ranges box. Select a cell range in a sheet, and then click Add. You can also select the name of a predefined cell from the Source data range list."
+msgstr "Chỉ định phạm vi ô muốn hợp nhất với các phạm vi ô liệt kê trong ô Phạm vi hợp nhất. Chọn phạm vi ô trên trang tính rồi bấm Thêm. Bạn cũng có thể chọn tên ô định sẵn trong danh sách Phạm vi dữ liệu nguồn."
 
 msgctxt "consolidatedialog|ftdataarea"
 msgid "_Source data ranges:"
@@ -1724,6 +1813,10 @@ msgctxt "correlationdialog|CorrelationDialog"
 msgid "Correlation"
 msgstr "Tương quan"
 
+msgctxt "correlationdialog|extended_tip|CorrelationDialog"
+msgid "Calculates the correlation of two sets of numeric data."
+msgstr "Tính tương quan của hai tập dữ liệu số."
+
 msgctxt "correlationdialog|input-range-label"
 msgid "Input range:"
 msgstr "Phạm vi đầu vào:"
@@ -1739,6 +1832,10 @@ msgstr "Kết quả tới:"
 msgctxt "covariancedialog|CovarianceDialog"
 msgid "Covariance"
 msgstr "Hiệp phương sai"
+
+msgctxt "covariancedialog|extended_tip|CovarianceDialog"
+msgid "Calculates the covariance of two sets of numeric data."
+msgstr "Tính hiệp phương sai của hai tập dữ liệu số."
 
 msgctxt "covariancedialog|input-range-label"
 msgid "Input range:"
@@ -1771,6 +1868,34 @@ msgstr "_Người dùng"
 msgctxt "databaroptions|DataBarOptions"
 msgid "Data Bar"
 msgstr "Thanh dữ liệu"
+
+msgctxt "databaroptions|extended_tip|axis_pos"
+msgid "Select the positions of vertical axis in the cell to start fill."
+msgstr "Chọn vị trí trục dọc trong ô để bắt đầu tô."
+
+msgctxt "databaroptions|extended_tip|fill_type"
+msgid "Select if the fill in color is solid or gradient."
+msgstr "Chọn màu tô đặc hay chuyển sắc."
+
+msgctxt "databaroptions|extended_tip|max"
+msgid "Select the way the maximum is set"
+msgstr "Chọn cách đặt giá trị lớn nhất"
+
+msgctxt "databaroptions|extended_tip|max_length"
+msgid "Set the maximum bar length in percentage with respect to the cell"
+msgstr "Đặt độ dài thanh tối đa theo phần trăm so với ô"
+
+msgctxt "databaroptions|extended_tip|min"
+msgid "Select the way the minimum is set"
+msgstr "Chọn cách đặt giá trị nhỏ nhất"
+
+msgctxt "databaroptions|extended_tip|min_length"
+msgid "Set the minimum bar length in percentage with respect to the cell"
+msgstr "Đặt độ dài thanh tối thiểu theo phần trăm so với ô"
+
+msgctxt "databaroptions|extended_tip|positive_colour"
+msgid "Select the color for the positive values"
+msgstr "Chọn màu cho giá trị dương"
 
 msgctxt "databaroptions|label1"
 msgid "Entry Values"
@@ -1856,6 +1981,26 @@ msgctxt "datafielddialog|checkbutton1"
 msgid "Show it_ems without data"
 msgstr "_Hiện mục không có dữ liệu"
 
+msgctxt "datafielddialog|extended_tip|basefield"
+msgid "Select the field from which the respective value is taken as base for the calculation."
+msgstr "Chọn trường mà giá trị tương ứng được lấy làm gốc để tính."
+
+msgctxt "datafielddialog|extended_tip|baseitem"
+msgid "Select the item of the base field from which the respective value is taken as base for the calculation."
+msgstr "Chọn mục của trường gốc mà giá trị tương ứng được lấy làm gốc để tính."
+
+msgctxt "datafielddialog|extended_tip|checkbutton1"
+msgid "Includes empty columns and rows in the results table."
+msgstr "Đưa cả cột và hàng trống vào bảng kết quả."
+
+msgctxt "datafielddialog|extended_tip|functions"
+msgid "Click the type of subtotal that you want to calculate. This option is only available if the User-defined option is selected."
+msgstr "Bấm loại tổng phụ muốn tính. Tùy chọn này chỉ có khi chọn Do người dùng định nghĩa."
+
+msgctxt "datafielddialog|extended_tip|type"
+msgid "Select the type of calculating of the displayed value for the data field."
+msgstr "Chọn cách tính giá trị hiển thị cho trường dữ liệu."
+
 msgctxt "datafielddialog|label3"
 msgid "Displayed Value"
 msgstr "Giá trị hiển thị"
@@ -1895,6 +2040,54 @@ msgstr "Tùy chọn trường dữ liệu"
 msgctxt "datafieldoptionsdialog|emptyline"
 msgid "_Empty line after each item"
 msgstr "_Dòng trống sau mỗi mục"
+
+msgctxt "datafieldoptionsdialog|extended_tip|ascending"
+msgid "Sorts the values from the lowest value to the highest value. If the selected field is the field for which the dialog was opened, the items are sorted by name. If a data field was selected, the items are sorted by the resultant value of the selected data field."
+msgstr "Sắp xếp giá trị từ nhỏ nhất tới lớn nhất. Nếu trường đã chọn là trường mở hộp thoại này, các mục được sắp theo tên. Nếu chọn một trường dữ liệu, các mục được sắp theo giá trị kết quả của trường dữ liệu đó."
+
+msgctxt "datafieldoptionsdialog|extended_tip|descending"
+msgid "Sorts the values descending from the highest value to the lowest value. If the selected field is the field for which the dialog was opened, the items are sorted by name. If a data field was selected, the items are sorted by the resultant value of the selected data field."
+msgstr "Sắp xếp giá trị giảm dần từ lớn nhất tới nhỏ nhất. Nếu trường đã chọn là trường mở hộp thoại này, các mục được sắp theo tên. Nếu chọn một trường dữ liệu, các mục được sắp theo giá trị kết quả của trường dữ liệu đó."
+
+msgctxt "datafieldoptionsdialog|extended_tip|emptyline"
+msgid "Adds an empty row after the data for each item in the pivot table."
+msgstr "Thêm một hàng trống sau dữ liệu của mỗi mục trong bảng tổng hợp."
+
+msgctxt "datafieldoptionsdialog|extended_tip|from"
+msgid "Shows the top or bottom items in the specified sort order."
+msgstr "Hiện các mục trên cùng hoặc dưới cùng theo thứ tự sắp xếp chỉ định."
+
+msgctxt "datafieldoptionsdialog|extended_tip|hideitems"
+msgid "Select the items that you want to hide from the calculations."
+msgstr "Chọn các mục muốn ẩn khỏi phép tính."
+
+msgctxt "datafieldoptionsdialog|extended_tip|hierarchy"
+msgid "Select the hierarchy that you want to use. The pivot table must be based on an external source data that contains data hierarchies."
+msgstr "Chọn cấp bậc muốn dùng. Bảng tổng hợp phải dựa trên dữ liệu nguồn bên ngoài có cấp bậc dữ liệu."
+
+msgctxt "datafieldoptionsdialog|extended_tip|items"
+msgid "Enter the maximum number of items that you want to show automatically."
+msgstr "Nhập số mục tối đa muốn tự hiện."
+
+msgctxt "datafieldoptionsdialog|extended_tip|layout"
+msgid "Select the layout mode for the field in the list box."
+msgstr "Chọn chế độ bố cục cho trường trong danh sách."
+
+msgctxt "datafieldoptionsdialog|extended_tip|manual"
+msgid "Sorts values alphabetically."
+msgstr "Sắp xếp giá trị theo bảng chữ cái."
+
+msgctxt "datafieldoptionsdialog|extended_tip|show"
+msgid "Turns on the automatic show feature."
+msgstr "Bật tính năng tự hiện."
+
+msgctxt "datafieldoptionsdialog|extended_tip|sortby"
+msgid "Select the data field that you want to sort columns or rows by."
+msgstr "Chọn trường dữ liệu dùng để sắp xếp cột hoặc hàng."
+
+msgctxt "datafieldoptionsdialog|extended_tip|using"
+msgid "Select the data field that you want to sort the data by."
+msgstr "Chọn trường dữ liệu dùng để sắp xếp dữ liệu."
 
 msgctxt "datafieldoptionsdialog|hierarchyft"
 msgid "Hierarch_y:"
@@ -1948,6 +2141,10 @@ msgctxt "datafieldoptionsdialog|usingft"
 msgid "_Using field:"
 msgstr "_Dùng trường:"
 
+msgctxt "dataform|extended_tip|DataFormDialog"
+msgid "Data Entry Form is a tool to make table data entry easy in spreadsheets."
+msgstr "Biểu mẫu nhập dữ liệu là công cụ giúp nhập dữ liệu bảng trong bảng tính dễ dàng."
+
 msgctxt "dataproviderdlg/AddTransformation_tooltip"
 msgid "Add Transformations"
 msgstr "Thêm phép biến đổi"
@@ -1975,6 +2172,34 @@ msgstr "Phép biến đổi"
 msgctxt "dataproviderdlg|db_name"
 msgid "Database Range:"
 msgstr "Phạm vi cơ sở dữ liệu:"
+
+msgctxt "dataproviderdlg|extended_tip|add_transformation"
+msgid "Includes the selected transformation to the transformation set. Transformations are included at the bottom of the list."
+msgstr "Thêm phép biến đổi đã chọn vào tập phép biến đổi. Phép biến đổi được thêm vào cuối danh sách."
+
+msgctxt "dataproviderdlg|extended_tip|apply"
+msgid "Applies the transformations to the provided data and displays results in the Preview area for inspection."
+msgstr "Áp dụng các phép biến đổi cho dữ liệu đã cho và hiện kết quả ở vùng Xem trước để kiểm tra."
+
+msgctxt "dataproviderdlg|extended_tip|ed_id"
+msgid "The table identifier in the HTML source or the XPath in XML source."
+msgstr "Định danh bảng trong nguồn HTML hoặc XPath trong nguồn XML."
+
+msgctxt "dataproviderdlg|extended_tip|ed_url"
+msgid "The URL of the data provider.For local file, insert the file path and name. For web service, insert the URL."
+msgstr "URL của nguồn cung cấp dữ liệu. Với tập tin trên máy, nhập đường dẫn và tên tập tin. Với dịch vụ web, nhập URL."
+
+msgctxt "dataproviderdlg|extended_tip|provider_lst"
+msgid "The format of the data to be imported."
+msgstr "Định dạng của dữ liệu cần nhập."
+
+msgctxt "dataproviderdlg|extended_tip|select_dg_range"
+msgid "The database range to receive the data from the provider."
+msgstr "Phạm vi cơ sở dữ liệu nhận dữ liệu từ nguồn cung cấp."
+
+msgctxt "dataproviderdlg|extended_tip|transformation_box"
+msgid "Available transformations that can be applied to the provided data."
+msgstr "Các phép biến đổi có thể áp dụng cho dữ liệu đã cho."
 
 msgctxt "dataproviderdlg|transformation_list"
 msgid "Aggregate Functions"
@@ -2011,6 +2236,10 @@ msgstr "địa chỉ,giá trị"
 msgctxt "datastreams|datadown"
 msgid "Move existing data down"
 msgstr "Dời dữ liệu hiện có xuống"
+
+msgctxt "datastreams|extended_tip|DataStreamDialog"
+msgid "Live data stream for spreadsheets"
+msgstr "Luồng dữ liệu trực tiếp cho bảng tính"
 
 msgctxt "datastreams|label"
 msgid "Source Stream"
@@ -2056,6 +2285,26 @@ msgctxt "datastreams|valuesinline"
 msgid "value1,value2,...,valueN, and fill into range:"
 msgstr "giá_trị1,giá_trị2,...,giá_trịN, và điền vào phạm vi:"
 
+msgctxt "datbaroptions|extended_tip|axis_colour"
+msgid "Set the color of the vertical axis"
+msgstr "Đặt màu trục dọc"
+
+msgctxt "datbaroptions|extended_tip|max_value"
+msgid "Enter the value for the maximum"
+msgstr "Nhập giá trị lớn nhất"
+
+msgctxt "datbaroptions|extended_tip|min_value"
+msgid "Enter the value for the minimum"
+msgstr "Nhập giá trị nhỏ nhất"
+
+msgctxt "datbaroptions|extended_tip|negative_colour"
+msgid "Select the color for the negative values"
+msgstr "Chọn màu cho giá trị âm"
+
+msgctxt "datbaroptions|extended_tip|only_bar"
+msgid "Select to have only the bar visible and have value invisible"
+msgstr "Chọn để chỉ hiện thanh và ẩn giá trị"
+
 msgctxt "datetimetransformationentry/cols"
 msgid "Cols(; Separated)"
 msgstr "Cột (phân cách bằng ;)"
@@ -2083,6 +2332,10 @@ msgstr "Cuối quý"
 msgctxt "datetimetransformationentry|endofyear"
 msgid "End of Year"
 msgstr "Cuối năm"
+
+msgctxt "datetimetransformationentry|extended_tip|ed_columns"
+msgid "List of column indexes to apply the date transformation, separated by semicolons."
+msgstr "Danh sách chỉ số cột áp dụng phép biến đổi ngày, phân cách bằng dấu chấm phẩy."
 
 msgctxt "datetimetransformationentry|monthname"
 msgid "Month Name"
@@ -2128,9 +2381,61 @@ msgctxt "definedatabaserangedialog|Operations"
 msgid "Operations:"
 msgstr "Phép toán:"
 
+msgctxt "definedatabaserangedialog|extended_tip|ContainsColumnLabels"
+msgid "Selected cell ranges contain labels."
+msgstr "Phạm vi ô đã chọn có chứa nhãn."
+
+msgctxt "definedatabaserangedialog|extended_tip|ContainsTotalsRow"
+msgid "The database range has a row for totals."
+msgstr "Phạm vi cơ sở dữ liệu có hàng tổng."
+
+msgctxt "definedatabaserangedialog|extended_tip|entry-list"
+msgid "Available database ranges"
+msgstr "Phạm vi cơ sở dữ liệu có sẵn"
+
 msgctxt "definename|DefineNameDialog"
 msgid "Define Name"
 msgstr "Định nghĩa tên"
+
+msgctxt "definename|extended_tip|DefineNameDialog"
+msgid "Opens a dialog where you can specify a name for a selected area or a name for a formula expression."
+msgstr "Mở hộp thoại đặt tên cho vùng đã chọn hoặc cho biểu thức công thức."
+
+msgctxt "definename|extended_tip|add"
+msgid "Click the Add button to add a new defined name."
+msgstr "Bấm nút Thêm để thêm tên mới."
+
+msgctxt "definename|extended_tip|colheader"
+msgid "Defines the area as a repeating column."
+msgstr "Đặt vùng làm cột lặp lại."
+
+msgctxt "definename|extended_tip|edit"
+msgid "Enter the name of the area for which you want to define a reference or a formula expression. It must start with a letter (excluding c, C, r, or R followed by a number) or underscore. Only letters, numbers, and underscores are permitted."
+msgstr "Nhập tên vùng muốn định nghĩa tham chiếu hoặc biểu thức công thức. Tên phải bắt đầu bằng chữ cái (trừ c, C, r hoặc R theo sau là số) hoặc dấu gạch dưới. Chỉ được dùng chữ cái, số và dấu gạch dưới."
+
+msgctxt "definename|extended_tip|filter"
+msgid "Defines the selected area to be used in an advanced filter."
+msgstr "Đặt vùng đã chọn để dùng trong lọc nâng cao."
+
+msgctxt "definename|extended_tip|more"
+msgid "Allows you to specify the Area type (optional) for the reference."
+msgstr "Cho phép chỉ định loại vùng (tùy chọn) cho tham chiếu."
+
+msgctxt "definename|extended_tip|printarea"
+msgid "Defines the area as a print range."
+msgstr "Đặt vùng làm vùng in."
+
+msgctxt "definename|extended_tip|range"
+msgid "The reference of the selected area name is shown here as an absolute value."
+msgstr "Tham chiếu của tên vùng đã chọn hiện ở đây dạng giá trị tuyệt đối."
+
+msgctxt "definename|extended_tip|rowheader"
+msgid "Defines the area as a repeating row."
+msgstr "Đặt vùng làm hàng lặp lại."
+
+msgctxt "definename|extended_tip|scope"
+msgid "Select the scope of the named range or named formula. Document (Global) means the name is valid for the whole document."
+msgstr "Chọn phạm vi áp dụng của phạm vi có tên hoặc công thức có tên. Tài liệu (toàn cục) nghĩa là tên có hiệu lực cho cả tài liệu."
 
 msgctxt "definename|label"
 msgid "Define the name and range or formula expression."
@@ -2156,9 +2461,29 @@ msgctxt "definetablerangedialog|containscolumnlabels"
 msgid "Co_ntains column labels"
 msgstr "_Có nhãn cột"
 
+msgctxt "definetablerangedialog|extended_tip|ContainsColumnLabels"
+msgid "Selected cell ranges contain labels."
+msgstr "Phạm vi ô đã chọn có chứa nhãn."
+
 msgctxt "deletecolumnentry/cols"
 msgid "Cols(; Separated)"
 msgstr "Cột (phân cách bằng ;)"
+
+msgctxt "deletecolumnentry|extended_tip|ed_columns"
+msgid "List of column indexes to delete, separated by semicolons."
+msgstr "Danh sách chỉ số cột cần xóa, phân cách bằng dấu chấm phẩy."
+
+msgctxt "deletecolumnentry|extended_tip|ed_delete"
+msgid "Removes this entry from the transformation list."
+msgstr "Gỡ mục này khỏi danh sách phép biến đổi."
+
+msgctxt "deleterowentry| extended_tip|ed_columns"
+msgid "Column index in the database range."
+msgstr "Chỉ số cột trong phạm vi cơ sở dữ liệu."
+
+msgctxt "deleterowentry|extended_tip|ed_find"
+msgid "The value to look for in the database."
+msgstr "Giá trị cần tìm trong cơ sở dữ liệu."
 
 msgctxt "deleterow|column"
 msgid "Column index"
@@ -2171,6 +2496,10 @@ msgstr "Giá trị tra cứu"
 msgctxt "descriptivestatisticsdialog|DescriptiveStatisticsDialog"
 msgid "Descriptive Statistics"
 msgstr "Thống kê mô tả"
+
+msgctxt "descriptivestatisticsdialog|extended_tip|DescriptiveStatisticsDialog"
+msgid "Fill a table in the spreadsheet with the main statistical properties of the data set."
+msgstr "Điền vào một bảng trong bảng tính các đặc trưng thống kê chính của tập dữ liệu."
 
 msgctxt "descriptivestatisticsdialog|input-range-label"
 msgid "Input range:"
@@ -2188,9 +2517,25 @@ msgctxt "doubledialog|DoubleDialog"
 msgid "Edit Setting"
 msgstr "Sửa thiết lập"
 
+msgctxt "doubledialog|extended_tip|DoubleDialog"
+msgid "Enter or change the value of the selected setting."
+msgstr "Nhập hoặc đổi giá trị của thiết lập đã chọn."
+
 msgctxt "drawtemplatedialog|DrawTemplateDialog"
 msgid "Drawing Style"
 msgstr "Kiểu vẽ"
+
+msgctxt "dropmenu|extended_tip|copy"
+msgid "Generates a copy when you drag-and-drop an object from the Navigator into a document."
+msgstr "Tạo bản sao khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
+
+msgctxt "dropmenu|extended_tip|hyperlink"
+msgid "Inserts a hyperlink when you drag-and-drop an object from the Navigator into a document."
+msgstr "Chèn siêu liên kết khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
+
+msgctxt "dropmenu|extended_tip|link"
+msgid "Creates a link when you drag-and-drop an object from the Navigator into a document."
+msgstr "Tạo liên kết khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
 
 msgctxt "duplicaterecordsdialog|action"
 msgid "Action:"
@@ -2252,6 +2597,10 @@ msgctxt "erroralerttabpage|errormsg_label"
 msgid "_Error message:"
 msgstr "_Thông báo lỗi:"
 
+msgctxt "erroralerttabpage|extended_tip|tsbshow"
+msgid "Displays the error message that you enter in the Contents area when invalid data is entered in a cell."
+msgstr "Hiện thông báo lỗi bạn nhập ở vùng Nội dung khi ô bị nhập dữ liệu không hợp lệ."
+
 msgctxt "erroralerttabpage|tsbshow"
 msgid "Handle invalid values"
 msgstr "Xử lý giá trị không hợp lệ"
@@ -2259,6 +2608,10 @@ msgstr "Xử lý giá trị không hợp lệ"
 msgctxt "exponentialsmoothingdialog|ExponentialSmoothingDialog"
 msgid "Exponential Smoothing"
 msgstr "Làm trơn hàm mũ"
+
+msgctxt "exponentialsmoothingdialog|extended_tip|ExponentialSmoothingDialog"
+msgid "Results in a smoothed data series"
+msgstr "Cho ra chuỗi dữ liệu đã làm trơn"
 
 msgctxt "exponentialsmoothingdialog|input-range-label"
 msgid "Input range:"
@@ -2275,6 +2628,258 @@ msgstr "Kết quả tới:"
 msgctxt "exponentialsmoothingdialog|smoothing-factor-label"
 msgid "Smoothing factor:"
 msgstr "Hệ số làm trơn:"
+
+msgctxt "extended_tip|Char_ts:"
+msgid "Defines if charts in your document are shown or hidden."
+msgstr "Xác định hiện hay ẩn đồ thị trong tài liệu."
+
+msgctxt "extended_tip|FormulaCalculationOptions"
+msgid "Sets the rules for conversion from strings values to numeric values, string values to cell references, and strings values to date and time values. This affects built-in functions such as INDIRECT that takes a reference as a string value or date and time functions that takes arguments as string values in local or ISO 8601 formats."
+msgstr "Đặt quy tắc chuyển giá trị chuỗi thành giá trị số, chuỗi thành tham chiếu ô, và chuỗi thành giá trị ngày giờ. Ảnh hưởng tới các hàm có sẵn như INDIRECT nhận tham chiếu dạng chuỗi, hoặc hàm ngày giờ nhận đối số dạng chuỗi theo định dạng địa phương hoặc ISO 8601."
+
+msgctxt "extended_tip|Ob_jects/Images:"
+msgid "Defines if objects and graphics are shown or hidden."
+msgstr "Xác định hiện hay ẩn đối tượng và ảnh."
+
+msgctxt "extended_tip|OptChangesPage"
+msgid "The Changes dialog specifies various options for highlighting recorded changes in documents."
+msgstr "Hộp thoại Thay đổi đặt các tùy chọn tô sáng thay đổi đã ghi trong tài liệu."
+
+msgctxt "extended_tip|OptCompatibilityPage"
+msgid "Defines compatibility options for Calc."
+msgstr "Định nghĩa tùy chọn tương thích cho Calc."
+
+msgctxt "extended_tip|OptDefaultPage"
+msgid "Defines default settings for new spreadsheet documents."
+msgstr "Định nghĩa thiết lập mặc định cho tài liệu bảng tính mới."
+
+msgctxt "extended_tip|OptFormula"
+msgid "Defines formula syntax options and loading options for Calc."
+msgstr "Định nghĩa tùy chọn cú pháp công thức và tùy chọn tải cho Calc."
+
+msgctxt "extended_tip|OptSortLists"
+msgid "All user-defined lists are displayed in the Sort Lists dialog. You can also define and edit your own lists. Only text can be used as sort lists, no numbers."
+msgstr "Mọi danh sách do người dùng định nghĩa hiện trong hộp thoại Danh sách sắp xếp. Bạn cũng có thể định nghĩa và sửa danh sách riêng. Danh sách sắp xếp chỉ được dùng văn bản, không dùng số."
+
+msgctxt "extended_tip|T_hemed"
+msgid "Shows the pointer as defined by the icon theme, typically as a fat cross."
+msgstr "Hiện con trỏ theo chủ đề biểu tượng, thường là dấu chữ thập đậm."
+
+msgctxt "extended_tip|TpViewPage"
+msgid "Defines which elements of the Calc main window are displayed. You can also show or hide highlighting of values in tables."
+msgstr "Xác định thành phần nào của cửa sổ chính Calc được hiển thị. Bạn cũng có thể bật/tắt tô sáng giá trị trong bảng."
+
+msgctxt "extended_tip|_Drawing objects:"
+msgid "Defines if drawing objects in your document are shown or hidden."
+msgstr "Xác định hiện hay ẩn đối tượng vẽ trong tài liệu."
+
+msgctxt "extended_tip|_Grid lines:"
+msgid "Specifies when grid lines will be displayed. "
+msgstr "Xác định khi nào hiện đường lưới. "
+
+msgctxt "extended_tip|add"
+msgid "Adds a new list into the Lists box."
+msgstr "Thêm danh sách mới vào ô Danh sách."
+
+msgctxt "extended_tip|alignlb"
+msgid "Determines the direction that the cursor in the spreadsheet will move after you press the Enter key."
+msgstr "Xác định hướng di chuyển của con trỏ trong bảng tính sau khi nhấn Enter."
+
+msgctxt "extended_tip|anchor"
+msgid "Specifies whether the anchor icon is displayed when an inserted object, such as a graphic, is selected."
+msgstr "Có hiện biểu tượng neo khi chọn đối tượng đã chèn, như ảnh, hay không."
+
+msgctxt "extended_tip|annot"
+msgid "Specifies that a small rectangle in the top right corner of the cell indicates that a comment exists. The comment will be shown only when you enable tips under %PRODUCTNAME - General in the Options dialog box."
+msgstr "Một hình chữ nhật nhỏ ở góc trên phải của ô cho biết ô có ghi chú. Ghi chú chỉ hiện khi bạn bật gợi ý ở %PRODUCTNAME - Chung trong hộp thoại Tùy chọn."
+
+msgctxt "extended_tip|annot"
+msgid "Specifies that a small triangle in the top right corner of the cell indicates that a comment exists."
+msgstr "Một tam giác nhỏ ở góc trên phải của ô cho biết ô có ghi chú."
+
+msgctxt "extended_tip|cbNoteAuthor"
+msgid "Specifies whether the author of the comment is displayed above the comment."
+msgstr "Có hiện tác giả ghi chú phía trên ghi chú hay không."
+
+msgctxt "extended_tip|cellLinkCB"
+msgid "Calc can insert multiple hyperlinks in a cell as text fields, but multiple hyperlinks in a cell cannot be saved to Excel file formats. This option prevents inserting multiple hyperlinks in a cell when Excel files are edited, in order to be interoperable with Excel."
+msgstr "Calc có thể chèn nhiều siêu liên kết trong một ô dạng trường văn bản, nhưng định dạng Excel không lưu được nhiều siêu liên kết trong một ô. Tùy chọn này ngăn chèn nhiều siêu liên kết trong một ô khi sửa tập tin Excel, để tương thích với Excel."
+
+msgctxt "extended_tip|changes"
+msgid "Specifies the color for changes of cell contents."
+msgstr "Màu cho thay đổi nội dung ô."
+
+msgctxt "extended_tip|copyfrom"
+msgid "Defines the spreadsheet and the cells to copy, in order to include them in the Lists box. The currently selected range in the spreadsheet is the default."
+msgstr "Xác định trang tính và các ô cần sao chép để đưa vào ô Danh sách. Mặc định là phạm vi đang chọn trong bảng tính."
+
+msgctxt "extended_tip|date1904"
+msgid "Sets 1904-01-01 as day zero. Use this setting for spreadsheets that are imported in a foreign format."
+msgstr "Đặt 1904-01-01 làm ngày số 0. Dùng thiết lập này cho bảng tính nhập từ định dạng khác."
+
+msgctxt "extended_tip|datesc10"
+msgid "Sets 1900-01-01 as day zero. Use this setting for StarCalc 1.0 spreadsheets containing date entries."
+msgstr "Đặt 1900-01-01 làm ngày số 0. Dùng thiết lập này cho bảng tính StarCalc 1.0 có dữ liệu ngày."
+
+msgctxt "extended_tip|datestd"
+msgid "Sets 1899-12-30 as day zero."
+msgstr "Đặt 1899-12-30 làm ngày số 0."
+
+msgctxt "extended_tip|deletions"
+msgid "Specifies the color to highlight deletions in a document."
+msgstr "Màu tô sáng phần xóa trong tài liệu."
+
+msgctxt "extended_tip|diagram"
+msgid "Defines if charts in your document are shown or hidden."
+msgstr "Xác định hiện hay ẩn đồ thị trong tài liệu."
+
+msgctxt "extended_tip|draw"
+msgid "Defines if drawing objects in your document are shown or hidden."
+msgstr "Xác định hiện hay ẩn đối tượng vẽ trong tài liệu."
+
+msgctxt "extended_tip|editmodecb"
+msgid "Allows you to immediately edit the selected cell after pressing the Enter key."
+msgstr "Cho phép sửa ngay ô đã chọn sau khi nhấn Enter."
+
+msgctxt "extended_tip|enter_paste_mode_cb"
+msgid "Allows you to immediately paste the clipboard contents and clear it after pressing the Enter key."
+msgstr "Cho phép dán ngay nội dung bảng tạm và xóa bảng tạm sau khi nhấn Enter."
+
+msgctxt "extended_tip|entries"
+msgid "Displays the content of the currently selected list. This content can be edited."
+msgstr "Hiện nội dung của danh sách đang chọn. Có thể sửa nội dung này."
+
+msgctxt "extended_tip|entries"
+msgid "Specifies the color to highlight moved cell contents."
+msgstr "Màu tô sáng nội dung ô đã di chuyển."
+
+msgctxt "extended_tip|exprefcb"
+msgid "Specifies whether to expand references when inserting columns or rows adjacent to the reference range. This is only possible if the reference range, where the column or row is inserted, originally spanned at least two cells in the desired direction."
+msgstr "Có mở rộng tham chiếu khi chèn cột hoặc hàng kề phạm vi tham chiếu hay không. Chỉ làm được nếu phạm vi tham chiếu nơi chèn cột hoặc hàng ban đầu trải ít nhất hai ô theo hướng đó."
+
+msgctxt "extended_tip|formatcb"
+msgid "Specifies whether to automatically apply the formatting attributes of the selected cell to the empty adjacent cells."
+msgstr "Có tự áp dụng thuộc tính định dạng của ô đã chọn cho các ô trống kề bên hay không."
+
+msgctxt "extended_tip|formula"
+msgid "Specifies whether to show formulas instead of results in the cells."
+msgstr "Có hiện công thức thay cho kết quả trong ô hay không."
+
+msgctxt "extended_tip|formulaliteral"
+msgid "Specifies that only literal strings are used when searching and also for character string comparisons."
+msgstr "Chỉ dùng chuỗi nguyên văn khi tìm kiếm và khi so sánh chuỗi ký tự."
+
+msgctxt "extended_tip|formulamark"
+msgid "Draws a blue triangle in the bottom-left corner of a cell that contains a formula. When pointing over the blue triangle, the formula is shown in a tool tip even if a different cell is selected."
+msgstr "Vẽ tam giác xanh ở góc dưới trái của ô chứa công thức. Khi trỏ chuột vào tam giác xanh, công thức hiện trong chú giải kể cả khi đang chọn ô khác."
+
+msgctxt "extended_tip|generalprec"
+msgid "You can specify the maximum number of decimal places that are shown by default for cells with General number format. If not enabled, cells with General number format show as many decimal places as the column width allows."
+msgstr "Bạn có thể đặt số chữ số thập phân tối đa hiện mặc định cho ô có định dạng số Chung. Nếu không bật, ô định dạng Chung hiện nhiều chữ số thập phân nhất mà độ rộng cột cho phép."
+
+msgctxt "extended_tip|guideline"
+msgid "Specifies whether to view guides when moving drawings, frames, graphics and other objects."
+msgstr "Có hiện đường dẫn khi di chuyển bản vẽ, khung, ảnh và đối tượng khác hay không."
+
+msgctxt "extended_tip|hscroll"
+msgid "Specifies whether to display a horizontal scrollbar at the bottom of the document window."
+msgstr "Có hiện thanh cuộn ngang ở đáy cửa sổ tài liệu hay không."
+
+msgctxt "extended_tip|insertions"
+msgid "Specifies the color to highlight insertions in a document."
+msgstr "Màu tô sáng phần chèn trong tài liệu."
+
+msgctxt "extended_tip|legacy_cell_selection_cb"
+msgid "Specifies whether a warning box informs when saving was applied to only the active sheet."
+msgstr "Có hiện hộp cảnh báo khi chỉ lưu trang tính hiện hoạt hay không."
+
+msgctxt "extended_tip|legacy_cell_selection_cb"
+msgid "With the option set, expanding a selection (with Ctrl + Shift + Down/Up) jumps to the end of the range in the column that was added as last to the initial selection. When the option is not set, expanding a selection (with Ctrl + Shift + Down/Up) jumps to the end of the range in the column where selecting the cell range was started. The same of course applies when extending a selection on rows, with Ctrl + Shift + Left/Right."
+msgstr "Khi bật, mở rộng vùng chọn (bằng Ctrl + Shift + Xuống/Lên) sẽ nhảy tới cuối phạm vi trong cột được thêm sau cùng vào vùng chọn ban đầu. Khi tắt, mở rộng vùng chọn (bằng Ctrl + Shift + Xuống/Lên) sẽ nhảy tới cuối phạm vi trong cột nơi bắt đầu chọn. Tương tự khi mở rộng vùng chọn theo hàng bằng Ctrl + Shift + Trái/Phải."
+
+msgctxt "extended_tip|lists"
+msgid "Displays all the available lists. These lists can be selected for editing."
+msgstr "Hiện mọi danh sách có sẵn. Có thể chọn các danh sách này để sửa."
+
+msgctxt "extended_tip|markhdrcb"
+msgid "Specifies whether to highlight column and row headers in the selected columns or rows."
+msgstr "Có tô sáng đầu cột và đầu hàng của các cột hoặc hàng đã chọn hay không."
+
+msgctxt "extended_tip|new"
+msgid "Enters the contents of a new list into the Entries box."
+msgstr "Nhập nội dung danh sách mới vào ô Mục."
+
+msgctxt "extended_tip|nil"
+msgid "Specifies whether to show numbers with the value of 0."
+msgstr "Có hiện số có giá trị 0 hay không."
+
+msgctxt "extended_tip|objgrf"
+msgid "Defines if objects and graphics are shown or hidden."
+msgstr "Xác định hiện hay ẩn đối tượng và ảnh."
+
+msgctxt "extended_tip|prec"
+msgid "Defines the number of decimals to be displayed for numbers with the General number format. The numbers are displayed as rounded numbers, but are not saved as rounded numbers."
+msgstr "Đặt số chữ số thập phân hiện cho số có định dạng Chung. Số hiện được làm tròn nhưng không được lưu dạng làm tròn."
+
+msgctxt "extended_tip|printCB"
+msgid "Specifies that only contents from selected sheets are printed, even if you specify a wider range in the File - Print dialog or in the Format - Print Ranges dialog. Contents from sheets that are not selected will not be printed."
+msgstr "Chỉ in nội dung của các trang tính đã chọn, kể cả khi chỉ định phạm vi rộng hơn ở hộp thoại Tập tin - In hoặc Định dạng - Vùng in. Nội dung trang tính không được chọn sẽ không được in."
+
+msgctxt "extended_tip|rangefind"
+msgid "Specifies that each reference is highlighted in color in the formula. The cell range is also enclosed by a colored border as soon as the cell containing the reference is selected for editing."
+msgstr "Mỗi tham chiếu trong công thức được tô sáng bằng màu. Phạm vi ô cũng được bao bằng viền màu ngay khi ô chứa tham chiếu được chọn để sửa."
+
+msgctxt "extended_tip|rbSystemCursor"
+msgid "Shows the pointer as the system default, typically as an arrow."
+msgstr "Hiện con trỏ mặc định của hệ thống, thường là mũi tên."
+
+msgctxt "extended_tip|replwarncb"
+msgid "Specifies that, when you paste cells from the clipboard to a cell range that is not empty, a warning appears."
+msgstr "Hiện cảnh báo khi dán ô từ bảng tạm vào phạm vi ô không trống."
+
+msgctxt "extended_tip|rowcolheader"
+msgid "Specifies whether to display row and column headers."
+msgstr "Có hiện đầu hàng và đầu cột hay không."
+
+msgctxt "extended_tip|suppressCB"
+msgid "Specifies that empty pages that have no cell contents or draw objects are not printed."
+msgstr "Các trang trống không có nội dung ô hay đối tượng vẽ sẽ không được in."
+
+msgctxt "extended_tip|tabmf"
+msgid "Defines the tab stops distance."
+msgstr "Đặt khoảng cách điểm dừng tab."
+
+msgctxt "extended_tip|unitlb"
+msgid "Defines the unit of measure in spreadsheets."
+msgstr "Đặt đơn vị đo trong bảng tính."
+
+msgctxt "extended_tip|value"
+msgid "Mark the Value highlighting box to show the cell contents in different colors, depending on type. Text cells are formatted in black, formulas in green, number cells in blue, and protected cells are shown with light grey background, no matter how their display is formatted."
+msgstr "Đánh dấu ô Tô sáng giá trị để hiện nội dung ô bằng màu khác nhau tùy loại. Ô văn bản màu đen, công thức màu lục, ô số màu lam, và ô được bảo vệ có nền xám nhạt, bất kể định dạng hiển thị."
+
+msgctxt "extended_tip|value"
+msgid "Mark this box to show highlighted background when the cell is in edit mode."
+msgstr "Đánh dấu ô này để hiện nền tô sáng khi ô ở chế độ sửa."
+
+msgctxt "extended_tip|vscroll"
+msgid "Specifies whether to display a vertical scrollbar at the right of the document window."
+msgstr "Có hiện thanh cuộn dọc ở bên phải cửa sổ tài liệu hay không."
+
+msgctxt "externaldata|extended_tip|ExternalDataDialog"
+msgid "Inserts data from an HTML, Calc, CSV or Excel file into the current sheet as a link. The data must be located within a named range."
+msgstr "Chèn dữ liệu từ tập tin HTML, Calc, CSV hoặc Excel vào trang tính hiện tại dạng liên kết. Dữ liệu phải nằm trong một phạm vi có tên."
+
+msgctxt "externaldata|extended_tip|browse"
+msgid "Open a file dialog to locate the file containing the data you want to insert."
+msgstr "Mở hộp thoại tập tin để tìm tập tin chứa dữ liệu muốn chèn."
+
+msgctxt "externaldata|extended_tip|ranges"
+msgid "Select the table or the data range that you want to insert."
+msgstr "Chọn bảng hoặc phạm vi dữ liệu muốn chèn."
+
+msgctxt "externaldata|extended_tip|url"
+msgid "Enter the URL or the file name that contains the data that you want to insert, and then press Enter."
+msgstr "Nhập URL hoặc tên tập tin chứa dữ liệu muốn chèn, rồi nhấn Enter."
 
 msgctxt "externaldata|label1"
 msgid "URL of _External Data Source"
@@ -2299,6 +2904,34 @@ msgstr "Nhập URL của tài liệu nguồn trên máy hoặc trên Internet t�
 msgctxt "filldlg|FillSeriesDialog"
 msgid "Fill Series"
 msgstr "Điền chuỗi"
+
+msgctxt "filldlg|extended_tip|FillSeriesDialog"
+msgid "Automatically generate series with the options in this dialog. Determine direction, increment, time unit and series type."
+msgstr "Tự sinh chuỗi theo tùy chọn trong hộp thoại này. Xác định hướng, lượng tăng, đơn vị thời gian và loại chuỗi."
+
+msgctxt "filldlg|extended_tip|autofill"
+msgid "Forms a series directly in the sheet."
+msgstr "Tạo chuỗi ngay trên trang tính."
+
+msgctxt "filldlg|extended_tip|day"
+msgid "Use the Date series type and this option to create a series using all seven days of the week. Unit of Increment is day."
+msgstr "Dùng loại chuỗi Ngày với tùy chọn này để tạo chuỗi gồm cả bảy ngày trong tuần. Đơn vị tăng là ngày."
+
+msgctxt "filldlg|extended_tip|increment"
+msgid "Determines the value by which the series of the selected type increases by each step."
+msgstr "Xác định giá trị mà chuỗi thuộc loại đã chọn tăng thêm sau mỗi bước."
+
+msgctxt "filldlg|extended_tip|month"
+msgid "Use the Date series type and this option to form a series which unit of Increment is month."
+msgstr "Dùng loại chuỗi Ngày với tùy chọn này để tạo chuỗi có đơn vị tăng là tháng."
+
+msgctxt "filldlg|extended_tip|week"
+msgid "Use the Date series type and this option to create a series only using the five weekdays. Unit of Increment is day."
+msgstr "Dùng loại chuỗi Ngày với tùy chọn này để tạo chuỗi chỉ gồm năm ngày làm việc trong tuần. Đơn vị tăng là ngày."
+
+msgctxt "filldlg|extended_tip|year"
+msgid "Use the Date series type and this option to create a series which unit of Increment is year."
+msgstr "Dùng loại chuỗi Ngày với tùy chọn này để tạo chuỗi có đơn vị tăng là năm."
 
 msgctxt "filldlg|growth"
 msgid "_Growth"
@@ -2343,6 +2976,18 @@ msgstr "Chọn trường"
 msgctxt "filterdropdown|select_field_label"
 msgid "Select Field"
 msgstr "Chọn trường"
+
+msgctxt "findreplaceentry|extended_tip|ed_columns"
+msgid "The index of the column to find value and replace it."
+msgstr "Chỉ số cột cần tìm và thay giá trị."
+
+msgctxt "findreplaceentry|extended_tip|ed_find"
+msgid "The value to find."
+msgstr "Giá trị cần tìm."
+
+msgctxt "findreplaceentry|extended_tip|ed_replace"
+msgid "The replacement value."
+msgstr "Giá trị thay thế."
 
 msgctxt "findreplace|replace"
 msgid "Replace With"
@@ -2404,6 +3049,10 @@ msgctxt "fourieranalysisdialog|FourierAnalysisDialog"
 msgid "Fourier Analysis"
 msgstr "Phân tích Fourier"
 
+msgctxt "fourieranalysisdialog|extended_tip|FourierAnalysisDialog"
+msgid "Produces the Fourier analysis of a data set by computing the Discrete Fourier Transform (DFT) of an input array of complex numbers using a couple of Fast Fourier Transform (FFT) algorithms."
+msgstr "Phân tích Fourier cho tập dữ liệu bằng cách tính biến đổi Fourier rời rạc (DFT) của mảng số phức đầu vào, dùng một số thuật toán biến đổi Fourier nhanh (FFT)."
+
 msgctxt "fourieranalysisdialog|input-range-label"
 msgid "Input range:"
 msgstr "Phạm vi đầu vào:"
@@ -2439,6 +3088,18 @@ msgstr "Tìm trong mọi hàm"
 msgctxt "functionpanel|category"
 msgid "Favorites"
 msgstr "Yêu thích"
+
+msgctxt "functionpanel|extended_tip|category"
+msgid "Displays the available functions."
+msgstr "Hiện các hàm có sẵn."
+
+msgctxt "functionpanel|extended_tip|funclist"
+msgid "Displays the available functions."
+msgstr "Hiện các hàm có sẵn."
+
+msgctxt "functionpanel|extended_tip|similaritysearch"
+msgid "Search and Sort functions by similarity"
+msgstr "Tìm và sắp xếp hàm theo độ tương đồng"
 
 msgctxt "functionpanel|help|tooltip_text"
 msgid "Go to Function's Help Page"
@@ -2476,6 +3137,10 @@ msgctxt "gotosheetdialog|GoToSheetDialog"
 msgid "Go to Sheet"
 msgstr "Tới trang tính"
 
+msgctxt "gotosheetdialog|extended_tip|entry-mask"
+msgid "Type some letters of sheet name to find it."
+msgstr "Gõ vài chữ của tên trang tính để tìm."
+
 msgctxt "gotosheetdialog|label-mask"
 msgid "_Type a sheet name"
 msgstr "_Nhập tên trang tính"
@@ -2504,6 +3169,18 @@ msgctxt "groupbynumber|manual_start"
 msgid "_Manually at:"
 msgstr "_Thủ công tại:"
 
+msgctxt "headerfootercontent|extended_tip|buttonBTN_TEXT"
+msgid "Opens a dialog to assign formats to new or selected text."
+msgstr "Mở hộp thoại gán định dạng cho văn bản mới hoặc đã chọn."
+
+msgctxt "headerfootercontent|extended_tip|comboLB_FONT_FAMILY"
+msgid "Selects the font family."
+msgstr "Chọn họ phông."
+
+msgctxt "headerfootercontent|extended_tip|comboLB_FONT_FAMILY"
+msgid "Selects the font height."
+msgstr "Chọn cỡ phông."
+
 msgctxt "imoptdialog|ImOptDialog"
 msgid "Import File"
 msgstr "Nhập tập tin"
@@ -2515,6 +3192,10 @@ msgstr "_Lưu nội dung ô như đang hiển thị"
 msgctxt "imoptdialog|charsetft"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "imoptdialog|extended_tip|quoteall"
+msgid "Exports all text cells with leading and trailing quote characters as set in the Text delimiter box. If not checked, only those text cells get quoted that contain the Field delimiter character."
+msgstr "Xuất mọi ô văn bản kèm ký tự ngoặc ở đầu và cuối theo ô Dấu phân cách văn bản. Nếu không đánh dấu, chỉ ô văn bản có chứa dấu phân cách trường mới được đặt trong ngoặc."
 
 msgctxt "imoptdialog|fieldft"
 msgid "_Field delimiter:"
@@ -2548,6 +3229,14 @@ msgctxt "insertcells|down"
 msgid "Shift cells _down"
 msgstr "_Dời ô xuống"
 
+msgctxt "insertcells|extended_tip|number_of_columns"
+msgid "Specify the number of columns to insert."
+msgstr "Nhập số cột cần chèn."
+
+msgctxt "insertcells|extended_tip|number_of_rows"
+msgid "Specify the number of rows to insert."
+msgstr "Nhập số hàng cần chèn."
+
 msgctxt "insertcells|number_of_columns"
 msgid "Number of columns"
 msgstr "Số cột"
@@ -2572,6 +3261,18 @@ msgctxt "insertname|STR_HEADER_RANGE_OR_EXPR"
 msgid "Range or formula expression"
 msgstr "Phạm vi hoặc biểu thức công thức"
 
+msgctxt "insertname|extended_tip|ctrl"
+msgid "Lists all defined cell areas. Double-click an entry to insert the named area into the active sheet at the current cursor position."
+msgstr "Liệt kê mọi vùng ô đã định nghĩa. Bấm đúp vào một mục để chèn vùng có tên vào trang tính hiện hoạt tại vị trí con trỏ."
+
+msgctxt "insertname|extended_tip|paste"
+msgid "Inserts the selected named area and the corresponding cell reference at the current cursor position."
+msgstr "Chèn vùng có tên đã chọn và tham chiếu ô tương ứng tại vị trí con trỏ."
+
+msgctxt "insertname|extended_tip|pasteall"
+msgid "Inserts a list of all named areas and the corresponding cell references at the current cursor position."
+msgstr "Chèn danh sách mọi vùng có tên và tham chiếu ô tương ứng tại vị trí con trỏ."
+
 msgctxt "insertname|pasteall"
 msgid "_Paste All"
 msgstr "_Dán tất cả"
@@ -2588,6 +3289,10 @@ msgctxt "integerdialog|IntegerDialog"
 msgid "Edit Setting"
 msgstr "Sửa thiết lập"
 
+msgctxt "integerdialog|extended_tip|IntegerDialog"
+msgid "Enter or change the value of the selected setting."
+msgstr "Nhập hoặc đổi giá trị của thiết lập đã chọn."
+
 msgctxt "managenamesdialog|ManageNamesDialog"
 msgid "Manage Names"
 msgstr "Quản lý tên"
@@ -2595,6 +3300,50 @@ msgstr "Quản lý tên"
 msgctxt "managenamesdialog|expression"
 msgid "Range or formula expression"
 msgstr "Phạm vi hoặc biểu thức công thức"
+
+msgctxt "managenamesdialog|extended_tip|ManageNamesDialog"
+msgid "Opens a dialog where you can specify a name for a selected area or a name for a formula expression."
+msgstr "Mở hộp thoại đặt tên cho vùng đã chọn hoặc cho biểu thức công thức."
+
+msgctxt "managenamesdialog|extended_tip|add"
+msgid "Click the Add button to add a new defined name."
+msgstr "Bấm nút Thêm để thêm tên mới."
+
+msgctxt "managenamesdialog|extended_tip|colheader"
+msgid "Defines the area as a repeating column."
+msgstr "Đặt vùng làm cột lặp lại."
+
+msgctxt "managenamesdialog|extended_tip|filter"
+msgid "Defines the selected area to be used in an advanced filter."
+msgstr "Đặt vùng đã chọn để dùng trong lọc nâng cao."
+
+msgctxt "managenamesdialog|extended_tip|more"
+msgid "Allows you to specify the Area type (optional) for the reference."
+msgstr "Cho phép chỉ định loại vùng (tùy chọn) cho tham chiếu."
+
+msgctxt "managenamesdialog|extended_tip|name"
+msgid "Enter the name of the area for which you want to define a reference or a formula expression. It must start with a letter (excluding c, C, r, or R followed by a number) or underscore. Only letters, numbers, and underscores are permitted."
+msgstr "Nhập tên vùng muốn định nghĩa tham chiếu hoặc biểu thức công thức. Tên phải bắt đầu bằng chữ cái (trừ c, C, r hoặc R theo sau là số) hoặc dấu gạch dưới. Chỉ được dùng chữ cái, số và dấu gạch dưới."
+
+msgctxt "managenamesdialog|extended_tip|names"
+msgid "Select a named range or named formula from the list to modify its properties."
+msgstr "Chọn phạm vi có tên hoặc công thức có tên trong danh sách để sửa thuộc tính."
+
+msgctxt "managenamesdialog|extended_tip|printrange"
+msgid "Defines the area as a print range."
+msgstr "Đặt vùng làm vùng in."
+
+msgctxt "managenamesdialog|extended_tip|range"
+msgid "The reference of the selected area name is shown here as an absolute value."
+msgstr "Tham chiếu của tên vùng đã chọn hiện ở đây dạng giá trị tuyệt đối."
+
+msgctxt "managenamesdialog|extended_tip|rowheader"
+msgid "Defines the area as a repeating row."
+msgstr "Đặt vùng làm hàng lặp lại."
+
+msgctxt "managenamesdialog|extended_tip|scope"
+msgid "Select the scope of the named range or named formula. Document (Global) means the name is valid for the whole document."
+msgstr "Chọn phạm vi áp dụng của phạm vi có tên hoặc công thức có tên. Tài liệu (toàn cục) nghĩa là tên có hiệu lực cho cả tài liệu."
 
 msgctxt "managenamesdialog|info"
 msgid "Select cells in the document to update the range."
@@ -2616,6 +3365,10 @@ msgctxt "mergecellsdialog|empty-cells-radio"
 msgid "Empty the contents of the hidden cells"
 msgstr "Xóa nội dung các ô ẩn"
 
+msgctxt "mergecellsdialog|extended_tip|MergeCellsDialog"
+msgid "Combines the selected cells into a single cell or splits merged cells. Aligns cell content centered."
+msgstr "Gộp các ô đã chọn thành một ô hoặc tách ô đã gộp. Căn giữa nội dung ô."
+
 msgctxt "mergecellsdialog|keep-content-radio"
 msgid "Keep the contents of the hidden cells"
 msgstr "Giữ nội dung các ô ẩn"
@@ -2635,6 +3388,14 @@ msgstr "Cột (phân cách bằng ;)"
 msgctxt "mergecolumnentry/separator"
 msgid "Separator string"
 msgstr "Chuỗi phân cách"
+
+msgctxt "mergecolumnentry|extended_tip|ed_columns"
+msgid "List of column indexes to merge, separated by semicolons."
+msgstr "Danh sách chỉ số cột cần gộp, phân cách bằng dấu chấm phẩy."
+
+msgctxt "mergecolumnentry|extended_tip|ed_separator"
+msgid "Character or string added between the values in each row of the columns to merge."
+msgstr "Ký tự hoặc chuỗi thêm vào giữa các giá trị ở mỗi hàng của các cột cần gộp."
 
 msgctxt "mergecolumnentry|name"
 msgid "Merge Columns"
@@ -2671,6 +3432,10 @@ msgstr "Tên chứa ký tự không hợp lệ."
 msgctxt "movecopysheet|warnunused"
 msgid "This name is already used."
 msgstr "Tên này đã được dùng."
+
+msgctxt "movingaveragedialog|extended_tip|MovingAverageDialog"
+msgid "Calculates the moving average of a time series"
+msgstr "Tính trung bình trượt của chuỗi thời gian"
 
 msgctxt "movingaveragedialog|input-range-label"
 msgid "Input range:"
@@ -2728,6 +3493,58 @@ msgctxt "navigatorpanel|documents|tooltip_text"
 msgid "Open Documents"
 msgstr "Tài liệu đang mở"
 
+msgctxt "navigatorpanel|extended_tip|column"
+msgid "Enter the column letter. Press Enter to reposition the cell cursor to the specified column in the same row."
+msgstr "Nhập chữ cái cột. Nhấn Enter để đưa con trỏ ô tới cột chỉ định trong cùng hàng."
+
+msgctxt "navigatorpanel|extended_tip|contentbox"
+msgid "Displays all objects in your document."
+msgstr "Hiện mọi đối tượng trong tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|copy"
+msgid "Generates a copy when you drag-and-drop an object from the Navigator into a document."
+msgstr "Tạo bản sao khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|datarange"
+msgid "Specifies the current data range denoted by the position of the cell cursor."
+msgstr "Phạm vi dữ liệu hiện tại theo vị trí con trỏ ô."
+
+msgctxt "navigatorpanel|extended_tip|documents"
+msgid "Lists currently open spreadsheets."
+msgstr "Liệt kê các bảng tính đang mở."
+
+msgctxt "navigatorpanel|extended_tip|dragmode"
+msgid "Opens a submenu for selecting the drag mode. You decide which action is performed when dragging and dropping an object from the Navigator into a document. Depending on the mode you select, the icon indicates whether a hyperlink, link or a copy is created."
+msgstr "Mở menu con để chọn chế độ kéo. Bạn quyết định thao tác nào được thực hiện khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu. Tùy chế độ đã chọn, biểu tượng cho biết sẽ tạo siêu liên kết, liên kết hay bản sao."
+
+msgctxt "navigatorpanel|extended_tip|end"
+msgid "Moves to the cell at the end of the current data range, which you can highlight using the Data Range button."
+msgstr "Tới ô cuối phạm vi dữ liệu hiện tại, có thể tô sáng bằng nút Phạm vi dữ liệu."
+
+msgctxt "navigatorpanel|extended_tip|hyperlink"
+msgid "Inserts a hyperlink when you drag-and-drop an object from the Navigator into a document."
+msgstr "Chèn siêu liên kết khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|link"
+msgid "Creates a link when you drag-and-drop an object from the Navigator into a document."
+msgstr "Tạo liên kết khi kéo thả đối tượng từ Bộ điều hướng vào tài liệu."
+
+msgctxt "navigatorpanel|extended_tip|row"
+msgid "Enter a row number. Press Enter to reposition the cell cursor to the specified row in the same column."
+msgstr "Nhập số hàng. Nhấn Enter để đưa con trỏ ô tới hàng chỉ định trong cùng cột."
+
+msgctxt "navigatorpanel|extended_tip|scenarios"
+msgid "Displays all available scenarios. Double-click a name to apply that scenario."
+msgstr "Hiện mọi kịch bản có sẵn. Bấm đúp vào tên để áp dụng kịch bản đó."
+
+msgctxt "navigatorpanel|extended_tip|start"
+msgid "Moves to the cell at the beginning of the current data range, which you can highlight using the Data Range button."
+msgstr "Tới ô đầu phạm vi dữ liệu hiện tại, có thể tô sáng bằng nút Phạm vi dữ liệu."
+
+msgctxt "navigatorpanel|extended_tip|toggle"
+msgid "Allows you to hide/show the contents."
+msgstr "Cho phép ẩn/hiện nội dung."
+
 msgctxt "navigatorpanel|label2"
 msgid "Row:"
 msgstr "Hàng:"
@@ -2779,6 +3596,10 @@ msgstr "Cột (phân cách bằng ;)"
 msgctxt "numbertransformationentry|exponent"
 msgid "Exponent"
 msgstr "Số mũ"
+
+msgctxt "numbertransformationentry|extended_tip|ed_columns"
+msgid "List of column indexes to apply the numeric transformation, separated by semicolons."
+msgstr "Danh sách chỉ số cột áp dụng phép biến đổi số, phân cách bằng dấu chấm phẩy."
 
 msgctxt "numbertransformationentry|iseven"
 msgid "Is Even"
@@ -3294,7 +4115,7 @@ msgstr "Mã ISO 4217 của tiền tệ chuyển sang."
 
 msgctxt "ocEUROCONVERT"
 msgid "If omitted or 0 or FALSE, the result is rounded to the decimals of To_currency. Else the result is not rounded."
-msgstr "_Nếu bỏ trống, 0 hoặc FALSE, kết quả được làm tròn theo số chữ số thập phân của tiền tệ đích. Nếu không thì không làm tròn."
+msgstr "Nếu bỏ trống, 0 hoặc FALSE, kết quả được làm tròn theo số chữ số thập phân của tiền tệ đích. Nếu không thì không làm tròn."
 
 msgctxt "ocEUROCONVERT"
 msgid "To currency"
@@ -5272,6 +6093,10 @@ msgctxt "optformula|englishfuncname"
 msgid "Use English function names"
 msgstr "Dùng tên hàm tiếng Anh"
 
+msgctxt "optformula|extended_tip|rowheightrecalc"
+msgid "Define either we want to calculate the optimal row heights or we do not want at load time."
+msgstr "Xác định có tính chiều cao hàng tối ưu khi tải hay không."
+
 msgctxt "optformula|formulasyntaxlabel"
 msgid "Formula _syntax:"
 msgstr "_Cú pháp công thức:"
@@ -5336,6 +6161,10 @@ msgctxt "optformula|reset"
 msgid "Rese_t Separators Settings"
 msgstr "Đặt lại thiết lập dấu phân cách (_T)"
 
+msgctxt "optimalcolwidthdialog|extended_tip|default"
+msgid "Defines the optimal column width in order to display the entire contents of the column."
+msgstr "Đặt độ rộng cột tối ưu để hiện toàn bộ nội dung cột."
+
 msgctxt "optimalcolwidthdialog|label1"
 msgid "Add:"
 msgstr "Thêm:"
@@ -5359,6 +6188,106 @@ msgstr "Chạy ngay"
 msgctxt "pastespecial|divide"
 msgid "Divide"
 msgstr "Chia"
+
+msgctxt "pastespecial|extended_tip|PasteSpecial"
+msgid "Inserts the contents of the clipboard into the current document in a format that you can specify."
+msgstr "Chèn nội dung bảng tạm vào tài liệu hiện tại theo định dạng bạn chỉ định."
+
+msgctxt "pastespecial|extended_tip|add"
+msgid "Adds the values in the clipboard cells to the values in the target cells. Also, if the clipboard only contains comments, adds the comments to the target cells."
+msgstr "Cộng giá trị của các ô trong bảng tạm vào giá trị ô đích. Ngoài ra, nếu bảng tạm chỉ chứa ghi chú, sẽ thêm ghi chú vào ô đích."
+
+msgctxt "pastespecial|extended_tip|cbImmediately"
+msgid "Check this option to run the preset immediately. Uncheck it to manipulate the options before clicking OK."
+msgstr "Đánh dấu tùy chọn này để chạy mẫu có sẵn ngay. Bỏ đánh dấu để chỉnh tùy chọn trước khi bấm Đồng ý."
+
+msgctxt "pastespecial|extended_tip|comments"
+msgid "Inserts comments that are attached to cells. If you want to add the comments to the existing cell content, select the \"Add\" operation."
+msgstr "Chèn ghi chú gắn với ô. Nếu muốn thêm ghi chú vào nội dung ô hiện có, chọn phép \"Cộng\"."
+
+msgctxt "pastespecial|extended_tip|datetime"
+msgid "Inserts cells containing date and time values."
+msgstr "Chèn ô chứa giá trị ngày và giờ."
+
+msgctxt "pastespecial|extended_tip|divide"
+msgid "Divides the values in the target cells by the values in the clipboard cells."
+msgstr "Chia giá trị ô đích cho giá trị ô trong bảng tạm."
+
+msgctxt "pastespecial|extended_tip|formats"
+msgid "Inserts cell format attributes."
+msgstr "Chèn thuộc tính định dạng ô."
+
+msgctxt "pastespecial|extended_tip|formulas"
+msgid "Inserts cells containing formulae."
+msgstr "Chèn ô chứa công thức."
+
+msgctxt "pastespecial|extended_tip|link"
+msgid "Inserts the cell range as a link, so that changes made to the cells in the source file are updated in the target file. To ensure that changes made to empty cells in the source file are updated in the target file, ensure that the \"Paste All\" option is also selected."
+msgstr "Chèn phạm vi ô dạng liên kết, để thay đổi ở ô trong tập tin nguồn được cập nhật vào tập tin đích. Để thay đổi ở ô trống trong tập tin nguồn cũng được cập nhật, hãy chọn thêm tùy chọn \"Dán tất cả\"."
+
+msgctxt "pastespecial|extended_tip|move_down"
+msgid "Target cells are shifted downward when you insert cells from the clipboard."
+msgstr "Ô đích bị dời xuống khi chèn ô từ bảng tạm."
+
+msgctxt "pastespecial|extended_tip|move_right"
+msgid "Target cells are shifted to the right when you insert cells from the clipboard."
+msgstr "Ô đích bị dời sang phải khi chèn ô từ bảng tạm."
+
+msgctxt "pastespecial|extended_tip|multiply"
+msgid "Multiplies the values in the clipboard cells with the values in the target cells."
+msgstr "Nhân giá trị ô trong bảng tạm với giá trị ô đích."
+
+msgctxt "pastespecial|extended_tip|no_shift"
+msgid "Inserted cells replace the target cells."
+msgstr "Ô được chèn sẽ thay ô đích."
+
+msgctxt "pastespecial|extended_tip|none"
+msgid "Does not apply an operation when you insert the cell range from the clipboard. The contents of the clipboard will replace existing cell contents."
+msgstr "Không áp dụng phép toán khi chèn phạm vi ô từ bảng tạm. Nội dung bảng tạm sẽ thay nội dung ô hiện có."
+
+msgctxt "pastespecial|extended_tip|numbers"
+msgid "Inserts cells containing numbers."
+msgstr "Chèn ô chứa số."
+
+msgctxt "pastespecial|extended_tip|objects"
+msgid "Inserts objects contained within the selected cell range. These can be OLE objects, chart objects, or drawing objects."
+msgstr "Chèn các đối tượng trong phạm vi ô đã chọn. Có thể là đối tượng OLE, đối tượng đồ thị hoặc đối tượng vẽ."
+
+msgctxt "pastespecial|extended_tip|paste_all"
+msgid "Pastes all cell contents, comments, formats, and objects into the current document."
+msgstr "Dán mọi nội dung ô, ghi chú, định dạng và đối tượng vào tài liệu hiện tại."
+
+msgctxt "pastespecial|extended_tip|paste_formats"
+msgid "Pastes only the formats from the source range without changing the values in the destination range."
+msgstr "Chỉ dán định dạng từ phạm vi nguồn, không đổi giá trị ở phạm vi đích."
+
+msgctxt "pastespecial|extended_tip|paste_transpose"
+msgid "Pastes cell contents transposed, hence columns are converted to rows."
+msgstr "Dán nội dung ô dạng chuyển vị, tức cột thành hàng."
+
+msgctxt "pastespecial|extended_tip|paste_values_formats"
+msgid "Pastes cell values, formula results and formats applied to cells."
+msgstr "Dán giá trị ô, kết quả công thức và định dạng ô."
+
+msgctxt "pastespecial|extended_tip|paste_values_only"
+msgid "Pastes numbers, text, dates and the results of formulas."
+msgstr "Dán số, văn bản, ngày và kết quả công thức."
+
+msgctxt "pastespecial|extended_tip|skip_empty"
+msgid "Empty cells from the clipboard do not replace target cells. If you use this option in conjunction with the \"Multiply\" or the \"Divide\" operation, the operation is not applied to the target cell of an empty cell in the clipboard."
+msgstr "Ô trống trong bảng tạm không thay ô đích. Nếu dùng tùy chọn này cùng phép \"Nhân\" hoặc \"Chia\", phép toán không áp dụng cho ô đích ứng với ô trống trong bảng tạm."
+
+msgctxt "pastespecial|extended_tip|subtract"
+msgid "Subtracts the values in the clipboard cells from the values in the target cells."
+msgstr "Trừ giá trị ô trong bảng tạm khỏi giá trị ô đích."
+
+msgctxt "pastespecial|extended_tip|text"
+msgid "Inserts cells containing text."
+msgstr "Chèn ô chứa văn bản."
+
+msgctxt "pastespecial|extended_tip|transpose"
+msgid "The rows of the range in the clipboard are pasted to become columns of the output range. The columns of the range in the clipboard are pasted to become rows."
+msgstr "Hàng của phạm vi trong bảng tạm được dán thành cột của phạm vi đầu ra. Cột của phạm vi trong bảng tạm được dán thành hàng."
 
 msgctxt "pastespecial|frPresets"
 msgid "Presets"
@@ -5432,6 +6361,34 @@ msgctxt "pivotcalcfielddialog|PivotCalcField"
 msgid "Insert Calculated Field"
 msgstr "Chèn trường tính toán"
 
+msgctxt "pivotcalcfielddialog|extended_tip|PivotCalcField"
+msgid "Insert, modify, or delete calculated fields for the pivot table."
+msgstr "Chèn, sửa hoặc xóa trường tính toán của bảng tổng hợp."
+
+msgctxt "pivotcalcfielddialog|extended_tip|addbtn"
+msgid "Add new calculated field."
+msgstr "Thêm trường tính toán mới."
+
+msgctxt "pivotcalcfielddialog|extended_tip|calcentry"
+msgid "Enter the formula for the calculated field."
+msgstr "Nhập công thức cho trường tính toán."
+
+msgctxt "pivotcalcfielddialog|extended_tip|deletebtn"
+msgid "Delete calculated field."
+msgstr "Xóa trường tính toán."
+
+msgctxt "pivotcalcfielddialog|extended_tip|insertbtn"
+msgid "Insert selected field name to the formula."
+msgstr "Chèn tên trường đã chọn vào công thức."
+
+msgctxt "pivotcalcfielddialog|extended_tip|listbox-fields"
+msgid "These are the available fields from Pivot table. By double clicking on the field name in the list the name will be added to the formula."
+msgstr "Đây là các trường có sẵn từ bảng tổng hợp. Bấm đúp vào tên trường trong danh sách để thêm vào công thức."
+
+msgctxt "pivotcalcfielddialog|extended_tip|modbtn"
+msgid "Modify existing calculated field formula."
+msgstr "Sửa công thức của trường tính toán hiện có."
+
 msgctxt "pivotcalcfielddialog|insertbtn"
 msgid "_Insert Field"
 msgstr "_Chèn trường"
@@ -5440,6 +6397,18 @@ msgctxt "pivotcalcfielddialog|label3"
 msgid "Fields:"
 msgstr "Trường:"
 
+msgctxt "pivotfielddialog|extended_tip|functions"
+msgid "Click the type of subtotal that you want to calculate. This option is only available if the User-defined option is selected."
+msgstr "Bấm loại tổng phụ muốn tính. Tùy chọn này chỉ có khi chọn Do người dùng định nghĩa."
+
+msgctxt "pivotfielddialog|extended_tip|options"
+msgid "Opens the Data Field Options dialog. The Options button is visible for filters and column or row fields only."
+msgstr "Mở hộp thoại Tùy chọn trường dữ liệu. Nút Tùy chọn chỉ hiện với bộ lọc và trường cột hoặc hàng."
+
+msgctxt "pivotfielddialog|extended_tip|showall"
+msgid "Includes empty columns and rows in the results table."
+msgstr "Đưa cả cột và hàng trống vào bảng kết quả."
+
 msgctxt "pivotfielddialog|showall"
 msgid "Show it_ems without data"
 msgstr "_Hiện mục không có dữ liệu"
@@ -5447,6 +6416,58 @@ msgstr "_Hiện mục không có dữ liệu"
 msgctxt "pivotfilterdialog|dbarea"
 msgid "dummy"
 msgstr "giả"
+
+msgctxt "pivotfilterdialog|extended_tip|case"
+msgid "Distinguishes between uppercase and lowercase letters."
+msgstr "Phân biệt chữ hoa và chữ thường."
+
+msgctxt "pivotfilterdialog|extended_tip|cond1"
+msgid "Select an operator to compare the Field name and Value entries."
+msgstr "Chọn toán tử để so sánh Tên trường và Giá trị."
+
+msgctxt "pivotfilterdialog|extended_tip|cond2"
+msgid "Select an operator to compare the Field name and Value entries."
+msgstr "Chọn toán tử để so sánh Tên trường và Giá trị."
+
+msgctxt "pivotfilterdialog|extended_tip|cond3"
+msgid "Select an operator to compare the Field name and Value entries."
+msgstr "Chọn toán tử để so sánh Tên trường và Giá trị."
+
+msgctxt "pivotfilterdialog|extended_tip|connect1"
+msgid "Select a logical operator for the filter."
+msgstr "Chọn toán tử logic cho bộ lọc."
+
+msgctxt "pivotfilterdialog|extended_tip|connect2"
+msgid "Select a logical operator for the filter."
+msgstr "Chọn toán tử logic cho bộ lọc."
+
+msgctxt "pivotfilterdialog|extended_tip|dbarea"
+msgid "Displays the name of the filtered data range in the table."
+msgstr "Hiện tên phạm vi dữ liệu đã lọc trong bảng."
+
+msgctxt "pivotfilterdialog|extended_tip|field1"
+msgid "Select the field that you want to use in the filter. If field names are not available, the column labels are listed."
+msgstr "Chọn trường muốn dùng trong bộ lọc. Nếu không có tên trường, nhãn cột sẽ được liệt kê."
+
+msgctxt "pivotfilterdialog|extended_tip|field2"
+msgid "Select the field that you want to use in the filter. If field names are not available, the column labels are listed."
+msgstr "Chọn trường muốn dùng trong bộ lọc. Nếu không có tên trường, nhãn cột sẽ được liệt kê."
+
+msgctxt "pivotfilterdialog|extended_tip|field3"
+msgid "Select the field that you want to use in the filter. If field names are not available, the column labels are listed."
+msgstr "Chọn trường muốn dùng trong bộ lọc. Nếu không có tên trường, nhãn cột sẽ được liệt kê."
+
+msgctxt "pivotfilterdialog|extended_tip|val1"
+msgid "Select the value that you want to compare to the selected field."
+msgstr "Chọn giá trị muốn so sánh với trường đã chọn."
+
+msgctxt "pivotfilterdialog|extended_tip|val2"
+msgid "Select the value that you want to compare to the selected field."
+msgstr "Chọn giá trị muốn so sánh với trường đã chọn."
+
+msgctxt "pivotfilterdialog|extended_tip|val3"
+msgid "Select the value that you want to compare to the selected field."
+msgstr "Chọn giá trị muốn so sánh với trường đã chọn."
 
 msgctxt "pivotfilterdialog|label1"
 msgid "Filter Criteria"
@@ -5491,6 +6512,30 @@ msgstr "Hiện hàng tổng"
 msgctxt "pivottablelayoutdialog|destination-radio-named-range"
 msgid "Named range"
 msgstr "Phạm vi có tên"
+
+msgctxt "pivottablelayoutdialog|extended_tip|check-show-expand-collapse"
+msgid "Select this check box to show expand/collapse buttons for field members"
+msgstr "Đánh dấu ô này để hiện nút mở rộng/thu gọn cho thành viên trường"
+
+msgctxt "pivottablelayoutdialog|extended_tip|listbox-column"
+msgid "To define the layout of a pivot table, drag and drop data field buttons onto the Filters, Row Fields, Column Fields and Data Fields areas."
+msgstr "Để định bố cục bảng tổng hợp, kéo thả nút trường dữ liệu vào các vùng Bộ lọc, Trường hàng, Trường cột và Trường dữ liệu."
+
+msgctxt "pivottablelayoutdialog|extended_tip|listbox-data"
+msgid "To define the layout of a pivot table, drag and drop data field buttons onto the Filters, Row Fields, Column Fields and Data Fields areas."
+msgstr "Để định bố cục bảng tổng hợp, kéo thả nút trường dữ liệu vào các vùng Bộ lọc, Trường hàng, Trường cột và Trường dữ liệu."
+
+msgctxt "pivottablelayoutdialog|extended_tip|listbox-fields"
+msgid "To define the layout of a pivot table, drag and drop data field buttons onto the Filters, Row Fields, Column Fields and Data Fields areas."
+msgstr "Để định bố cục bảng tổng hợp, kéo thả nút trường dữ liệu vào các vùng Bộ lọc, Trường hàng, Trường cột và Trường dữ liệu."
+
+msgctxt "pivottablelayoutdialog|extended_tip|listbox-page"
+msgid "To define the layout of a pivot table, drag and drop data field buttons onto the Filters, Row Fields, Column Fields and Data Fields areas."
+msgstr "Để định bố cục bảng tổng hợp, kéo thả nút trường dữ liệu vào các vùng Bộ lọc, Trường hàng, Trường cột và Trường dữ liệu."
+
+msgctxt "pivottablelayoutdialog|extended_tip|listbox-row"
+msgid "To define the layout of a pivot table, drag and drop data field buttons onto the Filters, Row Fields, Column Fields and Data Fields areas."
+msgstr "Để định bố cục bảng tổng hợp, kéo thả nút trường dữ liệu vào các vùng Bộ lọc, Trường hàng, Trường cột và Trường dữ liệu."
 
 msgctxt "pivottablelayoutdialog|label1"
 msgid "Available Fields:"
@@ -5564,6 +6609,10 @@ msgctxt "printareasdialog|lbrepeatrow"
 msgid "- user defined -"
 msgstr "- do người dùng định nghĩa -"
 
+msgctxt "printeroptions|extended_tip|suppressemptypages"
+msgid "If checked, empty pages that have no cell contents or drawing objects are not printed."
+msgstr "Nếu đánh dấu, các trang trống không có nội dung ô hay đối tượng vẽ sẽ không được in."
+
 msgctxt "printeroptions|suppressemptypages"
 msgid "Suppress output of empty pages"
 msgstr "Không xuất trang trống"
@@ -5583,6 +6632,14 @@ msgstr "Dùng bảng tổng hợp và đồ thị tổng hợp"
 msgctxt "protectsheetdlg|delete-rows"
 msgid "Delete rows with unprotected cells"
 msgstr "Xóa hàng có ô không bảo vệ"
+
+msgctxt "protectsheetdlg|extended_tip|ProtectSheetDialog"
+msgid "Protects the cells in the current sheet from being modified."
+msgstr "Bảo vệ các ô trong trang tính hiện tại khỏi bị sửa."
+
+msgctxt "protectsheetdlg|extended_tip|passwordbar"
+msgid "Measure of password strength"
+msgstr "Thước đo độ mạnh mật khẩu"
 
 msgctxt "protectsheetdlg|insert-rows"
 msgid "Insert rows"
@@ -5668,6 +6725,34 @@ msgctxt "randomnumbergenerator|enable-seed-check"
 msgid "Enable custom seed"
 msgstr "Bật hạt giống tùy chỉnh"
 
+msgctxt "randomnumbergenerator|extended_tip|RandomNumberGeneratorDialog"
+msgid "Populate a cell range with automatically generated pseudo random numbers with the selected distribution function and its parameters."
+msgstr "Điền vào phạm vi ô các số giả ngẫu nhiên tự sinh theo hàm phân phối đã chọn và các tham số của nó."
+
+msgctxt "randomnumbergenerator|extended_tip|cell-range-edit"
+msgid "Define the range of cells to fill with random numbers. If you have previously selected a range, it will be displayed here."
+msgstr "Xác định phạm vi ô cần điền số ngẫu nhiên. Nếu đã chọn phạm vi trước đó, nó sẽ hiện ở đây."
+
+msgctxt "randomnumbergenerator|extended_tip|decimal-places-spin"
+msgid "Number of decimal places of the numbers generated."
+msgstr "Số chữ số thập phân của các số được sinh."
+
+msgctxt "randomnumbergenerator|extended_tip|distribution-combo"
+msgid "The distribution function for the random number generator."
+msgstr "Hàm phân phối cho bộ sinh số ngẫu nhiên."
+
+msgctxt "randomnumbergenerator|extended_tip|enable-rounding-check"
+msgid "Round the number to a given number of Decimal Places."
+msgstr "Làm tròn số tới số chữ số thập phân đã cho."
+
+msgctxt "randomnumbergenerator|extended_tip|enable-seed-check"
+msgid "Set the initial value of the random number generator to a known value Seed."
+msgstr "Đặt giá trị khởi đầu của bộ sinh số ngẫu nhiên thành một hạt giống đã biết."
+
+msgctxt "randomnumbergenerator|extended_tip|seed-spin"
+msgid "Value set to initiate the random number generator algorithm. It is used to initialize (seed) the random number generator in order to reproduce the same sequence of pseudorandom numbers. Specify a positive integer number (1, 2, ...) to produce a specific sequence, or leave the field blank if you don't need this particular feature."
+msgstr "Giá trị khởi đầu cho thuật toán sinh số ngẫu nhiên. Dùng để khởi tạo (gieo hạt) bộ sinh số ngẫu nhiên nhằm tái tạo cùng một dãy số giả ngẫu nhiên. Nhập số nguyên dương (1, 2, ...) để tạo một dãy cụ thể, hoặc để trống nếu không cần tính năng này."
+
 msgctxt "randomnumbergenerator|label2"
 msgid "Random Number Generator"
 msgstr "Bộ sinh số ngẫu nhiên"
@@ -5687,6 +6772,46 @@ msgstr "Hồi quy"
 msgctxt "regressiondialog|calcresiduals-check"
 msgid "Calculate residuals"
 msgstr "Tính phần dư"
+
+msgctxt "regressiondialog|extended_tip|RegressionDialog"
+msgid "Produces the regression analysis of a data set"
+msgstr "Phân tích hồi quy cho tập dữ liệu"
+
+msgctxt "regressiondialog|extended_tip|calcresiduals-check"
+msgid "The residuals give information on how far the actual data points deviate from the predicted data points, based on the regression model."
+msgstr "Phần dư cho biết điểm dữ liệu thực lệch bao xa so với điểm dự báo, dựa trên mô hình hồi quy."
+
+msgctxt "regressiondialog|extended_tip|confidencelevel-spin"
+msgid "A value indicating a confidence level for the calculated prediction interval."
+msgstr "Giá trị chỉ mức tin cậy cho khoảng dự báo đã tính."
+
+msgctxt "regressiondialog|extended_tip|linear-radio"
+msgid "Find a straight line in the form of y = a.x + b, where a is the slope and b is the intercept that best fits the data."
+msgstr "Tìm đường thẳng dạng y = a.x + b khớp nhất với dữ liệu, trong đó a là hệ số góc và b là hệ số chặn."
+
+msgctxt "regressiondialog|extended_tip|logarithmic-radio"
+msgid "Find a logarithmic curve in the form of  y = a.ln(x) + b, where a is the slope,  b is the intercept and ln(x)  is the natural logarithm of x, that best fits the data."
+msgstr "Tìm đường cong logarit dạng  y = a.ln(x) + b khớp nhất với dữ liệu, trong đó a là hệ số góc,  b là hệ số chặn và ln(x)  là logarit tự nhiên của x."
+
+msgctxt "regressiondialog|extended_tip|nointercept-check"
+msgid "Forces the regression curve to cross the origin."
+msgstr "Buộc đường hồi quy đi qua gốc tọa độ."
+
+msgctxt "regressiondialog|extended_tip|output-range-edit"
+msgid "The reference of the top left cell of the range where the results will be displayed."
+msgstr "Tham chiếu ô trên trái của phạm vi sẽ hiện kết quả."
+
+msgctxt "regressiondialog|extended_tip|power-radio"
+msgid "Find a power curve in the form of y = a.x^b, where a is the coefficient, b is the power that best fits the data."
+msgstr "Tìm đường cong lũy thừa dạng y = a.x^b khớp nhất với dữ liệu, trong đó a là hệ số, b là số mũ."
+
+msgctxt "regressiondialog|extended_tip|variable1-range-edit"
+msgid "Enter a single range that contains multiple independent variable observations (along columns or rows)"
+msgstr "Nhập một phạm vi chứa nhiều quan sát biến độc lập (theo cột hoặc hàng)"
+
+msgctxt "regressiondialog|extended_tip|variable2-range-edit"
+msgid "The range that contains the dependent variable."
+msgstr "Phạm vi chứa biến phụ thuộc."
 
 msgctxt "regressiondialog|label2"
 msgid "Grouped by"
@@ -5736,6 +6861,10 @@ msgctxt "replacenulltransformationentry/cols"
 msgid "Cols(; Separated)"
 msgstr "Cột (phân cách bằng ;)"
 
+msgctxt "replacenulltransformationentry|extended_tip|ed_columns"
+msgid "List of column indexes to replace nulls, separated by semicolons."
+msgstr "Danh sách chỉ số cột cần thay giá trị rỗng, phân cách bằng dấu chấm phẩy."
+
 msgctxt "replacenulltransformationentry|name"
 msgid "Replace Null"
 msgstr "Thay giá trị rỗng"
@@ -5780,9 +6909,17 @@ msgctxt "retypepassworddialog|retypepassword"
 msgid "Re-type password"
 msgstr "Nhập lại mật khẩu"
 
+msgctxt "rowheightdialog|extended_tip|default"
+msgid "Adjusts the row height to the size based on the default template. Existing contents may be shown vertically cropped. The height no longer increases automatically when you enter larger contents."
+msgstr "Chỉnh chiều cao hàng theo kích thước của mẫu mặc định. Nội dung hiện có có thể bị cắt theo chiều dọc. Chiều cao sẽ không tự tăng khi nhập nội dung lớn hơn."
+
 msgctxt "samplingdialog|SamplingDialog"
 msgid "Sampling"
 msgstr "Lấy mẫu"
+
+msgctxt "samplingdialog|extended_tip|SamplingDialog"
+msgid "Create a table with data sampled from another table."
+msgstr "Tạo bảng với dữ liệu lấy mẫu từ bảng khác."
 
 msgctxt "samplingdialog|input-range-label"
 msgid "Input range:"
@@ -5836,6 +6973,30 @@ msgctxt "scenariodialog|copysheet"
 msgid "Copy _entire sheet"
 msgstr "_Sao chép cả trang tính"
 
+msgctxt "scenariodialog|extended_tip|ScenarioDialog"
+msgid "Defines a scenario for the selected sheet area."
+msgstr "Định nghĩa kịch bản cho vùng trang tính đã chọn."
+
+msgctxt "scenariodialog|extended_tip|bordercolor"
+msgid "Highlights the scenario in your table with a border. The color for the border is specified in the field to the right of this option."
+msgstr "Tô sáng kịch bản trong bảng bằng viền. Màu viền được chỉ định ở ô bên phải tùy chọn này."
+
+msgctxt "scenariodialog|extended_tip|comment"
+msgid "Specifies additional information about the scenario. This information will be displayed in the Navigator when you click the Scenarios icon and select the desired scenario."
+msgstr "Thông tin bổ sung về kịch bản. Thông tin sẽ hiện trong Bộ điều hướng khi bấm biểu tượng Kịch bản và chọn kịch bản mong muốn."
+
+msgctxt "scenariodialog|extended_tip|copysheet"
+msgid "Copies the entire sheet into an additional scenario sheet."
+msgstr "Sao chép cả trang tính vào một trang tính kịch bản bổ sung."
+
+msgctxt "scenariodialog|extended_tip|name"
+msgid "Defines the name for the scenario. Use a clear and unique name so you can easily identify the scenario."
+msgstr "Đặt tên cho kịch bản. Dùng tên rõ ràng, duy nhất để dễ nhận biết kịch bản."
+
+msgctxt "scenariodialog|extended_tip|showframe"
+msgid "Highlights the scenario in your table with a border. The color for the border is specified in the field to the right of this option."
+msgstr "Tô sáng kịch bản trong bảng bằng viền. Màu viền được chỉ định ở ô bên phải tùy chọn này."
+
 msgctxt "scenariodialog|label1"
 msgid "Name of Scenario"
 msgstr "Tên kịch bản"
@@ -5847,6 +7008,14 @@ msgstr "_Ngăn thay đổi"
 msgctxt "scenariodialog|showframe"
 msgid "_Display border"
 msgstr "_Hiện viền"
+
+msgctxt "scenariomenu|extended_tip|delete"
+msgid "Deletes the selected scenario."
+msgstr "Xóa kịch bản đã chọn."
+
+msgctxt "scenariomenu|extended_tip|edit"
+msgid "Opens the Edit scenario dialog, where you can edit the scenario properties."
+msgstr "Mở hộp thoại Sửa kịch bản để sửa thuộc tính kịch bản."
 
 msgctxt "scgeneralpage|aligncb"
 msgid "Press Enter to _move selection"
@@ -5940,9 +7109,17 @@ msgctxt "selectsheetviewdialog|SelectSheetView"
 msgid "Select Sheet View"
 msgstr "Chọn khung xem trang tính"
 
+msgctxt "selectsheetviewdialog|extended_tip|entry-list"
+msgid "Available sheet views."
+msgstr "Khung xem trang tính có sẵn."
+
 msgctxt "selectsource|database"
 msgid "_Data source registered in Calc"
 msgstr "_Nguồn dữ liệu đã đăng ký trong Calc"
+
+msgctxt "selectsource|extended_tip|database"
+msgid "Uses a table or query in a database that is registered in Calc as the data source for the pivot table."
+msgstr "Dùng bảng hoặc truy vấn trong cơ sở dữ liệu đã đăng ký trong Calc làm nguồn dữ liệu cho bảng tổng hợp."
 
 msgctxt "selectsource|namedrange"
 msgid "_Named range:"
@@ -5980,6 +7157,18 @@ msgctxt "sheetprintpage|checkBTN_PAGENO"
 msgid "First _page number:"
 msgstr "_Số trang đầu:"
 
+msgctxt "sheetprintpage|extended_tip|checkBTN_GRID"
+msgid "Prints out the borders of the individual cells as a grid."
+msgstr "In viền của từng ô thành lưới."
+
+msgctxt "sheetprintpage|extended_tip|comboLB_SCALEMODE"
+msgid "Select a scaling mode from the list box. Appropriate controls will be shown below the list box."
+msgstr "Chọn chế độ co giãn trong danh sách. Các điều khiển phù hợp sẽ hiện bên dưới."
+
+msgctxt "sheetprintpage|extended_tip|spinED_SCALEALL"
+msgid "Enter a scaling factor. Factors less than 100 reduce the pages, higher factors enlarge the pages."
+msgstr "Nhập hệ số co giãn. Hệ số nhỏ hơn 100 thu nhỏ trang, lớn hơn thì phóng to."
+
 msgctxt "sheetprintpage|labelHP"
 msgid "_Height in pages:"
 msgstr "_Chiều cao theo trang:"
@@ -6012,6 +7201,22 @@ msgctxt "showchangesdialog|ShowChangesDialog"
 msgid "Show Changes"
 msgstr "Hiện thay đổi"
 
+msgctxt "showchangesdialog|extended_tip|ShowChangesDialog"
+msgid "Shows or hides recorded changes."
+msgstr "Hiện hoặc ẩn các thay đổi đã ghi."
+
+msgctxt "showchangesdialog|extended_tip|showaccepted"
+msgid "Shows or hides the changes that were accepted."
+msgstr "Hiện hoặc ẩn các thay đổi đã chấp nhận."
+
+msgctxt "showchangesdialog|extended_tip|showchanges"
+msgid "Shows or hides recorded changes."
+msgstr "Hiện hoặc ẩn các thay đổi đã ghi."
+
+msgctxt "showchangesdialog|extended_tip|showrejected"
+msgid "Shows or hides the changes that were rejected."
+msgstr "Hiện hoặc ẩn các thay đổi đã từ chối."
+
 msgctxt "showchangesdialog|label1"
 msgid "Filter Settings"
 msgstr "Thiết lập bộ lọc"
@@ -6035,6 +7240,10 @@ msgstr "Hiện chi tiết"
 msgctxt "showdetaildialog|label1"
 msgid "_Choose the field containing the detail you want to show"
 msgstr "_Chọn trường chứa chi tiết muốn hiện"
+
+msgctxt "showsheetdialog|extended_tip|ShowSheetDialog"
+msgid "Displays a list of all hidden sheets in your spreadsheet document."
+msgstr "Hiện danh sách mọi trang tính ẩn trong tài liệu bảng tính."
 
 msgctxt "showsheetdialog|label1"
 msgid "Hidden Sheets"
@@ -6428,6 +7637,10 @@ msgctxt "simplerefdialog|area"
 msgid "Area:"
 msgstr "Vùng:"
 
+msgctxt "simplerefdialog|extended_tip|SimpleRefDialog"
+msgid "Filters the list of changes according to the range of cells that you specify. To select a range of cells in your sheet, click the Set Reference button (...)."
+msgstr "Lọc danh sách thay đổi theo phạm vi ô chỉ định. Để chọn phạm vi ô trên trang tính, bấm nút Đặt tham chiếu (...)."
+
 msgctxt "solverdlg|cellreflabel"
 msgid "_Cell reference"
 msgstr "_Tham chiếu ô"
@@ -6435,6 +7648,38 @@ msgstr "_Tham chiếu ô"
 msgctxt "solverdlg|changelabel"
 msgid "_By changing cells"
 msgstr "_Bằng cách thay đổi ô"
+
+msgctxt "solverdlg|extended_tip|SolverDialog"
+msgid "Opens the Solver dialog. A solver allows you to solve mathematical problems with multiple unknown variables and a set of constraints on the variables by goal-seeking methods."
+msgstr "Mở hộp thoại Bộ giải. Bộ giải giúp giải bài toán có nhiều biến chưa biết và một tập ràng buộc trên các biến bằng phương pháp tìm mục tiêu."
+
+msgctxt "solverdlg|extended_tip|changeedit"
+msgid "Enter the cell range that can be changed."
+msgstr "Nhập phạm vi ô được phép thay đổi."
+
+msgctxt "solverdlg|extended_tip|max"
+msgid "Enter the cell range that can be changed."
+msgstr "Nhập phạm vi ô được phép thay đổi."
+
+msgctxt "solverdlg|extended_tip|min"
+msgid "Enter the cell range that can be changed."
+msgstr "Nhập phạm vi ô được phép thay đổi."
+
+msgctxt "solverdlg|extended_tip|options"
+msgid "Opens the solver’s Options dialog."
+msgstr "Mở hộp thoại Tùy chọn của bộ giải."
+
+msgctxt "solverdlg|extended_tip|targetedit"
+msgid "Enter or click the cell reference of the target cell. This field takes the address of the cell whose value is to be optimized."
+msgstr "Nhập hoặc bấm tham chiếu ô đích. Ô này nhận địa chỉ của ô có giá trị cần tối ưu."
+
+msgctxt "solverdlg|extended_tip|value"
+msgid "Enter the cell range that can be changed."
+msgstr "Nhập phạm vi ô được phép thay đổi."
+
+msgctxt "solverdlg|extended_tip|valueedit"
+msgid "Enter the cell range that can be changed."
+msgstr "Nhập phạm vi ô được phép thay đổi."
 
 msgctxt "solverdlg|label1"
 msgid "Limiting Conditions"
@@ -6471,6 +7716,14 @@ msgstr "Ô đích (_T)"
 msgctxt "solverdlg|value"
 msgid "_Value of"
 msgstr "_Giá trị của"
+
+msgctxt "solveroptionsdialog|extended_tip|edit"
+msgid "If the current entry in the Settings listbox allows you to edit a value, you can click the Edit button. A dialog opens where you can change the value."
+msgstr "Nếu mục đang chọn trong danh sách Thiết lập cho phép sửa giá trị, bạn có thể bấm nút Sửa. Một hộp thoại sẽ mở để đổi giá trị."
+
+msgctxt "solveroptionsdialog|extended_tip|engine"
+msgid "Select a solver engine. The listbox is disabled if only one solver engine is installed."
+msgstr "Chọn bộ giải. Danh sách bị tắt nếu chỉ cài một bộ giải."
 
 msgctxt "solveroptionsdialog|label2"
 msgid "Solver engine:"
@@ -6528,6 +7781,22 @@ msgctxt "sortcriteriapage|topdown"
 msgid "Top to bottom (sort rows)"
 msgstr "Trên xuống dưới (sắp xếp hàng)"
 
+msgctxt "sortkey|extended_tip|SortKeyFrame"
+msgid "Select the column that you want to use as the primary sort key."
+msgstr "Chọn cột muốn dùng làm khóa sắp xếp chính."
+
+msgctxt "sortkey|extended_tip|down"
+msgid "Sorts the selection from the highest value to the lowest value. You can define the sort rules on Data - Sort - Options."
+msgstr "Sắp xếp vùng chọn từ giá trị lớn nhất tới nhỏ nhất. Có thể định nghĩa quy tắc sắp xếp ở Dữ liệu - Sắp xếp - Tùy chọn."
+
+msgctxt "sortkey|extended_tip|sortlb"
+msgid "Select the column that you want to use as the primary sort key."
+msgstr "Chọn cột muốn dùng làm khóa sắp xếp chính."
+
+msgctxt "sortkey|extended_tip|up"
+msgid "Sorts the selection from the lowest value to the highest value. The sorting rules are given by the locale. You can define the sort rules on Data - Sort - Options."
+msgstr "Sắp xếp vùng chọn từ giá trị nhỏ nhất tới lớn nhất. Quy tắc sắp xếp theo vùng miền. Có thể định nghĩa quy tắc sắp xếp ở Dữ liệu - Sắp xếp - Tùy chọn."
+
 msgctxt "sortkey|sortft"
 msgid "Sort Key "
 msgstr "Khóa sắp xếp "
@@ -6535,6 +7804,58 @@ msgstr "Khóa sắp xếp "
 msgctxt "sortoptionspage|copyresult"
 msgid "Copy sort results to:"
 msgstr "Sao chép kết quả sắp xếp tới:"
+
+msgctxt "sortoptionspage|extended_tip|SortOptionsPage"
+msgid "Sets additional sorting options."
+msgstr "Đặt tùy chọn sắp xếp bổ sung."
+
+msgctxt "sortoptionspage|extended_tip|algorithmlb"
+msgid "Select a sorting option for the locale."
+msgstr "Chọn tùy chọn sắp xếp cho vùng miền."
+
+msgctxt "sortoptionspage|extended_tip|case"
+msgid "Treats lowercase and uppercase variants of a letter as different characters. For Asian locales, special handling applies."
+msgstr "Coi chữ thường và chữ hoa của cùng một chữ cái là khác nhau. Với vùng miền Á Đông, có cách xử lý riêng."
+
+msgctxt "sortoptionspage|extended_tip|copyresult"
+msgid "Copies the sorted list to the cell range that you specify."
+msgstr "Sao chép danh sách đã sắp xếp tới phạm vi ô chỉ định."
+
+msgctxt "sortoptionspage|extended_tip|doublenaturalsortrb"
+msgid "Example: A1.14, A1.2, A2.5, A10 (with dot as separator). The locale determines which character is used as the decimal separator."
+msgstr "Ví dụ: A1.14, A1.2, A2.5, A10 (dấu chấm là dấu phân cách). Vùng miền quyết định ký tự nào là dấu thập phân."
+
+msgctxt "sortoptionspage|extended_tip|formats"
+msgid "Preserves the current cell formatting."
+msgstr "Giữ định dạng ô hiện tại."
+
+msgctxt "sortoptionspage|extended_tip|integernaturalsortrb"
+msgid "Example: A1.14 contains character 'A', number 1, character '.' and number 14."
+msgstr "Ví dụ: A1.14 gồm ký tự 'A', số 1, ký tự '.' và số 14."
+
+msgctxt "sortoptionspage|extended_tip|language"
+msgid "Select the locale for the sorting rules."
+msgstr "Chọn vùng miền cho quy tắc sắp xếp."
+
+msgctxt "sortoptionspage|extended_tip|naturalsort"
+msgid "For numbers embedded in text, sorting uses their values instead of their sequence of digit characters. Example: A1, A2, A10 instead of A1, A10, A2"
+msgstr "Với số nằm trong văn bản, sắp xếp theo giá trị số thay vì theo dãy chữ số. Ví dụ: A1, A2, A10 thay vì A1, A10, A2"
+
+msgctxt "sortoptionspage|extended_tip|outareaed"
+msgid "Enter the cell range where you want to display the sorted list, or select a named range from the list."
+msgstr "Nhập phạm vi ô muốn hiện danh sách đã sắp xếp, hoặc chọn phạm vi có tên trong danh sách."
+
+msgctxt "sortoptionspage|extended_tip|outarealb"
+msgid "Select a named cell range where you want to display the sorted list, or enter a cell range in the input box."
+msgstr "Chọn phạm vi ô có tên muốn hiện danh sách đã sắp xếp, hoặc nhập phạm vi ô vào ô nhập."
+
+msgctxt "sortoptionspage|extended_tip|sortuser"
+msgid "Click here and then select the custom sort order that you want."
+msgstr "Bấm vào đây rồi chọn thứ tự sắp xếp tự chọn muốn dùng."
+
+msgctxt "sortoptionspage|extended_tip|sortuserlb"
+msgid "Select the custom sort order that you want to apply. To define a custom sort order, choose Tools - Options - %PRODUCTNAME Calc - Sort Lists."
+msgstr "Chọn thứ tự sắp xếp tự chọn muốn áp dụng. Để định nghĩa thứ tự sắp xếp tự chọn, chọn Công cụ - Tùy chọn - %PRODUCTNAME Calc - Danh sách sắp xếp."
 
 msgctxt "sortoptionspage|formats"
 msgid "Include formats"
@@ -6600,6 +7921,10 @@ msgctxt "sorttransformationentry/cols"
 msgid "Column index"
 msgstr "Chỉ số cột"
 
+msgctxt "sorttransformationentry|extended_tip|ed_columns"
+msgid "The column index for sorting data."
+msgstr "Chỉ số cột để sắp xếp dữ liệu."
+
 msgctxt "sorttransformationentry|name"
 msgid "Sort Columns"
 msgstr "Sắp xếp cột"
@@ -6616,6 +7941,106 @@ msgctxt "sortwarning|extend"
 msgid "_Extend selection"
 msgstr "_Mở rộng vùng chọn"
 
+msgctxt "sparklinedialog|extended_tip|cbDisplayXAxix"
+msgid "Check to show the X axis for sparklines."
+msgstr "Đánh dấu để hiện trục X cho biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|cbEmptyCells"
+msgid "Display empty cells as: Gap - the missing data is not displayed. The line type discontinues in the gap and the column is not displayed. Zero - the missing data is displayed as value zero. Span - for line type only, draws a continuous line connecting the previous value to the next value."
+msgstr "Hiện ô trống là: Khoảng trống - dữ liệu thiếu không được hiện; đường bị đứt tại chỗ trống và cột không được hiện. Số 0 - dữ liệu thiếu hiện là giá trị 0. Nối liền - chỉ cho kiểu đường, vẽ đường liền nối giá trị trước với giá trị sau."
+
+msgctxt "sparklinedialog|extended_tip|cbFirst"
+msgid "Check and select the color for first point."
+msgstr "Đánh dấu và chọn màu cho điểm đầu."
+
+msgctxt "sparklinedialog|extended_tip|cbHidden"
+msgid "Check to show all columns or stacks in the range even when the data is in hidden cells. If unchecked, the hidden data is ignored."
+msgstr "Đánh dấu để hiện mọi cột hoặc chồng trong phạm vi kể cả khi dữ liệu nằm trong ô ẩn. Nếu không đánh dấu, dữ liệu ẩn bị bỏ qua."
+
+msgctxt "sparklinedialog|extended_tip|cbHigh"
+msgid "Check and select the color for high points."
+msgstr "Đánh dấu và chọn màu cho điểm cao."
+
+msgctxt "sparklinedialog|extended_tip|cbLast"
+msgid "Check and select the color for last point."
+msgstr "Đánh dấu và chọn màu cho điểm cuối."
+
+msgctxt "sparklinedialog|extended_tip|cbLow"
+msgid "Check and select the color for low points."
+msgstr "Đánh dấu và chọn màu cho điểm thấp."
+
+msgctxt "sparklinedialog|extended_tip|cbMarker"
+msgid "Check and select the color for data points (line type only)."
+msgstr "Đánh dấu và chọn màu cho điểm dữ liệu (chỉ kiểu đường)."
+
+msgctxt "sparklinedialog|extended_tip|cbMaxAxisType"
+msgid "Individual: sets automatically the maximum value for each sparkline based on the sparkline data range values. Group: sets the maximum value based on the lower and higher values found in the group of sparklines. Custom: enter the maximum value for the sparkline group."
+msgstr "Riêng lẻ: tự đặt giá trị lớn nhất cho mỗi biểu đồ mini theo giá trị trong phạm vi dữ liệu của nó. Nhóm: đặt giá trị lớn nhất theo giá trị thấp và cao nhất trong nhóm biểu đồ mini. Tùy chỉnh: nhập giá trị lớn nhất cho nhóm biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|cbMinAxisType"
+msgid "Individual: sets automatically the minimum value for each sparkline based on the sparkline data range values. Group: sets the minimum value based on the lower and higher values found in the group of sparklines. Custom: enter the minimum value for the sparkline group."
+msgstr "Riêng lẻ: tự đặt giá trị nhỏ nhất cho mỗi biểu đồ mini theo giá trị trong phạm vi dữ liệu của nó. Nhóm: đặt giá trị nhỏ nhất theo giá trị thấp và cao nhất trong nhóm biểu đồ mini. Tùy chỉnh: nhập giá trị nhỏ nhất cho nhóm biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|cbNegative"
+msgid "Check and select the color for negative points."
+msgstr "Đánh dấu và chọn màu cho điểm âm."
+
+msgctxt "sparklinedialog|extended_tip|cbRTL"
+msgid "Check to have the sparklines show the data in reverse order."
+msgstr "Đánh dấu để biểu đồ mini hiện dữ liệu theo thứ tự ngược."
+
+msgctxt "sparklinedialog|extended_tip|cbType"
+msgid "Select the sparkline type in the drop-down list. Choices are: Line - draws a line between data values.  Column - draws a bar for each data value. Stacked - also known as win/loss: displays equally sized bars indicating positive and negative values."
+msgstr "Chọn loại biểu đồ mini trong danh sách thả xuống. Gồm: Đường - vẽ đường nối các giá trị.  Cột - vẽ một thanh cho mỗi giá trị. Chồng - còn gọi là thắng/thua: hiện các thanh cùng cỡ biểu thị giá trị dương và âm."
+
+msgctxt "sparklinedialog|extended_tip|colFirst"
+msgid "Select the color for the first point."
+msgstr "Chọn màu cho điểm đầu."
+
+msgctxt "sparklinedialog|extended_tip|colHigh"
+msgid "Select the color for the high point."
+msgstr "Chọn màu cho điểm cao."
+
+msgctxt "sparklinedialog|extended_tip|colLast"
+msgid "Select the color for the last point."
+msgstr "Chọn màu cho điểm cuối."
+
+msgctxt "sparklinedialog|extended_tip|colLow"
+msgid "Select the color for the low point."
+msgstr "Chọn màu cho điểm thấp."
+
+msgctxt "sparklinedialog|extended_tip|colMarker"
+msgid "Select the color for the data points markers."
+msgstr "Chọn màu cho điểm đánh dấu dữ liệu."
+
+msgctxt "sparklinedialog|extended_tip|colNegative"
+msgid "Select the color for the negative points."
+msgstr "Chọn màu cho điểm âm."
+
+msgctxt "sparklinedialog|extended_tip|colSeries"
+msgid "Select the main color for the sparklines."
+msgstr "Chọn màu chính cho biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|edInputRange"
+msgid "Enter the cell range containing the data for the sparklines."
+msgstr "Nhập phạm vi ô chứa dữ liệu cho biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|edOutputRange"
+msgid "Select the cell range to receive the sparkline."
+msgstr "Chọn phạm vi ô nhận biểu đồ mini."
+
+msgctxt "sparklinedialog|extended_tip|seLineWidth"
+msgid "Enter the line thickness number manually or use the spin button."
+msgstr "Nhập độ dày đường thủ công hoặc dùng nút tăng giảm."
+
+msgctxt "sparklinedialog|extended_tip|seMaxAxis"
+msgid "Spin or enter number to set the maximum value for the Y axis."
+msgstr "Xoay hoặc nhập số để đặt giá trị lớn nhất cho trục Y."
+
+msgctxt "sparklinedialog|extended_tip|seMinAxis"
+msgid "Spin or enter number to set the minimum value for the Y axis."
+msgstr "Xoay hoặc nhập số để đặt giá trị nhỏ nhất cho trục Y."
+
 msgctxt "splitcolumnentry/cols"
 msgid "Column index"
 msgstr "Chỉ số cột"
@@ -6623,6 +8048,14 @@ msgstr "Chỉ số cột"
 msgctxt "splitcolumnentry/separator"
 msgid "Separator string"
 msgstr "Chuỗi phân cách"
+
+msgctxt "splitcolumnentry|extended_tip|ed_separator"
+msgid "The character or string used to separate the column in two."
+msgstr "Ký tự hoặc chuỗi dùng để tách cột làm hai."
+
+msgctxt "splitcolumnentry|extended_tip|num_cols"
+msgid "The index of the column to split."
+msgstr "Chỉ số cột cần tách."
 
 msgctxt "splitcolumnentry|name"
 msgid "Split Column"
@@ -6712,6 +8145,62 @@ msgctxt "standardfilterdialog|edcopyarea-atkobject"
 msgid "Copy results to"
 msgstr "Sao chép kết quả tới"
 
+msgctxt "standardfilterdialog|extended_tip|StandardFilterDialog"
+msgid "Specifies the logical conditions to filter your table data."
+msgstr "Các điều kiện logic để lọc dữ liệu bảng."
+
+msgctxt "standardfilterdialog|extended_tip|color1"
+msgid "Specifies a color to filter the field."
+msgstr "Chỉ định màu để lọc trường."
+
+msgctxt "standardfilterdialog|extended_tip|color2"
+msgid "Specifies a color to filter the field."
+msgstr "Chỉ định màu để lọc trường."
+
+msgctxt "standardfilterdialog|extended_tip|color3"
+msgid "Specifies a color to filter the field."
+msgstr "Chỉ định màu để lọc trường."
+
+msgctxt "standardfilterdialog|extended_tip|color4"
+msgid "Specifies a color to filter the field."
+msgstr "Chỉ định màu để lọc trường."
+
+msgctxt "standardfilterdialog|extended_tip|cond1"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "standardfilterdialog|extended_tip|cond2"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "standardfilterdialog|extended_tip|cond3"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "standardfilterdialog|extended_tip|connect1"
+msgid "For the following arguments, you can choose between the logical operators AND / OR."
+msgstr "Với các đối số sau, bạn có thể chọn giữa toán tử logic AND / OR."
+
+msgctxt "standardfilterdialog|extended_tip|connect2"
+msgid "For the following arguments, you can choose between the logical operators AND / OR."
+msgstr "Với các đối số sau, bạn có thể chọn giữa toán tử logic AND / OR."
+
+msgctxt "standardfilterdialog|extended_tip|field1"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "standardfilterdialog|extended_tip|field2"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "standardfilterdialog|extended_tip|field3"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "standardfilterdialog|extended_tip|val1"
+msgid "Specifies a value to filter the field."
+msgstr "Chỉ định giá trị để lọc trường."
+
 msgctxt "standardfilterdialog|field1-atkobject"
 msgid "Field Name 1"
 msgstr "Tên trường 1"
@@ -6780,6 +8269,26 @@ msgctxt "subtotaloptionspage|btnuserdef"
 msgid "C_ustom sort order"
 msgstr "Thứ tự sắp xếp tự chọn"
 
+msgctxt "subtotaloptionspage|extended_tip|SubTotalOptionsPage"
+msgid "Specify the settings for calculating and presenting subtotals."
+msgstr "Thiết lập cách tính và trình bày tổng phụ."
+
+msgctxt "subtotaloptionspage|extended_tip|ascending"
+msgid "Sorts beginning with the lowest value. You can define the sort rules on Data - Sort - Options."
+msgstr "Sắp xếp bắt đầu từ giá trị nhỏ nhất. Có thể định nghĩa quy tắc sắp xếp ở Dữ liệu - Sắp xếp - Tùy chọn."
+
+msgctxt "subtotaloptionspage|extended_tip|descending"
+msgid "Sorts beginning with the highest value. You can define the sort rules on Data - Sort - Options."
+msgstr "Sắp xếp bắt đầu từ giá trị lớn nhất. Có thể định nghĩa quy tắc sắp xếp ở Dữ liệu - Sắp xếp - Tùy chọn."
+
+msgctxt "subtotaloptionspage|extended_tip|lbuserdef"
+msgid "Uses a custom sorting order that you defined in the Options dialog box at %PRODUCTNAME Calc - Sort Lists."
+msgstr "Dùng thứ tự sắp xếp tự chọn bạn đã định nghĩa trong hộp thoại Tùy chọn ở %PRODUCTNAME Calc - Danh sách sắp xếp."
+
+msgctxt "subtotaloptionspage|extended_tip|summarybelow"
+msgid "Specify if the subtotals are positioned below or above the data."
+msgstr "Đặt tổng phụ nằm dưới hay trên dữ liệu."
+
 msgctxt "subtotaloptionspage|formats"
 msgid "I_nclude formats"
 msgstr "Gồm cả định dạng"
@@ -6791,6 +8300,14 @@ msgstr "_Sắp xếp trước vùng theo nhóm"
 msgctxt "subtotaloptionspage|sort"
 msgid "_Summary below data"
 msgstr "_Tóm tắt dưới dữ liệu"
+
+msgctxt "swaprowsentry|extended_tip|ed_row1"
+msgid "The first row to swap position with the second row."
+msgstr "Hàng thứ nhất đổi vị trí với hàng thứ hai."
+
+msgctxt "swaprowsentry|extended_tip|ed_row2"
+msgid "The second row to swap position with the first row."
+msgstr "Hàng thứ hai đổi vị trí với hàng thứ nhất."
 
 msgctxt "swaprows|action"
 msgid "Swap Rows"
@@ -7104,6 +8621,46 @@ msgctxt "textimportcsv|evaluateformulas"
 msgid "If enabled, cells starting with '=' will be evaluated as formulas."
 msgstr "Nếu bật, ô bắt đầu bằng '=' sẽ được tính như công thức."
 
+msgctxt "textimportcsv|extended_tip|detectscientificnumbers"
+msgid "When this option is enabled, Calc will automatically detect numbers in scientific notation in addition to basic decimal numbers."
+msgstr "Khi bật, Calc sẽ tự nhận dạng số dạng ký hiệu khoa học ngoài số thập phân thông thường."
+
+msgctxt "textimportcsv|extended_tip|detectspecialnumbers"
+msgid "When this option is enabled, Calc will automatically detect all number formats, including special number formats such as dates, time, and scientific notation."
+msgstr "Khi bật, Calc sẽ tự nhận dạng mọi định dạng số, kể cả định dạng đặc biệt như ngày, giờ và ký hiệu khoa học."
+
+msgctxt "textimportcsv|extended_tip|evaluateformulas"
+msgid "When this option is enabled, cell content starting with an '=' equal sign is evaluated as formula expression. Otherwise, content is imported as text."
+msgstr "Khi bật, nội dung ô bắt đầu bằng dấu '=' được tính như biểu thức công thức. Nếu không, nội dung được nhập dạng văn bản."
+
+msgctxt "textimportcsv|extended_tip|inputother"
+msgid "Separates data into columns using the custom separator that you specify. Note: The custom separator must also be contained in your data."
+msgstr "Tách dữ liệu thành cột bằng dấu phân cách tùy chỉnh bạn chỉ định. Lưu ý: dữ liệu cũng phải chứa dấu phân cách đó."
+
+msgctxt "textimportcsv|extended_tip|other"
+msgid "Separates data into columns using the custom separator that you specify. Note: The custom separator must also be contained in your data."
+msgstr "Tách dữ liệu thành cột bằng dấu phân cách tùy chỉnh bạn chỉ định. Lưu ý: dữ liệu cũng phải chứa dấu phân cách đó."
+
+msgctxt "textimportcsv|extended_tip|quotedfieldastext"
+msgid "When this option is enabled, fields or cells whose values are quoted in their entirety (the first and last characters of the value equal the text delimiter) are imported as text."
+msgstr "Khi bật, các trường hoặc ô có giá trị nằm trọn trong dấu ngoặc (ký tự đầu và cuối là dấu phân cách văn bản) được nhập dạng văn bản."
+
+msgctxt "textimportcsv|extended_tip|removespace"
+msgid "Removes starting and trailing spaces from data fields."
+msgstr "Bỏ dấu cách ở đầu và cuối trường dữ liệu."
+
+msgctxt "textimportcsv|extended_tip|skipemptycells"
+msgid "When this option is enabled, Calc preserves previous content of cells when pasting empty ones. Otherwise, Calc deletes content of previous cells."
+msgstr "Khi bật, Calc giữ nội dung cũ của ô khi dán ô trống. Nếu không, Calc xóa nội dung ô cũ."
+
+msgctxt "textimportcsv|extended_tip|textdelimiter"
+msgid "Select a character to delimit text data. You can also enter a character in the text box."
+msgstr "Chọn ký tự phân cách dữ liệu văn bản. Bạn cũng có thể nhập ký tự vào ô văn bản."
+
+msgctxt "textimportcsv|extended_tip|todetectseparator"
+msgid "Use detected separator."
+msgstr "Dùng dấu phân cách đã nhận dạng."
+
 msgctxt "textimportcsv|quotedfieldastext"
 msgid "Format _quoted field as text"
 msgstr "Định dạng trường trong ngoặc kép là văn bản (_Q)"
@@ -7171,6 +8728,10 @@ msgstr "Cắt khoảng trắng"
 msgctxt "texttransformationentry/cols"
 msgid "Cols(; Separated)"
 msgstr "Cột (phân cách bằng ;)"
+
+msgctxt "texttransformationentry|extended_tip|ed_columns"
+msgid "List of column indexes to perform the text transformation, separated by semicolons."
+msgstr "Danh sách chỉ số cột áp dụng phép biến đổi văn bản, phân cách bằng dấu chấm phẩy."
 
 msgctxt "texttransformationentry|name"
 msgid "Text Transformation"
@@ -7260,6 +8821,10 @@ msgctxt "tpviewpage|value"
 msgid "Value h_ighlighting"
 msgstr "_Tô sáng giá trị"
 
+msgctxt "ttestdialog|extended_tip|TTestDialog"
+msgid "Calculates the paired t-Test of two data samples."
+msgstr "Tính kiểm định t cặp cho hai mẫu dữ liệu."
+
 msgctxt "ttestdialog|label2"
 msgid "Grouped by"
 msgstr "Nhóm theo"
@@ -7283,6 +8848,14 @@ msgstr "Tắt cho"
 msgctxt "validationcriteriapage|allowempty"
 msgid "Allow _empty cells"
 msgstr "_Cho phép ô trống"
+
+msgctxt "validationcriteriapage|extended_tip|data"
+msgid "Select the comparison operator that you want to use."
+msgstr "Chọn toán tử so sánh muốn dùng."
+
+msgctxt "validationcriteriapage|extended_tip|showlist"
+msgid "Shows a list of all valid strings or values to select from."
+msgstr "Hiện danh sách mọi chuỗi hoặc giá trị hợp lệ để chọn."
 
 msgctxt "validationcriteriapage|label1"
 msgid "_Allow:"
@@ -7352,6 +8925,10 @@ msgctxt "validationdialog|ValidationDialog"
 msgid "Validity"
 msgstr "Kiểm tra hợp lệ"
 
+msgctxt "validationhelptabpage|extended_tip|inputhelp_text"
+msgid "Enter the message that you want to display when the cell or cell range is selected."
+msgstr "Nhập thông báo muốn hiện khi chọn ô hoặc phạm vi ô."
+
 msgctxt "validationhelptabpage|inputhelp_label"
 msgid "_Input help:"
 msgstr "_Trợ giúp nhập:"
@@ -7371,6 +8948,10 @@ msgstr "Bạn có muốn chấp nhận sửa đổi đề xuất dưới đây k
 msgctxt "xmlsourcedialog|XMLSourceDialog"
 msgid "XML Source"
 msgstr "Nguồn XML"
+
+msgctxt "xmlsourcedialog|extended_tip|XMLSourceDialog"
+msgid "Import XML data in a spreadsheet."
+msgstr "Nhập dữ liệu XML vào bảng tính."
 
 msgctxt "xmlsourcedialog|label1"
 msgid "Source File"
@@ -7392,6 +8973,10 @@ msgctxt "xmlsourcedialog|sourcefile"
 msgid "- not set -"
 msgstr "- chưa đặt -"
 
+msgctxt "ztestdialog|extended_tip|ZTestDialog"
+msgid "Calculates the z-Test of two data samples."
+msgstr "Tính kiểm định z cho hai mẫu dữ liệu."
+
 msgctxt "ztestdialog|label2"
 msgid "Grouped by"
 msgstr "Nhóm theo"
@@ -7407,4 +8992,14 @@ msgstr "Phạm vi biến 1:"
 msgctxt "ztestdialog|variable2-range-label"
 msgid "Variable 2 range:"
 msgstr "Phạm vi biến 2:"
+
+msgctxt "STR_SELCOUNT_ROWARG"
+msgid "%d row"
+msgid_plural "%d rows"
+msgstr[0] "%d hàng"
+
+msgctxt "STR_SELCOUNT_COLARG"
+msgid "%d column"
+msgid_plural "%d columns"
+msgstr[0] "%d cột"
 

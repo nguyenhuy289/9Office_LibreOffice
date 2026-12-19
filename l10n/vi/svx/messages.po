@@ -157,12 +157,1012 @@ msgid "Instance"
 msgstr "Thể hiện"
 
 msgctxt "RID_SUBSETMAP"
+msgid "Adlam"
+msgstr "Adlam"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Aegean Numbers"
+msgstr "Số Aegean"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ahom"
+msgstr "Ahom"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Alchemical Symbols"
+msgstr "Ký hiệu giả kim"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Anatolian Hieroglyphs"
+msgstr "Chữ tượng hình Anatolia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ancient Greek Musical Notation"
+msgstr "Ký hiệu âm nhạc Hy Lạp cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ancient Greek Numbers"
+msgstr "Số Hy Lạp cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ancient Symbols"
+msgstr "Ký hiệu cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Arabic Extended-A"
+msgstr "Ả Rập mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Arabic Extended-B"
+msgstr "Ả Rập mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Arabic Extended-C"
+msgstr "Ả Rập mở rộng C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Arabic Mathematical Alphabetic Symbols"
+msgstr "Ký hiệu chữ cái toán học Ả Rập"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Arabic Supplement"
+msgstr "Ả Rập bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Avestan"
+msgstr "Avestan"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Balinese"
+msgstr "Bali"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Bamum"
+msgstr "Bamum"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Bamum Supplement"
+msgstr "Bamum bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Bassa Vah"
+msgstr "Bassa Vah"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Batak"
+msgstr "Batak"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Beria Erfe"
+msgstr "Beria Erfe"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Bhaiksuki"
+msgstr "Bhaiksuki"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Brahmi"
+msgstr "Brahmi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Buginese"
+msgstr "Bugis"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Byzantine Musical Symbols"
+msgstr "Ký hiệu âm nhạc Byzantine"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Compatibility Ideographs Supplement"
+msgstr "Chữ tượng hình tương thích CJK bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Strokes"
+msgstr "Nét CJK"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension A"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension B"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension C"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension D"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng D"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension E"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng E"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension F"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng F"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension G"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng G"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension H"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng H"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension I"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng I"
+
+msgctxt "RID_SUBSETMAP"
+msgid "CJK Unified Ideographs Extension J"
+msgstr "Chữ tượng hình hợp nhất CJK mở rộng J"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Carian"
+msgstr "Caria"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Caucasian Albanian"
+msgstr "Albania Kavkaz"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Chakma"
+msgstr "Chakma"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cherokee Supplement"
+msgstr "Cherokee bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Chess Symbols"
+msgstr "Ký hiệu cờ vua"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Chorasmian"
+msgstr "Chorasmia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Combining Diacritical Marks Extended"
+msgstr "Dấu phụ tổ hợp mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Combining Diacritical Marks Supplement"
+msgstr "Dấu phụ tổ hợp bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Common Indic Number Forms"
+msgstr "Dạng số Ấn Độ chung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Coptic Epact Numbers"
+msgstr "Số Epact Copt"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Counting Rod Numerals"
+msgstr "Số que đếm"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cuneiform"
+msgstr "Chữ hình nêm"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cuneiform Numbers And Punctuation"
+msgstr "Số và dấu câu hình nêm"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cypriot Syllabary"
+msgstr "Âm tiết Síp"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cypro-Minoan"
+msgstr "Síp-Minoa"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cyrillic Extended-A"
+msgstr "Ki-rin mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cyrillic Extended-B"
+msgstr "Ki-rin mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cyrillic Extended-C"
+msgstr "Ki-rin mở rộng C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cyrillic Extended-D"
+msgstr "Ki-rin mở rộng D"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Cyrillic Supplement"
+msgstr "Ki-rin bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Deseret"
+msgstr "Deseret"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Devanagari Extended"
+msgstr "Đe-va-na-ga-ri mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Devanagari Extended-A"
+msgstr "Đe-va-na-ga-ri mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Dhives Akuru"
+msgstr "Dhives Akuru"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Dogra"
+msgstr "Dogra"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Domino Tiles"
+msgstr "Quân domino"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Duployan"
+msgstr "Duployan"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Early Dynastic Cuneiform"
+msgstr "Chữ hình nêm sơ kỳ triều đại"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Egyptian Hieroglyph Format Controls"
+msgstr "Điều khiển định dạng chữ tượng hình Ai Cập"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Egyptian Hieroglyphs"
+msgstr "Chữ tượng hình Ai Cập"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Egyptian Hieroglyphs Extended-A"
+msgstr "Chữ tượng hình Ai Cập mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Elbasan"
+msgstr "Elbasan"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Elymaic"
+msgstr "Elymaic"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Enclosed Alphanumeric Supplement"
+msgstr "Chữ-số đã bao bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Enclosed Ideographic Supplement"
+msgstr "Chữ tượng hình đã bao bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ethiopic Extended"
+msgstr "Ê-ti-ô-pi mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ethiopic Extended-A"
+msgstr "Ê-ti-ô-pi mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ethiopic Extended-B"
+msgstr "Ê-ti-ô-pi mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ethiopic Supplement"
+msgstr "Ê-ti-ô-pi bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Garay"
+msgstr "Garay"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Geometric Shapes Extended"
+msgstr "Hình học mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Georgian Supplement"
+msgstr "Gi-oa-gi-a bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Glagolitic"
+msgstr "Glagolitic"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Glagolitic Supplement"
+msgstr "Glagolitic bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Gothic"
+msgstr "Gô-tích"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Grantha"
+msgstr "Grantha"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Greek and Coptic"
+msgstr "Hy Lạp và Copt"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Gunjala Gondi"
+msgstr "Gunjala Gondi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Gurung Khema"
+msgstr "Gurung Khema"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Hangul Jamo Extended-A"
+msgstr "Hangul Jamo mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Hangul Jamo Extended-B"
+msgstr "Hangul Jamo mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Hanifi Rohingya"
+msgstr "Hanifi Rohingya"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Hatran"
+msgstr "Hatran"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ideographic Symbols and Punctuation"
+msgstr "Ký hiệu và dấu câu chữ tượng hình"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Imperial Aramaic"
+msgstr "Aram đế quốc"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Indic Siyaq Numbers"
+msgstr "Số Siyaq Ấn Độ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Inscriptional Pahlavi"
+msgstr "Pahlavi khắc văn"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Inscriptional Parthian"
+msgstr "Parthia khắc văn"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Javanese"
+msgstr "Java"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kaithi"
+msgstr "Kaithi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kaktovik Numerals"
+msgstr "Số Kaktovik"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kana Extended-A"
+msgstr "Kana mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kana Extended-B"
+msgstr "Kana mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kana Supplement"
+msgstr "Kana bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kawi"
+msgstr "Kawi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kayah Li"
+msgstr "Kayah Li"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kharoshthi"
+msgstr "Kharoshthi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Khitan small script"
+msgstr "Chữ nhỏ Khiết Đan"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Khmer Symbols"
+msgstr "Ký hiệu Khmer"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Khojki"
+msgstr "Khojki"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Khudawadi"
+msgstr "Khudawadi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Kirat Rai"
+msgstr "Kirat Rai"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended Additional"
+msgstr "La-tinh mở rộng bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended-C"
+msgstr "La-tinh mở rộng C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended-D"
+msgstr "La-tinh mở rộng D"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended-E"
+msgstr "La-tinh mở rộng E"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended-F"
+msgstr "La-tinh mở rộng F"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin Extended-G"
+msgstr "La-tinh mở rộng G"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Latin-1 Supplement"
+msgstr "La-tinh-1 bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Lepcha"
+msgstr "Lepcha"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Linear A"
+msgstr "Linear A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Linear B Ideograms"
+msgstr "Chữ tượng hình Linear B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Linear B Syllabary"
+msgstr "Âm tiết Linear B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Lisu"
+msgstr "Lisu"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Lisu Supplement"
+msgstr "Lisu bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Lycian"
+msgstr "Lycia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Lydian"
+msgstr "Lydia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mahajani"
+msgstr "Mahajani"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mahjong Tiles"
+msgstr "Quân mạt chược"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Makasar"
+msgstr "Makasar"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mandaic"
+msgstr "Mandaic"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Manichaean"
+msgstr "Mani giáo"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Marchen"
+msgstr "Marchen"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Masaram Gondi"
+msgstr "Masaram Gondi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mathematical Alphanumeric Symbols"
+msgstr "Ký hiệu chữ-số toán học"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mayan Numerals"
+msgstr "Số Maya"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Medefaidrin"
+msgstr "Medefaidrin"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Meetei Mayek"
+msgstr "Meetei Mayek"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Meetei Mayek Extensions"
+msgstr "Meetei Mayek mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mende Kikakui"
+msgstr "Mende Kikakui"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Meroitic Cursive"
+msgstr "Meroitic thảo"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Meroitic Hieroglyphs"
+msgstr "Chữ tượng hình Meroitic"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Miao"
+msgstr "Miêu"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Miscellaneous Symbols And Arrows"
+msgstr "Ký hiệu và mũi tên khác"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Miscellaneous Symbols And Pictographs"
+msgstr "Ký hiệu và hình tượng khác"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Miscellaneous Symbols Supplement"
+msgstr "Ký hiệu khác bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Modi"
+msgstr "Modi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Modifier Tone Letters"
+msgstr "Chữ biến đổi thanh điệu"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mongolian Supplement"
+msgstr "Mông Cổ bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Mro"
+msgstr "Mro"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Multani"
+msgstr "Multani"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Musical Symbols"
+msgstr "Ký hiệu âm nhạc"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Myanmar Extended-A"
+msgstr "Myanmar mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Myanmar Extended-B"
+msgstr "Myanmar mở rộng B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Myanmar Extended-C"
+msgstr "Myanmar mở rộng C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nabataean"
+msgstr "Nabataea"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nag Mundari"
+msgstr "Nag Mundari"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nandinagari"
+msgstr "Nandinagari"
+
+msgctxt "RID_SUBSETMAP"
+msgid "New Tai Lue"
+msgstr "Thái Lự mới"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Newa"
+msgstr "Newa"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nko"
+msgstr "Nko"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nushu"
+msgstr "Nữ thư"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Nyiakeng Puachue Hmong"
+msgstr "Nyiakeng Puachue Hmong"
+
+msgctxt "RID_SUBSETMAP"
 msgid "Odia"
 msgstr "Tiếng Odia"
 
 msgctxt "RID_SUBSETMAP"
+msgid "Ol Chiki"
+msgstr "Ol Chiki"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ol Onal"
+msgstr "Ol Onal"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Hungarian"
+msgstr "Hungary cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Italic"
+msgstr "Ý cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old North Arabian"
+msgstr "Bắc Ả Rập cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Permic"
+msgstr "Permic cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Persian"
+msgstr "Ba Tư cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Sogdian"
+msgstr "Sogdia cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old South Arabian"
+msgstr "Nam Ả Rập cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Turkic"
+msgstr "Turk cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Old Uyghur"
+msgstr "Duy Ngô Nhĩ cổ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ornamental Dingbats"
+msgstr "Dingbat trang trí"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Osage"
+msgstr "Osage"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Osmanya"
+msgstr "Osmanya"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ottoman Siyaq Numbers"
+msgstr "Số Siyaq Ottoman"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Pahawh Hmong"
+msgstr "Pahawh Hmong"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Palmyrene"
+msgstr "Palmyra"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Pau Cin Hau"
+msgstr "Pau Cin Hau"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Phags-Pa"
+msgstr "Phags-Pa"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Phaistos Disc"
+msgstr "Đĩa Phaistos"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Phoenician"
+msgstr "Phoenicia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Phonetic Extensions"
+msgstr "Mở rộng ngữ âm"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Phonetic Extensions Supplement"
+msgstr "Mở rộng ngữ âm bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Playing Cards"
+msgstr "Bài tây"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Psalter Pahlavi"
+msgstr "Pahlavi Thánh vịnh"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Rejang"
+msgstr "Rejang"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Rumi Numeral Symbols"
+msgstr "Ký hiệu số Rumi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Samaritan"
+msgstr "Samaritan"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Saurashtra"
+msgstr "Saurashtra"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sharada"
+msgstr "Sharada"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sharada Supplement"
+msgstr "Sharada bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Shavian"
+msgstr "Shavian"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Shorthand Format Controls"
+msgstr "Điều khiển định dạng tốc ký"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Siddham"
+msgstr "Siddham"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sidetic"
+msgstr "Sidetic"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sinhala Archaic Numbers"
+msgstr "Số cổ Sinhala"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Small Kana Extension"
+msgstr "Kana nhỏ mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sogdian"
+msgstr "Sogdia"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sora Sompeng"
+msgstr "Sora Sompeng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Soyombo"
+msgstr "Soyombo"
+
+msgctxt "RID_SUBSETMAP"
 msgid "Sundanese"
 msgstr "Tiếng Sunda"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sundanese Supplement"
+msgstr "Sunda bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sunuwar"
+msgstr "Sunuwar"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Supplemental Arrows-C"
+msgstr "Mũi tên bổ sung C"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Supplemental Punctuation"
+msgstr "Dấu câu bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Supplemental Symbols And Pictographs"
+msgstr "Ký hiệu và hình tượng bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Supplementary Private Use Area-A"
+msgstr "Vùng dùng riêng bổ sung A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Supplementary Private Use Area-B"
+msgstr "Vùng dùng riêng bổ sung B"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Sutton Signwriting"
+msgstr "Chữ ký hiệu Sutton"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Syloti Nagri"
+msgstr "Syloti Nagri"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Symbols and Pictographs Extended-A"
+msgstr "Ký hiệu và hình tượng mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Symbols for Legacy Computing"
+msgstr "Ký hiệu cho máy tính đời cũ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Symbols for Legacy Computing Supplement"
+msgstr "Ký hiệu cho máy tính đời cũ bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Syriac Supplement"
+msgstr "Syriac bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tags"
+msgstr "Thẻ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tai Le"
+msgstr "Thái Na"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tai Tham"
+msgstr "Tai Tham"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tai Viet"
+msgstr "Thái Việt"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tai Xuan Jing Symbols"
+msgstr "Ký hiệu Thái Huyền Kinh"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tai Yo"
+msgstr "Tai Yo"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Takri"
+msgstr "Takri"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tamil Supplement"
+msgstr "Tamil bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tangsa"
+msgstr "Tangsa"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tangut"
+msgstr "Tây Hạ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tangut Components"
+msgstr "Thành phần chữ Tây Hạ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tangut Components Supplement"
+msgstr "Thành phần chữ Tây Hạ bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tangut Supplement"
+msgstr "Tây Hạ bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tifinagh"
+msgstr "Tifinagh"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tirhuta"
+msgstr "Tirhuta"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Todhri"
+msgstr "Todhri"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tolong Siki"
+msgstr "Tolong Siki"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Toto"
+msgstr "Toto"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Transport And Map Symbols"
+msgstr "Ký hiệu giao thông và bản đồ"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Tulu-Tigalari"
+msgstr "Tulu-Tigalari"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Ugaritic"
+msgstr "Ugarit"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Unified Canadian Aboriginal Syllabics"
+msgstr "Âm tiết thổ dân Canada hợp nhất"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Unified Canadian Aboriginal Syllabics Extended"
+msgstr "Âm tiết thổ dân Canada hợp nhất mở rộng"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Unified Canadian Aboriginal Syllabics Extended-A"
+msgstr "Âm tiết thổ dân Canada hợp nhất mở rộng A"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Vai"
+msgstr "Vai"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Variation Selectors"
+msgstr "Bộ chọn biến thể"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Variation Selectors Supplement"
+msgstr "Bộ chọn biến thể bổ sung"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Vedic Extensions"
+msgstr "Mở rộng Vệ Đà"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Vertical Forms"
+msgstr "Dạng dọc"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Vithkuqi"
+msgstr "Vithkuqi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Wancho"
+msgstr "Wancho"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Warang Citi"
+msgstr "Warang Citi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Yezidi"
+msgstr "Yezidi"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Yi Radicals"
+msgstr "Bộ thủ Di"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Yi Syllables"
+msgstr "Âm tiết Di"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Yijing Hexagram Symbols"
+msgstr "Ký hiệu quẻ Kinh Dịch"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Zanabazar Square"
+msgstr "Zanabazar vuông"
+
+msgctxt "RID_SUBSETMAP"
+msgid "Znamenny Musical Notation"
+msgstr "Ký âm nhạc Znamenny"
 
 msgctxt "RID_SVXERRCODE"
 msgid "$(ARG1) is not supported by the spellcheck function or is not presently active.\nPlease check your installation and, if necessary, install the required language module\nor activate it under 'Tools - Options - Languages and Locales - Writing Aids'."
@@ -1696,6 +2696,26 @@ msgctxt "acceptrejectchangesdialog|calcedit"
 msgid "Edit Comment..."
 msgstr "Sửa ghi chú..."
 
+msgctxt "acceptrejectchangesdialog|extended_tip|accept"
+msgid "Accepts the selected change and removes the highlighting from the change in the document."
+msgstr "Chấp nhận thay đổi đã chọn và bỏ tô sáng thay đổi đó trong tài liệu."
+
+msgctxt "acceptrejectchangesdialog|extended_tip|calcedit"
+msgid "Edit the comment for the selected change."
+msgstr "Sửa ghi chú cho thay đổi đã chọn."
+
+msgctxt "acceptrejectchangesdialog|extended_tip|reject"
+msgid "Rejects the selected change and removes the highlighting from the change in the document."
+msgstr "Từ chối thay đổi đã chọn và bỏ tô sáng thay đổi đó trong tài liệu."
+
+msgctxt "acceptrejectchangesdialog|extended_tip|undo"
+msgid "Reverse the last Accept or Reject command."
+msgstr "Hoàn lại lệnh Chấp nhận hoặc Từ chối gần nhất."
+
+msgctxt "acceptrejectchangesdialog|extended_tip|writeredit"
+msgid "Edit the comment for the selected change."
+msgstr "Sửa ghi chú cho thay đổi đã chọn."
+
 msgctxt "acceptrejectchangesdialog|writeredit"
 msgid "Edit Comment..."
 msgstr "Sửa ghi chú..."
@@ -1768,6 +2788,10 @@ msgctxt "addconditiondialog|edit"
 msgid "_Edit Namespaces..."
 msgstr "_Sửa không gian tên..."
 
+msgctxt "addconditiondialog|extended_tip|edit"
+msgid "Opens the Namespaces for Form dialog where you can add, edit, or delete namespaces."
+msgstr "Mở hộp thoại Không gian tên cho biểu mẫu để thêm, sửa hoặc xóa không gian tên."
+
 msgctxt "addconditiondialog|label1"
 msgid "_Condition:"
 msgstr "Điều kiện (_C):"
@@ -1775,6 +2799,18 @@ msgstr "Điều kiện (_C):"
 msgctxt "adddataitemdialog|datatypeft"
 msgid "_Data type:"
 msgstr "_Kiểu dữ liệu:"
+
+msgctxt "adddataitemdialog|extended_tip|calculatecond"
+msgid "The Condition button opens the Add Condition dialog where you can enter the calculation."
+msgstr "Nút Điều kiện mở hộp thoại Thêm điều kiện để nhập phép tính."
+
+msgctxt "adddataitemdialog|extended_tip|constraintcond"
+msgid "The Condition button opens the Add Condition dialog where you can specify the constraint condition."
+msgstr "Nút Điều kiện mở hộp thoại Thêm điều kiện để chỉ định điều kiện ràng buộc."
+
+msgctxt "adddataitemdialog|extended_tip|requiredcond"
+msgid "The Condition button opens the Add Condition dialog where you can enter used namespaces and full XPath expressions."
+msgstr "Nút Điều kiện mở hộp thoại Thêm điều kiện để nhập không gian tên đã dùng và biểu thức XPath đầy đủ."
 
 msgctxt "adddataitemdialog|valueft"
 msgid "_Default value:"
@@ -1852,6 +2888,14 @@ msgctxt "asianphoneticguidedialog|basetextft"
 msgid "Base text"
 msgstr "Văn bản gốc"
 
+msgctxt "asianphoneticguidedialog|extended_tip|AsianPhoneticGuideDialog"
+msgid "Allows you to add comments next to Asian characters to serve as a pronunciation guide."
+msgstr "Cho phép thêm chú thích bên cạnh ký tự Á Đông làm hướng dẫn phát âm."
+
+msgctxt "asianphoneticguidedialog|extended_tip|adjustlb"
+msgid "Select the horizontal alignment for the ruby text."
+msgstr "Chọn cách căn ngang cho chữ chú âm."
+
 msgctxt "asianphoneticguidedialog|label1"
 msgid "Preview:"
 msgstr "Xem trước:"
@@ -1867,6 +2911,38 @@ msgstr "Kiểu ký tự cho chữ chú âm:"
 msgctxt "autoformattable|autofitcb"
 msgid "A_utoFit width and height"
 msgstr "Tự vừa chiều rộng và chiều cao"
+
+msgctxt "autoformattable|extended_tip|AutoFormatTableDialog"
+msgid "Automatically applies formats to the current table, including fonts, shading, and borders."
+msgstr "Tự áp dụng định dạng cho bảng hiện tại, gồm phông, tô nền và viền."
+
+msgctxt "autoformattable|extended_tip|add"
+msgid "Adds a new table style to the list."
+msgstr "Thêm kiểu bảng mới vào danh sách."
+
+msgctxt "autoformattable|extended_tip|alignmentcb"
+msgid "Includes alignment settings in the selected table style."
+msgstr "Đưa thiết lập căn vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|bordercb"
+msgid "Includes border styles in the selected table style."
+msgstr "Đưa kiểu viền vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|fontcb"
+msgid "Includes font formatting in the selected table style."
+msgstr "Đưa định dạng phông vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|numformatcb"
+msgid "Includes number formats in the selected table style."
+msgstr "Đưa định dạng số vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|patterncb"
+msgid "Includes background styles in the selected table style."
+msgstr "Đưa kiểu nền vào kiểu bảng đã chọn."
+
+msgctxt "autoformattable|extended_tip|preview"
+msgid "Displays a preview of the current selection."
+msgstr "Hiện bản xem trước của vùng chọn hiện tại."
 
 msgctxt "basicnameentry-atkobject|accessible-description"
 msgid "Enter table style name"
@@ -1903,6 +2979,10 @@ msgstr "Gỡ khỏi yêu thích"
 msgctxt "charviewmenu|STR_CLEAR_CHAR"
 msgid "Insert into document"
 msgstr "Chèn vào tài liệu"
+
+msgctxt "chineseconversiondialog|extended_tip|ChineseConversionDialog"
+msgid "Converts the selected Chinese text from one Chinese writing system to the other. If no text is selected, the entire document is converted."
+msgstr "Chuyển văn bản tiếng Trung đã chọn giữa hai hệ chữ Trung Quốc. Nếu chưa chọn văn bản, cả tài liệu sẽ được chuyển."
 
 msgctxt "chineseconversiondialog|label1"
 msgid "Conversion Direction"
@@ -1959,6 +3039,50 @@ msgstr "Ánh xạ ngược"
 msgctxt "chinesedictionary|termft"
 msgid "Term"
 msgstr "Thuật ngữ"
+
+msgctxt "classificationdialog|extended_tip|classiticationCB"
+msgid "Lists the translated document and paragraph classification levels of your installation."
+msgstr "Liệt kê các mức phân loại tài liệu và đoạn văn đã dịch của bản cài đặt."
+
+msgctxt "classificationdialog|extended_tip|classiticationEditWindow"
+msgid "Displays the current classification terms of the document or paragraph."
+msgstr "Hiện các thuật ngữ phân loại hiện tại của tài liệu hoặc đoạn văn."
+
+msgctxt "classificationdialog|extended_tip|intelectualPropertyPartAddButton"
+msgid "Click to add the part text to the intellectual property classification content."
+msgstr "Bấm để thêm văn bản phần vào nội dung phân loại sở hữu trí tuệ."
+
+msgctxt "classificationdialog|extended_tip|intellectual PropertyPartNumberLB"
+msgid "Lists the available intellectual property part numbers of your installation."
+msgstr "Liệt kê các số phần sở hữu trí tuệ có sẵn của bản cài đặt."
+
+msgctxt "classificationdialog|extended_tip|intellectualPropertyPartEntry"
+msgid "Enter a custom intellectual property text for the document."
+msgstr "Nhập văn bản sở hữu trí tuệ tùy chỉnh cho tài liệu."
+
+msgctxt "classificationdialog|extended_tip|intellectualPropertyPartLB"
+msgid "Lists the available intellectual property licenses defined for your installation."
+msgstr "Liệt kê các giấy phép sở hữu trí tuệ có sẵn đã định nghĩa cho bản cài đặt."
+
+msgctxt "classificationdialog|extended_tip|internationalclassiticationCB"
+msgid "Lists the international document and paragraph classification levels of your installation."
+msgstr "Liệt kê các mức phân loại tài liệu và đoạn văn quốc tế của bản cài đặt."
+
+msgctxt "classificationdialog|extended_tip|markingLB"
+msgid "Lists the specific classification markings for  document and paragraph classification of your installation."
+msgstr "Liệt kê các dấu phân loại cụ thể cho phân loại tài liệu và đoạn văn của bản cài đặt."
+
+msgctxt "classificationdialog|extended_tip|recentlyUsedCB"
+msgid "Lists the most recently used classification terms."
+msgstr "Liệt kê các thuật ngữ phân loại dùng gần đây."
+
+msgctxt "classificationdialog|extended_tip|signButton"
+msgid "Opens the Select Certificate dialog to select a digital certificate for paragraph signature."
+msgstr "Mở hộp thoại Chọn chứng nhận để chọn chứng nhận số cho chữ ký đoạn văn."
+
+msgctxt "classificationdialog|extended_tip|toolboxCB"
+msgid "Applies bold character style to the classification contents."
+msgstr "Áp dụng kiểu chữ đậm cho nội dung phân loại."
 
 msgctxt "classificationdialog|label-Classification"
 msgid "Classification:"
@@ -2108,6 +3232,10 @@ msgctxt "datanavigator|bindings"
 msgid "Bindings"
 msgstr "Liên kết"
 
+msgctxt "datanavigator|extended_tip|modelsedit"
+msgid "Renames the selected XForms model."
+msgstr "Đổi tên mô hình XForms đã chọn."
+
 msgctxt "datanavigator|instance"
 msgid "Instance"
 msgstr "Thể hiện"
@@ -2207,6 +3335,214 @@ msgstr "Chiếu sáng hai mặt"
 msgctxt "docking3deffects|doublesided|tooltip_text"
 msgid "Double-Sided"
 msgstr "Hai mặt"
+
+msgctxt "docking3deffects|extended_tip|Docking3DEffects"
+msgid "Specifies the properties of 3D object(s) in the current document or converts a 2D object to 3D."
+msgstr "Đặt thuộc tính của đối tượng 3D trong tài liệu hiện tại hoặc chuyển đối tượng 2D thành 3D."
+
+msgctxt "docking3deffects|extended_tip|angle"
+msgid "Enter the angle in degrees to rotate the selected 3D rotation object."
+msgstr "Nhập góc tính bằng độ để xoay đối tượng xoay 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|colorbutton3"
+msgid "Select the color to illuminate the object."
+msgstr "Chọn màu chiếu sáng đối tượng."
+
+msgctxt "docking3deffects|extended_tip|colorbutton5"
+msgid "Enter the intensity of the specular effect."
+msgstr "Nhập cường độ hiệu ứng phản chiếu."
+
+msgctxt "docking3deffects|extended_tip|depth"
+msgid "Enter the extrusion depth for the selected 3D object. This option is not valid for 3D rotation objects."
+msgstr "Nhập độ sâu đùn cho đối tượng 3D đã chọn. Tùy chọn này không áp dụng cho đối tượng xoay 3D."
+
+msgctxt "docking3deffects|extended_tip|diagonal"
+msgid "Enter the amount by which you want to round the corners of the selected 3D object."
+msgstr "Nhập mức bo tròn góc của đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|distance"
+msgid "Enter the distance to leave between the camera and the center of the selected object."
+msgstr "Nhập khoảng cách giữa máy ảnh và tâm đối tượng đã chọn."
+
+msgctxt "docking3deffects|extended_tip|doublesided"
+msgid "Closes the shape of a 3D object that was created by extruding a freeform line (Convert - To 3D)."
+msgstr "Đóng hình dạng của đối tượng 3D được tạo bằng cách đùn một đường tự do (Chuyển đổi - Thành 3D)."
+
+msgctxt "docking3deffects|extended_tip|doublesidedillum"
+msgid "Lights the object from the outside and the inside. To use an ambient light source, click this button, and then click the Invert Normals button."
+msgstr "Chiếu sáng đối tượng từ ngoài và trong. Để dùng nguồn sáng môi trường, bấm nút này rồi bấm nút Đảo pháp tuyến."
+
+msgctxt "docking3deffects|extended_tip|favorites"
+msgid "Select a predefined color scheme, or select User-defined to define a custom color scheme."
+msgstr "Chọn bảng màu định sẵn, hoặc chọn Do người dùng định nghĩa để tạo bảng màu riêng."
+
+msgctxt "docking3deffects|extended_tip|flat"
+msgid "Renders the 3D surface as polygons."
+msgstr "Vẽ bề mặt 3D dạng đa giác."
+
+msgctxt "docking3deffects|extended_tip|focal"
+msgid "Enter the focal length of the camera, where a small value corresponds to a \"fisheye\" lens, and a large value to a telephoto lens."
+msgstr "Nhập tiêu cự máy ảnh; giá trị nhỏ ứng với ống kính \"mắt cá\", giá trị lớn ứng với ống kính tele."
+
+msgctxt "docking3deffects|extended_tip|geometry"
+msgid "Adjusts the shape of the selected 3D object. You can only modify the shape of a 3D object that was created by converting a 2D object. To convert a 2D object to 3D, select the object, right-click, and then choose Convert - To 3D, or Convert - To 3D Rotation Object."
+msgstr "Chỉnh hình dạng của đối tượng 3D đã chọn. Chỉ sửa được hình dạng của đối tượng 3D tạo bằng cách chuyển đổi đối tượng 2D. Để chuyển đối tượng 2D thành 3D, chọn đối tượng, bấm chuột phải rồi chọn Chuyển đổi - Thành 3D, hoặc Chuyển đổi - Thành đối tượng xoay 3D."
+
+msgctxt "docking3deffects|extended_tip|hori"
+msgid "Enter the number of horizontal segments to use in the selected 3D rotation object."
+msgstr "Nhập số phân đoạn ngang dùng cho đối tượng xoay 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|illumcolor"
+msgid "Select the color to illuminate the object."
+msgstr "Chọn màu chiếu sáng đối tượng."
+
+msgctxt "docking3deffects|extended_tip|intensity"
+msgid "Enter the intensity of the specular effect."
+msgstr "Nhập cường độ hiệu ứng phản chiếu."
+
+msgctxt "docking3deffects|extended_tip|invertnormals"
+msgid "Inverts the light source."
+msgstr "Đảo ngược nguồn sáng."
+
+msgctxt "docking3deffects|extended_tip|light"
+msgid "Define the light source for the selected 3D object."
+msgstr "Đặt nguồn sáng cho đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|light1"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light2"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light3"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light4"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light5"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light6"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light7"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|light8"
+msgid "Click twice to turn the light source on, and then select a color for the light from the list. If you want, you can also set the color of the surrounding light, by selecting a color from the Ambient light box."
+msgstr "Bấm hai lần để bật nguồn sáng, rồi chọn màu ánh sáng trong danh sách. Nếu muốn, bạn có thể đặt cả màu ánh sáng môi trường bằng cách chọn màu ở ô Ánh sáng môi trường."
+
+msgctxt "docking3deffects|extended_tip|lightcolor1"
+msgid "Select a color for the current light source."
+msgstr "Chọn màu cho nguồn sáng hiện tại."
+
+msgctxt "docking3deffects|extended_tip|material"
+msgid "Changes the coloring of the selected 3D object."
+msgstr "Đổi màu của đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|mode"
+msgid "Select the shading method that you want to use. Flat shading assigns a single color to a single polygon on the surface of the object. Gouraud shading blends colors across the polygons. Phong shading averages the color of each pixel based on the pixels that surround it, and requires the most processing power."
+msgstr "Chọn phương pháp đổ bóng muốn dùng. Đổ bóng phẳng gán một màu cho mỗi đa giác trên bề mặt đối tượng. Đổ bóng Gouraud hòa trộn màu giữa các đa giác. Đổ bóng Phong lấy trung bình màu của mỗi điểm ảnh theo các điểm ảnh xung quanh, tốn nhiều sức xử lý nhất."
+
+msgctxt "docking3deffects|extended_tip|objcolor"
+msgid "Select the color that you want to apply to the object."
+msgstr "Chọn màu muốn áp dụng cho đối tượng."
+
+msgctxt "docking3deffects|extended_tip|objspecific"
+msgid "Renders the 3D surface according to the shape of the object. For example, a circular shape is rendered with a spherical surface."
+msgstr "Vẽ bề mặt 3D theo hình dạng đối tượng. Ví dụ, hình tròn được vẽ với bề mặt cầu."
+
+msgctxt "docking3deffects|extended_tip|representation"
+msgid "Sets the shading and shadow options for the selected 3D object."
+msgstr "Đặt tùy chọn đổ bóng và bóng cho đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|scaleddepth"
+msgid "Enter the amount by which to increase or decrease the area of the front side of the selected 3D object."
+msgstr "Nhập lượng tăng hoặc giảm diện tích mặt trước của đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|shadow"
+msgid "Adds or removes a shadow from the selected 3D object."
+msgstr "Thêm hoặc bỏ bóng cho đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|slant"
+msgid "Enter an angle from 0 to 90 degrees for an imaginary plane on which the shadow is cast."
+msgstr "Nhập góc từ 0 tới 90 độ cho mặt phẳng tưởng tượng mà bóng đổ lên."
+
+msgctxt "docking3deffects|extended_tip|speccolor"
+msgid "Select the color that you want the object to reflect."
+msgstr "Chọn màu muốn đối tượng phản chiếu."
+
+msgctxt "docking3deffects|extended_tip|spherical"
+msgid "Renders a smooth 3D surface."
+msgstr "Vẽ bề mặt 3D mịn."
+
+msgctxt "docking3deffects|extended_tip|texcirclex"
+msgid "Wraps the horizontal axis of the texture pattern around a sphere."
+msgstr "Bọc trục ngang của mẫu vân quanh hình cầu."
+
+msgctxt "docking3deffects|extended_tip|texcircley"
+msgid "Wraps the vertical axis of the texture pattern around a sphere."
+msgstr "Bọc trục dọc của mẫu vân quanh hình cầu."
+
+msgctxt "docking3deffects|extended_tip|texcolor"
+msgid "Converts the texture to color."
+msgstr "Chuyển vân thành màu."
+
+msgctxt "docking3deffects|extended_tip|texfilter"
+msgid "Blurs the texture slightly to remove unwanted speckles."
+msgstr "Làm mờ vân một chút để bỏ các đốm không mong muốn."
+
+msgctxt "docking3deffects|extended_tip|texmodulate"
+msgid "Applies the texture with shading. To define the shading options for the texture, click the Shading button in this dialog."
+msgstr "Áp dụng vân có đổ bóng. Để đặt tùy chọn đổ bóng cho vân, bấm nút Đổ bóng trong hộp thoại này."
+
+msgctxt "docking3deffects|extended_tip|texobjx"
+msgid "Automatically adjusts the texture based on the shape and size of the object."
+msgstr "Tự chỉnh vân theo hình dạng và kích thước đối tượng."
+
+msgctxt "docking3deffects|extended_tip|texobjy"
+msgid "Automatically adjusts the texture based on the shape and size of the object."
+msgstr "Tự chỉnh vân theo hình dạng và kích thước đối tượng."
+
+msgctxt "docking3deffects|extended_tip|texparallelx"
+msgid "Applies the texture parallel to the horizontal axis."
+msgstr "Áp dụng vân song song với trục ngang."
+
+msgctxt "docking3deffects|extended_tip|texparallely"
+msgid "Applies the texture parallel to the vertical axis."
+msgstr "Áp dụng vân song song với trục dọc."
+
+msgctxt "docking3deffects|extended_tip|texreplace"
+msgid "Applies the texture without shading."
+msgstr "Áp dụng vân không đổ bóng."
+
+msgctxt "docking3deffects|extended_tip|texture"
+msgid "Sets the properties of the surface texture for the selected 3D object. This feature is only available after you apply a surface texture to the selected object. To quickly apply a surface texture, open the Gallery, hold down Shift+Ctrl, and then drag an image onto the selected 3D object."
+msgstr "Đặt thuộc tính vân bề mặt cho đối tượng 3D đã chọn. Tính năng này chỉ có sau khi áp dụng vân bề mặt cho đối tượng. Để áp dụng nhanh vân bề mặt, mở Thư viện ảnh, giữ Shift+Ctrl rồi kéo ảnh vào đối tượng 3D đã chọn."
+
+msgctxt "docking3deffects|extended_tip|textype"
+msgid "Converts the texture to black and white."
+msgstr "Chuyển vân thành đen trắng."
+
+msgctxt "docking3deffects|extended_tip|to3d"
+msgid "Use this icon to convert a selected 2D object to a 3D object."
+msgstr "Dùng biểu tượng này để chuyển đối tượng 2D đã chọn thành đối tượng 3D."
+
+msgctxt "docking3deffects|extended_tip|tolathe"
+msgid "Click here to convert a selected 2D object to a 3D rotation object."
+msgstr "Bấm vào đây để chuyển đối tượng 2D đã chọn thành đối tượng xoay 3D."
+
+msgctxt "docking3deffects|extended_tip|veri"
+msgid "Enter the number of vertical segments to use in the selected 3D rotation object"
+msgstr "Nhập số phân đoạn dọc dùng cho đối tượng xoay 3D đã chọn"
 
 msgctxt "docking3deffects|favorites"
 msgid "Chrome"
@@ -2476,6 +3812,54 @@ msgctxt "dockingcolorreplace|color4-atkobject"
 msgid "Replace with 4"
 msgstr "Thay bằng 4"
 
+msgctxt "dockingcolorreplace|extended_tip|DockingColorReplace"
+msgid "Opens the Color Replacer dialog, where you can replace colors in bitmap and meta file graphics."
+msgstr "Mở hộp thoại Thay màu để thay màu trong ảnh bitmap và metafile."
+
+msgctxt "dockingcolorreplace|extended_tip|cbx1"
+msgid "Select this checkbox to replace the current Source color with the color that you specify in the Replace with box."
+msgstr "Đánh dấu ô này để thay màu nguồn hiện tại bằng màu chỉ định ở ô Thay bằng."
+
+msgctxt "dockingcolorreplace|extended_tip|cbx2"
+msgid "Select this checkbox to replace the current Source color with the color that you specify in the Replace with box."
+msgstr "Đánh dấu ô này để thay màu nguồn hiện tại bằng màu chỉ định ở ô Thay bằng."
+
+msgctxt "dockingcolorreplace|extended_tip|cbx3"
+msgid "Select this checkbox to replace the current Source color with the color that you specify in the Replace with box."
+msgstr "Đánh dấu ô này để thay màu nguồn hiện tại bằng màu chỉ định ở ô Thay bằng."
+
+msgctxt "dockingcolorreplace|extended_tip|cbx4"
+msgid "Select this checkbox to replace the current Source color with the color that you specify in the Replace with box."
+msgstr "Đánh dấu ô này để thay màu nguồn hiện tại bằng màu chỉ định ở ô Thay bằng."
+
+msgctxt "dockingcolorreplace|extended_tip|cbx5"
+msgid "Replaces transparent areas in the current image with the color that you select."
+msgstr "Thay vùng trong suốt trong ảnh hiện tại bằng màu đã chọn."
+
+msgctxt "dockingcolorreplace|extended_tip|color1"
+msgid "Lists the available replacement colors. To modify the current list of colors, deselect the image, choose Format - Area, and then click the Colors tab."
+msgstr "Liệt kê các màu thay thế có sẵn. Để sửa danh sách màu, bỏ chọn ảnh, chọn Định dạng - Vùng, rồi bấm thẻ Màu."
+
+msgctxt "dockingcolorreplace|extended_tip|color2"
+msgid "Lists the available replacement colors. To modify the current list of colors, deselect the image, choose Format - Area, and then click the Colors tab."
+msgstr "Liệt kê các màu thay thế có sẵn. Để sửa danh sách màu, bỏ chọn ảnh, chọn Định dạng - Vùng, rồi bấm thẻ Màu."
+
+msgctxt "dockingcolorreplace|extended_tip|color3"
+msgid "Lists the available replacement colors. To modify the current list of colors, deselect the image, choose Format - Area, and then click the Colors tab."
+msgstr "Liệt kê các màu thay thế có sẵn. Để sửa danh sách màu, bỏ chọn ảnh, chọn Định dạng - Vùng, rồi bấm thẻ Màu."
+
+msgctxt "dockingcolorreplace|extended_tip|color4"
+msgid "Lists the available replacement colors. To modify the current list of colors, deselect the image, choose Format - Area, and then click the Colors tab."
+msgstr "Liệt kê các màu thay thế có sẵn. Để sửa danh sách màu, bỏ chọn ảnh, chọn Định dạng - Vùng, rồi bấm thẻ Màu."
+
+msgctxt "dockingcolorreplace|extended_tip|color5"
+msgid "Select the color to replace the transparent areas in the current image."
+msgstr "Chọn màu thay cho vùng trong suốt trong ảnh hiện tại."
+
+msgctxt "dockingcolorreplace|extended_tip|replace"
+msgid "Replaces the selected source colors in the current image with the colors that you specify in the Replace with boxes."
+msgstr "Thay các màu nguồn đã chọn trong ảnh hiện tại bằng màu chỉ định ở ô Thay bằng."
+
 msgctxt "dockingcolorreplace|label2"
 msgid "Source color"
 msgstr "Màu nguồn"
@@ -2523,6 +3907,98 @@ msgstr "Khoảng cách X"
 msgctxt "dockingfontwork|distancey|tooltip_text"
 msgid "Distance Y"
 msgstr "Khoảng cách Y"
+
+msgctxt "dockingfontwork|extended_tip|DockingFontwork"
+msgid "Simple tool for putting text along a curve without any fancy effects."
+msgstr "Công cụ đơn giản để đặt chữ theo đường cong, không có hiệu ứng cầu kỳ."
+
+msgctxt "dockingfontwork|extended_tip|autosize"
+msgid "Resizes the text to fit the length of the text baseline."
+msgstr "Đổi cỡ chữ cho vừa độ dài đường cơ sở văn bản."
+
+msgctxt "dockingfontwork|extended_tip|center"
+msgid "Centers the text on the text baseline."
+msgstr "Căn giữa chữ trên đường cơ sở văn bản."
+
+msgctxt "dockingfontwork|extended_tip|color"
+msgid "Select a color for the text shadow."
+msgstr "Chọn màu cho bóng chữ."
+
+msgctxt "dockingfontwork|extended_tip|contour"
+msgid "Shows or hides the text baseline, or the edges of the selected object."
+msgstr "Hiện hoặc ẩn đường cơ sở văn bản, hoặc các cạnh của đối tượng đã chọn."
+
+msgctxt "dockingfontwork|extended_tip|distance"
+msgid "Enter the amount of space that you want to leave between the text baseline and the base of the individual characters."
+msgstr "Nhập khoảng cách giữa đường cơ sở văn bản và chân của từng ký tự."
+
+msgctxt "dockingfontwork|extended_tip|distancex"
+msgid "Enter the horizontal distance between the text characters and the edge of the shadow or the angle of the shadow slant from vertical."
+msgstr "Nhập khoảng cách ngang giữa ký tự và mép bóng, hoặc góc nghiêng của bóng so với phương thẳng đứng."
+
+msgctxt "dockingfontwork|extended_tip|distancey"
+msgid "Enter the vertical distance between the text characters and the edge of the shadow, or the size of the shadow in percent values of the character size."
+msgstr "Nhập khoảng cách dọc giữa ký tự và mép bóng, hoặc cỡ bóng theo phần trăm cỡ ký tự."
+
+msgctxt "dockingfontwork|extended_tip|hori"
+msgid "Horizontally slants the characters in the text object."
+msgstr "Nghiêng ngang các ký tự trong đối tượng chữ."
+
+msgctxt "dockingfontwork|extended_tip|indent"
+msgid "Enter the amount of space to leave between the beginning of the text baseline, and the beginning of the text."
+msgstr "Nhập khoảng cách giữa đầu đường cơ sở văn bản và đầu văn bản."
+
+msgctxt "dockingfontwork|extended_tip|left"
+msgid "Aligns the text to the left end of the text baseline."
+msgstr "Căn chữ về đầu trái của đường cơ sở văn bản."
+
+msgctxt "dockingfontwork|extended_tip|noshadow"
+msgid "Removes the shadow effects that you applied to the text."
+msgstr "Bỏ hiệu ứng bóng đã áp dụng cho chữ."
+
+msgctxt "dockingfontwork|extended_tip|off"
+msgid "Removes baseline formatting."
+msgstr "Bỏ định dạng đường cơ sở."
+
+msgctxt "dockingfontwork|extended_tip|orientation"
+msgid "Reverses the text flow direction, and flips the text horizontally or vertically. To use this command, you must first apply a different baseline to the text."
+msgstr "Đảo hướng dòng chữ và lật chữ ngang hoặc dọc. Để dùng lệnh này, trước hết phải áp dụng một đường cơ sở khác cho chữ."
+
+msgctxt "dockingfontwork|extended_tip|right"
+msgid "Aligns the text to the right end of the text baseline."
+msgstr "Căn chữ về đầu phải của đường cơ sở văn bản."
+
+msgctxt "dockingfontwork|extended_tip|rotate"
+msgid "Uses the top or the bottom edge of the selected object as the text baseline."
+msgstr "Dùng cạnh trên hoặc dưới của đối tượng đã chọn làm đường cơ sở văn bản."
+
+msgctxt "dockingfontwork|extended_tip|shadowx"
+msgid "Enter the horizontal distance between the text characters and the edge of the shadow or the angle of the shadow slant from vertical."
+msgstr "Nhập khoảng cách ngang giữa ký tự và mép bóng, hoặc góc nghiêng của bóng so với phương thẳng đứng."
+
+msgctxt "dockingfontwork|extended_tip|shadowy"
+msgid "Enter the vertical distance between the text characters and the edge of the shadow, or the size of the shadow in percent values of the character size."
+msgstr "Nhập khoảng cách dọc giữa ký tự và mép bóng, hoặc cỡ bóng theo phần trăm cỡ ký tự."
+
+msgctxt "dockingfontwork|extended_tip|slant"
+msgid "Adds a slant shadow to the text in the selected object. Click this button, and then enter the dimensions of the shadow in the Distance X and the Distance Y boxes."
+msgstr "Thêm bóng nghiêng cho chữ trong đối tượng đã chọn. Bấm nút này rồi nhập kích thước bóng ở ô Khoảng cách X và Khoảng cách Y."
+
+msgctxt "dockingfontwork|extended_tip|textcontour"
+msgid "Shows or hides the borders of the individual characters in the text."
+msgstr "Hiện hoặc ẩn viền của từng ký tự trong văn bản."
+
+msgctxt "dockingfontwork|extended_tip|upright"
+msgid "Uses the top or the bottom edge of the selected object as the text baseline and preserves the original vertical alignment of the individual characters."
+msgstr "Dùng cạnh trên hoặc dưới của đối tượng đã chọn làm đường cơ sở văn bản và giữ cách căn dọc ban đầu của từng ký tự."
+
+msgctxt "dockingfontwork|extended_tip|vert"
+msgid "Vertically slants the characters in the text object."
+msgstr "Nghiêng dọc các ký tự trong đối tượng chữ."
+
+msgctxt "dockingfontwork|extended_tip|vertical"
+msgid "Adds a shadow to the text in the selected object. Click this button, and then enter the dimensions of the shadow in the Distance X and the Distance Y boxes."
+msgstr "Thêm bóng cho chữ trong đối tượng đã chọn. Bấm nút này rồi nhập kích thước bóng ở ô Khoảng cách X và Khoảng cách Y."
 
 msgctxt "dockingfontwork|frameAdjust"
 msgid "Adjust"
@@ -2688,6 +4164,74 @@ msgctxt "elementbox|oddrows"
 msgid "Even Rows"
 msgstr "Hàng chẵn"
 
+msgctxt "extended_tip|OptGridPage"
+msgid "Specifies the settings for the configurable grid on your document pages. This grid helps you determine the exact position of your objects. You can also set this grid in line with the \"magnetic\" snap grid."
+msgstr "Đặt thiết lập lưới tùy chỉnh trên các trang tài liệu. Lưới giúp xác định vị trí chính xác của đối tượng. Bạn cũng có thể đặt lưới này trùng với lưới bắt dính \"từ tính\"."
+
+msgctxt "extended_tip|baselinegridvisible"
+msgid "Specifies whether to display the baseline grid for page line-spacing."
+msgstr "Có hiện lưới đường cơ sở cho giãn dòng theo trang hay không."
+
+msgctxt "extended_tip|bigortho"
+msgid "Specifies that a square is created based on the longer side of a rectangle when the Shift key is pressed before you release the mouse button. This also applies to an ellipse (a circle will be created based on the longest diameter of the ellipse). When the Extend edges box is not marked, a square or a circle will be created based on the shorter side or diameter."
+msgstr "Khi nhấn Shift trước khi thả chuột, hình vuông được tạo theo cạnh dài hơn của hình chữ nhật. Tương tự với hình elip (hình tròn được tạo theo đường kính dài nhất của elip). Khi không đánh dấu ô Mở rộng cạnh, hình vuông hoặc hình tròn được tạo theo cạnh hoặc đường kính ngắn hơn."
+
+msgctxt "extended_tip|gridvisible"
+msgid "Specifies whether to display the grid."
+msgstr "Có hiện lưới hay không."
+
+msgctxt "extended_tip|mtrfldangle"
+msgid "Specifies that graphic objects can only be rotated within the rotation angle that you selected in the When rotating control."
+msgstr "Đối tượng đồ họa chỉ xoay được theo bước góc đã chọn ở ô Khi xoay."
+
+msgctxt "extended_tip|mtrfldbezangle"
+msgid "Defines the angle for point reduction."
+msgstr "Đặt góc để giảm điểm."
+
+msgctxt "extended_tip|mtrflddrawx"
+msgid "Defines the unit of measure for the spacing between grid points on the X-axis."
+msgstr "Đặt đơn vị đo cho khoảng cách giữa các điểm lưới trên trục X."
+
+msgctxt "extended_tip|mtrflddrawy"
+msgid "Defines the grid points spacing in the currently selected unit of measurement on the Y-axis."
+msgstr "Đặt khoảng cách điểm lưới theo đơn vị đo đang chọn trên trục Y."
+
+msgctxt "extended_tip|mtrfldsnaparea"
+msgid "Defines the snap distance between the mouse pointer and the object contour. Impress snaps to a snap point if the mouse pointer is nearer than the distance selected in the Snap range control."
+msgstr "Đặt khoảng bắt dính giữa con trỏ chuột và đường bao đối tượng. Impress bắt dính vào điểm bắt dính nếu con trỏ chuột gần hơn khoảng cách đã chọn ở ô Phạm vi bắt dính."
+
+msgctxt "extended_tip|ortho"
+msgid "Specifies that graphic objects are restricted vertically, horizontally or diagonally (45°) when creating or moving them."
+msgstr "Đối tượng đồ họa bị giới hạn theo chiều dọc, ngang hoặc chéo (45°) khi tạo hoặc di chuyển."
+
+msgctxt "extended_tip|rotate"
+msgid "Specifies that graphic objects can only be rotated within the rotation angle that you selected in the When rotating control."
+msgstr "Đối tượng đồ họa chỉ xoay được theo bước góc đã chọn ở ô Khi xoay."
+
+msgctxt "extended_tip|snapborder"
+msgid "Specifies whether to align the contour of the graphic object to the nearest page margin."
+msgstr "Có căn đường bao của đối tượng đồ họa theo lề trang gần nhất hay không."
+
+msgctxt "extended_tip|snapframe"
+msgid "Specifies whether to align the contour of the graphic object to the border of the nearest graphic object."
+msgstr "Có căn đường bao của đối tượng đồ họa theo viền của đối tượng đồ họa gần nhất hay không."
+
+msgctxt "extended_tip|snaphelplines"
+msgid "Snaps the edge of a dragged object to the nearest snap line when you release the mouse."
+msgstr "Bắt dính cạnh của đối tượng đang kéo vào đường bắt dính gần nhất khi thả chuột."
+
+msgctxt "extended_tip|snappoints"
+msgid "Specifies whether to align the contour of the graphic object to the points of the nearest graphic object."
+msgstr "Có căn đường bao của đối tượng đồ họa theo các điểm của đối tượng đồ họa gần nhất hay không."
+
+msgctxt "extended_tip|synchronize"
+msgid "Specifies whether to change the current grid settings symmetrically."
+msgstr "Có đổi thiết lập lưới hiện tại một cách đối xứng hay không."
+
+msgctxt "extrustiondepthdialog|extended_tip|ExtrustionDepthDialog"
+msgid "Enter an extrusion depth."
+msgstr "Nhập độ sâu đùn."
+
 msgctxt "fileexporteddialog|FileExportedDialog"
 msgid "File Exported"
 msgstr "Đã xuất tập tin"
@@ -2707,6 +4251,62 @@ msgstr "_Là rỗng"
 msgctxt "findreplacedialog|attributes"
 msgid "Attribut_es..."
 msgstr "_Thuộc tính..."
+
+msgctxt "findreplacedialog|extended_tip|FindReplaceDialog"
+msgid "Finds or replaces text or formats in the current document."
+msgstr "Tìm hoặc thay văn bản hay định dạng trong tài liệu hiện tại."
+
+msgctxt "findreplacedialog|extended_tip|backsearch"
+msgid "Finds and selects the previous occurrence of the text or format that you are searching for in the document."
+msgstr "Tìm và chọn lần xuất hiện trước của văn bản hoặc định dạng đang tìm trong tài liệu."
+
+msgctxt "findreplacedialog|extended_tip|format"
+msgid "Finds specific text formatting features, such as font types, font effects, and text flow characteristics."
+msgstr "Tìm các đặc điểm định dạng văn bản cụ thể, như loại phông, hiệu ứng phông và đặc tính dòng chảy văn bản."
+
+msgctxt "findreplacedialog|extended_tip|label3"
+msgid "Shows more or fewer search options. Click this label again to hide the extended search options."
+msgstr "Hiện thêm hoặc bớt tùy chọn tìm kiếm. Bấm lại nhãn này để ẩn tùy chọn tìm kiếm mở rộng."
+
+msgctxt "findreplacedialog|extended_tip|layout"
+msgid "Searches for text formatted with the style that you specify. Select this checkbox, and then select a style from the Find list. To specify a replacement style, select a style from the Replace list."
+msgstr "Tìm văn bản được định dạng bằng kiểu chỉ định. Đánh dấu ô này rồi chọn kiểu trong danh sách Tìm. Để chỉ định kiểu thay thế, chọn kiểu trong danh sách Thay thế."
+
+msgctxt "findreplacedialog|extended_tip|matchcase"
+msgid "Distinguishes between uppercase and lowercase characters."
+msgstr "Phân biệt chữ hoa và chữ thường."
+
+msgctxt "findreplacedialog|extended_tip|replace_backwards"
+msgid "Search starts at the current cursor position and goes backwards to the beginning of the file."
+msgstr "Tìm bắt đầu từ vị trí con trỏ hiện tại và đi ngược lên đầu tập tin."
+
+msgctxt "findreplacedialog|extended_tip|replaceall"
+msgid "Replaces all of the occurrences of the text or format that you want to replace."
+msgstr "Thay mọi lần xuất hiện của văn bản hoặc định dạng muốn thay."
+
+msgctxt "findreplacedialog|extended_tip|search"
+msgid "Finds and selects the next occurrence of the text or format that you are searching for in the document."
+msgstr "Tìm và chọn lần xuất hiện kế tiếp của văn bản hoặc định dạng đang tìm trong tài liệu."
+
+msgctxt "findreplacedialog|extended_tip|searchformatted"
+msgid "Includes number formatting characters in the search."
+msgstr "Đưa ký tự định dạng số vào việc tìm kiếm."
+
+msgctxt "findreplacedialog|extended_tip|searchlist"
+msgid "Enter the text that you want to find, or select a previous search from the list."
+msgstr "Nhập văn bản cần tìm hoặc chọn lần tìm trước trong danh sách."
+
+msgctxt "findreplacedialog|extended_tip|searchterm"
+msgid "Enter the text that you want to find, or select a previous search from the list."
+msgstr "Nhập văn bản cần tìm hoặc chọn lần tìm trước trong danh sách."
+
+msgctxt "findreplacedialog|extended_tip|selection"
+msgid "Searches only the selected text or cells."
+msgstr "Chỉ tìm trong văn bản hoặc ô đã chọn."
+
+msgctxt "findreplacedialog|extended_tip|wholewords"
+msgid "Searches for whole words or cells that are identical to the search text."
+msgstr "Tìm nguyên từ hoặc ô giống hệt văn bản cần tìm."
 
 msgctxt "findreplacedialog|includekashida"
 msgid "_Kashida-sensitive"
@@ -2768,6 +4368,10 @@ msgctxt "floatingcontour|TBI_UNDO"
 msgid "Undo "
 msgstr "Hoàn tác "
 
+msgctxt "floatingcontour|extended_tip|FloatingContour"
+msgid "Changes the contour of the selected object. The contour is used when determining the text wrap options for the object."
+msgstr "Đổi đường bao của đối tượng đã chọn. Đường bao được dùng khi xác định cách bao chữ quanh đối tượng."
+
 msgctxt "floatingcontour|spinbutton|tooltip_text"
 msgid "Color Tolerance"
 msgstr "Dung sai màu"
@@ -2811,6 +4415,10 @@ msgstr "_Rất chặt"
 msgctxt "fontworkgallerydialog|FontworkGalleryDialog"
 msgid "Fontwork Gallery"
 msgstr "Thư viện chữ nghệ thuật"
+
+msgctxt "fontworkgallerydialog|extended_tip|ctlFavoriteWin"
+msgid "Select a Fontwork style and click OK to insert the Fontwork into your document. Double-click or Ctrl (Command) + double-click the Fontwork in your document to enter text edit mode and change the text."
+msgstr "Chọn kiểu chữ nghệ thuật rồi bấm Đồng ý để chèn vào tài liệu. Bấm đúp hoặc Ctrl (Command) + bấm đúp vào chữ nghệ thuật trong tài liệu để vào chế độ sửa và đổi chữ."
 
 msgctxt "fontworkgallerydialog|label1"
 msgid "Select a Fontwork style:"
@@ -2891,6 +4499,38 @@ msgstr "Làm lại"
 msgctxt "imapdialog|TBI_UNDO"
 msgid "Undo "
 msgstr "Hoàn tác "
+
+msgctxt "imapdialog|extended_tip|ImapDialog"
+msgid "Allows you to attach URLs to specific areas, called hotspots, on a graphic or a group of graphics. An image map is a group of one or more hotspots."
+msgstr "Cho phép gắn URL vào các vùng cụ thể (gọi là điểm nóng) trên một ảnh hoặc nhóm ảnh. Bản đồ ảnh là nhóm gồm một hoặc nhiều điểm nóng."
+
+msgctxt "imapdialog|extended_tip|TBI_CIRCLE"
+msgid "Draws an elliptical hotspot where you drag in the graphic. After, you can enter the Address and the Text for the hotspot, and then select the Frame where you want the URL to open."
+msgstr "Vẽ điểm nóng hình elip tại nơi bạn kéo trên ảnh. Sau đó bạn có thể nhập Địa chỉ và Văn bản cho điểm nóng, rồi chọn Khung nơi URL sẽ mở."
+
+msgctxt "imapdialog|extended_tip|TBI_FREEPOLY"
+msgid "Draws a hotspot that is based on a freeform polygon. Click this icon and move to where you want to draw the hotspot. Drag a freeform line and release to close the shape. After, you can enter the Address and the Text for the hotspot, and then select the Frame where you want the URL to open."
+msgstr "Vẽ điểm nóng dạng đa giác tự do. Bấm biểu tượng này rồi di chuyển tới nơi muốn vẽ điểm nóng. Kéo một đường tự do rồi thả chuột để đóng hình. Sau đó bạn có thể nhập Địa chỉ và Văn bản cho điểm nóng, rồi chọn Khung nơi URL sẽ mở."
+
+msgctxt "imapdialog|extended_tip|TBI_OPEN"
+msgid "Loads an existing image map in the MAP-CERN, MAP-NCSA or SIP StarView ImageMap file format."
+msgstr "Nạp bản đồ ảnh có sẵn ở định dạng MAP-CERN, MAP-NCSA hoặc SIP StarView ImageMap."
+
+msgctxt "imapdialog|extended_tip|TBI_POLY"
+msgid "Draws a polygonal hotspot in the graphic. Click this icon, drag in the graphic, and then click to define one side of the polygon. Move to where you want to place the end of the next side, and then click. Repeat until you have drawn all of the sides of the polygon. When you are finished, double-click to close the polygon. After, you can enter the Address and the Text for the hotspot, and then select the Frame where you want the URL to open."
+msgstr "Vẽ điểm nóng dạng đa giác trên ảnh. Bấm biểu tượng này, kéo trên ảnh, rồi bấm để xác định một cạnh của đa giác. Di chuyển tới điểm cuối của cạnh kế tiếp rồi bấm. Lặp lại cho tới khi vẽ đủ các cạnh. Khi xong, bấm đúp để đóng đa giác. Sau đó bạn có thể nhập Địa chỉ và Văn bản cho điểm nóng, rồi chọn Khung nơi URL sẽ mở."
+
+msgctxt "imapdialog|extended_tip|TBI_RECT"
+msgid "Draws a rectangular hotspot where you drag in the graphic. After, you can enter the Address and the Text for the hotspot, and then select the Frame where you want the URL to open."
+msgstr "Vẽ điểm nóng hình chữ nhật tại nơi bạn kéo trên ảnh. Sau đó bạn có thể nhập Địa chỉ và Văn bản cho điểm nóng, rồi chọn Khung nơi URL sẽ mở."
+
+msgctxt "imapdialog|extended_tip|TBI_SAVEAS"
+msgid "Saves the image map in the MAP-CERN, MAP-NCSA or SIP StarView ImageMap file format."
+msgstr "Lưu bản đồ ảnh ở định dạng MAP-CERN, MAP-NCSA hoặc SIP StarView ImageMap."
+
+msgctxt "imapdialog|extended_tip|text"
+msgid "Enter the text that you want to display when the mouse rests on the hotspot in a browser. This text is also used by assistive technologies"
+msgstr "Nhập văn bản muốn hiện khi chuột dừng trên điểm nóng trong trình duyệt. Văn bản này cũng được công nghệ hỗ trợ sử dụng"
 
 msgctxt "imapdialog|textft"
 msgid "_Text Alternative:"
@@ -3228,6 +4868,66 @@ msgctxt "redlinefilterpage|endclock|tooltip_text"
 msgid "Set current time and date"
 msgstr "Đặt ngày giờ hiện tại"
 
+msgctxt "redlinefilterpage|extended_tip|RedlineFilterPage"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|action"
+msgid "Filters the list of changes according to the type of change that you select in the Action box."
+msgstr "Lọc danh sách thay đổi theo loại thay đổi chọn ở ô Thao tác."
+
+msgctxt "redlinefilterpage|extended_tip|actionlist"
+msgid "Filters the list of changes according to the type of change that you select in the Action box."
+msgstr "Lọc danh sách thay đổi theo loại thay đổi chọn ở ô Thao tác."
+
+msgctxt "redlinefilterpage|extended_tip|author"
+msgid "Filters the list of changes according to the name of the author that you select from the list."
+msgstr "Lọc danh sách thay đổi theo tên tác giả chọn trong danh sách."
+
+msgctxt "redlinefilterpage|extended_tip|authorlist"
+msgid "Filters the list of changes according to the name of the author that you select from the list."
+msgstr "Lọc danh sách thay đổi theo tên tác giả chọn trong danh sách."
+
+msgctxt "redlinefilterpage|extended_tip|comment"
+msgid "Filters the comments of the changes according to the keyword(s) that you enter."
+msgstr "Lọc ghi chú của các thay đổi theo từ khóa đã nhập."
+
+msgctxt "redlinefilterpage|extended_tip|commentedit"
+msgid "Filters the comments of the changes according to the keyword(s) that you enter."
+msgstr "Lọc ghi chú của các thay đổi theo từ khóa đã nhập."
+
+msgctxt "redlinefilterpage|extended_tip|date"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|datecond"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|enddate"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|endtime"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|range"
+msgid "Filters the list of changes according to the range of cells that you specify. To select a range of cells in your sheet, click the Set Reference button (...)."
+msgstr "Lọc danh sách thay đổi theo phạm vi ô chỉ định. Để chọn phạm vi ô trên trang tính, bấm nút Đặt tham chiếu (...)."
+
+msgctxt "redlinefilterpage|extended_tip|rangeedit"
+msgid "Filters the list of changes according to the range of cells that you specify. To select a range of cells in your sheet, click the Set Reference button (...)."
+msgstr "Lọc danh sách thay đổi theo phạm vi ô chỉ định. Để chọn phạm vi ô trên trang tính, bấm nút Đặt tham chiếu (...)."
+
+msgctxt "redlinefilterpage|extended_tip|startdate"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
+msgctxt "redlinefilterpage|extended_tip|starttime"
+msgid "Filters the list of changes according to the date and the time that you specify."
+msgstr "Lọc danh sách thay đổi theo ngày và giờ chỉ định."
+
 msgctxt "redlinefilterpage|range"
 msgid "_Range:"
 msgstr "_Phạm vi:"
@@ -3235,6 +4935,10 @@ msgstr "_Phạm vi:"
 msgctxt "redlinefilterpage|startclock|tooltip_text"
 msgid "Set current time and date"
 msgstr "Đặt ngày giờ hiện tại"
+
+msgctxt "redlineviewpage|extended_tip|SortByComboBox"
+msgid "How to sort the changes list."
+msgstr "Cách sắp xếp danh sách thay đổi."
 
 msgctxt "redlineviewpage|sortbycombobox"
 msgid "Document Position"
@@ -3451,6 +5155,30 @@ msgstr "Bấm vào một chủ đề để xem các đối tượng thuộc ch�
 msgctxt "sidebargallery|btnMoreGalleries"
 msgid "Add more galleries via extension"
 msgstr "Thêm thư viện ảnh qua tiện ích mở rộng"
+
+msgctxt "sidebargallery|extended_tip|gallery"
+msgid "To insert a Gallery object, select the object, and then drag it into the document."
+msgstr "Để chèn đối tượng từ Thư viện ảnh, chọn đối tượng rồi kéo vào tài liệu."
+
+msgctxt "sidebargallery|extended_tip|icons"
+msgid "Displays the contents of the Gallery as icons."
+msgstr "Hiện nội dung Thư viện ảnh dạng biểu tượng."
+
+msgctxt "sidebargallery|extended_tip|insert"
+msgid "Adds a new theme to the Gallery and lets you choose the files to include in the theme."
+msgstr "Thêm chủ đề mới vào Thư viện ảnh và cho phép chọn tập tin đưa vào chủ đề."
+
+msgctxt "sidebargallery|extended_tip|list"
+msgid "Displays the contents of the Gallery as small icons, with title and path information."
+msgstr "Hiện nội dung Thư viện ảnh dạng biểu tượng nhỏ, kèm tiêu đề và đường dẫn."
+
+msgctxt "sidebargallery|extended_tip|preview"
+msgid "Displays a large preview of the selected gallery item. Double click to close."
+msgstr "Hiện bản xem trước lớn của mục thư viện ảnh đã chọn. Bấm đúp để đóng."
+
+msgctxt "sidebargallery|extended_tip|value"
+msgid "Enter search text."
+msgstr "Nhập văn bản cần tìm."
 
 msgctxt "sidebarglow|glow"
 msgid "Glow"
@@ -3703,6 +5431,10 @@ msgstr "Chữ phát sáng"
 msgctxt "spotlightfeatures|label"
 msgid "Spotlight:"
 msgstr "Đèn chiếu:"
+
+msgctxt "stringinput|extended_tip|edit"
+msgid "Enter a name for the new AutoFormat, and then click OK."
+msgstr "Nhập tên cho mẫu tự định dạng mới rồi bấm Đồng ý."
 
 msgctxt "stylemenu|edit"
 msgid "Edit Style..."

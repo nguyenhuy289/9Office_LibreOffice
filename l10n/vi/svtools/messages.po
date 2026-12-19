@@ -97,16 +97,504 @@ msgid "Abkhaz"
 msgstr "Tiếng Abkhaz"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Aka (Central African Republic)"
+msgstr "Tiếng Aka (Cộng hòa Trung Phi)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Aka (Congo)"
+msgstr "Tiếng Aka (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Apatani"
+msgstr "Tiếng Apatani"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Aranese"
+msgstr "Tiếng Aran"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Armenian, Classical (Armenia)"
+msgstr "Tiếng Armenia cổ điển (Armenia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Armenian, Eastern (Armenia)"
+msgstr "Tiếng Armenia miền Đông (Armenia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Armenian, Eastern (Iran)"
+msgstr "Tiếng Armenia miền Đông (Iran)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Armenian, Eastern (Russia)"
+msgstr "Tiếng Armenia miền Đông (Nga)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Armenian, Western (Armenia)"
+msgstr "Tiếng Armenia miền Tây (Armenia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Arpitan (France)"
+msgstr "Tiếng Arpitan (Pháp)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Arpitan (Italy)"
+msgstr "Tiếng Arpitan (Ý)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Arpitan (Switzerland)"
+msgstr "Tiếng Arpitan (Thụy Sĩ)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Avar"
+msgstr "Tiếng Avar"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Bribri"
+msgstr "Tiếng Bribri"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Cabécar"
+msgstr "Tiếng Cabécar"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Church Slavic"
+msgstr "Tiếng Slav nhà thờ"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Cornish"
+msgstr "Tiếng Cornwall"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Cree, Plains, Latin"
+msgstr "Tiếng Cree đồng bằng, chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Cree, Plains, Syllabics"
+msgstr "Tiếng Cree đồng bằng, chữ âm tiết"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Dibole"
+msgstr "Tiếng Dibole"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Doondo"
+msgstr "Tiếng Doondo"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Botswana)"
+msgstr "Tiếng Anh (Botswana)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Denmark)"
+msgstr "Tiếng Anh (Đan Mạch)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Gambia)"
+msgstr "Tiếng Anh (Gambia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Guyana)"
+msgstr "Tiếng Anh (Guyana)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Hong Kong)"
+msgstr "Tiếng Anh (Hồng Kông)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Ireland)"
+msgstr "Tiếng Anh (Ireland)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Israel)"
+msgstr "Tiếng Anh (Israel)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Kenya)"
+msgstr "Tiếng Anh (Kenya)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Malaysia)"
+msgstr "Tiếng Anh (Malaysia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Mauritius)"
+msgstr "Tiếng Anh (Mauritius)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Nigeria)"
+msgstr "Tiếng Anh (Nigeria)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Sri Lanka)"
+msgstr "Tiếng Anh (Sri Lanka)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English (Zambia)"
+msgstr "Tiếng Anh (Zambia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "English, OED spelling (UK)"
+msgstr "Tiếng Anh, chính tả OED (Anh)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Erzya"
+msgstr "Tiếng Erzya"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Extremaduran"
+msgstr "Tiếng Extremadura"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Fon"
+msgstr "Tiếng Fon"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Benin)"
+msgstr "Tiếng Pháp (Benin)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Burkina Faso)"
+msgstr "Tiếng Pháp (Burkina Faso)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Côte d'Ivoire)"
+msgstr "Tiếng Pháp (Bờ Biển Ngà)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Mali)"
+msgstr "Tiếng Pháp (Mali)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Mauritius)"
+msgstr "Tiếng Pháp (Mauritius)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Niger)"
+msgstr "Tiếng Pháp (Niger)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Republic of Guinea)"
+msgstr "Tiếng Pháp (Cộng hòa Guinea)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Senegal)"
+msgstr "Tiếng Pháp (Senegal)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "French (Togo)"
+msgstr "Tiếng Pháp (Togo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Gronings"
+msgstr "Tiếng Gronings"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Guadeloupean Creole French"
+msgstr "Tiếng Pháp Creole Guadeloupe"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Guarani (Paraguay)"
+msgstr "Tiếng Guarani (Paraguay)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Hungarian (Szekely-Hungarian Rovas)"
+msgstr "Tiếng Hungary (chữ Rovas Székely-Hungary)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Iloko"
+msgstr "Tiếng Iloko"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Interlingue Occidental"
+msgstr "Tiếng Interlingue Occidental"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Interslavic Cyrillic"
+msgstr "Tiếng Liên Slav chữ Kirin"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Interslavic Latin"
+msgstr "Tiếng Liên Slav chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Juǀ’hoan"
+msgstr "Tiếng Juǀ’hoan"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kaamba"
+msgstr "Tiếng Kaamba"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kabardian"
+msgstr "Tiếng Kabardia"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kabyle Latin"
+msgstr "Tiếng Kabyle chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Karakalpak Latin"
+msgstr "Tiếng Karakalpak chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Khanty"
+msgstr "Tiếng Khanty"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kituba (Congo)"
+msgstr "Tiếng Kituba (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kituba (Democratic Republic of the Congo)"
+msgstr "Tiếng Kituba (Cộng hòa Dân chủ Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Klingon"
+msgstr "Tiếng Klingon"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Komi-Permyak"
+msgstr "Tiếng Komi-Permyak"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Komi-Zyrian"
+msgstr "Tiếng Komi-Zyrian"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Koongo (Congo)"
+msgstr "Tiếng Koongo (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kumyk"
+msgstr "Tiếng Kumyk"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kunyi"
+msgstr "Tiếng Kunyi"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Central (Iran)"
+msgstr "Tiếng Kurd miền Trung (Iran)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Central (Iraq)"
+msgstr "Tiếng Kurd miền Trung (Iraq)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Northern (Syria)"
+msgstr "Tiếng Kurd miền Bắc (Syria)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Northern (Turkey)"
+msgstr "Tiếng Kurd miền Bắc (Thổ Nhĩ Kỳ)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Southern (Iran)"
+msgstr "Tiếng Kurd miền Nam (Iran)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kurdish, Southern (Iraq)"
+msgstr "Tiếng Kurd miền Nam (Iraq)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kven Finnish"
+msgstr "Tiếng Phần Lan Kven"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Kyrgyz (China)"
+msgstr "Tiếng Kyrgyz (Trung Quốc)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Ladin"
+msgstr "Tiếng Ladin"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Latin"
 msgstr "La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Lengo"
+msgstr "Tiếng Lengo"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Ligurian"
+msgstr "Tiếng Liguria"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Livonian"
+msgstr "Tiếng Livonia"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Malay Arabic (Brunei Darussalam)"
+msgstr "Tiếng Mã Lai chữ Ả Rập (Brunei Darussalam)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Malay Arabic (Malaysia)"
+msgstr "Tiếng Mã Lai chữ Ả Rập (Malaysia)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Manchu"
+msgstr "Tiếng Mãn Châu"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Maninkakan, Eastern, Latin"
+msgstr "Tiếng Maninkakan miền Đông, chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Maori"
+msgstr "Tiếng Maori"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Mari, Hill"
+msgstr "Tiếng Mari vùng đồi"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Mari, Meadow"
+msgstr "Tiếng Mari đồng cỏ"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Minangkabau"
+msgstr "Tiếng Minangkabau"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Moksha"
+msgstr "Tiếng Moksha"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Mongolian Cyrillic"
+msgstr "Tiếng Mông Cổ chữ Kirin"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Mongolian Mongolian"
+msgstr "Tiếng Mông Cổ chữ Mông Cổ"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Morisyen"
+msgstr "Tiếng Morisyen"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "N'ko"
+msgstr "Tiếng N'ko"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Naro"
+msgstr "Tiếng Naro"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Nenets"
+msgstr "Tiếng Nenets"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Nganasan"
+msgstr "Tiếng Nganasan"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Ngungwel"
+msgstr "Tiếng Ngungwel"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Ngäbere"
+msgstr "Tiếng Ngäbere"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Njyem (Congo)"
+msgstr "Tiếng Njyem (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Nogai"
+msgstr "Tiếng Nogai"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Odia"
 msgstr "Tiếng Odia"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Olonets"
+msgstr "Tiếng Olonets"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Pali Latin"
+msgstr "Tiếng Pali chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Pali Thai"
+msgstr "Tiếng Pali chữ Thái"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Papiamento (Bonaire)"
+msgstr "Tiếng Papiamento (Bonaire)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Pennsylvania Dutch"
+msgstr "Tiếng Hà Lan Pennsylvania"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Persian"
 msgstr "Tiếng Ba Tư"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Pitjantjatjara"
+msgstr "Tiếng Pitjantjatjara"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Plautdietsch"
+msgstr "Tiếng Plautdietsch"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Portuguese (Mozambique)"
+msgstr "Tiếng Bồ Đào Nha (Mozambique)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Puinave"
+msgstr "Tiếng Puinave"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Punu"
+msgstr "Tiếng Punu"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Rohingya Hanifi"
+msgstr "Tiếng Rohingya chữ Hanifi"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Romanian (Moldova)"
+msgstr "Tiếng Rumani (Moldova)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Romanian (Romania)"
+msgstr "Tiếng Rumani (Rumani)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Sami, Pite (Sweden)"
+msgstr "Tiếng Sami Pite (Thụy Điển)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Santali, Devanagari"
+msgstr "Tiếng Santali, chữ Devanagari"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Santali, Ol Chiki"
+msgstr "Tiếng Santali, chữ Ol Chiki"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Saraiki"
+msgstr "Tiếng Saraiki"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Serbian Cyrillic (Serbia and Montenegro)"
+msgstr "Tiếng Serbia chữ Kirin (Serbia và Montenegro)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Serbian Latin"
+msgstr "Tiếng Serbia chữ La-tinh"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Serbian Latin (Serbia and Montenegro)"
+msgstr "Tiếng Serbia chữ La-tinh (Serbia và Montenegro)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Sesotho"
+msgstr "Tiếng Sesotho"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Sidama"
@@ -117,12 +605,80 @@ msgid "Silesian"
 msgstr "Tiếng Silesia"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Sindhi, Arabic"
+msgstr "Tiếng Sindhi, chữ Ả Rập"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Sindhi, Devanagari"
+msgstr "Tiếng Sindhi, chữ Devanagari"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Sundanese"
 msgstr "Tiếng Sunda"
 
 msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Suundi"
+msgstr "Tiếng Suundi"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Teke-Eboo"
+msgstr "Tiếng Teke-Eboo"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Teke-Kukuya"
+msgstr "Tiếng Teke-Kukuya"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Tibetan (India)"
+msgstr "Tiếng Tây Tạng (Ấn Độ)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Tsaangi"
+msgstr "Tiếng Tsaangi"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Udmurt"
+msgstr "Tiếng Udmurt"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Uzbek Cyrillic"
+msgstr "Tiếng Uzbek chữ Kirin"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
 msgid "Venetian"
 msgstr "Tiếng Venice"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Veps"
+msgstr "Tiếng Veps"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Võro"
+msgstr "Tiếng Võro"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Xibe"
+msgstr "Tiếng Xibe"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Yaka (Congo)"
+msgstr "Tiếng Yaka (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Yaka (Democratic Republic of the Congo)"
+msgstr "Tiếng Yaka (Cộng hòa Dân chủ Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "Yombe (Congo)"
+msgstr "Tiếng Yombe (Congo)"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "[Multiple]"
+msgstr "[Nhiều ngôn ngữ]"
+
+msgctxt "STR_ARR_SVT_LANGUAGE_TABLE"
+msgid "[Undetermined]"
+msgstr "[Chưa xác định]"
 
 msgctxt "STR_DESCRIPTION_CALC_TEMPLATE"
 msgid "OpenOffice.org 1.0 Spreadsheet Template"
@@ -508,6 +1064,22 @@ msgctxt "addresstemplatedialog|AddressTemplateDialog"
 msgid "Templates: Address Book Assignment"
 msgstr "Mẫu: Gán sổ địa chỉ"
 
+msgctxt "addresstemplatedialog|extended_tip|admin"
+msgid "Add a new data source to the Address Book Source list."
+msgstr "Thêm nguồn dữ liệu mới vào danh sách Nguồn sổ địa chỉ."
+
+msgctxt "addresstemplatedialog|extended_tip|assign"
+msgid "Select the field in the data table that corresponds to the address book entry."
+msgstr "Chọn trường trong bảng dữ liệu tương ứng với mục sổ địa chỉ."
+
+msgctxt "addresstemplatedialog|extended_tip|datasource"
+msgid "Select the data source for your address book."
+msgstr "Chọn nguồn dữ liệu cho sổ địa chỉ."
+
+msgctxt "addresstemplatedialog|extended_tip|datatable"
+msgid "Select the data table for your address book."
+msgstr "Chọn bảng dữ liệu cho sổ địa chỉ."
+
 msgctxt "addresstemplatedialog|label43"
 msgid "Table:"
 msgstr "Bảng:"
@@ -515,6 +1087,26 @@ msgstr "Bảng:"
 msgctxt "graphicexport|GraphicExportDialog"
 msgid "%1 Options"
 msgstr "Tùy chọn %1"
+
+msgctxt "graphicexport|extended_tip|compressionjpgwebpnf"
+msgid "Sets the quality for the export. Choose from a low quality with minimal file size, up to a high quality and big file size."
+msgstr "Đặt chất lượng khi xuất. Chọn từ chất lượng thấp với tập tin nhỏ nhất, tới chất lượng cao với tập tin lớn."
+
+msgctxt "graphicexport|extended_tip|compressionpngnf"
+msgid "Sets the compression for the export. A high compression means a smaller, but slower to load image."
+msgstr "Đặt mức nén khi xuất. Nén cao cho ảnh nhỏ hơn nhưng tải chậm hơn."
+
+msgctxt "graphicexport|extended_tip|losslesscb"
+msgid "Lossless images do not lose quality but result in larger files."
+msgstr "Ảnh không mất dữ liệu giữ nguyên chất lượng nhưng tập tin lớn hơn."
+
+msgctxt "graphicexport|extended_tip|widthlb"
+msgid "Specifies the measurement units."
+msgstr "Đặt đơn vị đo."
+
+msgctxt "graphicexport|extended_tip|widthmf"
+msgid "Specifies the width."
+msgstr "Đặt chiều rộng."
 
 msgctxt "graphicexport|label18"
 msgid "Color Format"
@@ -580,6 +1172,22 @@ msgctxt "placeedit|webdavs"
 msgid "Secure connection"
 msgstr "Kết nối bảo mật"
 
+msgctxt "printersetupdialog|extended_tip|PrinterSetupDialog"
+msgid "Select the default printer for the current document."
+msgstr "Chọn máy in mặc định cho tài liệu hiện tại."
+
+msgctxt "printersetupdialog|extended_tip|name"
+msgid "Lists the installed printers on your operating system. To change the default printer, select a printer name from the list."
+msgstr "Liệt kê các máy in đã cài trên hệ điều hành. Để đổi máy in mặc định, chọn tên máy in trong danh sách."
+
+msgctxt "printersetupdialog|extended_tip|options"
+msgid "Opens the Printer Options dialog where you can override the global printer options set on the Tools - Options - %PRODUCTNAME Writer/Web - Print panel for the current document."
+msgstr "Mở hộp thoại Tùy chọn máy in để ghi đè tùy chọn máy in chung đã đặt ở Công cụ - Tùy chọn - %PRODUCTNAME Writer/Web - In cho tài liệu hiện tại."
+
+msgctxt "printersetupdialog|extended_tip|properties"
+msgid "Changes the printer settings of your operating system for the current document."
+msgstr "Đổi thiết lập máy in của hệ điều hành cho tài liệu hiện tại."
+
 msgctxt "printersetupdialog|label6"
 msgid "Comment:"
 msgstr "Ghi chú:"
@@ -599,6 +1207,18 @@ msgstr "Mục: %s"
 msgctxt "querydeletedialog|all"
 msgid "Delete _All"
 msgstr "_Xóa tất cả"
+
+msgctxt "querydeletedialog|extended_tip|all"
+msgid "Click to delete all selected files."
+msgstr "Bấm để xóa mọi tập tin đã chọn."
+
+msgctxt "querydeletedialog|extended_tip|no"
+msgid "Click to cancel deletion of the file with the name shown in this dialog."
+msgstr "Bấm để hủy xóa tập tin có tên hiện trong hộp thoại này."
+
+msgctxt "querydeletedialog|extended_tip|yes"
+msgid "Click to delete the file with the name shown in this dialog."
+msgstr "Bấm để xóa tập tin có tên hiện trong hộp thoại này."
 
 msgctxt "querydeletedialog|no"
 msgid "Do _Not Delete"

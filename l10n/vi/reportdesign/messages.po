@@ -4,6 +4,82 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "RID_STR_AUTOGROW"
+msgid "Auto Grow"
+msgstr "Tự giãn"
+
+msgctxt "RID_STR_EXPLANATION"
+msgid "Charts can be used to display detailed data about the current record of the report. To do this, you can specify which columns in the chart match which columns in the report."
+msgstr "Có thể dùng đồ thị để hiện dữ liệu chi tiết về bản ghi hiện tại của báo cáo. Để làm vậy, bạn có thể chỉ định cột nào trong đồ thị khớp với cột nào trong báo cáo."
+
+msgctxt "RID_STR_FORCENEWPAGE_CONST"
+msgid "After Section"
+msgstr "Sau phần"
+
+msgctxt "RID_STR_FORCENEWPAGE_CONST"
+msgid "Before & After Section"
+msgstr "Trước & sau phần"
+
+msgctxt "RID_STR_FORCENEWPAGE_CONST"
+msgid "Before Section"
+msgstr "Trước phần"
+
+msgctxt "RID_STR_GROUPKEEPTOGETHER_CONST"
+msgid "Per Column"
+msgstr "Theo cột"
+
+msgctxt "RID_STR_GROUPKEEPTOGETHER_CONST"
+msgid "Per Page"
+msgstr "Theo trang"
+
+msgctxt "RID_STR_KEEPTOGETHER_CONST"
+msgid "Whole Group"
+msgstr "Cả nhóm"
+
+msgctxt "RID_STR_KEEPTOGETHER_CONST"
+msgid "With First Detail"
+msgstr "Cùng chi tiết đầu tiên"
+
+msgctxt "RID_STR_PARAADJUST_CONST"
+msgid "Block"
+msgstr "Khối"
+
+msgctxt "RID_STR_PRINTWHENGROUPCHANGE"
+msgid "Print repeated value on group change"
+msgstr "In giá trị lặp lại khi đổi nhóm"
+
+msgctxt "RID_STR_REPORTPRINTOPTION_CONST"
+msgid "Not With Report Footer"
+msgstr "Không kèm chân báo cáo"
+
+msgctxt "RID_STR_REPORTPRINTOPTION_CONST"
+msgid "Not With Report Header"
+msgstr "Không kèm đầu báo cáo"
+
+msgctxt "RID_STR_REPORTPRINTOPTION_CONST"
+msgid "Not With Report Header/Footer"
+msgstr "Không kèm đầu/chân báo cáo"
+
+msgctxt "RID_STR_TYPE_CONST"
+msgid "Field or Formula"
+msgstr "Trường hoặc công thức"
+
+msgctxt "RID_STR_TYPE_CONST"
+msgid "User defined Function"
+msgstr "Hàm do người dùng định nghĩa"
+
+msgctxt "backgrounddialog|BackgroundDialog"
+msgid "Section Setup"
+msgstr "Thiết lập phần"
+
+msgctxt "chardialog|CharDialog"
+msgid "Character Settings"
+msgstr "Thiết lập ký tự"
+
+msgctxt "conditionwin|ToolBoxItem6"
+msgid "Character Formatting"
+msgstr "Định dạng ký tự"
+
 msgctxt "conditionwin|opCombobox"
 msgid "greater than"
 msgstr "lớn hơn"
@@ -16,11 +92,131 @@ msgctxt "conditionwin|opCombobox"
 msgid "less than"
 msgstr "nhỏ hơn"
 
+msgctxt "conditionwin|opCombobox"
+msgid "less than or equal to"
+msgstr "nhỏ hơn hoặc bằng"
+
+msgctxt "conditionwin|opCombobox"
+msgid "not between"
+msgstr "không nằm giữa"
+
+msgctxt "conditionwin|typeCombobox"
+msgid "Expression Is"
+msgstr "Biểu thức là"
+
+msgctxt "conditionwin|typeCombobox"
+msgid "Field Value Is"
+msgstr "Giá trị trường là"
+
+msgctxt "datetimedialog|date"
+msgid "_Include Date"
+msgstr "_Gồm ngày"
+
+msgctxt "datetimedialog|time"
+msgid "Include _Time"
+msgstr "_Gồm giờ"
+
 msgctxt "floatingfield|FloatingField"
 msgid "Sorting and Grouping"
 msgstr "Sắp xếp và nhóm"
 
+msgctxt "floatingfield|delete"
+msgid "Remove sorting"
+msgstr "Bỏ sắp xếp"
+
+msgctxt "floatingfield|helptext"
+msgid "Highlight the fields to insert into the selected section of the template, then click Insert or press Enter."
+msgstr "Tô sáng các trường cần chèn vào phần đã chọn của mẫu, rồi bấm Chèn hoặc nhấn Enter."
+
+msgctxt "floatingnavigator|FloatingNavigator"
+msgid "Report navigator"
+msgstr "Bộ điều hướng báo cáo"
+
 msgctxt "floatingsort|FloatingSort"
 msgid "Sorting and Grouping"
 msgstr "Sắp xếp và nhóm"
+
+msgctxt "floatingsort|footer"
+msgid "Not present"
+msgstr "Không có"
+
+msgctxt "floatingsort|footer"
+msgid "Present"
+msgstr "Có"
+
+msgctxt "floatingsort|group"
+msgid "Each Value"
+msgstr "Mỗi giá trị"
+
+msgctxt "floatingsort|header"
+msgid "Not present"
+msgstr "Không có"
+
+msgctxt "floatingsort|header"
+msgid "Present"
+msgstr "Có"
+
+msgctxt "floatingsort|keep"
+msgid "Whole Group"
+msgstr "Cả nhóm"
+
+msgctxt "floatingsort|keep"
+msgid "With First Detail"
+msgstr "Cùng chi tiết đầu tiên"
+
+msgctxt "floatingsort|label10"
+msgid "Group Interval"
+msgstr "Khoảng nhóm"
+
+msgctxt "floatingsort|label5"
+msgid "Group actions"
+msgstr "Thao tác nhóm"
+
+msgctxt "floatingsort|label9"
+msgid "Group On"
+msgstr "Nhóm theo"
+
+msgctxt "navigatormenu|function"
+msgid "New Function"
+msgstr "Hàm mới"
+
+msgctxt "navigatormenu|page"
+msgid "Page Header/Footer..."
+msgstr "Đầu/chân trang..."
+
+msgctxt "navigatormenu|report"
+msgid "Report Header/Footer..."
+msgstr "Đầu/chân báo cáo..."
+
+msgctxt "navigatormenu|sorting"
+msgid "Sorting and Grouping..."
+msgstr "Sắp xếp và nhóm..."
+
+msgctxt "pagedialog|PageDialog"
+msgid "Page Setup"
+msgstr "Thiết lập trang"
+
+msgctxt "pagenumberdialog|PageNumberDialog"
+msgid "Page Numbers"
+msgstr "Số trang"
+
+msgctxt "pagenumberdialog|bottompage"
+msgid "_Bottom of Page (Footer)"
+msgstr "_Cuối trang (chân trang)"
+
+msgctxt "pagenumberdialog|pagen"
+msgid "_Page N"
+msgstr "_Trang N"
+
+msgctxt "pagenumberdialog|pagenofm"
+msgid "Page _N of M"
+msgstr "_Trang N trên M"
+
+msgctxt "pagenumberdialog|shownumberonfirstpage"
+msgid "Show Number on First Page"
+msgstr "Hiện số ở trang đầu"
+
+msgctxt "pagenumberdialog|toppage"
+msgid "_Top of Page (Header)"
+msgstr "Đầu trang (đầu trang) (_T)"
 

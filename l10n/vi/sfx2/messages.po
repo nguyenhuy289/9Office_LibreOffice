@@ -268,6 +268,38 @@ msgctxt "custominfopage|add"
 msgid "Add _Property"
 msgstr "_Thêm thuộc tính"
 
+msgctxt "descriptioninfopage|extended_tip|contributor"
+msgid "Enter the names of the people, organizations, or other entities that have made contributions to the document."
+msgstr "Nhập tên người, tổ chức hoặc đơn vị khác đã đóng góp cho tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|coverage"
+msgid "Enter the time, place, or jurisdiction that the document is relevant to."
+msgstr "Nhập thời gian, địa điểm hoặc phạm vi pháp lý liên quan tới tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|identifier"
+msgid "Enter a unique and unambiguous identifier for the document."
+msgstr "Nhập mã định danh duy nhất, rõ ràng cho tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|publisher"
+msgid "Enter the name of the entity that is making the document available."
+msgstr "Nhập tên đơn vị phát hành tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|relation"
+msgid "Enter information about a resource related to the document."
+msgstr "Nhập thông tin về tài nguyên liên quan tới tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|rights"
+msgid "Enter information about intellectual property rights associated with the document."
+msgstr "Nhập thông tin về quyền sở hữu trí tuệ gắn với tài liệu."
+
+msgctxt "descriptioninfopage|extended_tip|source"
+msgid "Enter information about other resources from which the document is derived."
+msgstr "Nhập thông tin về các tài nguyên khác mà tài liệu được dẫn xuất từ đó."
+
+msgctxt "descriptioninfopage|extended_tip|type"
+msgid "Enter information about the category or format of the document."
+msgstr "Nhập thông tin về loại hoặc định dạng của tài liệu."
+
 msgctxt "descriptioninfopage|label31"
 msgid "Co_ntributor:"
 msgstr "_Người đóng góp:"
@@ -355,6 +387,14 @@ msgstr "_Phông La-tinh"
 msgctxt "documentfontspage|embedUsedFonts"
 msgid "_Only embed fonts that are used in documents"
 msgstr "_Chỉ nhúng phông được dùng trong tài liệu"
+
+msgctxt "documentfontspage|extended_tip|DocumentFontsPage"
+msgid "Embed document fonts in the current file."
+msgstr "Nhúng phông của tài liệu vào tập tin hiện tại."
+
+msgctxt "documentfontspage|extended_tip|embedFonts"
+msgid "Mark this box to embed document fonts into the document file, for portability between different computer systems."
+msgstr "Đánh dấu ô này để nhúng phông vào tập tin tài liệu, giúp hiển thị đúng trên các máy tính khác nhau."
 
 msgctxt "documentfontspage|fontEmbeddingLabel"
 msgid "Font Embedding"
@@ -456,6 +496,82 @@ msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
 msgid "Please save this document locally instead and attach it from within your email client."
 msgstr "Hãy lưu tài liệu này vào máy rồi đính kèm từ chương trình email của bạn."
 
+msgctxt "extended_tip|converttogray"
+msgid "Specifies that all colors are printed only as grayscale."
+msgstr "Mọi màu chỉ được in dạng thang xám."
+
+msgctxt "extended_tip|file"
+msgid "Specifies whether the print settings apply to direct printing or to printing to a file."
+msgstr "Thiết lập in áp dụng cho in trực tiếp hay in ra tập tin."
+
+msgctxt "extended_tip|frame2"
+msgid "Defines which warnings appear before printing begins."
+msgstr "Xác định cảnh báo nào hiện trước khi in."
+
+msgctxt "extended_tip|paperorient"
+msgid "Mark this check box if you need a certain paper orientation for printing the current document."
+msgstr "Đánh dấu ô này nếu cần một hướng giấy nhất định để in tài liệu hiện tại."
+
+msgctxt "extended_tip|papersize"
+msgid "Mark this check box if a certain paper size is needed for printing the current document."
+msgstr "Đánh dấu ô này nếu cần một khổ giấy nhất định để in tài liệu hiện tại."
+
+msgctxt "extended_tip|printer"
+msgid "Specifies whether the print settings apply to direct printing or to printing to a file."
+msgstr "Thiết lập in áp dụng cho in trực tiếp hay in ra tập tin."
+
+msgctxt "extended_tip|reducebitmap"
+msgid "Specifies that bitmaps are printed with reduced quality. The resolution can only be reduced and not increased."
+msgstr "Ảnh bitmap được in với chất lượng giảm. Chỉ giảm được độ phân giải, không tăng được."
+
+msgctxt "extended_tip|reducebitmapdpi"
+msgid "Specifies the maximum print quality in dpi. The resolution can only be reduced and not increased."
+msgstr "Đặt chất lượng in tối đa theo dpi. Chỉ giảm được độ phân giải, không tăng được."
+
+msgctxt "extended_tip|reducebitmapnormal"
+msgid "High print quality corresponds to a resolution of 300dpi. Normal print quality corresponds to a resolution of 200dpi. "
+msgstr "Chất lượng in cao tương ứng độ phân giải 300dpi. Chất lượng in thường tương ứng độ phân giải 200dpi. "
+
+msgctxt "extended_tip|reducebitmapoptimal"
+msgid "High print quality corresponds to a resolution of 300dpi. Normal print quality corresponds to a resolution of 200dpi. "
+msgstr "Chất lượng in cao tương ứng độ phân giải 300dpi. Chất lượng in thường tương ứng độ phân giải 200dpi. "
+
+msgctxt "extended_tip|reducebitmapresol"
+msgid "Specifies the maximum print quality in dpi. The resolution can only be reduced and not increased."
+msgstr "Đặt chất lượng in tối đa theo dpi. Chỉ giảm được độ phân giải, không tăng được."
+
+msgctxt "extended_tip|reducebitmaptrans"
+msgid "If this field is marked, the reduction in print quality for bitmaps also applies to the transparent areas of objects."
+msgstr "Nếu đánh dấu ô này, việc giảm chất lượng in ảnh bitmap cũng áp dụng cho vùng trong suốt của đối tượng."
+
+msgctxt "extended_tip|reducegrad"
+msgid "If this field is marked, gradients are printed with reduced quality."
+msgstr "Nếu đánh dấu ô này, chuyển sắc được in với chất lượng giảm."
+
+msgctxt "extended_tip|reducegradcolor"
+msgid "Specifies that gradients are only printed in a single intermediate color."
+msgstr "Chuyển sắc chỉ được in bằng một màu trung gian."
+
+msgctxt "extended_tip|reducegradstep"
+msgid "Specifies the maximum number of gradient stripes for printing."
+msgstr "Đặt số dải chuyển sắc tối đa khi in."
+
+msgctxt "extended_tip|reducegradstripes"
+msgid "Specifies the maximum number of gradient stripes for printing."
+msgstr "Đặt số dải chuyển sắc tối đa khi in."
+
+msgctxt "extended_tip|reducetransauto"
+msgid "Specifies that the transparency is only printed if the transparent area covers less than a quarter of the entire page."
+msgstr "Độ trong suốt chỉ được in nếu vùng trong suốt chiếm ít hơn một phần tư trang."
+
+msgctxt "extended_tip|reducetransnone"
+msgid "With this option transparency is never printed."
+msgstr "Với tùy chọn này, độ trong suốt không bao giờ được in."
+
+msgctxt "extended_tip|trans"
+msgid "Mark this check box if you always want to be warned if transparent objects are contained in the document."
+msgstr "Đánh dấu ô này nếu luôn muốn được cảnh báo khi tài liệu có đối tượng trong suốt."
+
 msgctxt "helpindexpage|label1"
 msgid "_Search Term"
 msgstr "_Từ cần tìm"
@@ -516,6 +632,18 @@ msgctxt "linefragment|STR_SFX_REMOVE_PROPERTY"
 msgid "Remove Property"
 msgstr "Gỡ thuộc tính"
 
+msgctxt "linkeditdialog|extended_tip|app"
+msgid "Lists the application that last saved the source file. The office suite applications have the server name soffice."
+msgstr "Liệt kê ứng dụng lưu tập tin nguồn gần nhất. Các ứng dụng của bộ văn phòng có tên máy chủ là soffice."
+
+msgctxt "linkeditdialog|extended_tip|category"
+msgid "Lists the section or object that the link refers to in the source file. If you want, you can enter a new section or object here."
+msgstr "Liệt kê phần hoặc đối tượng mà liên kết trỏ tới trong tập tin nguồn. Nếu muốn, bạn có thể nhập phần hoặc đối tượng mới ở đây."
+
+msgctxt "linkeditdialog|extended_tip|file"
+msgid "Path to the source file. Relative paths must be expressed by full URI, for example, with file://."
+msgstr "Đường dẫn tới tập tin nguồn. Đường dẫn tương đối phải ghi bằng URI đầy đủ, ví dụ với file://."
+
 msgctxt "linkeditdialog|label1"
 msgid "Modify Link"
 msgstr "Sửa liên kết"
@@ -531,6 +659,18 @@ msgstr "Sửa liên kết DDE"
 msgctxt "loadtemplatedialog|alttitle"
 msgid "Load Styles from Template"
 msgstr "Nạp kiểu từ mẫu"
+
+msgctxt "loadtemplatedialog|extended_tip|LoadTemplateDialog"
+msgid "Imports formatting styles from another document or template into the current document."
+msgstr "Nhập kiểu định dạng từ tài liệu hoặc mẫu khác vào tài liệu hiện tại."
+
+msgctxt "loadtemplatedialog|extended_tip|expander"
+msgid "Shows or hides a preview of a selected template."
+msgstr "Hiện hoặc ẩn bản xem trước của mẫu đã chọn."
+
+msgctxt "loadtemplatedialog|extended_tip|numbering"
+msgid "Loads the list styles from the selected document into the current document."
+msgstr "Nạp kiểu danh sách từ tài liệu đã chọn vào tài liệu hiện tại."
 
 msgctxt "loadtemplatedialog|frame|tooltip_text"
 msgid "Copy frame styles to current document."
@@ -587,6 +727,34 @@ msgstr "Sửa thuộc tính kiểu dạng nhãn tương tác"
 msgctxt "managestylepage|editstyle"
 msgid "Edit Style"
 msgstr "Sửa kiểu"
+
+msgctxt "managestylepage|extended_tip|autoupdate"
+msgid "Updates the style when you apply direct formatting to a paragraph using this style in your document. The formatting of all paragraphs using this style is automatically updated."
+msgstr "Cập nhật kiểu khi bạn định dạng trực tiếp một đoạn dùng kiểu này trong tài liệu. Định dạng của mọi đoạn dùng kiểu này sẽ tự cập nhật."
+
+msgctxt "managestylepage|extended_tip|category"
+msgid "Displays the category for the current style. If you are creating or modifying a new style, select 'Custom Style' from the list."
+msgstr "Hiện loại của kiểu hiện tại. Nếu đang tạo hoặc sửa kiểu mới, chọn 'Kiểu tự tạo' trong danh sách."
+
+msgctxt "managestylepage|extended_tip|editlinkstyle"
+msgid "Edit the properties of the parent style."
+msgstr "Sửa thuộc tính của kiểu cha."
+
+msgctxt "managestylepage|extended_tip|editstyle"
+msgid "Edit the properties of the next style."
+msgstr "Sửa thuộc tính của kiểu tiếp theo."
+
+msgctxt "managestylepage|extended_tip|linkedwith"
+msgid "Select an existing style (or - None -) to provide its definitions to the current style. Use the other tabs to modify the inherited style."
+msgstr "Chọn một kiểu có sẵn (hoặc - Không có -) để làm định nghĩa cho kiểu hiện tại. Dùng các thẻ khác để sửa kiểu được kế thừa."
+
+msgctxt "managestylepage|extended_tip|name"
+msgid "Enter a name for the style."
+msgstr "Nhập tên cho kiểu."
+
+msgctxt "managestylepage|extended_tip|nextstyle"
+msgid "Select an existing style that you want to follow the current style in your document. For paragraph styles, the next style is applied to an empty paragraph that is created when you press Enter at the end of an existing paragraph. For page styles, the next style is applied when a new page is created."
+msgstr "Chọn kiểu có sẵn muốn dùng sau kiểu hiện tại trong tài liệu. Với kiểu đoạn văn, kiểu tiếp theo được áp dụng cho đoạn trống tạo ra khi nhấn Enter ở cuối đoạn hiện có. Với kiểu trang, kiểu tiếp theo được áp dụng khi tạo trang mới."
 
 msgctxt "managestylepage|linkedwithft"
 msgid "Inherit from:"
@@ -668,6 +836,22 @@ msgctxt "password|confirm2ft"
 msgid "Confirm:"
 msgstr "Xác nhận:"
 
+msgctxt "password|extended_tip|togglebt1"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt2"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt3"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt4"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
 msgctxt "password|label2"
 msgid "Second Password"
 msgstr "Mật khẩu thứ hai"
@@ -740,6 +924,18 @@ msgctxt "saveastemplatedlg|defaultcb"
 msgid "_Set as default template"
 msgstr "Đặt làm mẫu mặc định (_S)"
 
+msgctxt "saveastemplatedlg|extended_tip|SaveAsTemplateDialog"
+msgid "Saves the current document as a template."
+msgstr "Lưu tài liệu hiện tại thành mẫu."
+
+msgctxt "saveastemplatedlg|extended_tip|categorylb"
+msgid "Select a category in which to save the new template."
+msgstr "Chọn loại để lưu mẫu mới."
+
+msgctxt "saveastemplatedlg|extended_tip|defaultcb"
+msgid "The new template will be used as the default template."
+msgstr "Mẫu mới sẽ được dùng làm mẫu mặc định."
+
 msgctxt "saveastemplatedlg|extended_tip|name_entry"
 msgid "Enter a name for the template."
 msgstr "Nhập tên cho mẫu."
@@ -763,6 +959,26 @@ msgstr "_Tìm:"
 msgctxt "searchdialog|wrap"
 msgid "Wrap _around"
 msgstr "_Quay vòng"
+
+msgctxt "securityinfopage|extended_tip|SecurityInfoPage"
+msgid "Sets password options for the current document."
+msgstr "Đặt tùy chọn mật khẩu cho tài liệu hiện tại."
+
+msgctxt "securityinfopage|extended_tip|protect"
+msgid "Protects the change recording state with a password. If change recording is protected for the current document, the button is named Unprotect. Click Unprotect and type the correct password to disable the protection."
+msgstr "Bảo vệ trạng thái ghi thay đổi bằng mật khẩu. Nếu ghi thay đổi đang được bảo vệ cho tài liệu hiện tại, nút sẽ có tên Bỏ bảo vệ. Bấm Bỏ bảo vệ và nhập đúng mật khẩu để tắt bảo vệ."
+
+msgctxt "securityinfopage|extended_tip|readonly"
+msgid "Select to allow this document to be opened in read-only mode only."
+msgstr "Chọn để tài liệu này chỉ mở được ở chế độ chỉ đọc."
+
+msgctxt "securityinfopage|extended_tip|recordchanges"
+msgid "Select to enable recording changes. This is the same as Edit - Track Changes - Record."
+msgstr "Chọn để bật ghi thay đổi. Giống Sửa - Theo dõi thay đổi - Ghi."
+
+msgctxt "securityinfopage|extended_tip|unprotect"
+msgid "Protects the change recording state with a password. If change recording is protected for the current document, the button is named Unprotect. Click Unprotect and type the correct password to disable the protection."
+msgstr "Bảo vệ trạng thái ghi thay đổi bằng mật khẩu. Nếu ghi thay đổi đang được bảo vệ cho tài liệu hiện tại, nút sẽ có tên Bỏ bảo vệ. Bấm Bỏ bảo vệ và nhập đúng mật khẩu để tắt bảo vệ."
 
 msgctxt "securityinfopage|label47"
 msgid "File Sharing Options"
@@ -876,6 +1092,10 @@ msgctxt "templatedlg|applist"
 msgid "All Applications"
 msgstr "Mọi ứng dụng"
 
+msgctxt "templatedlg|extended_tip|action_menu"
+msgid "Provides commands to create, rename and delete categories, reset default templates, and refresh the template manager."
+msgstr "Cung cấp lệnh tạo, đổi tên và xóa loại, đặt lại mẫu mặc định và làm mới trình quản lý mẫu."
+
 msgctxt "templatedlg|filter_application|tooltip_text"
 msgid "Filter by Application"
 msgstr "Lọc theo ứng dụng"
@@ -948,6 +1168,22 @@ msgctxt "templatepanel|accessible_name|watercan"
 msgid "Fill Format Mode"
 msgstr "Chế độ tô định dạng"
 
+msgctxt "templatepanel|extended_tip|hierarchical"
+msgid "Display the style list in hierarchical formatting. "
+msgstr "Hiện danh sách kiểu theo dạng phân cấp. "
+
+msgctxt "templatepanel|extended_tip|showpreview"
+msgid "Display the style names as examples of their formatting. "
+msgstr "Hiện tên kiểu dưới dạng ví dụ định dạng của chúng. "
+
+msgctxt "templatepanel|extended_tip|spotlightstyles"
+msgid "Displays a color and a unique number code for each applied paragraph or character style in the document. "
+msgstr "Hiện một màu và một mã số duy nhất cho mỗi kiểu đoạn văn hoặc kiểu ký tự được áp dụng trong tài liệu. "
+
+msgctxt "templatepanel|extended_tip|watercan"
+msgid "Applies the selected style to the object or text that you select in the document. "
+msgstr "Áp dụng kiểu đã chọn cho đối tượng hoặc văn bản đang chọn trong tài liệu. "
+
 msgctxt "versioncommentdialog|VersionCommentDialog"
 msgid "Insert Version Comment"
 msgstr "Chèn ghi chú phiên bản"
@@ -955,6 +1191,10 @@ msgstr "Chèn ghi chú phiên bản"
 msgctxt "versioncommentdialog|author"
 msgid "Saved by: "
 msgstr "Người lưu: "
+
+msgctxt "versioncommentdialog|extended_tip|VersionCommentDialog"
+msgid "Enter a comment here when you are saving a new version. If you clicked Show to open this dialog, you cannot edit the comment."
+msgstr "Nhập ghi chú ở đây khi lưu phiên bản mới. Nếu bấm Hiện để mở hộp thoại này, bạn không sửa được ghi chú."
 
 msgctxt "versioncommentdialog|timestamp"
 msgid "Date and time: "
@@ -987,6 +1227,26 @@ msgstr "CMIS"
 msgctxt "versionsofdialog|compare"
 msgid "_Compare"
 msgstr "_So sánh"
+
+msgctxt "versionsofdialog|extended_tip|VersionsOfDialog"
+msgid "Saves and organizes multiple versions of the current document in the same file. You can also open, delete and compare previous versions."
+msgstr "Lưu và tổ chức nhiều phiên bản của tài liệu hiện tại trong cùng tập tin. Bạn cũng có thể mở, xóa và so sánh các phiên bản trước."
+
+msgctxt "versionsofdialog|extended_tip|always"
+msgid "If you have made changes to your document then a new version is automatically saved when you close the document."
+msgstr "Nếu đã thay đổi tài liệu, một phiên bản mới sẽ tự được lưu khi đóng tài liệu."
+
+msgctxt "versionsofdialog|extended_tip|compare"
+msgid "Compare the changes that were made in each version."
+msgstr "So sánh các thay đổi giữa các phiên bản."
+
+msgctxt "versionsofdialog|extended_tip|open"
+msgid "Opens the selected version in a read-only window."
+msgstr "Mở phiên bản đã chọn trong cửa sổ chỉ đọc."
+
+msgctxt "versionsofdialog|extended_tip|save"
+msgid "Saves the current state of the document as a new version. If you want, you can also enter comments in the Insert Version Comment dialog before you save the new version."
+msgstr "Lưu trạng thái hiện tại của tài liệu thành phiên bản mới. Nếu muốn, bạn có thể nhập ghi chú trong hộp thoại Chèn ghi chú phiên bản trước khi lưu."
 
 msgctxt "versionsofdialog|label1"
 msgid "New Versions"

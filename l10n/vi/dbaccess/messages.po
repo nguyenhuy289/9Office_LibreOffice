@@ -3,22 +3,223 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "RID_STR_COULDNOTCONNECT_UNTRUSTED"
+msgid "The connection to the external data source could not be established. The database document is not in a trusted location."
+msgstr "Không kết nối được nguồn dữ liệu bên ngoài. Tài liệu cơ sở dữ liệu không nằm ở vị trí tin cậy."
+
+msgctxt "STRARY_SVT_DOCINFO"
+msgid "By"
+msgstr "Theo"
+
+msgctxt "STRARY_SVT_DOCINFO"
+msgid "Modified by"
+msgstr "Người sửa"
+
+msgctxt "STRARY_SVT_DOCINFO"
+msgid "Modified on"
+msgstr "Ngày sửa"
+
+msgctxt "STRARY_SVT_DOCINFO"
+msgid "Printed by"
+msgstr "Người in"
+
+msgctxt "STRARY_SVT_DOCINFO"
+msgid "Printed on"
+msgstr "Ngày in"
+
+msgctxt "STR_ADD_USER"
+msgid "Add User"
+msgstr "Thêm người dùng"
 
 msgctxt "STR_CHANGE_PASSWORD"
 msgid "Change Password"
 msgstr "Đổi mật khẩu"
 
+msgctxt "STR_COULD_NOT_CONVERT_PARAM"
+msgid "The entry could not be converted to a valid value for the \"$name$\" parameter"
+msgstr "Không chuyển được mục nhập thành giá trị hợp lệ cho tham số \"$name$\""
+
+msgctxt "STR_DELETE_USER"
+msgid "Delete User"
+msgstr "Xóa người dùng"
+
+msgctxt "STR_EXCEPTION_ERRORCODE"
+msgid "Error code"
+msgstr "Mã lỗi"
+
+msgctxt "STR_EXCEPTION_STATUS"
+msgid "SQL Status"
+msgstr "Trạng thái SQL"
+
+msgctxt "STR_GENERATED_VALUES"
+msgid "Generated Values"
+msgstr "Giá trị được sinh"
+
+msgctxt "STR_JDBC_HELPTEXT"
+msgid "Please enter the required information to connect to a JDBC database.\nPlease contact your system administrator if you are unsure about the following settings."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu JDBC.\nHãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "STR_ODBC_HELPTEXT"
+msgid "Enter the name of the ODBC data source you want to use.\nClick 'Browse...' to select an ODBC data source that is already registered in %PRODUCTNAME.\nPlease contact your system administrator if you are unsure about the following settings."
+msgstr "Nhập tên nguồn dữ liệu ODBC muốn dùng.\nBấm 'Duyệt...' để chọn nguồn dữ liệu ODBC đã đăng ký trong %PRODUCTNAME.\nHãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "STR_ORACLE_HELPTEXT"
+msgid "Please enter the required information to connect to an Oracle database. Note that a JDBC Driver Class must be installed on your system and registered with %PRODUCTNAME.\nPlease contact your system administrator if you are unsure about the following settings."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu Oracle. Lưu ý phải cài lớp trình điều khiển JDBC trên máy và đăng ký với %PRODUCTNAME.\nHãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "STR_PAGETITLE_DOCUMENT"
+msgid "Set up Writer Document connection"
+msgstr "Thiết lập kết nối tài liệu Writer"
+
+msgctxt "STR_PAGETITLE_SPREADSHEET"
+msgid "Set up Spreadsheet connection"
+msgstr "Thiết lập kết nối bảng tính"
+
+msgctxt "STR_QRY_COMMENTS_WARNING"
+msgid "$object$ contains SQL comments.\n\nIf you edit it in Design View, the comments will be lost.\n\nContinue anyway?"
+msgstr "$object$ có chú thích SQL.\n\nNếu sửa trong khung xem thiết kế, các chú thích sẽ mất.\n\nVẫn tiếp tục?"
+
+msgctxt "STR_QUERY_CROSS_JOIN"
+msgid "Contains the Cartesian product of ALL records from '%1' and from '%2'."
+msgstr "Chứa tích Đề-các của MỌI bản ghi từ '%1' và từ '%2'."
+
+msgctxt "STR_SPECIAL_SETTINGS"
+msgid "Special Settings"
+msgstr "Thiết lập đặc biệt"
+
+msgctxt "STR_SPREADSHEET_HELPTEXT"
+msgid "Click 'Browse...' to select a %PRODUCTNAME spreadsheet or Microsoft Excel workbook.\n%PRODUCTNAME will open this file in read-only mode."
+msgstr "Bấm 'Duyệt...' để chọn bảng tính %PRODUCTNAME hoặc sổ làm việc Microsoft Excel.\n%PRODUCTNAME sẽ mở tập tin này ở chế độ chỉ đọc."
+
+msgctxt "STR_WRITER_HEADERTEXT"
+msgid "Set up a connection to a text document"
+msgstr "Thiết lập kết nối tới tài liệu văn bản"
+
+msgctxt "STR_WRITER_HELPTEXT"
+msgid "Click 'Browse...' to select a %PRODUCTNAME Writer or Microsoft Word document.\n%PRODUCTNAME will open this file in read-only mode."
+msgstr "Bấm 'Duyệt...' để chọn tài liệu %PRODUCTNAME Writer hoặc Microsoft Word.\n%PRODUCTNAME sẽ mở tập tin này ở chế độ chỉ đọc."
+
+msgctxt "admindialog|AdminDialog"
+msgid "Database Properties"
+msgstr "Thuộc tính cơ sở dữ liệu"
+
+msgctxt "advancedsettingsdialog|AdvancedSettingsDialog"
+msgid "Advanced Settings"
+msgstr "Thiết lập nâng cao"
+
+msgctxt "applycolpage|label1"
+msgid "Existing Columns"
+msgstr "Cột hiện có"
+
+msgctxt "authentificationpage|header"
+msgid "Set up the user authentication"
+msgstr "Thiết lập xác thực người dùng"
+
+msgctxt "authentificationpage|helptext"
+msgid "Some databases require you to enter a user name."
+msgstr "Một số cơ sở dữ liệu yêu cầu nhập tên người dùng."
+
+msgctxt "authentificationpage|passRequiredCheckbutton"
+msgid "Password re_quired"
+msgstr "_Cần mật khẩu"
+
+msgctxt "authentificationpage|testConnectionButton"
+msgid "_Test Connection"
+msgstr "_Kiểm tra kết nối"
+
+msgctxt "autocharsetpage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "autocharsetpage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "choosedatasourcedialog|label1"
+msgid "Choose a data source:"
+msgstr "Chọn nguồn dữ liệu:"
+
+msgctxt "choosedatasourcedialog|organize"
+msgid "Or_ganize..."
+msgstr "_Tổ chức..."
 
 msgctxt "collectionviewdialog|columntitle"
 msgid "Folder Name"
 msgstr "Tên thư mục"
 
+msgctxt "collectionviewdialog|newFolderButton|tooltip_text"
+msgid "Create New Directory"
+msgstr "Tạo thư mục mới"
+
+msgctxt "collectionviewdialog|upButton|tooltip_text"
+msgid "Up One Level"
+msgstr "Lên một cấp"
+
+msgctxt "connectionpage|JDBCLabel"
+msgid "JDBC Properties"
+msgstr "Thuộc tính JDBC"
+
 msgctxt "connectionpage|browse"
 msgid "_Browse…"
 msgstr "_Duyệt…"
+
+msgctxt "connectionpage|browseurllabel"
+msgid "Path to the dBASE files:"
+msgstr "Đường dẫn tới các tập tin dBASE:"
+
+msgctxt "connectionpage|connectionButton"
+msgid "Test Connection"
+msgstr "Kiểm tra kết nối"
+
+msgctxt "connectionpage|create"
+msgid "_Create New"
+msgstr "_Tạo mới"
+
+msgctxt "connectionpage|driverButton"
+msgid "Test Class"
+msgstr "Kiểm tra lớp"
+
+msgctxt "connectionpage|javaDriverLabel"
+msgid "_JDBC driver class:"
+msgstr "_Lớp trình điều khiển JDBC:"
+
+msgctxt "connectionpage|passCheckbutton"
+msgid "Password required"
+msgstr "Cần mật khẩu"
+
+msgctxt "connectionpage|userlabel"
+msgid "User Authentication"
+msgstr "Xác thực người dùng"
+
+msgctxt "copytablepage|data"
+msgid "Append _data"
+msgstr "_Nối thêm dữ liệu"
+
+msgctxt "copytablepage|defdata"
+msgid "De_finition and data"
+msgstr "Định nghĩa và dữ liệu (_F)"
+
+msgctxt "copytablepage|firstline"
+msgid "Use first _line as column names"
+msgstr "_Dùng dòng đầu làm tên cột"
+
+msgctxt "copytablepage|infoLabel"
+msgid "Existing data fields can be set as primary key on the type formatting step (third page) of the wizard."
+msgstr "Có thể đặt trường dữ liệu hiện có làm khóa chính ở bước định dạng kiểu (trang thứ ba) của trình hướng dẫn."
+
+msgctxt "copytablepage|label2"
+msgid "Ta_ble name:"
+msgstr "_Tên bảng:"
+
+msgctxt "copytablepage|primarykey"
+msgid "Crea_te new field as primary key"
+msgstr "_Tạo trường mới làm khóa chính"
+
+msgctxt "copytablepage|view"
+msgid "A_s table view"
+msgstr "Dạng khung xem bảng"
 
 msgctxt "dbaseindexdialog|label1"
 msgid "_Table:"
@@ -28,53 +229,573 @@ msgctxt "dbaseindexdialog|label2"
 msgid "Assignment"
 msgstr "Phép gán"
 
+msgctxt "dbaseindexdialog|label3"
+msgid "T_able indexes"
+msgstr "Chỉ mục bảng"
+
+msgctxt "dbaseindexdialog|label4"
+msgid "_Free indexes"
+msgstr "_Chỉ mục tự do"
+
+msgctxt "dbasepage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "dbasepage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "dbasepage|indiciesButton"
+msgid "Indexes..."
+msgstr "Chỉ mục..."
+
+msgctxt "dbasepage|label1"
+msgid "Optional Settings"
+msgstr "Thiết lập tùy chọn"
+
+msgctxt "dbasepage|showDelRowsCheckbutton"
+msgid "Display deleted records as well"
+msgstr "Hiện cả bản ghi đã xóa"
+
+msgctxt "dbasepage|specMessageLabel"
+msgid "Note: When deleted, and thus inactive, records are displayed, you will not be able to delete records from the data source."
+msgstr "Lưu ý: khi hiện các bản ghi đã xóa (không còn hoạt động), bạn sẽ không xóa được bản ghi khỏi nguồn dữ liệu."
 
 msgctxt "dbwizconnectionpage|browse"
 msgid "_Browse…"
 msgstr "_Duyệt…"
 
+msgctxt "dbwizconnectionpage|browseurllabel"
+msgid "Path to the dBASE files:"
+msgstr "Đường dẫn tới các tập tin dBASE:"
+
+msgctxt "dbwizconnectionpage|create"
+msgid "_Create New"
+msgstr "_Tạo mới"
+
+msgctxt "dbwizmysqlintropage|directly"
+msgid "Connect directly (using MariaDB C connector)"
+msgstr "Kết nối trực tiếp (dùng trình kết nối MariaDB C)"
+
+msgctxt "dbwizmysqlintropage|header"
+msgid "Set Up a Connection to a MySQL/MariaDB Database"
+msgstr "Thiết lập kết nối tới cơ sở dữ liệu MySQL/MariaDB"
+
+msgctxt "dbwizmysqlintropage|jdbc"
+msgid "Connect using JDBC (Java Database Connectivity)"
+msgstr "Kết nối bằng JDBC (Java Database Connectivity)"
+
+msgctxt "dbwizmysqlintropage|label1"
+msgid "How do you want to connect to your MySQL database?"
+msgstr "Bạn muốn kết nối tới cơ sở dữ liệu MySQL bằng cách nào?"
+
+msgctxt "dbwizmysqlintropage|label2"
+msgid "You can connect to a MySQL database using either ODBC or JDBC.\nPlease contact your system administrator if you are unsure about the following settings."
+msgstr "Bạn có thể kết nối tới cơ sở dữ liệu MySQL bằng ODBC hoặc JDBC.\nHãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "dbwizmysqlintropage|odbc"
+msgid "Connect using ODBC (Open Database Connectivity)"
+msgstr "Kết nối bằng ODBC (Open Database Connectivity)"
+
+msgctxt "dbwizmysqlnativepage|header"
+msgid "Set Up a Connection to a MySQL/MariaDB Database"
+msgstr "Thiết lập kết nối tới cơ sở dữ liệu MySQL/MariaDB"
+
+msgctxt "dbwizmysqlnativepage|helptext"
+msgid "Please enter the required information to connect to a MySQL/MariaDB database."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu MySQL/MariaDB."
+
+msgctxt "dbwizspreadsheetpage|create"
+msgid "Create New"
+msgstr "Tạo mới"
+
+msgctxt "dbwizspreadsheetpage|passwordrequired"
+msgid "_Password required"
+msgstr "_Cần mật khẩu"
+
+msgctxt "dbwiztextpage|create"
+msgid "Create New"
+msgstr "Tạo mới"
+
+msgctxt "deleteallrowsdialog|DeleteAllRowsDialog"
+msgid "You are trying to delete all the columns in the table. A table cannot exist without columns. Should the table be deleted from the database? If not, the table will remain unchanged."
+msgstr "Bạn đang cố xóa mọi cột trong bảng. Bảng không thể tồn tại nếu không có cột. Có xóa bảng khỏi cơ sở dữ liệu không? Nếu không, bảng sẽ giữ nguyên."
+
+msgctxt "designhelpbox|textview-tooltip"
+msgid "Field Properties Help"
+msgstr "Trợ giúp thuộc tính trường"
+
 msgctxt "designsavemodifieddialog|DesignSaveModifiedDialog"
 msgid "Do you want to save the changes?"
 msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "designsavemodifieddialog|DesignSaveModifiedDialog"
+msgid "The relation design has been changed."
+msgstr "Thiết kế quan hệ đã thay đổi."
+
+msgctxt "directsqldialog|DirectSQLDialog"
+msgid "Execute SQL Statement"
+msgstr "Thực thi câu lệnh SQL"
+
+msgctxt "directsqldialog|execute"
+msgid "_Execute"
+msgstr "_Thực thi"
+
+msgctxt "directsqldialog|extended_tip|directsql"
+msgid "Execute the SQL command directly without escape processing."
+msgstr "Chạy lệnh SQL trực tiếp, không xử lý ký tự thoát."
+
+msgctxt "directsqldialog|extended_tip|output"
+msgid "Displays the results of the SQL command that you ran."
+msgstr "Hiện kết quả của lệnh SQL đã chạy."
+
+msgctxt "directsqldialog|extended_tip|showoutput"
+msgid "Show the result of the SQL SELECT command in the Output box."
+msgstr "Hiện kết quả lệnh SQL SELECT trong ô Đầu ra."
+
+msgctxt "directsqldialog|extended_tip|sql"
+msgid "Enter the SQL administration command that you want to run."
+msgstr "Nhập lệnh quản trị SQL muốn chạy."
+
+msgctxt "directsqldialog|extended_tip|sqlhistory"
+msgid "Lists the previously executed SQL commands. To run a command again, click the command, and then click Execute."
+msgstr "Liệt kê các lệnh SQL đã chạy trước đó. Để chạy lại, bấm vào lệnh rồi bấm Thực thi."
+
+msgctxt "directsqldialog|extended_tip|status"
+msgid "Displays the results, including errors, of the SQL command that you ran."
+msgstr "Hiện kết quả, kể cả lỗi, của lệnh SQL đã chạy."
+
+msgctxt "directsqldialog|label1"
+msgid "SQL Command"
+msgstr "Lệnh SQL"
 
 msgctxt "directsqldialog|label3"
 msgid "Output"
 msgstr "Đầu ra"
 
+msgctxt "directsqldialog|showoutput"
+msgid "_Show output of \"select\" statements"
+msgstr "_Hiện kết quả của câu lệnh \"select\""
+
+msgctxt "directsqldialog|sql_label"
+msgid "_Command to execute:"
+msgstr "_Lệnh cần chạy:"
+
+msgctxt "directsqldialog|sqlhistory_label"
+msgid "_Previous commands:"
+msgstr "_Lệnh trước đó:"
+
+msgctxt "fielddescpage|STR_AUTOINCREMENT_VALUE"
+msgid "A_uto-increment statement"
+msgstr "Câu lệnh tự tăng"
+
+msgctxt "fielddescpage|STR_BUTTON_FORMAT"
+msgid "_Format Field"
+msgstr "Định dạng trường (_F)"
+
+msgctxt "fielddescpage|STR_DEFAULT_VALUE"
+msgid "Format example"
+msgstr "Ví dụ định dạng"
+
+msgctxt "fielddescpage|STR_FIELD_AUTOINCREMENT"
+msgid "_AutoValue"
+msgstr "_Giá trị tự động"
+
+msgctxt "fielddescpage|STR_FIELD_REQUIRED"
+msgid "_Entry required"
+msgstr "_Bắt buộc nhập"
+
+msgctxt "fielddialog|FieldDialog"
+msgid "Field Format"
+msgstr "Định dạng trường"
+
+msgctxt "fielddialog|alttitle"
+msgid "Table Format"
+msgstr "Định dạng bảng"
+
+msgctxt "finalpagewizard|additionalText"
+msgid "After the database file has been saved, what do you want to do?"
+msgstr "Sau khi lưu tập tin cơ sở dữ liệu, bạn muốn làm gì?"
+
+msgctxt "finalpagewizard|finishText"
+msgid "Click 'Finish' to save the database."
+msgstr "Bấm 'Xong' để lưu cơ sở dữ liệu."
+
+msgctxt "finalpagewizard|headerText"
+msgid "Decide How to Proceed After Saving the Database"
+msgstr "Chọn việc cần làm sau khi lưu cơ sở dữ liệu"
+
+msgctxt "finalpagewizard|helpText"
+msgid "Do you want the wizard to register the database in %PRODUCTNAME?"
+msgstr "Bạn có muốn trình hướng dẫn đăng ký cơ sở dữ liệu vào %PRODUCTNAME không?"
+
+msgctxt "finalpagewizard|noregister"
+msgid "N_o, do not register the database"
+msgstr "Không, không đăng ký cơ sở dữ liệu"
+
+msgctxt "finalpagewizard|openediting"
+msgid "Open the database for editing"
+msgstr "Mở cơ sở dữ liệu để sửa"
+
+msgctxt "finalpagewizard|usewizard"
+msgid "Create tables using the table wizard"
+msgstr "Tạo bảng bằng trình hướng dẫn bảng"
+
+msgctxt "finalpagewizard|yesregister"
+msgid "_Yes, register the database for me"
+msgstr "_Có, hãy đăng ký cơ sở dữ liệu giúp tôi"
+
+msgctxt "generalpagedialog|datasourceTypeHelp"
+msgid "On the following pages, you can make detailed settings for the connection.\n\nThe new settings you make will overwrite your existing settings."
+msgstr "Ở các trang sau, bạn có thể thiết lập chi tiết cho kết nối.\n\nThiết lập mới sẽ ghi đè thiết lập hiện có."
+
+msgctxt "generalpagedialog|datasourceTypeLabel"
+msgid "Database _type:"
+msgstr "_Loại cơ sở dữ liệu:"
+
+msgctxt "generalpagedialog|datasourceTypePre"
+msgid "Select the type of database to which you want to establish a connection."
+msgstr "Chọn loại cơ sở dữ liệu muốn kết nối."
+
+msgctxt "generalpagewizard|connectDatabase"
+msgid "Connect to an e_xisting database"
+msgstr "_Kết nối tới cơ sở dữ liệu có sẵn"
+
+msgctxt "generalpagewizard|createDatabase"
+msgid "Create a n_ew database"
+msgstr "_Tạo cơ sở dữ liệu mới"
+
+msgctxt "generalpagewizard|docListLabel"
+msgid "_Recently used:"
+msgstr "_Dùng gần đây:"
+
 msgctxt "generalpagewizard|docListLabelDatasourceType"
 msgid "_Database:"
 msgstr "_Cơ sở dữ liệu:"
+
+msgctxt "generalpagewizard|embeddeddbLabel"
+msgid "_Embedded database:"
+msgstr "_Cơ sở dữ liệu nhúng:"
+
+msgctxt "generalpagewizard|extended_tip|PageGeneral"
+msgid "The Database Wizard creates a database file that contains information about a database."
+msgstr "Trình hướng dẫn cơ sở dữ liệu tạo tập tin cơ sở dữ liệu chứa thông tin về một cơ sở dữ liệu."
+
+msgctxt "generalpagewizard|extended_tip|connectDatabase"
+msgid "Select to create a database document for an existing database connection."
+msgstr "Chọn để tạo tài liệu cơ sở dữ liệu cho kết nối có sẵn."
+
+msgctxt "generalpagewizard|extended_tip|createDatabase"
+msgid "Select to create a new database."
+msgstr "Chọn để tạo cơ sở dữ liệu mới."
+
+msgctxt "generalpagewizard|extended_tip|datasourceType"
+msgid "Select the database type for the existing database connection."
+msgstr "Chọn loại cơ sở dữ liệu cho kết nối có sẵn."
+
+msgctxt "generalpagewizard|extended_tip|docListBox"
+msgid "Select a database file to open from the list of recently used files. Click Finish to open the file immediately and to exit the wizard."
+msgstr "Chọn tập tin cơ sở dữ liệu cần mở từ danh sách tập tin dùng gần đây. Bấm Xong để mở tập tin ngay và thoát trình hướng dẫn."
+
+msgctxt "generalpagewizard|extended_tip|openDatabase"
+msgid "Opens a file selection dialog where you can select a database file. Click Open or OK in the file selection dialog to open the file immediately and to exit the wizard."
+msgstr "Mở hộp thoại chọn tập tin để chọn tập tin cơ sở dữ liệu. Bấm Mở hoặc Đồng ý trong hộp thoại để mở tập tin ngay và thoát trình hướng dẫn."
+
+msgctxt "generalpagewizard|extended_tip|openExistingDatabase"
+msgid "Select to open a database file from a list of recently used files or from a file selection dialog."
+msgstr "Chọn để mở tập tin cơ sở dữ liệu từ danh sách tập tin dùng gần đây hoặc từ hộp thoại chọn tập tin."
+
+msgctxt "generalpagewizard|headerText"
+msgid "Welcome to the %PRODUCTNAME Database Wizard"
+msgstr "Chào mừng đến với Trình hướng dẫn cơ sở dữ liệu %PRODUCTNAME"
+
+msgctxt "generalpagewizard|helpText"
+msgid "Use the Database Wizard to create a new database, open an existing database file, or connect to a database stored on a server."
+msgstr "Dùng Trình hướng dẫn cơ sở dữ liệu để tạo cơ sở dữ liệu mới, mở tập tin cơ sở dữ liệu có sẵn, hoặc kết nối tới cơ sở dữ liệu trên máy chủ."
+
+msgctxt "generalpagewizard|noembeddeddbLabel"
+msgid "It is not possible to create a new database, because neither HSQLDB, nor Firebird is\navailable in this setup."
+msgstr "Không tạo được cơ sở dữ liệu mới vì bản cài đặt này không có HSQLDB\nlẫn Firebird."
+
+msgctxt "generalpagewizard|openExistingDatabase"
+msgid "Open an existing database _file"
+msgstr "_Mở tập tin cơ sở dữ liệu có sẵn"
+
+msgctxt "generalpagewizard|sourceTypeHeader"
+msgid "What do you want to do?"
+msgstr "Bạn muốn làm gì?"
+
+msgctxt "generalspecialjdbcdetailspage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
 
 msgctxt "generalspecialjdbcdetailspage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
 
+msgctxt "generalspecialjdbcdetailspage|driverClassLabel"
+msgid "MySQL JDBC d_river class:"
+msgstr "_Lớp trình điều khiển JDBC MySQL:"
+
+msgctxt "generalspecialjdbcdetailspage|label2"
+msgid "_Host name:"
+msgstr "_Tên máy chủ:"
+
+msgctxt "generalspecialjdbcdetailspage|label3"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
+msgctxt "generalspecialjdbcdetailspage|socketLabel"
+msgid "Socket:"
+msgstr "Socket:"
+
+msgctxt "generalspecialjdbcdetailspage|testDriverClassButton"
+msgid "Test Class"
+msgstr "Kiểm tra lớp"
+
+msgctxt "generatedvaluespage|autoretrieve"
+msgid "Re_trieve generated values"
+msgstr "_Lấy giá trị được sinh"
+
+msgctxt "generatedvaluespage|queryft"
+msgid "_Query of generated values:"
+msgstr "_Truy vấn giá trị được sinh:"
+
+msgctxt "generatedvaluespage|statementft"
+msgid "_Auto-increment statement:"
+msgstr "_Câu lệnh tự tăng:"
+
+msgctxt "indexdesigndialog|DESC_LABEL"
+msgid "Index identifier:"
+msgstr "Định danh chỉ mục:"
+
 msgctxt "indexdesigndialog|FIELDS_LABEL"
 msgid "Fields:"
 msgstr "Trường:"
+
+msgctxt "indexdesigndialog|ID_INDEX_DROP"
+msgid "Delete Current Index"
+msgstr "Xóa chỉ mục hiện tại"
+
+msgctxt "indexdesigndialog|ID_INDEX_NEW"
+msgid "New Index"
+msgstr "Chỉ mục mới"
+
+msgctxt "indexdesigndialog|ID_INDEX_RENAME"
+msgid "Rename Current Index"
+msgstr "Đổi tên chỉ mục hiện tại"
+
+msgctxt "indexdesigndialog|ID_INDEX_RESET"
+msgid "Reset Current Index"
+msgstr "Đặt lại chỉ mục hiện tại"
+
+msgctxt "indexdesigndialog|ID_INDEX_SAVE"
+msgid "Save Current Index"
+msgstr "Lưu chỉ mục hiện tại"
+
+msgctxt "indexdesigndialog|INDEX_DETAILS"
+msgid "Index Details"
+msgstr "Chi tiết chỉ mục"
+
+msgctxt "indexdesigndialog|UNIQUE"
+msgid "_Unique"
+msgstr "_Duy nhất"
 
 msgctxt "jdbcconnectionpage|browse"
 msgid "_Browse…"
 msgstr "_Duyệt…"
 
+msgctxt "jdbcconnectionpage|browseurllabel"
+msgid "Path to the dBASE files:"
+msgstr "Đường dẫn tới các tập tin dBASE:"
+
+msgctxt "jdbcconnectionpage|create"
+msgid "_Create New"
+msgstr "_Tạo mới"
+
+msgctxt "jdbcconnectionpage|header"
+msgid "Set Up a Connection to a JDBC Database"
+msgstr "Thiết lập kết nối tới cơ sở dữ liệu JDBC"
+
+msgctxt "jdbcconnectionpage|helptext"
+msgid "Please enter the required information to connect to a JDBC database. Please contact your system administrator if you are unsure about the following settings."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu JDBC. Hãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "jdbcconnectionpage|jdbcButton"
+msgid "_Test Class"
+msgstr "_Kiểm tra lớp"
+
+msgctxt "jdbcconnectionpage|jdbcLabel"
+msgid "JDBC d_river class:"
+msgstr "_Lớp trình điều khiển JDBC:"
+
+msgctxt "joindialog|JoinDialog"
+msgid "Join Properties"
+msgstr "Thuộc tính kết nối"
+
+msgctxt "joindialog|label1"
+msgid "Tables Involved"
+msgstr "Bảng liên quan"
+
+msgctxt "joindialog|label2"
+msgid "Fields Involved"
+msgstr "Trường liên quan"
+
+msgctxt "joindialog|liststore1"
+msgid "Cross join"
+msgstr "Kết nối chéo"
+
+msgctxt "joindialog|liststore1"
+msgid "Full (outer) join"
+msgstr "Kết nối ngoài đầy đủ"
+
+msgctxt "joindialog|liststore1"
+msgid "Inner join"
+msgstr "Kết nối trong"
+
+msgctxt "joindialog|liststore1"
+msgid "Left join"
+msgstr "Kết nối trái"
+
+msgctxt "joindialog|liststore1"
+msgid "Right join"
+msgstr "Kết nối phải"
+
+msgctxt "joindialog|natural"
+msgid "Natural"
+msgstr "Tự nhiên"
+
+msgctxt "keymenu|primarykey"
+msgid "Primary Key"
+msgstr "Khóa chính"
+
+msgctxt "ldapconnectionpage|baseDNLabel"
+msgid "Base _DN:"
+msgstr "_DN gốc:"
+
+msgctxt "ldapconnectionpage|header"
+msgid "Set Up a Connection to an LDAP Directory"
+msgstr "Thiết lập kết nối tới thư mục LDAP"
+
+msgctxt "ldapconnectionpage|helpLabel"
+msgid "Please enter the required information to connect to an LDAP directory. Please contact your system administrator if you are unsure about the following settings."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới thư mục LDAP. Hãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau."
+
+msgctxt "ldapconnectionpage|hostNameLabel"
+msgid "_Server:"
+msgstr "_Máy chủ:"
+
+msgctxt "ldapconnectionpage|portNumLabel"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
 msgctxt "ldapconnectionpage|useSSLCheckbutton"
 msgid "Use _secure connection (TLS/SSL)"
 msgstr "_Dùng kết nối bảo mật (TLS/SSL)"
+
+msgctxt "ldappage|label1"
+msgid "_Base DN:"
+msgstr "_DN gốc:"
+
+msgctxt "ldappage|label2"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
+msgctxt "ldappage|label3"
+msgid "Maximum number of _records:"
+msgstr "_Số bản ghi tối đa:"
 
 msgctxt "ldappage|useSSLCheckbutton"
 msgid "Use secure connection (TLS/SSL)"
 msgstr "Dùng kết nối bảo mật (TLS/SSL)"
 
+msgctxt "migrationwarndialog|MigrationWarnDialog"
+msgid "Confirm Migration"
+msgstr "Xác nhận chuyển đổi"
+
+msgctxt "migrationwarndialog|MigrationWarnDialog"
+msgid "The document contains embedded HSQL data, which is deprecated."
+msgstr "Tài liệu có dữ liệu HSQL nhúng, định dạng này đã lỗi thời."
+
+msgctxt "migrationwarndialog|MigrationWarnDialog"
+msgid "Would you like to migrate to Firebird now?"
+msgstr "Bạn có muốn chuyển sang Firebird ngay không?"
+
+msgctxt "migrationwarndialog|later"
+msgid "_Later"
+msgstr "Để sau (_L)"
+
+msgctxt "migrationwarndialog|link"
+msgid "Click for important information about migration."
+msgstr "Bấm để xem thông tin quan trọng về việc chuyển đổi."
+
+msgctxt "mysqlnativepage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "mysqlnativepage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
 
+msgctxt "mysqlnativepage|passwordrequired"
+msgid "Password required"
+msgstr "Cần mật khẩu"
+
+msgctxt "mysqlnativepage|userheader"
+msgid "User Authentication"
+msgstr "Xác thực người dùng"
+
+msgctxt "mysqlnativesettings|dbnamelabel"
+msgid "_Database name:"
+msgstr "_Tên cơ sở dữ liệu:"
+
+msgctxt "mysqlnativesettings|hostport"
+msgid "Se_rver/port"
+msgstr "_Máy chủ/cổng"
+
+msgctxt "mysqlnativesettings|namedpipelabel"
+msgid "Named p_ipe:"
+msgstr "Đường ống có tên (_I):"
+
+msgctxt "mysqlnativesettings|serverlabel"
+msgid "_Server:"
+msgstr "_Máy chủ:"
+
+msgctxt "mysqlnativesettings|socketlabel"
+msgid "So_cket:"
+msgstr "_Socket:"
+
+msgctxt "namematchingpage|leftlabel"
+msgid "Source table: "
+msgstr "Bảng nguồn: "
+
+msgctxt "namematchingpage|rightlabel"
+msgid "Destination table: "
+msgstr "Bảng đích: "
+
+msgctxt "odbcpage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "odbcpage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "odbcpage|label1"
+msgid "Optional Settings"
+msgstr "Thiết lập tùy chọn"
+
+msgctxt "odbcpage|optionslabel"
+msgid "ODBC _options:"
+msgstr "_Tùy chọn ODBC:"
+
+msgctxt "odbcpage|useCatalogCheckbutton"
+msgid "Use catalog for file-based databases"
+msgstr "Dùng danh mục cho cơ sở dữ liệu dạng tập tin"
+
+msgctxt "parametersdialog|Parameters"
+msgid "Parameter Input"
+msgstr "Nhập tham số"
 
 msgctxt "parametersdialog|label2"
 msgid "_Value:"
@@ -84,35 +805,584 @@ msgctxt "password|PasswordDialog"
 msgid "Change Password"
 msgstr "Đổi mật khẩu"
 
+msgctxt "password|label1"
+msgid "User “$name$:  $”"
+msgstr "Người dùng “$name$:  $”"
+
+msgctxt "password|label2"
+msgid "Old p_assword:"
+msgstr "_Mật khẩu cũ:"
+
+msgctxt "password|label4"
+msgid "_Confirm password:"
+msgstr "_Xác nhận mật khẩu:"
+
+msgctxt "postgrespage|extended_tip|browseurl"
+msgid "Enter the complete connector URL to access the PostGreSQL DBMS service. The connector URL is in the form \"postgresql://myHost:port/MyDatabase\"."
+msgstr "Nhập URL đầy đủ của trình kết nối để truy cập dịch vụ PostgreSQL. URL có dạng \"postgresql://myHost:port/MyDatabase\"."
+
+msgctxt "postgrespage|extended_tip|dbNameEntry"
+msgid "Enter the name of the database."
+msgstr "Nhập tên cơ sở dữ liệu."
+
+msgctxt "postgrespage|extended_tip|hostNameEntry"
+msgid "Enter the server URL of the database."
+msgstr "Nhập URL máy chủ của cơ sở dữ liệu."
+
+msgctxt "postgrespage|extended_tip|portNumEntry"
+msgid "Enter the port number of the DBMS service. Default for PostgreSQL is 5432."
+msgstr "Nhập số cổng của dịch vụ cơ sở dữ liệu. Mặc định của PostgreSQL là 5432."
+
+msgctxt "postgrespage|header"
+msgid "Set up a connection to a PostgreSQL database"
+msgstr "Thiết lập kết nối tới cơ sở dữ liệu PostgreSQL"
+
+msgctxt "postgrespage|helpLabel"
+msgid "Please enter the required information to connect to a PostgreSQL database, either by entering the host name, port number and server, or by entering the connection string."
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu PostgreSQL, bằng tên máy chủ, số cổng và máy chủ, hoặc bằng chuỗi kết nối."
+
+msgctxt "postgrespage|helpSupport"
+msgid "Please contact your system administrator if you are unsure"
+msgstr "Hãy liên hệ quản trị viên hệ thống nếu không chắc"
+
+msgctxt "queryfilterdialog|cond1"
+msgid "not null"
+msgstr "không rỗng"
+
+msgctxt "queryfilterdialog|cond1"
+msgid "null"
+msgstr "rỗng"
+
+msgctxt "queryfilterdialog|extended_tip|cond1"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "queryfilterdialog|extended_tip|cond2"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "queryfilterdialog|extended_tip|cond3"
+msgid "Specifies the comparative operators through which the entries in the Field name and Value fields can be linked."
+msgstr "Các toán tử so sánh dùng để liên kết các mục ở ô Tên trường và Giá trị."
+
+msgctxt "queryfilterdialog|extended_tip|field1"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "queryfilterdialog|extended_tip|field2"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "queryfilterdialog|extended_tip|field3"
+msgid "Specifies the field names from the current table to set them in the argument."
+msgstr "Tên trường của bảng hiện tại để đặt vào đối số."
+
+msgctxt "queryfilterdialog|extended_tip|op2"
+msgid "For the following arguments, you can choose between the logical operators AND / OR."
+msgstr "Với các đối số sau, bạn có thể chọn giữa toán tử logic AND / OR."
+
+msgctxt "queryfilterdialog|extended_tip|op3"
+msgid "For the following arguments, you can choose between the logical operators AND / OR."
+msgstr "Với các đối số sau, bạn có thể chọn giữa toán tử logic AND / OR."
+
+msgctxt "queryfilterdialog|extended_tip|value1"
+msgid "Specifies a value to filter the field."
+msgstr "Chỉ định giá trị để lọc trường."
+
+msgctxt "queryfilterdialog|extended_tip|value2"
+msgid "Specifies a value to filter the field."
+msgstr "Chỉ định giá trị để lọc trường."
+
+msgctxt "queryfilterdialog|extended_tip|value3"
+msgid "Specifies a value to filter the field."
+msgstr "Chỉ định giá trị để lọc trường."
+
 msgctxt "querypropertiesdialog|QueryPropertiesDialog"
 msgid "Query Properties"
 msgstr "Thuộc tính truy vấn"
+
+msgctxt "querypropertiesdialog|distinctvalues"
+msgid "Distinct values:"
+msgstr "Giá trị khác nhau:"
+
+msgctxt "querypropertiesdialog|extended_tip|QueryPropertiesDialog"
+msgid "In the Query Properties dialog you can set two properties of the SQL Query, i.e. whether to return distinct values, and whether to limit the result set."
+msgstr "Trong hộp thoại Thuộc tính truy vấn, bạn có thể đặt hai thuộc tính của truy vấn SQL: có trả về giá trị khác nhau hay không, và có giới hạn tập kết quả hay không."
+
+msgctxt "querypropertiesdialog|extended_tip|distinct"
+msgid "Use distinct values in query."
+msgstr "Dùng giá trị khác nhau trong truy vấn."
+
+msgctxt "querypropertiesdialog|extended_tip|limitbox"
+msgid "Adds a Limit to set the maximum number of records to return."
+msgstr "Thêm giới hạn để đặt số bản ghi tối đa trả về."
+
+msgctxt "querypropertiesdialog|extended_tip|nondistinct"
+msgid "Not use distinct values in query."
+msgstr "Không dùng giá trị khác nhau trong truy vấn."
+
+msgctxt "querypropertiesdialog|limit-label"
+msgid "Limit:"
+msgstr "Giới hạn:"
+
+msgctxt "relationdialog|addcascade"
+msgid "_Update cascade"
+msgstr "_Cập nhật theo tầng"
+
+msgctxt "relationdialog|adddefault"
+msgid "Set _default"
+msgstr "Đặt mặc định (_D)"
+
+msgctxt "relationdialog|addnull"
+msgid "_Set NULL"
+msgstr "Đặt NULL (_S)"
+
+msgctxt "relationdialog|delcascade"
+msgid "Delete _cascade"
+msgstr "_Xóa theo tầng"
+
+msgctxt "relationdialog|deldefault"
+msgid "Set _default"
+msgstr "Đặt mặc định (_D)"
+
+msgctxt "relationdialog|delnull"
+msgid "_Set NULL"
+msgstr "Đặt NULL (_S)"
+
+msgctxt "relationdialog|label1"
+msgid "Tables Involved"
+msgstr "Bảng liên quan"
+
+msgctxt "relationdialog|label2"
+msgid "Fields Involved"
+msgstr "Trường liên quan"
+
+msgctxt "relationdialog|label3"
+msgid "Update Options"
+msgstr "Tùy chọn cập nhật"
+
+msgctxt "relationdialog|label4"
+msgid "Delete Options"
+msgstr "Tùy chọn xóa"
+
+msgctxt "rowheightdialog|extended_tip|automatic"
+msgid "Adjusts the row height to the size based on the default template. Existing contents may be shown vertically cropped. The height no longer increases automatically when you enter larger contents."
+msgstr "Chỉnh chiều cao hàng theo kích thước của mẫu mặc định. Nội dung hiện có có thể bị cắt theo chiều dọc. Chiều cao sẽ không tự tăng khi nhập nội dung lớn hơn."
+
+msgctxt "savedialog|catalogft"
+msgid "_Catalog:"
+msgstr "_Danh mục:"
+
+msgctxt "savedialog|descriptionft"
+msgid "Please enter a name for the object to be created:"
+msgstr "Hãy nhập tên cho đối tượng sẽ tạo:"
+
+msgctxt "savedialog|schemaft"
+msgid "_Schema:"
+msgstr "_Lược đồ:"
+
+msgctxt "saveindexdialog|SaveIndexDialog"
+msgid "Do you want to save the changes made to the current index?"
+msgstr "Bạn có muốn lưu thay đổi với chỉ mục hiện tại không?"
+
+msgctxt "saveindexdialog|SaveIndexDialog"
+msgid "Exit Index Design"
+msgstr "Thoát thiết kế chỉ mục"
 
 msgctxt "savemodifieddialog|SaveModifiedDialog"
 msgid "Do you want to save the changes?"
 msgstr "Bạn có muốn lưu thay đổi không?"
 
+msgctxt "savemodifieddialog|SaveModifiedDialog"
+msgid "The current record has been changed."
+msgstr "Bản ghi hiện tại đã thay đổi."
+
+msgctxt "sortdialog|SortDialog"
+msgid "Sort Order"
+msgstr "Thứ tự sắp xếp"
+
+msgctxt "sortdialog|label1"
+msgid "Sort Order"
+msgstr "Thứ tự sắp xếp"
+
+msgctxt "sortdialog|label3"
+msgid "and then"
+msgstr "rồi đến"
+
+msgctxt "sortdialog|label4"
+msgid "and then"
+msgstr "rồi đến"
+
+msgctxt "sortdialog|value1"
+msgid "ascending"
+msgstr "tăng dần"
+
+msgctxt "sortdialog|value1"
+msgid "descending"
+msgstr "giảm dần"
+
+msgctxt "sortdialog|value2"
+msgid "ascending"
+msgstr "tăng dần"
+
+msgctxt "sortdialog|value2"
+msgid "descending"
+msgstr "giảm dần"
+
+msgctxt "sortdialog|value3"
+msgid "ascending"
+msgstr "tăng dần"
+
+msgctxt "sortdialog|value3"
+msgid "descending"
+msgstr "giảm dần"
+
+msgctxt "specialjdbcconnectionpage|dbNameLabel"
+msgid "_Database name:"
+msgstr "_Tên cơ sở dữ liệu:"
+
+msgctxt "specialjdbcconnectionpage|helpLabel"
+msgid "Please enter the required information to connect to a MySQL/MariaDB database using JDBC. Note that a JDBC driver class must be installed on your system and registered with %PRODUCTNAME. Please contact your system administrator if you are unsure about the following settings. "
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu MySQL/MariaDB bằng JDBC. Lưu ý phải cài lớp trình điều khiển JDBC trên máy và đăng ký với %PRODUCTNAME. Hãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau. "
+
+msgctxt "specialjdbcconnectionpage|hostNameLabel"
+msgid "_Server:"
+msgstr "_Máy chủ:"
+
+msgctxt "specialjdbcconnectionpage|portNumLabel"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
+msgctxt "specialjdbcconnectionpage|testDriverButton"
+msgid "_Test Class"
+msgstr "_Kiểm tra lớp"
+
+msgctxt "specialpostgrespage|connectionStringLabel"
+msgid "Alternatively, enter the driver-specific connection string here"
+msgstr "Hoặc nhập chuỗi kết nối riêng của trình điều khiển tại đây"
+
+msgctxt "specialpostgrespage|dbNameLabel"
+msgid "_Database name:"
+msgstr "_Tên cơ sở dữ liệu:"
+
+msgctxt "specialpostgrespage|header"
+msgid "Set up connection to a PostgreSQL database"
+msgstr "Thiết lập kết nối tới cơ sở dữ liệu PostgreSQL"
+
+msgctxt "specialpostgrespage|helpLabel"
+msgid "Please enter the required information to connect to a PostgreSQL database. Please contact your system administrator if you are unsure about the following settings. "
+msgstr "Hãy nhập thông tin cần thiết để kết nối tới cơ sở dữ liệu PostgreSQL. Hãy liên hệ quản trị viên hệ thống nếu không chắc về các thiết lập sau. "
+
+msgctxt "specialpostgrespage|hostNameLabel"
+msgid "_Server:"
+msgstr "_Máy chủ:"
+
+msgctxt "specialpostgrespage|portNumDefLabel"
+msgid "Default: 5432"
+msgstr "Mặc định: 5432"
+
+msgctxt "specialpostgrespage|portNumLabel"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
+msgctxt "specialsettingsoage|extended_tip|useoj"
+msgid "Use escape sequences for outer joins. The syntax for this escape sequence is {oj outer-join}"
+msgstr "Dùng chuỗi thoát cho kết nối ngoài. Cú pháp của chuỗi thoát là {oj outer-join}"
+
+msgctxt "specialsettingspage|append"
+msgid "Append the table alias name on SELECT statements"
+msgstr "Thêm bí danh bảng vào câu lệnh SELECT"
+
+msgctxt "specialsettingspage|comparison"
+msgid "MS Access"
+msgstr "MS Access"
+
+msgctxt "specialsettingspage|comparison"
+msgid "Mixed"
+msgstr "Hỗn hợp"
+
+msgctxt "specialsettingspage|comparisonft"
+msgid "Comparison of Boolean values:"
+msgstr "So sánh giá trị Boolean:"
+
+msgctxt "specialsettingspage|createindex"
+msgid "Create index with ASC or DESC statement"
+msgstr "Tạo chỉ mục với câu lệnh ASC hoặc DESC"
+
+msgctxt "specialsettingspage|displayver"
+msgid "Display version columns (when available)"
+msgstr "Hiện cột phiên bản (nếu có)"
+
+msgctxt "specialsettingspage|eol"
+msgid "End text lines with CR+LF"
+msgstr "Kết thúc dòng văn bản bằng CR+LF"
+
+msgctxt "specialsettingspage|extended_tip|comparison"
+msgid "Select the type of Boolean comparison that you want to use."
+msgstr "Chọn kiểu so sánh Boolean muốn dùng."
+
+msgctxt "specialsettingspage|extended_tip|createindex"
+msgid "Creates an index with ASC or DESC statements."
+msgstr "Tạo chỉ mục với câu lệnh ASC hoặc DESC."
+
+msgctxt "specialsettingspage|extended_tip|displayver"
+msgid "Displays the internal version number of the record in the database table."
+msgstr "Hiện số phiên bản nội bộ của bản ghi trong bảng cơ sở dữ liệu."
+
+msgctxt "specialsettingspage|extended_tip|eol"
+msgid "Select to use the CR + LF code pair to end every text line (preferred for DOS and Windows operating systems)."
+msgstr "Chọn để dùng cặp mã CR + LF kết thúc mỗi dòng văn bản (nên dùng cho DOS và Windows)."
+
+msgctxt "specialsettingspage|extended_tip|ignorecurrency"
+msgid "Only for Oracle JDBC connections. When enabled it specifies that no column is treated as a currency field. The field type returned from the database driver is discarded."
+msgstr "Chỉ cho kết nối Oracle JDBC. Khi bật, không cột nào được coi là trường tiền tệ. Kiểu trường do trình điều khiển cơ sở dữ liệu trả về sẽ bị bỏ qua."
+
+msgctxt "specialsettingspage|extended_tip|ignoreprivs"
+msgid "Ignores access privileges that are provided by the database driver."
+msgstr "Bỏ qua quyền truy cập do trình điều khiển cơ sở dữ liệu cung cấp."
+
+msgctxt "specialsettingspage|extended_tip|inputchecks"
+msgid "When you enter a new record or update an existing record in a form, and you leave a field empty which is bound to a database column which requires input, then you will see a message complaining about the empty field."
+msgstr "Khi nhập bản ghi mới hoặc cập nhật bản ghi trong biểu mẫu mà để trống một trường gắn với cột bắt buộc nhập, bạn sẽ nhận thông báo về trường trống đó."
+
+msgctxt "specialsettingspage|extended_tip|primarykeys"
+msgid "Enable to overrule Base's heuristics used to detect whether the database supports primary keys."
+msgstr "Bật để bỏ qua cách Base tự dò xem cơ sở dữ liệu có hỗ trợ khóa chính hay không."
+
+msgctxt "specialsettingspage|extended_tip|replaceparams"
+msgid "Replaces named parameters in a data source with a question mark (?)."
+msgstr "Thay tham số có tên trong nguồn dữ liệu bằng dấu hỏi (?)."
+
+msgctxt "specialsettingspage|extended_tip|resulttype"
+msgid "Use the database driver different scroll capabilities of a result set."
+msgstr "Dùng các khả năng cuộn khác nhau của tập kết quả từ trình điều khiển cơ sở dữ liệu."
+
+msgctxt "specialsettingspage|extended_tip|rows"
+msgid "Select the number of rows to let the driver detect the data type."
+msgstr "Chọn số hàng để trình điều khiển dò kiểu dữ liệu."
+
+msgctxt "specialsettingspage|extended_tip|useas"
+msgid "Some databases use the keyword \"AS\" between a name and its alias, while other databases use a whitespace. Enable this option to insert AS before the alias."
+msgstr "Một số cơ sở dữ liệu dùng từ khóa \"AS\" giữa tên và bí danh, số khác dùng dấu cách. Bật tùy chọn này để chèn AS trước bí danh."
+
+msgctxt "specialsettingspage|extended_tip|usecatalogname"
+msgid "Uses the current data source of the catalog. This option is useful when the ODBC data source is a database server. Do not select this option if the ODBC data source is a dBASE driver."
+msgstr "Dùng nguồn dữ liệu hiện tại của danh mục. Hữu ích khi nguồn dữ liệu ODBC là máy chủ cơ sở dữ liệu. Không chọn nếu nguồn dữ liệu ODBC là trình điều khiển dBASE."
+
+msgctxt "specialsettingspage|extended_tip|useodbcliterals"
+msgid "Use date/time literals that conform to ODBC standard."
+msgstr "Dùng hằng ngày/giờ theo chuẩn ODBC."
+
+msgctxt "specialsettingspage|extended_tip|useschemaname"
+msgid "Allows you to use the schema name in SELECT statements."
+msgstr "Cho phép dùng tên lược đồ trong câu lệnh SELECT."
+
+msgctxt "specialsettingspage|extended_tip|usesql92"
+msgid "Only allows characters that conform to the SQL92 naming convention in a name in a data source. All other characters are rejected. Each name must begin with a lowercase letter, an uppercase letter, or an underscore ( _ ). The remaining characters can be ASCII letters, numbers, and underscores."
+msgstr "Chỉ cho phép ký tự theo quy ước đặt tên SQL92 trong tên của nguồn dữ liệu. Mọi ký tự khác bị từ chối. Tên phải bắt đầu bằng chữ thường, chữ hoa hoặc dấu gạch dưới ( _ ). Các ký tự còn lại có thể là chữ ASCII, số và dấu gạch dưới."
+
+msgctxt "specialsettingspage|ignorecurrency"
+msgid "Ignore currency field information"
+msgstr "Bỏ qua thông tin trường tiền tệ"
+
+msgctxt "specialsettingspage|ignoreprivs"
+msgid "Ignore the privileges from the database driver"
+msgstr "Bỏ qua quyền từ trình điều khiển cơ sở dữ liệu"
+
+msgctxt "specialsettingspage|inputchecks"
+msgid "Form data input checks for required fields"
+msgstr "Nhập dữ liệu biểu mẫu kiểm tra trường bắt buộc"
+
+msgctxt "specialsettingspage|primarykeys"
+msgid "Supports primary keys"
+msgstr "Hỗ trợ khóa chính"
+
+msgctxt "specialsettingspage|resulttype"
+msgid "Respect the result set type from the database driver"
+msgstr "Tôn trọng kiểu tập kết quả của trình điều khiển cơ sở dữ liệu"
+
+msgctxt "specialsettingspage|rowsft"
+msgid "Rows to scan column types:"
+msgstr "Số hàng dùng để dò kiểu cột:"
+
+msgctxt "specialsettingspage|useas"
+msgid "Use keyword AS before table alias names"
+msgstr "Dùng từ khóa AS trước bí danh bảng"
+
+msgctxt "specialsettingspage|usecatalogname"
+msgid "Use catalog name in SELECT statements"
+msgstr "Dùng tên danh mục trong câu lệnh SELECT"
+
+msgctxt "specialsettingspage|useodbcliterals"
+msgid "Use ODBC conformant date/time literals"
+msgstr "Dùng hằng ngày/giờ chuẩn ODBC"
+
+msgctxt "specialsettingspage|useoj"
+msgid "Use Outer Join syntax '{oj }'"
+msgstr "Dùng cú pháp kết nối ngoài '{oj }'"
+
+msgctxt "specialsettingspage|useschemaname"
+msgid "Use schema name in SELECT statements"
+msgstr "Dùng tên lược đồ trong câu lệnh SELECT"
+
+msgctxt "specialsettingspage|usesql92"
+msgid "Use SQL92 naming constraints"
+msgstr "Dùng ràng buộc đặt tên SQL92"
+
+msgctxt "specialsettings|extended_tip|append"
+msgid "Appends the alias to the table name in SELECT statements."
+msgstr "Thêm bí danh vào tên bảng trong câu lệnh SELECT."
+
+msgctxt "sqlexception|SQLExceptionDialog"
+msgid "Error Details"
+msgstr "Chi tiết lỗi"
+
+msgctxt "sqlexception|label2"
+msgid "Error _list:"
+msgstr "_Danh sách lỗi:"
+
+msgctxt "tabledesignrowmenu|primarykey"
+msgid "Primary Key"
+msgstr "Khóa chính"
+
 msgctxt "tabledesignsavemodifieddialog|TableDesignSaveModifiedDialog"
 msgid "Do you want to save the changes?"
 msgstr "Bạn có muốn lưu thay đổi không?"
+
+msgctxt "tabledesignsavemodifieddialog|TableDesignSaveModifiedDialog"
+msgid "The table has been changed."
+msgstr "Bảng đã thay đổi."
+
+msgctxt "tablesfilterdialog|TablesFilterDialog"
+msgid "Tables Filter"
+msgstr "Bộ lọc bảng"
+
+msgctxt "tablesfilterpage|label1"
+msgid "Tables and Table Filter"
+msgstr "Bảng và bộ lọc bảng"
+
+msgctxt "tablesfilterpage|label2"
+msgid "Mark the tables that should be visible for the applications."
+msgstr "Đánh dấu các bảng sẽ hiện cho ứng dụng."
 
 msgctxt "templatedlg|action_menu|label"
 msgid "_Manage"
 msgstr "_Quản lý"
 
+msgctxt "textconnectionsettings|TextConnectionSettingsDialog"
+msgid "Text Connection Settings"
+msgstr "Thiết lập kết nối văn bản"
+
+msgctxt "textpage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "textpage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "textpage|containsheaders"
+msgid "_Text contains headers"
+msgstr "_Văn bản có dòng tiêu đề"
+
+msgctxt "textpage|csvfile"
+msgid "Comma-separated value files (*.csv)"
+msgstr "Tập tin giá trị phân cách bằng dấu phẩy (*.csv)"
+
+msgctxt "textpage|decimallabel"
+msgid "Decimal separator:"
+msgstr "Dấu thập phân:"
+
+msgctxt "textpage|example"
+msgid "Custom: *.abc"
+msgstr "Tùy chỉnh: *.abc"
+
+msgctxt "textpage|extensionheader"
+msgid "Specify the Type of Files You Want to Access"
+msgstr "Chọn loại tập tin muốn truy cập"
+
+msgctxt "textpage|fieldlabel"
+msgid "Field separator:"
+msgstr "Dấu phân cách trường:"
+
+msgctxt "textpage|formatlabel"
+msgid "Row Format"
+msgstr "Định dạng hàng"
+
+msgctxt "textpage|textfile"
+msgid "Plain text files (*.txt)"
+msgstr "Tập tin văn bản thuần (*.txt)"
+
+msgctxt "textpage|textlabel"
+msgid "Text separator:"
+msgstr "Dấu phân cách văn bản:"
+
+msgctxt "textpage|thousandslabel"
+msgid "Thousands separator:"
+msgstr "Dấu phân cách hàng nghìn:"
 
 msgctxt "typeselectpage|autobutton"
 msgid "_Auto"
 msgstr "_Tự động"
 
+msgctxt "typeselectpage|autolabel"
+msgid "Lines (ma_x.):"
+msgstr "_Số dòng (tối đa):"
+
+msgctxt "typeselectpage|autotype"
+msgid "Automatic Type Recognition"
+msgstr "Tự nhận dạng kiểu"
+
+msgctxt "typeselectpage|columns"
+msgid "Column Information"
+msgstr "Thông tin cột"
+
+msgctxt "useradmindialog|UserAdminDialog"
+msgid "User Administration"
+msgstr "Quản trị người dùng"
+
+msgctxt "useradmindialog|settings"
+msgid "User Settings"
+msgstr "Thiết lập người dùng"
+
+msgctxt "useradminpage|label1"
+msgid "User Selection"
+msgstr "Chọn người dùng"
+
+msgctxt "useradminpage|label2"
+msgid "Access Rights for Selected User"
+msgstr "Quyền truy cập của người dùng đã chọn"
+
 msgctxt "useradminpage|label3"
 msgid "Us_er:"
 msgstr "_Người dùng:"
 
+msgctxt "userdetailspage|charsetheader"
+msgid "Data Conversion"
+msgstr "Chuyển đổi dữ liệu"
+
 msgctxt "userdetailspage|charsetlabel"
 msgid "_Character set:"
 msgstr "_Bộ ký tự:"
+
+msgctxt "userdetailspage|hostnameft"
+msgid "_Host name:"
+msgstr "_Tên máy chủ:"
+
+msgctxt "userdetailspage|optionslabel"
+msgid "_Driver settings:"
+msgstr "_Thiết lập trình điều khiển:"
+
+msgctxt "userdetailspage|portnumberft"
+msgid "_Port number:"
+msgstr "_Số cổng:"
+
+msgctxt "userdetailspage|usecatalog"
+msgid "_Use catalog"
+msgstr "_Dùng danh mục"
+
+msgctxt "STR_COMMAND_NROWS"
+msgid "%1 row in set"
+msgid_plural "%1 rows in set"
+msgstr[0] "%1 hàng trong tập kết quả"
 

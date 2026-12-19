@@ -40,6 +40,14 @@ msgctxt "sidebarcolors|bordertype|tooltip_text"
 msgid "Allow to select a color palette to apply to current chart data series."
 msgstr "Cho phép chọn bảng màu áp dụng cho chuỗi dữ liệu của đồ thị hiện tại."
 
+msgctxt "steppedlinesdlg|extended_tip|step_center_x_rb"
+msgid "Start with horizontal line, step up vertically in the middle of the X values and end with horizontal line."
+msgstr "Bắt đầu bằng đường ngang, bước lên theo chiều dọc ở giữa các giá trị X và kết thúc bằng đường ngang."
+
+msgctxt "steppedlinesdlg|extended_tip|step_end_rb"
+msgid "Start to step up vertically and end with horizontal line."
+msgstr "Bắt đầu bằng bước lên theo chiều dọc và kết thúc bằng đường ngang."
+
 msgctxt "tp_3D_SceneIllumination|BTN_AMBIENT_COLOR|tooltip_text"
 msgid "Select a color using the Pick a Color dialog"
 msgstr "Chọn màu bằng hộp thoại Chọn màu"
@@ -48,6 +56,14 @@ msgctxt "tp_3D_SceneIllumination|BTN_LIGHTSOURCE_COLOR|tooltip_text"
 msgid "Select a color using the Pick a Color dialog"
 msgstr "Chọn màu bằng hộp thoại Chọn màu"
 
+msgctxt "tp_3D_SceneIllumination|extended_tip|BTN_AMBIENT_COLOR"
+msgid "Select a color using the Pick a color dialog."
+msgstr "Chọn màu bằng hộp thoại Chọn màu."
+
+msgctxt "tp_3D_SceneIllumination|extended_tip|BTN_LIGHTSOURCE_COLOR"
+msgid "Select a color using the Pick a Color dialog."
+msgstr "Chọn màu bằng hộp thoại Chọn màu."
+
 msgctxt "tp_ChartColorPalette|monochromaticwin"
 msgid "Monochromatic"
 msgstr "Đơn sắc"
@@ -55,4 +71,8 @@ msgstr "Đơn sắc"
 msgctxt "tp_ChartType|compositesizeft"
 msgid "_Size of composite wedge"
 msgstr "_Kích cỡ phần gộp"
+
+msgctxt "tp_ChartType|extended_tip|compositesize"
+msgid "Set the number of entries in the composite wedge."
+msgstr "Đặt số mục trong phần ghép."
 

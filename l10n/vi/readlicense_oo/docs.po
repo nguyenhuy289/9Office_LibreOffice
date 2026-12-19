@@ -1,0 +1,202 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "readme.xrm\nA13b\nreadmeitem.text"
+msgid "If you appreciate their efforts, and would like to ensure that ${PRODUCTNAME} continues to be available far into the future, please consider contributing to the project - see <a href=\"https://www.libreoffice.org/community/get-involved/\">https://www.libreoffice.org/community/get-involved/</a> for details. Everyone can make a contribution of some kind."
+msgstr "Nếu bạn trân trọng công sức của họ và muốn ${PRODUCTNAME} tiếp tục có mặt lâu dài, hãy cân nhắc đóng góp cho dự án - xem chi tiết tại <a href=\"https://www.libreoffice.org/community/get-involved/\">https://www.libreoffice.org/community/get-involved/</a>. Ai cũng có thể đóng góp theo một cách nào đó."
+
+msgctxt "readme.xrm\nA7\nreadmeitem.text"
+msgid "The ${PRODUCTNAME} community is responsible for the development of this product, and invites you to consider participating as a community member. If you are a new user, you can visit the ${PRODUCTNAME} site, where you will find lots of information about the ${PRODUCTNAME} project and the communities that exist around it. Go to <a href=\"https://www.libreoffice.org/\">https://www.libreoffice.org/</a>."
+msgstr "Cộng đồng ${PRODUCTNAME} chịu trách nhiệm phát triển sản phẩm này và mời bạn cân nhắc tham gia làm thành viên cộng đồng. Nếu là người dùng mới, bạn có thể vào trang ${PRODUCTNAME} để tìm nhiều thông tin về dự án ${PRODUCTNAME} và các cộng đồng xung quanh. Vào <a href=\"https://www.libreoffice.org/\">https://www.libreoffice.org/</a>."
+
+msgctxt "readme.xrm\nLatestUpdates\nreadmeitem.text"
+msgid "For the latest updates to this readme file, see <a href=\"https://git.libreoffice.org/core/tree/master/README.md\">https://git.libreoffice.org/core/tree/master/README.md</a>"
+msgstr "Để xem bản cập nhật mới nhất của tập tin readme này, xem <a href=\"https://git.libreoffice.org/core/tree/master/README.md\">https://git.libreoffice.org/core/tree/master/README.md</a>"
+
+msgctxt "readme.xrm\nLinuxi3a\nreadmeitem.text"
+msgid "There is a wide variety of Linux distributions, and there may be different installation options (KDE vs GNOME, etc.) available from the same Linux vendor. Some distributions ship with their own “native” version of ${PRODUCTNAME}, which may have different features from this community-supplied version of ${PRODUCTNAME}. In many cases, you can install the community-supplied ${PRODUCTNAME} alongside a native version. However, you may prefer to remove the “native” version before installing this community-supplied version. For details on how to do that, please consult the user help resources provided by your particular Linux vendor."
+msgstr "Có rất nhiều bản phân phối Linux, và cùng một nhà cung cấp có thể có nhiều tùy chọn cài đặt khác nhau (KDE hay GNOME, v.v.). Một số bản phân phối kèm phiên bản ${PRODUCTNAME} “gốc” riêng, có thể có tính năng khác bản ${PRODUCTNAME} do cộng đồng cung cấp này. Thường bạn có thể cài bản ${PRODUCTNAME} của cộng đồng song song với bản gốc. Tuy nhiên, bạn có thể muốn gỡ bản “gốc” trước khi cài bản của cộng đồng. Để biết cách làm, hãy tham khảo tài liệu trợ giúp của nhà cung cấp Linux."
+
+msgctxt "readme.xrm\nMSOReg2\nreadmeitem.text"
+msgid "<tt>REGISTER_ALL_MSO_TYPES=1</tt> will force registration of ${PRODUCTNAME} as default application for Microsoft Office formats."
+msgstr "<tt>REGISTER_ALL_MSO_TYPES=1</tt> sẽ buộc đăng ký ${PRODUCTNAME} làm ứng dụng mặc định cho các định dạng Microsoft Office."
+
+msgctxt "readme.xrm\nMSOReg3\nreadmeitem.text"
+msgid "<tt>REGISTER_NO_MSO_TYPES=1</tt> will suppress registration of ${PRODUCTNAME} as default application for Microsoft Office formats."
+msgstr "<tt>REGISTER_NO_MSO_TYPES=1</tt> sẽ không đăng ký ${PRODUCTNAME} làm ứng dụng mặc định cho các định dạng Microsoft Office."
+
+msgctxt "readme.xrm\nModifiedSourceCodeHeading\nreadmeitem.text"
+msgid "Used / Modified Source Code"
+msgstr "Mã nguồn được dùng / sửa đổi"
+
+msgctxt "readme.xrm\nModifiedSourceCodePara\nreadmeitem.text"
+msgid "Portions Copyright 1998, 1999 James Clark. Portions Copyright 1996, 1998 Netscape Communications Corporation."
+msgstr "Một phần bản quyền 1998, 1999 James Clark. Một phần bản quyền 1996, 1998 Netscape Communications Corporation."
+
+msgctxt "readme.xrm\nabcdef\nreadmeitem.text"
+msgid "Difficulties starting ${PRODUCTNAME} (e.g. applications hang) as well as problems with the screen display are often caused by the graphics card driver. If these problems occur, please update your graphics card driver or try using the graphics driver delivered with your operating system."
+msgstr "Khó khởi động ${PRODUCTNAME} (ví dụ ứng dụng bị treo) và lỗi hiển thị màn hình thường do trình điều khiển card đồ họa. Nếu gặp các lỗi này, hãy cập nhật trình điều khiển card đồ họa hoặc thử dùng trình điều khiển đi kèm hệ điều hành."
+
+msgctxt "readme.xrm\naccess7\nreadmeitem.text"
+msgid "For more information on the accessibility features in ${PRODUCTNAME}, see <a href=\"https://www.libreoffice.org/accessibility/\">https://www.libreoffice.org/accessibility/</a>"
+msgstr "Để biết thêm về các tính năng trợ năng trong ${PRODUCTNAME}, xem <a href=\"https://www.libreoffice.org/accessibility/\">https://www.libreoffice.org/accessibility/</a>"
+
+msgctxt "readme.xrm\ncredits\nreadmeitem.text"
+msgid "We hope you enjoy working with the new ${PRODUCTNAME} ${PRODUCTVERSION} and will join us online."
+msgstr "Chúng tôi mong bạn thích làm việc với ${PRODUCTNAME} ${PRODUCTVERSION} mới và sẽ tham gia cùng chúng tôi trên mạng."
+
+msgctxt "readme.xrm\ndebianinstall1\nreadmeitem.text"
+msgid "For instructions on how to install a language pack (after having installed the US English version of ${PRODUCTNAME}), please read the section below entitled Installing a Language Pack."
+msgstr "Để biết cách cài gói ngôn ngữ (sau khi đã cài bản tiếng Anh Mỹ của ${PRODUCTNAME}), hãy đọc phần Cài gói ngôn ngữ bên dưới."
+
+msgctxt "readme.xrm\ndebianinstall2\nreadmeitem.text"
+msgid "When you unpack the downloaded archive, you will see that the contents have been decompressed into a sub-directory. Open a file manager window, and change directory to the one starting with \"${PRODUCTNAME}_\", followed by the version number and some platform information."
+msgstr "Khi giải nén kho lưu trữ đã tải, nội dung sẽ được giải nén vào một thư mục con. Mở trình quản lý tập tin và chuyển tới thư mục bắt đầu bằng \"${PRODUCTNAME}_\", tiếp theo là số phiên bản và thông tin nền tảng."
+
+msgctxt "readme.xrm\ndebianinstall5\nreadmeitem.text"
+msgid "The following commands will install ${PRODUCTNAME} and the desktop integration packages (you may just copy and paste them into the terminal screen rather than trying to type them):"
+msgstr "Các lệnh sau sẽ cài ${PRODUCTNAME} và các gói tích hợp màn hình nền (bạn có thể sao chép và dán vào cửa sổ dòng lệnh thay vì gõ):"
+
+msgctxt "readme.xrm\nfaq\nreadmeitem.text"
+msgid "Also check the FAQ section at <a href=\"https://www.libreoffice.org/get-help/frequently-asked-questions/\">the LibreOffice website</a>."
+msgstr "Xem thêm phần Câu hỏi thường gặp tại <a href=\"https://www.libreoffice.org/get-help/frequently-asked-questions/\">trang web LibreOffice</a>."
+
+msgctxt "readme.xrm\ngettingimvolved3\nreadmeitem.text"
+msgid "As a user, you are already a valuable part of the suite's development process and we would like to encourage you to take an even more active role with a view to being a long-term contributor to the community. Please join and check out the contributing page at <a href=\"https://www.libreoffice.org/community/get-involved/\">the LibreOffice website</a>."
+msgstr "Là người dùng, bạn đã là một phần quý giá của quá trình phát triển bộ ứng dụng, và chúng tôi mong bạn tham gia tích cực hơn nữa để trở thành người đóng góp lâu dài cho cộng đồng. Hãy tham gia và xem trang đóng góp tại <a href=\"https://www.libreoffice.org/community/get-involved/\">trang web LibreOffice</a>."
+
+msgctxt "readme.xrm\ngfh6w1\nreadmeitem.text"
+msgid "Problems When Sending Documents as Emails From ${PRODUCTNAME}"
+msgstr "Lỗi khi gửi tài liệu qua email từ ${PRODUCTNAME}"
+
+msgctxt "readme.xrm\nhowtostart\nreadmeitem.text"
+msgid "How to Start"
+msgstr "Cách bắt đầu"
+
+msgctxt "readme.xrm\nhowtostart1\nreadmeitem.text"
+msgid "The best way to start contributing is to subscribe to one or more of the mailing lists, lurk for a while, and gradually use the mail archives to familiarize yourself with many of the topics covered since the ${PRODUCTNAME} source code was released back in October 2000. When you're comfortable, all you need to do is send an email self-introduction and jump right in. If you are familiar with Open Source Projects, check out our To-Dos list and see if there is anything you would like to help with at <a href=\"https://www.libreoffice.org/community/developers/\">the LibreOffice website</a>."
+msgstr "Cách tốt nhất để bắt đầu đóng góp là đăng ký một hoặc vài danh sách thư, theo dõi một thời gian, rồi dần dùng kho lưu trữ thư để làm quen với nhiều chủ đề đã thảo luận từ khi mã nguồn ${PRODUCTNAME} được công bố vào tháng 10 năm 2000. Khi đã quen, bạn chỉ cần gửi email tự giới thiệu và bắt tay vào việc. Nếu đã quen với các dự án nguồn mở, hãy xem danh sách việc cần làm và tìm việc bạn muốn giúp tại <a href=\"https://www.libreoffice.org/community/developers/\">trang web LibreOffice</a>."
+
+msgctxt "readme.xrm\njoining\nreadmeitem.text"
+msgid "You can make major contributions to this important open source project even if you have limited software design or coding experience. Yes, you!"
+msgstr "Bạn có thể đóng góp lớn cho dự án nguồn mở quan trọng này dù ít kinh nghiệm thiết kế phần mềm hay lập trình. Đúng vậy, chính bạn!"
+
+msgctxt "readme.xrm\nlinuxlangpack3\nreadmeitem.text"
+msgid "Now change directory to the directory that was created during the extraction process. For instance, for the French language pack for a 32-bit Debian/Ubuntu-based system, the directory is named ${PRODUCTNAME}_, plus some version information, plus Linux_x86_langpack-deb_fr."
+msgstr "Giờ hãy chuyển tới thư mục được tạo trong lúc giải nén. Ví dụ, với gói tiếng Pháp cho hệ thống 32-bit dựa trên Debian/Ubuntu, thư mục có tên ${PRODUCTNAME}_, kèm thông tin phiên bản, rồi Linux_x86_langpack-deb_fr."
+
+msgctxt "readme.xrm\nlinuxlangpack4\nreadmeitem.text"
+msgid "Now change directory to the directory that contains the packages to install. On Debian/Ubuntu-based systems, the directory will be DEBS. On Fedora, openSUSE or Mandriva systems, the directory will be RPMS."
+msgstr "Giờ hãy chuyển tới thư mục chứa các gói cần cài. Trên hệ thống dựa trên Debian/Ubuntu, thư mục là DEBS. Trên Fedora, openSUSE hoặc Mandriva, thư mục là RPMS."
+
+msgctxt "readme.xrm\nlinuxlangpack7\nreadmeitem.text"
+msgid "For Fedora-based systems: su -c 'dnf install *.rpm'"
+msgstr "Với hệ thống dựa trên Fedora: su -c 'dnf install *.rpm'"
+
+msgctxt "readme.xrm\nlinuxlangpack9\nreadmeitem.text"
+msgid "For other RPM-using systems (openSUSE, etc.): rpm -Uvh *.rpm"
+msgstr "Với các hệ thống dùng RPM khác (openSUSE, v.v.): rpm -Uvh *.rpm"
+
+msgctxt "readme.xrm\nlinuxlangpackA\nreadmeitem.text"
+msgid "Now start one of the ${PRODUCTNAME} applications - Writer, for instance. Go to the Tools menu and choose Options. In the Options dialog box, click on \"Languages and Locales\" and then click on \"General\". Dropdown the \"User interface\" list and select the language you just installed. If you want, do the same thing for the \"Locale setting\", the \"Default currency\", and the \"Default languages for documents\"."
+msgstr "Giờ hãy mở một ứng dụng ${PRODUCTNAME}, ví dụ Writer. Vào menu Công cụ, chọn Tùy chọn. Trong hộp thoại Tùy chọn, bấm \"Ngôn ngữ và vùng miền\" rồi bấm \"Chung\". Mở danh sách \"Giao diện người dùng\" và chọn ngôn ngữ vừa cài. Nếu muốn, làm tương tự với \"Thiết lập vùng miền\", \"Tiền tệ mặc định\" và \"Ngôn ngữ mặc định cho tài liệu\"."
+
+msgctxt "readme.xrm\nmacxiOSX\nreadmeitem.text"
+msgid "macOS 11 (Big Sur) or higher"
+msgstr "macOS 11 (Big Sur) trở lên"
+
+msgctxt "readme.xrm\notherinstall2\nreadmeitem.text"
+msgid "The RPMS (or DEBS, respectively) directory also contains a package named ${LCPRODUCTNAME}${PRODUCTVERSION}-freedesktop-menus-${PRODUCTVERSION}.0.1-1.noarch.rpm (or ${LCPRODUCTNAME}${PRODUCTVERSION}-debian-menus_${PRODUCTVERSION}.0.1-1_all.deb, respectively, or similar). This is a package for all Linux distributions that support the Freedesktop.org specifications/recommendations (<a href=\"https://en.wikipedia.org/wiki/Freedesktop.org\">https://en.wikipedia.org/wiki/Freedesktop.org</a>), and is provided for installation on other Linux distributions not covered in the aforementioned instructions."
+msgstr "Thư mục RPMS (hoặc DEBS) còn chứa gói tên ${LCPRODUCTNAME}${PRODUCTVERSION}-freedesktop-menus-${PRODUCTVERSION}.0.1-1.noarch.rpm (hoặc ${LCPRODUCTNAME}${PRODUCTVERSION}-debian-menus_${PRODUCTVERSION}.0.1-1_all.deb, hoặc tương tự). Đây là gói cho mọi bản phân phối Linux hỗ trợ đặc tả/khuyến nghị của Freedesktop.org (<a href=\"https://en.wikipedia.org/wiki/Freedesktop.org\">https://en.wikipedia.org/wiki/Freedesktop.org</a>), dùng để cài trên các bản phân phối Linux khác chưa được nêu trong hướng dẫn trên."
+
+msgctxt "readme.xrm\npji76w\nreadmeitem.text"
+msgid "File locking is enabled by default in ${PRODUCTNAME}. On a network that uses the Network File System protocol (NFS), the locking daemon for NFS clients must be active. To disable file locking, edit the <tt>soffice</tt> script and change the line \"<tt>export SAL_ENABLE_FILE_LOCKING</tt>\" to \"<tt># export SAL_ENABLE_FILE_LOCKING</tt>\". If you disable file locking, the write access of a document is not restricted to the user who first opens the document."
+msgstr "Khóa tập tin được bật mặc định trong ${PRODUCTNAME}. Trên mạng dùng giao thức Network File System (NFS), tiến trình khóa cho máy khách NFS phải đang chạy. Để tắt khóa tập tin, sửa script <tt>soffice</tt> và đổi dòng \"<tt>export SAL_ENABLE_FILE_LOCKING</tt>\" thành \"<tt># export SAL_ENABLE_FILE_LOCKING</tt>\". Nếu tắt khóa tập tin, quyền ghi tài liệu sẽ không chỉ giới hạn cho người mở tài liệu đầu tiên."
+
+msgctxt "readme.xrm\npji76w0\nreadmeitem.text"
+msgid "By default, ${PRODUCTNAME} favours nice-looking graphics over speed. If you experience slow graphics, switching off 'Tools - Options - ${PRODUCTNAME} - View - Use Anti-Aliasing' may help."
+msgstr "Mặc định ${PRODUCTNAME} ưu tiên đồ họa đẹp hơn tốc độ. Nếu đồ họa chậm, tắt 'Công cụ - Tùy chọn - ${PRODUCTNAME} - Xem - Dùng khử răng cưa' có thể giúp ích."
+
+msgctxt "readme.xrm\npji76w1\nreadmeitem.text"
+msgid "When sending a document via 'File - Send - Email Document' or 'File - Send - Email as PDF' problems might occur (program crashes or hangs). This is due to the Windows system file \"Mapi\" (Messaging Application Programming Interface) which causes problems in some file versions. Unfortunately, the problem cannot be narrowed down to a certain version number. For more information visit <a href=\"https://www.microsoft.com\">https://www.microsoft.com</a> to search the Microsoft Knowledge Base for \"mapi dll\"."
+msgstr "Khi gửi tài liệu qua 'Tập tin - Gửi - Gửi tài liệu qua email' hoặc 'Tập tin - Gửi - Gửi qua email dạng PDF' có thể gặp lỗi (chương trình bị dừng hoặc treo). Nguyên nhân là tập tin hệ thống Windows \"Mapi\" (Messaging Application Programming Interface) gây lỗi ở một số phiên bản. Tiếc là không xác định được chính xác phiên bản nào. Để biết thêm, vào <a href=\"https://www.microsoft.com\">https://www.microsoft.com</a> và tìm \"mapi dll\" trong Microsoft Knowledge Base."
+
+msgctxt "readme.xrm\nreportbugs\nreadmeitem.text"
+msgid "Reporting Bugs &amp; Issues"
+msgstr "Báo lỗi &amp; vấn đề"
+
+msgctxt "readme.xrm\nreportbugs1\nreadmeitem.text"
+msgid "Our system for reporting, tracking and solving bugs is currently Bugzilla, hosted at <a href=\"https://bugs.documentfoundation.org/\">https://bugs.documentfoundation.org/</a>. We encourage all users to feel entitled and welcome to report bugs that may arise on your particular platform. Energetic reporting of bugs is one of the most important contributions that the user community can make to the ongoing development and improvement of ${PRODUCTNAME}."
+msgstr "Hệ thống báo cáo, theo dõi và sửa lỗi hiện là Bugzilla, đặt tại <a href=\"https://bugs.documentfoundation.org/\">https://bugs.documentfoundation.org/</a>. Chúng tôi khuyến khích mọi người dùng báo các lỗi có thể gặp trên nền tảng của mình. Tích cực báo lỗi là một trong những đóng góp quan trọng nhất mà cộng đồng người dùng có thể làm cho việc phát triển và cải thiện ${PRODUCTNAME}."
+
+msgctxt "readme.xrm\nrpminstall1\nreadmeitem.text"
+msgid "For instructions on how to install a language pack (after having installed the US English version of ${PRODUCTNAME}), please read the section below entitled Installing a Language Pack."
+msgstr "Để biết cách cài gói ngôn ngữ (sau khi đã cài bản tiếng Anh Mỹ của ${PRODUCTNAME}), hãy đọc phần Cài gói ngôn ngữ bên dưới."
+
+msgctxt "readme.xrm\nrpminstall2\nreadmeitem.text"
+msgid "When you unpack the downloaded archive, you will see that the contents have been decompressed into a sub-directory. Open a file manager window, and change directory to the one starting with \"${PRODUCTNAME}_\", followed by the version number and some platform information."
+msgstr "Khi giải nén kho lưu trữ đã tải, nội dung sẽ được giải nén vào một thư mục con. Mở trình quản lý tập tin và chuyển tới thư mục bắt đầu bằng \"${PRODUCTNAME}_\", tiếp theo là số phiên bản và thông tin nền tảng."
+
+msgctxt "readme.xrm\nrpminstall5\nreadmeitem.text"
+msgid "For Fedora-based systems: sudo dnf install *.rpm"
+msgstr "Với hệ thống dựa trên Fedora: sudo dnf install *.rpm"
+
+msgctxt "readme.xrm\nrpminstall7\nreadmeitem.text"
+msgid "For other RPM-based systems (openSUSE, etc.): rpm -Uvh *.rpm"
+msgstr "Với các hệ thống dùng RPM khác (openSUSE, v.v.): rpm -Uvh *.rpm"
+
+msgctxt "readme.xrm\nrpminstall7a\nreadmeitem.text"
+msgid "Alternatively, you can use the 'install' script, located in the toplevel directory of this archive to perform an installation as a user. The script will set up ${PRODUCTNAME} to have its own profile for this installation, separated from your normal ${PRODUCTNAME} profile. Note that this will not install the system integration parts such as desktop menu items and desktop MIME type registrations."
+msgstr "Ngoài ra, bạn có thể dùng script 'install' ở thư mục gốc của kho lưu trữ này để cài đặt với quyền người dùng. Script sẽ thiết lập để ${PRODUCTNAME} có hồ sơ riêng cho bản cài này, tách khỏi hồ sơ ${PRODUCTNAME} thông thường của bạn. Lưu ý cách này không cài các phần tích hợp hệ thống như mục menu trên màn hình nền và đăng ký kiểu MIME."
+
+msgctxt "readme.xrm\ns253we\nreadmeitem.text"
+msgid "glibc2 version 2.27 or higher;"
+msgstr "glibc2 phiên bản 2.27 trở lên;"
+
+msgctxt "readme.xrm\ns255we\nreadmeitem.text"
+msgid "FreeType version 2.8.0 or higher;"
+msgstr "FreeType phiên bản 2.8.0 trở lên;"
+
+msgctxt "readme.xrm\ns256we\nreadmeitem.text"
+msgid "GTK version 3.24 and ATK version 2.36 or higher;"
+msgstr "GTK phiên bản 3.24 và ATK phiên bản 2.36 trở lên;"
+
+msgctxt "readme.xrm\ns2s3sdf21\nreadmeitem.text"
+msgid "Microsoft Windows 10 or higher"
+msgstr "Microsoft Windows 10 trở lên"
+
+msgctxt "readme.xrm\ns2we35\nreadmeitem.text"
+msgid "Linux Kernel version 4.18 or higher;"
+msgstr "Nhân Linux phiên bản 4.18 trở lên;"
+
+msgctxt "readme.xrm\nsdfsdfgf42t\nreadmeitem.text"
+msgid "Installation of ${PRODUCTNAME} on Fedora, openSUSE, Mandriva and other Linux systems using RPM packages"
+msgstr "Cài ${PRODUCTNAME} trên Fedora, openSUSE, Mandriva và các hệ thống Linux khác bằng gói RPM"
+
+msgctxt "readme.xrm\nsubscribe1\nreadmeitem.text"
+msgid "Here are a few of the mailing lists to which you can subscribe at <a href=\"https://www.libreoffice.org/get-help/mailing-lists/\">https://www.libreoffice.org/get-help/mailing-lists/</a>"
+msgstr "Dưới đây là một số danh sách thư bạn có thể đăng ký tại <a href=\"https://www.libreoffice.org/get-help/mailing-lists/\">https://www.libreoffice.org/get-help/mailing-lists/</a>"
+
+msgctxt "readme.xrm\nsubscribelist2\nreadmeitem.text"
+msgid "Main user list: users@global.libreoffice.org *easy way to lurk on discussions* (heavy traffic)"
+msgstr "Danh sách người dùng chính: users@global.libreoffice.org *cách dễ để theo dõi thảo luận* (lưu lượng lớn)"
+
+msgctxt "readme.xrm\nsubscribelist3\nreadmeitem.text"
+msgid "Marketing project: marketing@global.libreoffice.org *beyond development* (getting heavy)"
+msgstr "Dự án tiếp thị: marketing@global.libreoffice.org *ngoài phát triển* (khá nhiều thư)"
+
+msgctxt "readme.xrm\nsupport1\nreadmeitem.text"
+msgid "The <a href=\"https://www.libreoffice.org/get-help/community-support/\">main support page</a> offers various possibilities for help with ${PRODUCTNAME}. Your question may have already been answered - check the Community Forum at <a href=\"https://ask.libreoffice.org/\">https://ask.libreoffice.org/</a> or search the archives of the 'users@libreoffice.org' mailing list at <a href=\"https://www.libreoffice.org/lists/users/\">https://www.libreoffice.org/lists/users/</a>. Alternatively, you can send in your questions to <a href=\"mailto:users@libreoffice.org\">users@libreoffice.org</a>. If you like to subscribe to the list (to get email responses), send an empty mail to: <a href=\"mailto:users+subscribe@libreoffice.org\">users+subscribe@libreoffice.org</a>."
+msgstr "<a href=\"https://www.libreoffice.org/get-help/community-support/\">Trang hỗ trợ chính</a> có nhiều cách giúp đỡ về ${PRODUCTNAME}. Câu hỏi của bạn có thể đã được trả lời - xem Diễn đàn cộng đồng tại <a href=\"https://ask.libreoffice.org/\">https://ask.libreoffice.org/</a> hoặc tìm trong kho lưu trữ danh sách thư 'users@libreoffice.org' tại <a href=\"https://www.libreoffice.org/lists/users/\">https://www.libreoffice.org/lists/users/</a>. Ngoài ra, bạn có thể gửi câu hỏi tới <a href=\"mailto:users@libreoffice.org\">users@libreoffice.org</a>. Nếu muốn đăng ký danh sách (để nhận trả lời qua email), hãy gửi một thư trống tới: <a href=\"mailto:users+subscribe@libreoffice.org\">users+subscribe@libreoffice.org</a>."
+
+msgctxt "readme.xrm\nw32e1\nreadmeitem.text"
+msgid "Only shortcut keys (key combinations) not used by the operating system can be used in ${PRODUCTNAME}. If a key combination in ${PRODUCTNAME} does not work as described in the ${PRODUCTNAME} Help, check if that shortcut is already used by the operating system. To rectify such conflicts, you can change the keys assigned by your operating system. Alternatively, you can change almost any key assignment in ${PRODUCTNAME}. For more information on this topic, refer to the ${PRODUCTNAME} Help or the Help documentation of your operating system."
+msgstr "Chỉ dùng được trong ${PRODUCTNAME} các phím tắt (tổ hợp phím) mà hệ điều hành không dùng. Nếu một tổ hợp phím trong ${PRODUCTNAME} không hoạt động như mô tả trong Trợ giúp ${PRODUCTNAME}, hãy kiểm tra xem hệ điều hành đã dùng phím tắt đó chưa. Để khắc phục xung đột, bạn có thể đổi phím do hệ điều hành gán. Hoặc bạn có thể đổi gần như mọi phím tắt trong ${PRODUCTNAME}. Để biết thêm, xem Trợ giúp ${PRODUCTNAME} hoặc tài liệu trợ giúp của hệ điều hành."
+
+msgctxt "readme.xrm\nwd2dff\nreadmeitem.text"
+msgid "GNOME, or another compatible desktop environment (such as KDE Plasma, among others)."
+msgstr "GNOME hoặc môi trường máy tính tương thích khác (như KDE Plasma, v.v.)."
+

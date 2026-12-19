@@ -4,17 +4,177 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "ObjectBrowserMembers"
+msgid "Members"
+msgstr "Thành viên"
+
+msgctxt "RID_LINE_STATUS_CONTROL"
+msgid "Current line and character. Click to open 'Go to Line' dialog."
+msgstr "Dòng và ký tự hiện tại. Bấm để mở hộp thoại 'Tới dòng'."
+
+msgctxt "RID_STR_COLORSCHEME_BREEZE_DARK"
+msgid "Breeze Dark"
+msgstr "Breeze tối"
+
+msgctxt "RID_STR_COLORSCHEME_BREEZE_LIGHT"
+msgid "Breeze Light"
+msgstr "Breeze sáng"
+
+msgctxt "RID_STR_COLORSCHEME_DARK"
+msgid "%PRODUCTNAME Dark"
+msgstr "%PRODUCTNAME tối"
+
+msgctxt "RID_STR_COLORSCHEME_LIGHT"
+msgid "%PRODUCTNAME Light"
+msgstr "%PRODUCTNAME sáng"
+
+msgctxt "RID_STR_COLORSCHEME_SOLARIZED_DARK"
+msgid "Solarized Dark"
+msgstr "Solarized tối"
+
+msgctxt "RID_STR_COLORSCHEME_SOLARIZED_LIGHT"
+msgid "Solarized Light"
+msgstr "Solarized sáng"
+
 msgctxt "RID_STR_OBJECT_BROWSER"
 msgid "Object Browser"
 msgstr "Trình duyệt đối tượng"
+
+msgctxt "RID_STR_OB_ACCESS"
+msgid "Access: "
+msgstr "Truy cập: "
+
+msgctxt "RID_STR_OB_ACCESS_PUBLIC"
+msgid "Public"
+msgstr "Công khai"
+
+msgctxt "RID_STR_OB_BROWSER_LAUNCH_FAILED"
+msgid "Could not open the documentation in an external web browser."
+msgstr "Không mở được tài liệu hướng dẫn trong trình duyệt web bên ngoài."
+
+msgctxt "RID_STR_OB_CONTAINS_ITEMS"
+msgid "Contains %1 items"
+msgstr "Chứa %1 mục"
+
+msgctxt "RID_STR_OB_CONTENTS_HEADER"
+msgid "Contents\n"
+msgstr "Nội dung\n"
+
+msgctxt "RID_STR_OB_DOCS_ERROR_TITLE"
+msgid "Documentation Error"
+msgstr "Lỗi tài liệu hướng dẫn"
 
 msgctxt "RID_STR_OB_DOCUMENT"
 msgid "Document: "
 msgstr "Tài liệu: "
 
+msgctxt "RID_STR_OB_FULLNAME_HEADER"
+msgid "\nFull Name\n"
+msgstr "\nHọ tên\n"
+
+msgctxt "RID_STR_OB_GROUP_MEMBERS"
+msgid "Members"
+msgstr "Thành viên"
+
 msgctxt "RID_STR_OB_GROUP_METHODS"
 msgid "Methods"
 msgstr "Phương thức"
+
+msgctxt "RID_STR_OB_GROUP_PROCEDURES"
+msgid "Procedures"
+msgstr "Thủ tục"
+
+msgctxt "RID_STR_OB_ITEMS_COUNT"
+msgid "%1 items"
+msgstr "%1 mục"
+
+msgctxt "RID_STR_OB_LIBRARY"
+msgid "Library: "
+msgstr "Thư viện: "
+
+msgctxt "RID_STR_OB_LINE"
+msgid "Line: "
+msgstr "Dòng: "
+
+msgctxt "RID_STR_OB_LOCATION_HEADER"
+msgid "\nLocation\n"
+msgstr "\nVị trí\n"
+
+msgctxt "RID_STR_OB_MEMBERS_COUNT"
+msgid "%1 members"
+msgstr "%1 thành viên"
+
+msgctxt "RID_STR_OB_MEMBER_OF"
+msgid "Member of: "
+msgstr "Thành viên của: "
+
+msgctxt "RID_STR_OB_NO_DOCUMENTATION"
+msgid "No documentation link is available for the selected item."
+msgstr "Không có liên kết tài liệu hướng dẫn cho mục đã chọn."
+
+msgctxt "RID_STR_OB_PARAMETERS"
+msgid "\nParameters:\n"
+msgstr "\nTham số:\n"
+
+msgctxt "RID_STR_OB_READY_LOADED"
+msgid "✅ Ready (loaded in %1s)"
+msgstr "✅ Sẵn sàng (đã tải trong %1 giây)"
+
+msgctxt "RID_STR_OB_RETURNS"
+msgid "Returns: "
+msgstr "Trả về: "
+
+msgctxt "RID_STR_OB_SCOPE_ALL"
+msgid "All Libraries"
+msgstr "Mọi thư viện"
+
+msgctxt "RID_STR_OB_SCOPE_CURRENT"
+msgid "Current Document"
+msgstr "Tài liệu hiện tại"
+
+msgctxt "RID_STR_OB_SEARCH_PLACEHOLDER"
+msgid "Search objects and members..."
+msgstr "Tìm đối tượng và thành viên..."
+
+msgctxt "RID_STR_OB_TOTAL_MEMBERS"
+msgid "Total members: "
+msgstr "Tổng số thành viên: "
+
+msgctxt "RID_STR_OB_TYPE"
+msgid "Type: "
+msgstr "Kiểu: "
+
+msgctxt "RID_STR_OB_TYPE_APP_LIBS"
+msgid "Application Libraries"
+msgstr "Thư viện ứng dụng"
+
+msgctxt "RID_STR_OB_TYPE_CLASS_MODULE"
+msgid "Class Module"
+msgstr "Mô-đun lớp"
+
+msgctxt "RID_STR_OB_TYPE_CONSTANTS"
+msgid "Constants"
+msgstr "Hằng số"
+
+msgctxt "RID_STR_OB_TYPE_DOC_LIBS"
+msgid "Document Libraries"
+msgstr "Thư viện tài liệu"
+
+msgctxt "RID_STR_OB_TYPE_ENUM"
+msgid "Enumeration"
+msgstr "Kiểu liệt kê"
+
+msgctxt "RID_STR_OB_TYPE_ENUM_MEMBER"
+msgid "Enum Member"
+msgstr "Thành viên kiểu liệt kê"
+
+msgctxt "RID_STR_OB_TYPE_EXCEPTION"
+msgid "Exception"
+msgstr "Ngoại lệ"
+
+msgctxt "RID_STR_OB_TYPE_INTERFACE"
+msgid "Interface"
+msgstr "Giao diện lập trình"
 
 msgctxt "RID_STR_OB_TYPE_METHOD"
 msgid "Method"
@@ -24,15 +184,91 @@ msgctxt "RID_STR_OB_TYPE_MODULE"
 msgid "Module"
 msgstr "Mô-đun"
 
+msgctxt "RID_STR_OB_TYPE_NAMESPACE"
+msgid "Namespace"
+msgstr "Không gian tên"
+
 msgctxt "RID_STR_OB_TYPE_SERVICE"
 msgid "Service"
 msgstr "Dịch vụ"
+
+msgctxt "RID_STR_OB_TYPE_STRUCT"
+msgid "Struct"
+msgstr "Cấu trúc"
+
+msgctxt "RID_STR_OB_TYPE_SUB"
+msgid "Subroutine"
+msgstr "Chương trình con"
+
+msgctxt "RID_STR_OB_TYPE_TYPEDEF"
+msgid "Typedef"
+msgstr "Định nghĩa kiểu"
+
+msgctxt "RID_STR_OB_TYPE_UNO_APIS_ROOT"
+msgid "UNO APIs Root"
+msgstr "Gốc UNO API"
+
+msgctxt "RID_STR_SAVE_MACRO_IN"
+msgid "Save Macro In"
+msgstr "Lưu vĩ lệnh vào"
+
+msgctxt "RID_VARIABLE_TOO_LARGE_TO_DISPLAY"
+msgid "Variable too large to display in debugger"
+msgstr "Biến quá lớn để hiện trong trình gỡ lỗi"
+
+msgctxt "colorscheme|ColorSchemeDialog"
+msgid "Color Scheme"
+msgstr "Bảng màu"
+
+msgctxt "colorscheme|lb_schemes"
+msgid "Color Schemes"
+msgstr "Bảng màu"
+
+msgctxt "colorscheme|opt_appcolors"
+msgid "Use Application Colors"
+msgstr "Dùng màu ứng dụng"
+
+msgctxt "colorscheme|opt_usescheme"
+msgid "Choose Color Scheme"
+msgstr "Chọn bảng màu"
 
 msgctxt "gotolinedialog|line_count"
 msgid "of $1"
 msgstr "trên $1"
 
+msgctxt "objectbrowser|BackButtonTip"
+msgid "Back in Navigation History"
+msgstr "Lùi trong lịch sử điều hướng"
+
+msgctxt "objectbrowser|ClearSearchButton"
+msgid "Clear Search"
+msgstr "Xóa tìm kiếm"
+
+msgctxt "objectbrowser|FilterBox"
+msgid "Search objects and members..."
+msgstr "Tìm đối tượng và thành viên..."
+
+msgctxt "objectbrowser|ForwardButtonTip"
+msgid "Forward in Navigation History"
+msgstr "Tiến trong lịch sử điều hướng"
+
+msgctxt "objectbrowser|RightPaneHeaderLabel"
+msgid "Members"
+msgstr "Thành viên"
+
 msgctxt "objectbrowser|ScopeSelectorLabel"
 msgid "Scope:"
 msgstr "Phạm vi áp dụng:"
+
+msgctxt "objectbrowser|extended_tip|BackButton"
+msgid "Go to the previous entry in navigation history."
+msgstr "Tới mục trước trong lịch sử điều hướng."
+
+msgctxt "objectbrowser|extended_tip|ClearSearchButton"
+msgid "Clears the existing search."
+msgstr "Xóa nội dung tìm kiếm hiện có."
+
+msgctxt "objectbrowser|extended_tip|ForwardButton"
+msgid "Go to the next entry in navigation history."
+msgstr "Tới mục kế tiếp trong lịch sử điều hướng."
 

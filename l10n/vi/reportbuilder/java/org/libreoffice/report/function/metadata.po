@@ -1,0 +1,26 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "Author-Function_en_US.properties\ndescription\nproperty.text"
+msgid "Returns the author of the report."
+msgstr "Trả về tác giả của báo cáo."
+
+msgctxt "Title-Function_en_US.properties\ndescription\nproperty.text"
+msgid "Returns the title of the report."
+msgstr "Trả về tiêu đề của báo cáo."
+
+msgctxt "Title-Function_en_US.properties\ndisplay-name\nproperty.text"
+msgid "TITLE"
+msgstr "TITLE"
+
+msgctxt "category_en_US.properties\ndescription\nproperty.text"
+msgid "Contains functions about meta data"
+msgstr "Chứa các hàm về siêu dữ liệu"
+
+msgctxt "category_en_US.properties\ndisplay-name\nproperty.text"
+msgid "MetaData"
+msgstr "Siêu dữ liệu"
+

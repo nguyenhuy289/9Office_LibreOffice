@@ -1,0 +1,174 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "wiki.xhp\npar_id228278\nhelp.text"
+msgid "In the <link href=\"com.sun.wiki-publisher/wikisend.xhp\"><emph>Send to MediaWiki</emph></link> dialog, specify the settings for your entry."
+msgstr "Trong hộp thoại <link href=\"com.sun.wiki-publisher/wikisend.xhp\"><emph>Gửi tới MediaWiki</emph></link>, đặt thiết lập cho mục của bạn."
+
+msgctxt "wiki.xhp\npar_id2564165\nhelp.text"
+msgid "<emph>MediaWiki server</emph>: Select the wiki."
+msgstr "<emph>Máy chủ MediaWiki</emph>: chọn wiki."
+
+msgctxt "wiki.xhp\npar_id292062\nhelp.text"
+msgid "Optionally enable “Save password” to save the password between sessions. A master password is used to maintain access to all saved passwords. Choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Security</item> to enable the master password. “Save password” is unavailable when the master password is not enabled."
+msgstr "Có thể bật “Lưu mật khẩu” để lưu mật khẩu giữa các phiên. Mật khẩu chủ dùng để bảo vệ quyền truy cập mọi mật khẩu đã lưu. Chọn <item type=\"menuitem\">Công cụ - Tùy chọn - %PRODUCTNAME - Bảo mật</item> để bật mật khẩu chủ. “Lưu mật khẩu” không dùng được khi chưa bật mật khẩu chủ."
+
+msgctxt "wiki.xhp\npar_id368968\nhelp.text"
+msgid "In the <link href=\"com.sun.wiki-publisher/wikisettings.xhp\"><emph>Options</emph></link> dialog, click <emph>Add</emph>."
+msgstr "Trong hộp thoại <link href=\"com.sun.wiki-publisher/wikisettings.xhp\"><emph>Tùy chọn</emph></link>, bấm <emph>Thêm</emph>."
+
+msgctxt "wiki.xhp\npar_id4277169\nhelp.text"
+msgid "Before you use the Wiki Publisher, ensure that %PRODUCTNAME uses a Java Runtime Environment (JRE). To check the status of the JRE, choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Advanced</item>. Ensure that “Use a Java runtime environment” is checked and that a Java runtime folder is selected in the big listbox. If no JRE was activated, then activate a JRE of version 1.4 or later and restart %PRODUCTNAME."
+msgstr "Trước khi dùng Wiki Publisher, hãy bảo đảm %PRODUCTNAME dùng môi trường chạy Java (JRE). Để kiểm tra JRE, chọn <item type=\"menuitem\">Công cụ - Tùy chọn - %PRODUCTNAME - Nâng cao</item>. Bảo đảm đã đánh dấu “Dùng môi trường chạy Java” và đã chọn một thư mục Java trong danh sách lớn. Nếu chưa bật JRE nào, hãy bật JRE phiên bản 1.4 trở lên rồi khởi động lại %PRODUCTNAME."
+
+msgctxt "wiki.xhp\npar_id452284\nhelp.text"
+msgid "<emph>Show in web browser</emph>: Check this box to open your system web browser and show the uploaded wiki page."
+msgstr "<emph>Hiện trong trình duyệt web</emph>: đánh dấu ô này để mở trình duyệt web của hệ thống và hiện trang wiki đã tải lên."
+
+msgctxt "wiki.xhp\npar_id5328836\nhelp.text"
+msgid "In the <emph>URL</emph> text box, enter the address of a wiki that you want to connect to."
+msgstr "Trong ô <emph>URL</emph>, nhập địa chỉ wiki muốn kết nối."
+
+msgctxt "wiki.xhp\npar_id5566576\nhelp.text"
+msgid "<emph>Title</emph>: Type the title of your page. Type the title of an existing page to overwrite the page with your current text document. Type a new title to create a new page on the wiki."
+msgstr "<emph>Tiêu đề</emph>: nhập tiêu đề trang. Nhập tiêu đề của trang đã có để ghi đè trang đó bằng tài liệu hiện tại. Nhập tiêu đề mới để tạo trang mới trên wiki."
+
+msgctxt "wiki.xhp\npar_id5906552\nhelp.text"
+msgid "In the <emph>Username</emph> box, enter your user ID for your wiki account."
+msgstr "Trong ô <emph>Tên người dùng</emph>, nhập tên đăng nhập tài khoản wiki."
+
+msgctxt "wiki.xhp\npar_id6962187\nhelp.text"
+msgid "In the <link href=\"com.sun.wiki-publisher/wikiaccount.xhp\"><emph>MediaWiki</emph></link> dialog, enter the account information for the wiki."
+msgstr "Trong hộp thoại <link href=\"com.sun.wiki-publisher/wikiaccount.xhp\"><emph>MediaWiki</emph></link>, nhập thông tin tài khoản wiki."
+
+msgctxt "wiki.xhp\npar_id7387615\nhelp.text"
+msgid "A wiki account on a supported <link href=\"https://www.mediawiki.org/wiki/MediaWiki\">MediaWiki</link> server"
+msgstr "Một tài khoản wiki trên máy chủ <link href=\"https://www.mediawiki.org/wiki/MediaWiki\">MediaWiki</link> được hỗ trợ"
+
+msgctxt "wiki.xhp\npar_id8346812\nhelp.text"
+msgid "Click <emph>Send</emph>."
+msgstr "Bấm <emph>Gửi</emph>."
+
+msgctxt "wiki.xhp\npar_id8869594\nhelp.text"
+msgid "In the Password box, enter the password for your wiki account, then click <emph>OK</emph>."
+msgstr "Trong ô Mật khẩu, nhập mật khẩu tài khoản wiki, rồi bấm <emph>Đồng ý</emph>."
+
+msgctxt "wiki.xhp\npar_id9297158\nhelp.text"
+msgid "If the wiki allows anonymous write access, you can leave the Username and Password boxes empty."
+msgstr "Nếu wiki cho phép ghi ẩn danh, bạn có thể để trống ô Tên người dùng và Mật khẩu."
+
+msgctxt "wiki.xhp\npar_id944853\nhelp.text"
+msgid "Write the content of the wiki page. You can use formatting such as text formats, headings, footnotes, and more. See the <link href=\"com.sun.wiki-publisher/wikiformats.xhp\">list of supported formats</link>."
+msgstr "Viết nội dung trang wiki. Bạn có thể dùng định dạng như kiểu chữ, tiêu đề, cước chú, v.v. Xem <link href=\"com.sun.wiki-publisher/wikiformats.xhp\">danh sách định dạng được hỗ trợ</link>."
+
+msgctxt "wiki.xhp\npar_id9647511\nhelp.text"
+msgid "<ahelp hid=\".\">By using the Wiki Publisher you can upload your current Writer text document to a MediaWiki server. After uploading, all wiki users can read your document on the wiki.</ahelp>"
+msgstr "<ahelp hid=\".\">Với Wiki Publisher, bạn có thể tải tài liệu Writer hiện tại lên máy chủ MediaWiki. Sau khi tải lên, mọi người dùng wiki đều đọc được tài liệu trên wiki.</ahelp>"
+
+msgctxt "wikiaccount.xhp\npar_id3112582\nhelp.text"
+msgid "Enter the Internet address of a wiki server in a format like “https://wiki.documentfoundation.org” or copy the URL from a web browser."
+msgstr "Nhập địa chỉ Internet của máy chủ wiki theo dạng “https://wiki.documentfoundation.org” hoặc sao chép URL từ trình duyệt web."
+
+msgctxt "wikiaccount.xhp\npar_id4571672\nhelp.text"
+msgid "Use the <emph>MediaWiki</emph> dialog to add or edit your MediaWiki account settings."
+msgstr "Dùng hộp thoại <emph>MediaWiki</emph> để thêm hoặc sửa thiết lập tài khoản MediaWiki."
+
+msgctxt "wikiaccount.xhp\npar_id628070\nhelp.text"
+msgid "If the wiki allows anonymous access, you can leave the account text boxes empty. Else enter your user name and password."
+msgstr "Nếu wiki cho phép truy cập ẩn danh, bạn có thể để trống các ô tài khoản. Nếu không, hãy nhập tên người dùng và mật khẩu."
+
+msgctxt "wikiaccount.xhp\npar_id656758\nhelp.text"
+msgid "<ahelp hid=\".\" visibility=\"hidden\">Enable to store your password between sessions. The master password must be enabled; see <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Security</item>.</ahelp>"
+msgstr "<ahelp hid=\".\" visibility=\"hidden\">Bật để lưu mật khẩu giữa các phiên làm việc. Phải bật mật khẩu chủ; xem <item type=\"menuitem\">Công cụ - Tùy chọn - %PRODUCTNAME - Bảo mật</item>.</ahelp>"
+
+msgctxt "wikiaccount.xhp\npar_id7631458\nhelp.text"
+msgid "<ahelp hid=\".\" visibility=\"hidden\">Enter the URL of a MediaWiki server, starting with \"https://\".</ahelp>"
+msgstr "<ahelp hid=\".\" visibility=\"hidden\">Nhập URL của máy chủ MediaWiki, bắt đầu bằng \"https://\".</ahelp>"
+
+msgctxt "wikiaccount.xhp\npar_id9046601\nhelp.text"
+msgid "If you have enabled the master password feature on the <emph>Security</emph> tab page of the <item type=\"menuitem\">Tools - Options - %PRODUCTNAME</item> dialog, then the software can store your password and automatically insert the data where necessary. Enable the <emph>Save password</emph> checkbox to store your password."
+msgstr "Nếu đã bật tính năng mật khẩu chủ ở thẻ <emph>Bảo mật</emph> của hộp thoại <item type=\"menuitem\">Công cụ - Tùy chọn - %PRODUCTNAME</item>, phần mềm có thể lưu mật khẩu và tự điền khi cần. Đánh dấu ô <emph>Lưu mật khẩu</emph> để lưu mật khẩu."
+
+msgctxt "wikiformats.xhp\nhd_id6255073\nhelp.text"
+msgid "Character set and special characters"
+msgstr "Bộ ký tự và ký tự đặc biệt"
+
+msgctxt "wikiformats.xhp\npar_id1459395\nhelp.text"
+msgid "A paragraph style with a fixed-width font is transformed as pre-formatted text. Pre-formatted text is shown on the wiki with a border around the text."
+msgstr "Kiểu đoạn văn dùng phông độ rộng cố định được chuyển thành văn bản định dạng sẵn. Văn bản định dạng sẵn hiện trên wiki với viền bao quanh."
+
+msgctxt "wikiformats.xhp\npar_id1831110\nhelp.text"
+msgid "Irrespective of custom table styles for border and background, a table is always exported as “prettytable,” which renders in the wiki engine with simple borders and bold header."
+msgstr "Bất kể kiểu viền và nền tùy chỉnh của bảng, bảng luôn được xuất dạng “prettytable”, hiển thị trên wiki với viền đơn giản và tiêu đề đậm."
+
+msgctxt "wikiformats.xhp\npar_id3037202\nhelp.text"
+msgid "Simple tables are supported well. Table headers are translated into corresponding wiki-style table headers. However, custom formatting of table borders, column sizes and background colors is ignored."
+msgstr "Bảng đơn giản được hỗ trợ tốt. Tiêu đề bảng được chuyển thành tiêu đề bảng kiểu wiki tương ứng. Tuy nhiên, định dạng tùy chỉnh của viền bảng, cỡ cột và màu nền sẽ bị bỏ qua."
+
+msgctxt "wikiformats.xhp\npar_id3541673\nhelp.text"
+msgid "Images cannot be exported by a transformation producing a single file of wiki text. However, if the image is already uploaded to the target wiki domain (e. g., Wikimedia Commons), then the transformation produces a valid image tag that includes the image. Image captions are also supported."
+msgstr "Không xuất được ảnh bằng phép chuyển đổi tạo một tập tin văn bản wiki duy nhất. Tuy nhiên, nếu ảnh đã được tải lên miền wiki đích (ví dụ Wikimedia Commons), phép chuyển đổi sẽ tạo thẻ ảnh hợp lệ chứa ảnh đó. Chú thích ảnh cũng được hỗ trợ."
+
+msgctxt "wikiformats.xhp\npar_id3735465\nhelp.text"
+msgid "Native OpenDocument hyperlinks are transformed into “external” wiki links. Therefore, the built-in linking facility of OpenDocument should only be used to create links that point to other sites outside the wiki web. For creating wiki links that point to other subjects of the same wiki domain, use wiki links."
+msgstr "Siêu liên kết OpenDocument gốc được chuyển thành liên kết wiki “bên ngoài”. Vì vậy, chỉ nên dùng tính năng liên kết của OpenDocument cho liên kết tới trang bên ngoài wiki. Để tạo liên kết tới chủ đề khác trong cùng miền wiki, hãy dùng liên kết wiki."
+
+msgctxt "wikiformats.xhp\npar_id376598\nhelp.text"
+msgid "Explicit text alignment should not be used in wiki articles. Nevertheless, text alignment is supported for left, centered, and right alignment of text."
+msgstr "Không nên căn lề văn bản tường minh trong bài wiki. Tuy vậy, vẫn hỗ trợ căn trái, căn giữa và căn phải."
+
+msgctxt "wikiformats.xhp\npar_id508133\nhelp.text"
+msgid "Apply a heading paragraph style to the headings in your Writer document. The wiki will show the heading styles of the same outline level, formatted as defined by the wiki engine."
+msgstr "Áp dụng kiểu đoạn văn tiêu đề cho các tiêu đề trong tài liệu Writer. Wiki sẽ hiện các kiểu tiêu đề cùng cấp dàn ý, định dạng theo quy định của bộ máy wiki."
+
+msgctxt "wikiformats.xhp\npar_id5630664\nhelp.text"
+msgid "The OpenDocument format used by Writer and the MediaWiki format are quite different. Only a subset of all features can be transformed from one format to the other."
+msgstr "Định dạng OpenDocument của Writer và định dạng MediaWiki khá khác nhau. Chỉ một phần tính năng chuyển đổi được giữa hai định dạng."
+
+msgctxt "wikiformats.xhp\npar_id6397595\nhelp.text"
+msgid "Character styles modify the appearance of parts of a paragraph. The transformation supports bold, italics, bold/italics, subscript and superscript. All fixed-width fonts are transformed into the wiki typewriter style."
+msgstr "Kiểu ký tự thay đổi diện mạo của một phần đoạn văn. Việc chuyển đổi hỗ trợ đậm, nghiêng, đậm/nghiêng, chỉ số dưới và chỉ số trên. Mọi phông độ rộng cố định được chuyển thành kiểu máy chữ của wiki."
+
+msgctxt "wikiformats.xhp\npar_id8216193\nhelp.text"
+msgid "The character set of the transformation result is fixed to UTF-8. Depending on your system, this might not be the default character set. This might cause “special characters” to look broken when viewed with default settings. However, you can switch your editor to UTF-8 encoding to fix this. If your editor does not support switching the encoding, you can display the result of the transformation in the Firefox browser and switch the encoding to UTF-8 there. Now, you can copy and paste the transformation result to your program of choice."
+msgstr "Bộ ký tự của kết quả chuyển đổi cố định là UTF-8. Tùy hệ thống, đây có thể không phải bộ ký tự mặc định, khiến “ký tự đặc biệt” trông bị lỗi khi xem với thiết lập mặc định. Bạn có thể chuyển trình soạn thảo sang bảng mã UTF-8 để khắc phục. Nếu trình soạn thảo không đổi được bảng mã, hãy mở kết quả chuyển đổi trong trình duyệt Firefox và đổi bảng mã sang UTF-8 ở đó, rồi sao chép và dán kết quả vào chương trình bạn muốn."
+
+msgctxt "wikiformats.xhp\npar_id8654133\nhelp.text"
+msgid "The following list gives an overview of the text formats that the Wiki Publisher can upload to the wiki server."
+msgstr "Danh sách sau tóm tắt các định dạng văn bản mà Wiki Publisher có thể tải lên máy chủ wiki."
+
+msgctxt "wikiformats.xhp\npar_id8942838\nhelp.text"
+msgid "Lists can be exported reliably when the whole list uses a consistent list style. Use the Numbering or Bullets icon to generate a list in Writer. If you need a list without numbering or bullets, use <emph>Format - Bullets and Numbering</emph> to define and apply the respective list style."
+msgstr "Danh sách được xuất ổn định khi cả danh sách dùng cùng một kiểu danh sách. Dùng biểu tượng Đánh số hoặc Dấu đầu dòng để tạo danh sách trong Writer. Nếu cần danh sách không có số hay dấu đầu dòng, dùng <emph>Định dạng - Dấu đầu dòng và đánh số</emph> để định nghĩa và áp dụng kiểu danh sách tương ứng."
+
+msgctxt "wikisend.xhp\npar_id1743827\nhelp.text"
+msgid "In the <emph>Send to MediaWiki</emph> dialog, specify the settings for your current wiki upload."
+msgstr "Trong hộp thoại <emph>Gửi tới MediaWiki</emph>, đặt thiết lập cho lần tải lên wiki hiện tại."
+
+msgctxt "wikisend.xhp\npar_id2486342\nhelp.text"
+msgid "<ahelp hid=\".\">Enter an optional short summary or comment.</ahelp> See <link href=\"https://meta.wikimedia.org/wiki/Help:Edit_summary\"><emph>https://meta.wikimedia.org/wiki/Help:Edit_summary</emph></link>."
+msgstr "<ahelp hid=\".\">Nhập tóm tắt ngắn hoặc ghi chú (tùy chọn).</ahelp> Xem <link href=\"https://meta.wikimedia.org/wiki/Help:Edit_summary\"><emph>https://meta.wikimedia.org/wiki/Help:Edit_summary</emph></link>."
+
+msgctxt "wikisend.xhp\npar_id2794885\nhelp.text"
+msgid "<ahelp hid=\".\">Enter the title of your wiki entry. This is the top heading of your wiki entry. For a new entry, the title must be unique on this wiki. If you enter an existing title, your upload will overwrite the existing wiki entry.</ahelp>"
+msgstr "<ahelp hid=\".\">Nhập tiêu đề mục wiki. Đây là tiêu đề trên cùng của mục wiki. Với mục mới, tiêu đề phải là duy nhất trên wiki này. Nếu nhập tiêu đề đã có, bản tải lên sẽ ghi đè mục wiki hiện có.</ahelp>"
+
+msgctxt "wikisend.xhp\npar_id6592913\nhelp.text"
+msgid "<emph>Show in web browser</emph>: <ahelp hid=\".\">Check this box to open your system web browser and show the uploaded wiki page.</ahelp>"
+msgstr "<emph>Hiện trong trình duyệt web</emph>: <ahelp hid=\".\">Đánh dấu ô này để mở trình duyệt web của hệ thống và hiện trang wiki đã tải lên.</ahelp>"
+
+msgctxt "wikisend.xhp\npar_id664082\nhelp.text"
+msgid "<ahelp hid=\".\">Select the MediaWiki server where you want to publish your document. Click <emph>Add</emph> to add a new server to the list.</ahelp>"
+msgstr "<ahelp hid=\".\">Chọn máy chủ MediaWiki muốn đăng tài liệu. Bấm <emph>Thêm</emph> để thêm máy chủ mới vào danh sách.</ahelp>"
+
+msgctxt "wikisettings.xhp\npar_id1188390\nhelp.text"
+msgid "You can add, edit and remove MediaWiki servers. Open the options dialog by going to <item type=\"menuitem\">Tools - Options - Internet - MediaWiki</item>."
+msgstr "Bạn có thể thêm, sửa và gỡ máy chủ MediaWiki. Mở hộp thoại tùy chọn bằng <item type=\"menuitem\">Công cụ - Tùy chọn - Internet - MediaWiki</item>."
+
+msgctxt "wikisettings.xhp\npar_id300607\nhelp.text"
+msgid "<ahelp hid=\".\">Click Add to add a new wiki server.<br/>Select an entry and click Edit to edit the account settings.<br/>Select an entry and click Remove to remove the entry from the list.</ahelp>"
+msgstr "<ahelp hid=\".\">Bấm Thêm để thêm máy chủ wiki mới.<br/>Chọn một mục rồi bấm Sửa để sửa thiết lập tài khoản.<br/>Chọn một mục rồi bấm Gỡ để gỡ mục khỏi danh sách.</ahelp>"
+

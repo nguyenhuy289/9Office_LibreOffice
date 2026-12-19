@@ -87,10 +87,68 @@ def rebuild(b, new_str):
     return "\n".join(out)
 
 
+def plural_str0(b):
+    """msgstr[0] cua block so nhieu (tieng Viet chi co 1 dang so nhieu: nplurals=1)."""
+    out, on = [], False
+    for ln in b["lines"]:
+        if ln.startswith("msgstr[0]"):
+            on = True
+            out.append(ln[len("msgstr[0]"):])
+        elif on and ln.startswith('"'):
+            out.append(ln)
+        else:
+            on = False
+    return unq(out)
+
+
+def rebuild_plural(b, new_str):
+    out, skip = [], False
+    for ln in b["lines"]:
+        if ln.startswith("msgstr["):
+            if not skip:
+                out.append("msgstr[0] " + q(new_str))
+            skip = True
+            continue
+        if skip and ln.startswith('"'):
+            continue
+        skip = False
+        if ln.startswith("#,") and "fuzzy" in ln:
+            flags = [f.strip() for f in ln[2:].split(",") if f.strip() and f.strip() != "fuzzy"]
+            if flags:
+                out.append("#, " + ", ".join(flags))
+            continue
+        out.append(ln)
+    return "\n".join(out)
+
+
+def fix_header(blocks):
+    """Mot so file cua LibreOffice (vd. sdext) chua co ai dich nen header thieu Plural-Forms;
+    msgfmt bao loi neu co ban dich so nhieu ma header khong khai bao -> them vao."""
+    for b in blocks:
+        if b["id"] == "" and b["str"] is not None:
+            lines = b["lines"]
+            body = "\n".join(lines)
+            add = []
+            if "Plural-Forms:" not in body:
+                add.append('"Plural-Forms: nplurals=1; plural=0;\\n"')
+            if '"Language:' not in body:
+                add.append('"Language: %s\\n"' % LANG)
+            if add:
+                last = max(i for i, ln in enumerate(lines) if ln.startswith('"'))
+                lines[last + 1:last + 1] = add
+            return
+
+
 def load_overlay(path):
     m = {}
     for b in parse(open(path, encoding="utf-8").read()):
-        if b["id"] and b["str"] and not b["plural"]:
+        if not b["id"]:
+            continue
+        if b["plural"]:
+            s0 = plural_str0(b)
+            if s0:
+                m[(b["ctxt"], b["id"])] = ("plural", s0)
+        elif b["str"]:
             m[(b["ctxt"], b["id"])] = b["str"]
     return m
 
@@ -123,15 +181,27 @@ def merge(src):
             blocks = parse(text)
             used = set()
             new = same = 0
+            need_plural_hdr = False
             for i, b in enumerate(blocks):
                 k = (b["ctxt"], b["id"])
-                if b["id"] and not b["plural"] and k in ov:
+                if b["id"] and b["plural"] and isinstance(ov.get(k), tuple):
+                    used.add(k)
+                    if plural_str0(b) == ov[k][1] and not b["fuzzy"]:
+                        same += 1
+                        continue
+                    blocks[i]["lines"] = rebuild_plural(b, ov[k][1]).split("\n")
+                    new += 1
+                    need_plural_hdr = True
+                    continue
+                if b["id"] and not b["plural"] and k in ov and not isinstance(ov[k], tuple):
                     used.add(k)
                     if b["str"] == ov[k] and not b["fuzzy"]:
                         same += 1
                         continue
                     blocks[i]["lines"] = rebuild(b, ov[k]).split("\n")
                     new += 1
+            if need_plural_hdr:
+                fix_header(blocks)
             if new:
                 out = "\n\n".join("\n".join(b["lines"]) for b in blocks)
                 if crlf:

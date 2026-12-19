@@ -4,7 +4,655 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "pdfgeneralpage|extended_tip|embed"
+msgid "This setting enables you to export the document as a .pdf file containing two file formats: PDF and ODF as an attachment."
+msgstr "Thiết lập này cho phép xuất tài liệu thành tập tin .pdf chứa hai định dạng: PDF và ODF đính kèm."
+
+msgctxt "pdfgeneralpage|extended_tip|emptypages"
+msgid "If switched on, automatically inserted blank pages are exported to the PDF file. This is best if you are printing the pdf file double-sided. Example: In a book a chapter paragraph style is set to always start with an odd numbered page. If the previous chapter ends on an odd page, then an even numbered blank page is normally automatically inserted. This option controls whether to export that even numbered page or not."
+msgstr "Nếu bật, các trang trống được tự chèn sẽ được xuất vào tập tin PDF. Phù hợp khi in tập tin PDF hai mặt. Ví dụ: trong một cuốn sách, kiểu đoạn văn chương được đặt luôn bắt đầu ở trang lẻ. Nếu chương trước kết thúc ở trang lẻ, thường sẽ có một trang chẵn trống được tự chèn. Tùy chọn này quyết định có xuất trang chẵn đó hay không."
+
+msgctxt "pdfgeneralpage|extended_tip|hiddenpages"
+msgid "Exports document hidden slides."
+msgstr "Xuất cả trang chiếu bị ẩn của tài liệu."
+
+msgctxt "pdfgeneralpage|extended_tip|notes"
+msgid "Export also the Notes pages view at the end of the exported PDF presentation document."
+msgstr "Xuất cả khung xem trang ghi chú ở cuối tài liệu trình chiếu PDF."
+
+msgctxt "pdfgeneralpage|extended_tip|onlynotes"
+msgid "Exports only the Notes page views."
+msgstr "Chỉ xuất khung xem trang ghi chú."
+
+msgctxt "pdfgeneralpage|extended_tip|pdf_version"
+msgid "Versions can be either the \"classic\" PDF (i.e. PDF 1.7, PDF 2.0) or PDF/A conformant. PDF/A is defined as an electronic document file format for long term preservation and archiving. It allows only a subset of PDF features that are compatible with that use case. For example: All fonts that were used in the source document will be embedded into the generated PDF file. PDF tags will be written."
+msgstr "Phiên bản có thể là PDF \"cổ điển\" (tức PDF 1.7, PDF 2.0) hoặc tuân thủ PDF/A. PDF/A là định dạng tài liệu điện tử dùng để bảo quản và lưu trữ lâu dài, chỉ cho phép một phần tính năng PDF phù hợp với mục đích đó. Ví dụ: mọi phông dùng trong tài liệu nguồn sẽ được nhúng vào tập tin PDF, và thẻ PDF sẽ được ghi."
+
+msgctxt "pdfgeneralpage|extended_tip|usereferencexobject"
+msgid "When the option is enabled, then the reference XObject markup is used: viewers have to support this markup to show vector images. Otherwise a fallback bitmap is shown in the viewer."
+msgstr "Khi bật, dùng đánh dấu XObject tham chiếu: trình xem phải hỗ trợ đánh dấu này để hiện ảnh véc-tơ. Nếu không, trình xem sẽ hiện ảnh bitmap dự phòng."
+
+msgctxt "pdfgeneralpage|notes"
+msgid "Export _notes pages"
+msgstr "_Xuất trang ghi chú"
+
+msgctxt "pdfgeneralpage|onlynotes"
+msgid "Export onl_y notes pages"
+msgstr "_Chỉ xuất trang ghi chú"
+
+msgctxt "pdfgeneralpage|usereferencexobject"
+msgid "Use reference XObjects"
+msgstr "Dùng XObject tham chiếu"
+
+msgctxt "pdflinkspage|convert"
+msgid "_Convert document references to PDF targets"
+msgstr "_Chuyển tham chiếu tài liệu thành đích PDF"
+
+msgctxt "pdflinkspage|default"
+msgid "Default mode"
+msgstr "Chế độ mặc định"
+
+msgctxt "pdflinkspage|export"
+msgid "Export bookmarks as named destinations"
+msgstr "Xuất dấu trang thành đích có tên"
+
+msgctxt "pdflinkspage|exporturl"
+msgid "Export _URLs relative to file system"
+msgstr "_Xuất URL tương đối với hệ thống tập tin"
+
+msgctxt "pdflinkspage|export|tooltip_text"
+msgid "Enable the checkbox to export bookmarks in your document as named destinations in the PDF document."
+msgstr "Đánh dấu ô này để xuất dấu trang trong tài liệu thành đích có tên trong tài liệu PDF."
+
+msgctxt "pdflinkspage|extended_tip|convert"
+msgid "Enable this checkbox to convert the URLs referencing other ODF files to PDF files with the same name. In the referencing URLs the extensions .odt, .odp, .ods, .odg, and .odm are converted to the extension .pdf."
+msgstr "Đánh dấu ô này để chuyển URL tham chiếu tới tập tin ODF khác thành tập tin PDF cùng tên. Trong URL tham chiếu, phần mở rộng .odt, .odp, .ods, .odg và .odm được đổi thành .pdf."
+
+msgctxt "pdflinkspage|extended_tip|default"
+msgid "Links from your PDF document to other documents will be handled as it is specified in your operating system."
+msgstr "Liên kết từ tài liệu PDF tới tài liệu khác được xử lý theo thiết lập của hệ điều hành."
+
+msgctxt "pdflinkspage|extended_tip|export"
+msgid "Enable the checkbox to export bookmarks in your document as named destinations in the PDF document. The destinations correspond to the location of your bookmarks. Use these destinations to create URL links that point to these locations in the PDF document."
+msgstr "Đánh dấu ô này để xuất dấu trang trong tài liệu thành đích có tên trong tài liệu PDF. Các đích ứng với vị trí của dấu trang. Dùng các đích này để tạo liên kết URL trỏ tới các vị trí đó trong tài liệu PDF."
+
+msgctxt "pdflinkspage|extended_tip|exporturl"
+msgid "Enable this checkbox to export URLs to other documents as relative URLs in the file system. See \"relative hyperlinks\" in the Help."
+msgstr "Đánh dấu ô này để xuất URL tới tài liệu khác dưới dạng URL tương đối trong hệ thống tập tin. Xem \"siêu liên kết tương đối\" trong Trợ giúp."
+
+msgctxt "pdflinkspage|extended_tip|openinternet"
+msgid "Cross-document links are opened with the Internet browser. The Internet browser must be able to handle the specified file type inside the hyperlink."
+msgstr "Liên kết giữa các tài liệu được mở bằng trình duyệt Internet. Trình duyệt phải xử lý được loại tập tin trong siêu liên kết."
+
+msgctxt "pdflinkspage|extended_tip|openpdf"
+msgid "Cross-document links are opened with the PDF reader application that currently shows the document. The PDF reader application must be able to handle the specified file type inside the hyperlink."
+msgstr "Liên kết giữa các tài liệu được mở bằng ứng dụng đọc PDF đang hiện tài liệu. Ứng dụng phải xử lý được loại tập tin trong siêu liên kết."
+
+msgctxt "pdflinkspage|extended_tip|removeexternallinks"
+msgid "Cross-document links will be removed from your PDF document."
+msgstr "Liên kết giữa các tài liệu sẽ bị gỡ khỏi tài liệu PDF."
+
+msgctxt "pdflinkspage|label5"
+msgid "Cross-document Links"
+msgstr "Liên kết giữa các tài liệu"
+
+msgctxt "pdflinkspage|openinternet"
+msgid "Open _with Internet browser"
+msgstr "_Mở bằng trình duyệt Internet"
+
+msgctxt "pdflinkspage|openpdf"
+msgid "Open with PDF reader application"
+msgstr "Mở bằng ứng dụng đọc PDF"
+
+msgctxt "pdflinkspage|removeexternallinks"
+msgid "Remove cross-document links"
+msgstr "Gỡ liên kết giữa các tài liệu"
+
+msgctxt "pdfoptionsdialog|PdfOptionsDialog"
+msgid "PDF Options"
+msgstr "Tùy chọn PDF"
+
+msgctxt "pdfsecuritypage|changeany"
+msgid "_Any except extracting pages"
+msgstr "_Mọi thứ trừ trích xuất trang"
+
+msgctxt "pdfsecuritypage|changecomment"
+msgid "_Commenting, filling in form fields"
+msgstr "_Ghi chú, điền trường biểu mẫu"
+
+msgctxt "pdfsecuritypage|changeform"
+msgid "_Filling in form fields"
+msgstr "Điền trường biểu mẫu (_F)"
+
+msgctxt "pdfsecuritypage|changeinsdel"
+msgid "_Inserting, deleting, and rotating pages"
+msgstr "_Chèn, xóa và xoay trang"
+
+msgctxt "pdfsecuritypage|changenone"
+msgid "No_t permitted"
+msgstr "_Không cho phép"
+
+msgctxt "pdfsecuritypage|enablea11y"
+msgid "Enable text access for acce_ssibility tools"
+msgstr "_Cho phép công cụ trợ năng truy cập văn bản"
+
+msgctxt "pdfsecuritypage|enablecopy"
+msgid "Ena_ble copying of content"
+msgstr "_Cho phép sao chép nội dung"
+
+msgctxt "pdfsecuritypage|extended_tip|changeany"
+msgid "All changes are permitted, except extracting pages."
+msgstr "Cho phép mọi thay đổi, trừ trích xuất trang."
+
+msgctxt "pdfsecuritypage|extended_tip|changecomment"
+msgid "Only commenting and filling in form fields is permitted."
+msgstr "Chỉ cho phép ghi chú và điền trường biểu mẫu."
+
+msgctxt "pdfsecuritypage|extended_tip|changeform"
+msgid "Only filling in form fields is permitted."
+msgstr "Chỉ cho phép điền trường biểu mẫu."
+
+msgctxt "pdfsecuritypage|extended_tip|changeinsdel"
+msgid "Only inserting, deleting, and rotating pages is permitted."
+msgstr "Chỉ cho phép chèn, xóa và xoay trang."
+
+msgctxt "pdfsecuritypage|extended_tip|changenone"
+msgid "No changes of the content are permitted."
+msgstr "Không cho phép thay đổi nội dung."
+
+msgctxt "pdfsecuritypage|extended_tip|enablea11y"
+msgid "Select to enable text access for accessibility tools."
+msgstr "Chọn để cho phép công cụ trợ năng truy cập văn bản."
+
+msgctxt "pdfsecuritypage|extended_tip|enablecopy"
+msgid "Select to enable copying of content to the clipboard."
+msgstr "Chọn để cho phép sao chép nội dung vào bảng tạm."
+
+msgctxt "pdfsecuritypage|extended_tip|printhigh"
+msgid "The document can be printed in high resolution."
+msgstr "Có thể in tài liệu ở độ phân giải cao."
+
+msgctxt "pdfsecuritypage|extended_tip|printlow"
+msgid "The document can only be printed in low resolution (150 dpi). Not all PDF readers honor this setting."
+msgstr "Chỉ in được tài liệu ở độ phân giải thấp (150 dpi). Không phải trình đọc PDF nào cũng tuân theo thiết lập này."
+
+msgctxt "pdfsecuritypage|extended_tip|printnone"
+msgid "Printing the document is not permitted."
+msgstr "Không cho phép in tài liệu."
+
+msgctxt "pdfsecuritypage|extended_tip|setpassword"
+msgid "Click to open a dialog where you enter the passwords."
+msgstr "Bấm để mở hộp thoại nhập mật khẩu."
+
+msgctxt "pdfsecuritypage|label11"
+msgid "PDF document will be restricted"
+msgstr "Tài liệu PDF sẽ bị giới hạn quyền"
+
+msgctxt "pdfsecuritypage|label12"
+msgid "No permission password set"
+msgstr "Chưa đặt mật khẩu cấp quyền"
+
+msgctxt "pdfsecuritypage|label13"
+msgid "PDF document will be unrestricted"
+msgstr "Tài liệu PDF sẽ không bị giới hạn quyền"
+
+msgctxt "pdfsecuritypage|label14"
+msgid "PDF document will not be restricted due to PDF/A export."
+msgstr "Tài liệu PDF sẽ không bị giới hạn quyền do xuất PDF/A."
+
+msgctxt "pdfsecuritypage|label2"
+msgid "File Encryption and Permission"
+msgstr "Mã hóa và quyền của tập tin"
+
+msgctxt "pdfsecuritypage|label30"
+msgid "PDF document will not be encrypted due to PDF/A export."
+msgstr "Tài liệu PDF sẽ không được mã hóa do xuất PDF/A."
+
+msgctxt "pdfsecuritypage|label5"
+msgid "Open password set"
+msgstr "Đã đặt mật khẩu mở"
+
+msgctxt "pdfsecuritypage|label6"
+msgid "PDF document will be encrypted"
+msgstr "Tài liệu PDF sẽ được mã hóa"
+
+msgctxt "pdfsecuritypage|label7"
+msgid "No open password set"
+msgstr "Chưa đặt mật khẩu mở"
+
+msgctxt "pdfsecuritypage|label8"
+msgid "PDF document will not be encrypted"
+msgstr "Tài liệu PDF sẽ không được mã hóa"
+
+msgctxt "pdfsecuritypage|label9"
+msgid "Permission password set"
+msgstr "Đã đặt mật khẩu cấp quyền"
+
+msgctxt "pdfsecuritypage|printhigh"
+msgid "_High resolution"
+msgstr "Độ phân giải cao (_H)"
+
+msgctxt "pdfsecuritypage|printlow"
+msgid "_Low resolution (150 dpi)"
+msgstr "Độ phân giải thấp (150 dpi) (_L)"
+
+msgctxt "pdfsecuritypage|printnone"
+msgid "_Not permitted"
+msgstr "_Không cho phép"
+
+msgctxt "pdfsecuritypage|setpassword"
+msgid "Set _Passwords…"
+msgstr "Đặt mật khẩu (_P)…"
+
+msgctxt "pdfsecuritypage|setpasswordstitle"
+msgid "Set Passwords"
+msgstr "Đặt mật khẩu"
+
+msgctxt "pdfsignpage|extended_tip|cert"
+msgid "Allows you to select an X.509 certificate to be used for signing this PDF export."
+msgstr "Cho phép chọn chứng nhận X.509 dùng để ký bản xuất PDF này."
+
+msgctxt "pdfsignpage|extended_tip|contact"
+msgid "These three fields allow you to optionally enter additional information about the digital signature that will be applied to the PDF (Where, by whom and why it was made). It will be embedded in the appropriate PDF fields and will be visible to anyone viewing the PDF. Each or all of the three fields may be left blank."
+msgstr "Ba ô này cho phép nhập thêm thông tin về chữ ký số áp dụng cho PDF (ký ở đâu, do ai, vì sao). Thông tin được nhúng vào các trường PDF tương ứng và ai xem PDF cũng thấy. Có thể để trống bất kỳ hoặc cả ba ô."
+
+msgctxt "pdfsignpage|extended_tip|location"
+msgid "These three fields allow you to optionally enter additional information about the digital signature that will be applied to the PDF (Where, by whom and why it was made). It will be embedded in the appropriate PDF fields and will be visible to anyone viewing the PDF. Each or all of the three fields may be left blank."
+msgstr "Ba ô này cho phép nhập thêm thông tin về chữ ký số áp dụng cho PDF (ký ở đâu, do ai, vì sao). Thông tin được nhúng vào các trường PDF tương ứng và ai xem PDF cũng thấy. Có thể để trống bất kỳ hoặc cả ba ô."
+
+msgctxt "pdfsignpage|extended_tip|password"
+msgid "Enter the password used for protecting the private key associated with the selected certificate."
+msgstr "Nhập mật khẩu bảo vệ khóa riêng gắn với chứng nhận đã chọn."
+
+msgctxt "pdfsignpage|extended_tip|reason"
+msgid "These three fields allow you to optionally enter additional information about the digital signature that will be applied to the PDF (Where, by whom and why it was made). It will be embedded in the appropriate PDF fields and will be visible to anyone viewing the PDF. Each or all of the three fields may be left blank."
+msgstr "Ba ô này cho phép nhập thêm thông tin về chữ ký số áp dụng cho PDF (ký ở đâu, do ai, vì sao). Thông tin được nhúng vào các trường PDF tương ứng và ai xem PDF cũng thấy. Có thể để trống bất kỳ hoặc cả ba ô."
+
+msgctxt "pdfsignpage|extended_tip|select"
+msgid "Opens the Select X.509 Certificate dialog."
+msgstr "Mở hộp thoại Chọn chứng nhận X.509."
+
+msgctxt "pdfsignpage|label1"
+msgid "X.509 Certificate"
+msgstr "Chứng nhận X.509"
+
+msgctxt "pdfsignpage|label13"
+msgid "Contact information:"
+msgstr "Thông tin liên hệ:"
+
+msgctxt "pdfsignpage|label14"
+msgid "Reason:"
+msgstr "Lý do:"
+
+msgctxt "pdfsignpage|label15"
+msgid "Time Stamp Authority:"
+msgstr "Đơn vị cấp dấu thời gian:"
+
+msgctxt "pdfsignpage|label2"
+msgid "Use this X.509 certificate to digitally sign PDF documents:"
+msgstr "Dùng chứng nhận X.509 này để ký số tài liệu PDF:"
+
+msgctxt "pdfsignpage|label7"
+msgid "Certificate password:"
+msgstr "Mật khẩu chứng nhận:"
+
+msgctxt "pdfuserinterfacepage|center"
+msgid "_Center window on screen"
+msgstr "Đặt cửa sổ giữa màn hình (_C)"
+
+msgctxt "pdfuserinterfacepage|display"
+msgid "_Display document title"
+msgstr "_Hiện tiêu đề tài liệu"
+
+msgctxt "pdfuserinterfacepage|effects"
+msgid "_Use transition effects"
+msgstr "_Dùng hiệu ứng chuyển tiếp"
+
+msgctxt "pdfuserinterfacepage|extended_tip|allbookmarks"
+msgid "Select to show all bookmark levels when the reader opens the PDF file."
+msgstr "Chọn để hiện mọi cấp dấu trang khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfuserinterfacepage|extended_tip|center"
+msgid "Select to generate a PDF file that is shown in a reader window centered on screen."
+msgstr "Chọn để tạo tập tin PDF hiện trong cửa sổ đọc ở giữa màn hình."
+
+msgctxt "pdfuserinterfacepage|extended_tip|display"
+msgid "Select to generate a PDF file that is shown with the document title in the reader's title bar."
+msgstr "Chọn để tạo tập tin PDF hiện tiêu đề tài liệu trên thanh tiêu đề của trình đọc."
+
+msgctxt "pdfuserinterfacepage|extended_tip|effects"
+msgid "Select to export Impress slide transition effects to respective PDF effects."
+msgstr "Chọn để xuất hiệu ứng chuyển trang chiếu Impress thành hiệu ứng PDF tương ứng."
+
+msgctxt "pdfuserinterfacepage|extended_tip|menubar"
+msgid "Select to hide the reader's menu bar when the document is active."
+msgstr "Chọn để ẩn thanh menu của trình đọc khi tài liệu đang hoạt động."
+
+msgctxt "pdfuserinterfacepage|extended_tip|open"
+msgid "Select to generate a PDF file that is shown in a full screen reader window in front of all other windows."
+msgstr "Chọn để tạo tập tin PDF hiện trong cửa sổ đọc toàn màn hình, nằm trên mọi cửa sổ khác."
+
+msgctxt "pdfuserinterfacepage|extended_tip|resize"
+msgid "Select to generate a PDF file that is shown in a window displaying the whole initial page."
+msgstr "Chọn để tạo tập tin PDF hiện trong cửa sổ vừa khít toàn bộ trang đầu."
+
+msgctxt "pdfuserinterfacepage|extended_tip|toolbar"
+msgid "Select to hide the reader's toolbar when the document is active."
+msgstr "Chọn để ẩn thanh công cụ của trình đọc khi tài liệu đang hoạt động."
+
+msgctxt "pdfuserinterfacepage|extended_tip|visiblebookmark"
+msgid "Select to show bookmark levels down to the selected level when the reader opens the PDF file."
+msgstr "Chọn để hiện dấu trang tới cấp đã chọn khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfuserinterfacepage|extended_tip|visiblelevel"
+msgid "Select to show bookmark levels down to the selected level when the reader opens the PDF file."
+msgstr "Chọn để hiện dấu trang tới cấp đã chọn khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfuserinterfacepage|extended_tip|window"
+msgid "Select to hide the reader's controls when the document is active."
+msgstr "Chọn để ẩn nút điều khiển của trình đọc khi tài liệu đang hoạt động."
+
+msgctxt "pdfuserinterfacepage|label1"
+msgid "Window Options"
+msgstr "Tùy chọn cửa sổ"
+
+msgctxt "pdfuserinterfacepage|label2"
+msgid "User Interface Options"
+msgstr "Tùy chọn giao diện"
+
+msgctxt "pdfuserinterfacepage|label3"
+msgid "Transitions"
+msgstr "Chuyển tiếp"
+
+msgctxt "pdfuserinterfacepage|label4"
+msgid "Collapse Outlines"
+msgstr "Thu gọn dàn ý"
+
+msgctxt "pdfuserinterfacepage|menubar"
+msgid "Hide _menubar"
+msgstr "Ẩn thanh menu (_M)"
+
+msgctxt "pdfuserinterfacepage|open"
+msgid "_Open in full screen mode"
+msgstr "_Mở ở chế độ toàn màn hình"
+
+msgctxt "pdfuserinterfacepage|resize"
+msgid "_Resize window to initial page"
+msgstr "Đổi cỡ cửa sổ theo trang đầu (_R)"
+
+msgctxt "pdfuserinterfacepage|toolbar"
+msgid "Hide _toolbar"
+msgstr "Ẩn thanh công cụ (_T)"
+
+msgctxt "pdfuserinterfacepage|visiblebookmark"
+msgid "_Visible levels:"
+msgstr "_Số cấp hiển thị:"
+
+msgctxt "pdfuserinterfacepage|window"
+msgid "Hide _window controls"
+msgstr "Ẩn nút điều khiển cửa sổ (_W)"
+
+msgctxt "pdfviewpage|contfacinglayout"
+msgid "Co_ntinuous facing"
+msgstr "_Liền mạch, hai trang đối diện"
+
+msgctxt "pdfviewpage|extended_tip|contfacinglayout"
+msgid "Select to generate a PDF file that shows pages side by side in a continuous column. For more than two pages, the first page is displayed on the right."
+msgstr "Chọn để tạo tập tin PDF hiện các trang cạnh nhau trong một cột liền mạch. Với hơn hai trang, trang đầu hiện bên phải."
+
+msgctxt "pdfviewpage|extended_tip|contlayout"
+msgid "Select to generate a PDF file that shows pages in a continuous vertical column."
+msgstr "Chọn để tạo tập tin PDF hiện các trang thành một cột dọc liền mạch."
+
+msgctxt "pdfviewpage|extended_tip|defaultlayout"
+msgid "Select to generate a PDF file that shows the pages according to the layout setting of the reader software."
+msgstr "Chọn để tạo tập tin PDF hiện trang theo thiết lập bố cục của phần mềm đọc."
+
+msgctxt "pdfviewpage|extended_tip|firstonleft"
+msgid "Select to generate a PDF file that shows pages side by side in a continuous column. For more than two pages, the first page is displayed on the left. You must enable support for complex text layout on Languages and Locales - General in the Options dialog box."
+msgstr "Chọn để tạo tập tin PDF hiện các trang cạnh nhau trong một cột liền mạch. Với hơn hai trang, trang đầu hiện bên trái. Bạn phải bật hỗ trợ bố trí văn bản phức tạp ở Ngôn ngữ và vùng miền - Chung trong hộp thoại Tùy chọn."
+
+msgctxt "pdfviewpage|extended_tip|fitdefault"
+msgid "Select to generate a PDF file that shows the page contents without zooming. If the reader software is configured to use a zoom factor by default, the page shows with that zoom factor."
+msgstr "Chọn để tạo tập tin PDF hiện nội dung trang không thu phóng. Nếu phần mềm đọc được cấu hình dùng tỷ lệ thu phóng mặc định, trang sẽ hiện theo tỷ lệ đó."
+
+msgctxt "pdfviewpage|extended_tip|fitvis"
+msgid "Select to generate a PDF file that shows the text and graphics on the page zoomed to fit the reader's window."
+msgstr "Chọn để tạo tập tin PDF hiện chữ và hình trên trang thu phóng vừa cửa sổ trình đọc."
+
+msgctxt "pdfviewpage|extended_tip|fitwidth"
+msgid "Select to generate a PDF file that shows the page zoomed to fit the width of the reader's window."
+msgstr "Chọn để tạo tập tin PDF hiện trang thu phóng vừa chiều rộng cửa sổ trình đọc."
+
+msgctxt "pdfviewpage|extended_tip|fitwin"
+msgid "Select to generate a PDF file that shows the page zoomed to fit entirely into the reader's window."
+msgstr "Chọn để tạo tập tin PDF hiện trang thu phóng vừa khít cửa sổ trình đọc."
+
+msgctxt "pdfviewpage|extended_tip|fitzoom"
+msgid "Select a given zoom factor when the reader opens the PDF file."
+msgstr "Chọn tỷ lệ thu phóng khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfviewpage|extended_tip|outline"
+msgid "Select to generate a PDF file that shows a bookmarks palette and the page contents."
+msgstr "Chọn để tạo tập tin PDF hiện bảng dấu trang và nội dung trang."
+
+msgctxt "pdfviewpage|extended_tip|page"
+msgid "Select to show the given page when the reader opens the PDF file."
+msgstr "Chọn để hiện trang chỉ định khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfviewpage|extended_tip|pageonly"
+msgid "Select to generate a PDF file that shows only the page contents."
+msgstr "Chọn để tạo tập tin PDF chỉ hiện nội dung trang."
+
+msgctxt "pdfviewpage|extended_tip|singlelayout"
+msgid "Select to generate a PDF file that shows one page at a time."
+msgstr "Chọn để tạo tập tin PDF hiện từng trang một."
+
+msgctxt "pdfviewpage|extended_tip|thumbs"
+msgid "Select to generate a PDF file that shows a thumbnails palette and the page contents."
+msgstr "Chọn để tạo tập tin PDF hiện bảng ảnh thu nhỏ và nội dung trang."
+
+msgctxt "pdfviewpage|extended_tip|zoom"
+msgid "Select a given zoom factor when the reader opens the PDF file."
+msgstr "Chọn tỷ lệ thu phóng khi trình đọc mở tập tin PDF."
+
+msgctxt "pdfviewpage|firstonleft"
+msgid "First page is _left"
+msgstr "_Trang đầu nằm bên trái"
+
+msgctxt "pdfviewpage|fitvis"
+msgid "Fit _visible"
+msgstr "_Vừa phần nhìn thấy"
+
+msgctxt "pdfviewpage|fitwin"
+msgid "_Fit in window"
+msgstr "_Vừa cửa sổ"
+
+msgctxt "pdfviewpage|label2"
+msgid "Panes"
+msgstr "Ngăn"
+
+msgctxt "pdfviewpage|label3"
+msgid "Magnification"
+msgstr "Phóng to"
+
+msgctxt "pdfviewpage|label4"
+msgid "Open on pa_ge:"
+msgstr "_Mở tại trang:"
+
+msgctxt "pdfviewpage|outline"
+msgid "Outl_ine and page"
+msgstr "_Dàn ý và trang"
+
+msgctxt "pdfviewpage|pageonly"
+msgid "_Page only"
+msgstr "_Chỉ trang"
+
+msgctxt "pdfviewpage|thumbs"
+msgid "_Thumbnails and page"
+msgstr "Ảnh thu nhỏ và trang (_T)"
+
+msgctxt "testxmlfilter|currentdocument"
+msgid "Current Document"
+msgstr "Tài liệu hiện tại"
+
+msgctxt "testxmlfilter|displaysource"
+msgid "Display source"
+msgstr "Hiện nguồn"
+
+msgctxt "testxmlfilter|extended_tip|currentdocument"
+msgid "The front-most open file that matches the XML filter criteria will be used to test the filter. The current XML export filter transforms the file and the resulting XML code is displayed in the XML Filter output window."
+msgstr "Tập tin đang mở trên cùng khớp tiêu chí bộ lọc XML sẽ được dùng để kiểm tra bộ lọc. Bộ lọc xuất XML hiện tại biến đổi tập tin và mã XML kết quả hiện trong cửa sổ đầu ra Bộ lọc XML."
+
+msgctxt "testxmlfilter|extended_tip|displaysource"
+msgid "Opens the XML source of the selected document in your default XML editor after importing."
+msgstr "Mở mã XML của tài liệu đã chọn trong trình soạn XML mặc định sau khi nhập."
+
+msgctxt "testxmlfilter|extended_tip|exportbrowse"
+msgid "Locate the file that you want to apply the XML export filter to. The XML code of the transformed file is opened in your default XML editor after transformation."
+msgstr "Tìm tập tin muốn áp dụng bộ lọc xuất XML. Mã XML của tập tin đã biến đổi sẽ mở trong trình soạn XML mặc định sau khi biến đổi."
+
+msgctxt "testxmlfilter|extended_tip|importbrowse"
+msgid "Opens a file selection dialog. The selected file is opened using the current XML import filter."
+msgstr "Mở hộp thoại chọn tập tin. Tập tin đã chọn được mở bằng bộ lọc nhập XML hiện tại."
+
+msgctxt "testxmlfilter|extended_tip|importxslttemplate"
+msgid "Displays the file name of the template that you entered on the Transformation tab page."
+msgstr "Hiện tên tập tin mẫu đã nhập ở thẻ Biến đổi."
+
+msgctxt "testxmlfilter|extended_tip|recentfile"
+msgid "Re-opens the document that was last opened with this dialog."
+msgstr "Mở lại tài liệu được mở gần nhất bằng hộp thoại này."
+
+msgctxt "testxmlfilter|extended_tip|recentfilename"
+msgid "Re-opens the document that was last opened with this dialog."
+msgstr "Mở lại tài liệu được mở gần nhất bằng hộp thoại này."
+
+msgctxt "testxmlfilter|recentfile"
+msgid "Recent File"
+msgstr "Tập tin gần đây"
+
+msgctxt "warnpdfdialog|WarnPDFDialog"
+msgid "During PDF export the following problems occurred:"
+msgstr "Đã xảy ra các vấn đề sau khi xuất PDF:"
+
+msgctxt "warnpdfdialog|WarnPDFDialog"
+msgid "Problems During PDF Export"
+msgstr "Vấn đề khi xuất PDF"
+
+msgctxt "xmlfiltersettings|extended_tip|XMLFilterSettingsDialog"
+msgid "Opens the XML Filter Settings dialog, where you can create, edit, delete, and test filters to import and to export XML files."
+msgstr "Mở hộp thoại Thiết lập bộ lọc XML, nơi bạn có thể tạo, sửa, xóa và kiểm tra bộ lọc nhập và xuất tập tin XML."
+
+msgctxt "xmlfiltersettings|extended_tip|delete"
+msgid "Deletes the selected file after you confirm the dialog that follows."
+msgstr "Xóa tập tin đã chọn sau khi bạn xác nhận ở hộp thoại tiếp theo."
+
+msgctxt "xmlfiltersettings|extended_tip|edit"
+msgid "Opens a dialog for editing the selected filter."
+msgstr "Mở hộp thoại sửa bộ lọc đã chọn."
+
+msgctxt "xmlfiltersettings|extended_tip|filterlist"
+msgid "Select one or more filters, then click one of the buttons."
+msgstr "Chọn một hoặc nhiều bộ lọc, rồi bấm một nút."
+
+msgctxt "xmlfiltersettings|extended_tip|help"
+msgid "Displays the help page for this dialog."
+msgstr "Hiện trang trợ giúp cho hộp thoại này."
+
+msgctxt "xmlfiltersettings|extended_tip|new"
+msgid "Opens a dialog for creating a new filter."
+msgstr "Mở hộp thoại tạo bộ lọc mới."
+
+msgctxt "xmlfiltersettings|extended_tip|open"
+msgid "Displays an Open dialog to open a filter from an XSLT filter package (*.jar)."
+msgstr "Hiện hộp thoại Mở để mở bộ lọc từ gói bộ lọc XSLT (*.jar)."
+
+msgctxt "xmlfiltersettings|extended_tip|save"
+msgid "Displays a Save as dialog to save the selected file as an XSLT filter package (*.jar)."
+msgstr "Hiện hộp thoại Lưu thành để lưu tập tin đã chọn thành gói bộ lọc XSLT (*.jar)."
+
+msgctxt "xmlfiltersettings|extended_tip|test"
+msgid "Opens a dialog for testing the selected filter."
+msgstr "Mở hộp thoại kiểm tra bộ lọc đã chọn."
+
+msgctxt "xmlfiltersettings|open"
+msgid "_Open Package..."
+msgstr "_Mở gói..."
+
+msgctxt "xmlfiltersettings|save"
+msgid "_Save as Package..."
+msgstr "_Lưu thành gói..."
+
+msgctxt "xmlfiltersettings|test"
+msgid "_Test XSLTs..."
+msgstr "_Kiểm tra XSLT..."
+
+msgctxt "xmlfiltertabpagegeneral|extended_tip|extension"
+msgid "Enter the file extension to use when you open a file without specifying a filter. The file extension is used to determine which filter to use."
+msgstr "Nhập phần mở rộng tập tin dùng khi mở tập tin mà không chỉ định bộ lọc. Phần mở rộng dùng để xác định bộ lọc."
+
+msgctxt "xmlfiltertabpagegeneral|label2"
+msgid "_Filter name:"
+msgstr "_Tên bộ lọc:"
+
 msgctxt "xmlfiltertabpagegeneral|label3"
 msgid "_Application:"
 msgstr "Ứng dụng (_A):"
+
+msgctxt "xmlfiltertabpagegeneral|label4"
+msgid "_Name of file type:"
+msgstr "_Tên loại tập tin:"
+
+msgctxt "xmlfiltertabpagegeneral|label5"
+msgid "File _extension:"
+msgstr "_Phần mở rộng tập tin:"
+
+msgctxt "xmlfiltertabpagetransformation|extended_tip|browseexport"
+msgid "Opens a file selection dialog."
+msgstr "Mở hộp thoại chọn tập tin."
+
+msgctxt "xmlfiltertabpagetransformation|extended_tip|browseimport"
+msgid "Opens a file selection dialog."
+msgstr "Mở hộp thoại chọn tập tin."
+
+msgctxt "xmlfiltertabpagetransformation|extended_tip|browsetemp"
+msgid "Opens a file selection dialog."
+msgstr "Mở hộp thoại chọn tập tin."
+
+msgctxt "xmlfiltertabpagetransformation|filtercb"
+msgid "The filter needs XSLT 2.0 processor"
+msgstr "Bộ lọc cần bộ xử lý XSLT 2.0"
+
+msgctxt "xmlfiltertabpagetransformation|label2"
+msgid "_DocType:"
+msgstr "_DocType:"
+
+msgctxt "xmlfiltertabpagetransformation|label4"
+msgid "_XSLT for export:"
+msgstr "_XSLT cho việc xuất:"
+
+msgctxt "xmlfiltertabpagetransformation|label5"
+msgid "XSLT _for import:"
+msgstr "_XSLT cho việc nhập:"
+
+msgctxt "xmlfiltertabpagetransformation|label6"
+msgid "Template for _import:"
+msgstr "_Mẫu cho việc nhập:"
+
+msgctxt "xsltfilterdialog|XSLTFilterDialog"
+msgid "XML Filter: %s"
+msgstr "Bộ lọc XML: %s"
+
+msgctxt "xsltfilterdialog|extended_tip|XSLTFilterDialog"
+msgid "Opens a dialog for creating a new filter."
+msgstr "Mở hộp thoại tạo bộ lọc mới."
+
+msgctxt "xsltfilterdialog|extended_tip|help"
+msgid "Displays the help page for this dialog."
+msgstr "Hiện trang trợ giúp cho hộp thoại này."
+
+msgctxt "xsltfilterdialog|transformation"
+msgid "Transformation"
+msgstr "Biến đổi"
 

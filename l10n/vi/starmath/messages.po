@@ -4,19 +4,955 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "RID_BACKEPSILON_HELP"
+msgid "Backwards epsilon"
+msgstr "Epsilon ngược"
+
+msgctxt "RID_CATEGORY_EXAMPLES"
+msgid "Examples"
+msgstr "Ví dụ"
+
+msgctxt "RID_COLORX_AQUA_HELP"
+msgid "Color Aqua"
+msgstr "Màu xanh nước biển"
+
+msgctxt "RID_COLORX_BLACK_HELP"
+msgid "Color Black"
+msgstr "Màu đen"
+
+msgctxt "RID_COLORX_BLUE_HELP"
+msgid "Color Blue"
+msgstr "Màu lam"
+
+msgctxt "RID_COLORX_CORAL_HELP"
+msgid "Color Coral"
+msgstr "Màu san hô"
+
+msgctxt "RID_COLORX_CRIMSON_HELP"
+msgid "Color Crimson"
+msgstr "Màu đỏ thẫm"
+
+msgctxt "RID_COLORX_FUCHSIA_HELP"
+msgid "Color Fuchsia"
+msgstr "Màu hồng tía"
+
+msgctxt "RID_COLORX_GRAY_HELP"
+msgid "Color Gray"
+msgstr "Màu xám"
+
+msgctxt "RID_COLORX_GREEN_HELP"
+msgid "Color Green"
+msgstr "Màu lục"
+
+msgctxt "RID_COLORX_HEX_HELP"
+msgid "Color hexadecimal"
+msgstr "Màu thập lục phân"
+
+msgctxt "RID_COLORX_HOTPINK_HELP"
+msgid "Color Hot pink"
+msgstr "Màu hồng đậm"
+
+msgctxt "RID_COLORX_INDIGO_HELP"
+msgid "Color Indigo"
+msgstr "Màu chàm"
+
+msgctxt "RID_COLORX_LAVENDER_HELP"
+msgid "Color Lavender"
+msgstr "Màu oải hương"
+
+msgctxt "RID_COLORX_LIME_HELP"
+msgid "Color Lime"
+msgstr "Màu vàng chanh"
+
+msgctxt "RID_COLORX_MAROON_HELP"
+msgid "Color Maroon"
+msgstr "Màu nâu sẫm"
+
+msgctxt "RID_COLORX_MIDNIGHT_HELP"
+msgid "Color Midnight blue"
+msgstr "Màu lam nửa đêm"
+
+msgctxt "RID_COLORX_NAVY_HELP"
+msgid "Color Navy"
+msgstr "Màu lam hải quân"
+
+msgctxt "RID_COLORX_OLIVE_HELP"
+msgid "Color Olive"
+msgstr "Màu ô liu"
+
+msgctxt "RID_COLORX_ORANGERED_HELP"
+msgid "Color Orangered"
+msgstr "Màu đỏ cam"
+
+msgctxt "RID_COLORX_ORANGE_HELP"
+msgid "Color Orange"
+msgstr "Màu cam"
+
+msgctxt "RID_COLORX_PURPLE_HELP"
+msgid "Color Purple"
+msgstr "Màu tía"
+
+msgctxt "RID_COLORX_RED_HELP"
+msgid "Color Red"
+msgstr "Màu đỏ"
+
+msgctxt "RID_COLORX_RGBA_HELP"
+msgid "Color RGBA"
+msgstr "Màu RGBA"
+
+msgctxt "RID_COLORX_RGB_HELP"
+msgid "Color RGB"
+msgstr "Màu RGB"
+
+msgctxt "RID_COLORX_SEAGREEN_HELP"
+msgid "Color Seagreen"
+msgstr "Màu lục biển"
+
+msgctxt "RID_COLORX_SILVER_HELP"
+msgid "Color Silver"
+msgstr "Màu bạc"
+
+msgctxt "RID_COLORX_SNOW_HELP"
+msgid "Color Snow"
+msgstr "Màu trắng tuyết"
+
+msgctxt "RID_COLORX_TEAL_HELP"
+msgid "Color Teal"
+msgstr "Màu xanh mòng két"
+
+msgctxt "RID_COLORX_VIOLET_HELP"
+msgid "Color Violet"
+msgstr "Màu tím"
+
+msgctxt "RID_COLORX_YELLOW_HELP"
+msgid "Color Yellow"
+msgstr "Màu vàng"
+
+msgctxt "RID_COPROD_FROMTOX_HELP"
+msgid "Coproduct Sup/Sub script"
+msgstr "Đối tích chỉ số trên/dưới"
+
+msgctxt "RID_COPROD_FROMX_HELP"
+msgid "Coproduct Subscript Bottom"
+msgstr "Đối tích chỉ số dưới đáy"
+
+msgctxt "RID_COPROD_TOX_HELP"
+msgid "Coproduct Superscript Top"
+msgstr "Đối tích chỉ số trên đỉnh"
+
+msgctxt "RID_DOTSDOWN_HELP"
+msgid "Dots To Bottom"
+msgstr "Chấm xuống dưới"
+
+msgctxt "RID_ERR_DOUBLEALIGN"
+msgid "Double aligning is not allowed"
+msgstr "Không cho phép căn hai lần"
+
+msgctxt "RID_ERR_DOUBLESUBSUPSCRIPT"
+msgid "Double sub/superscripts is not allowed"
+msgstr "Không cho phép chỉ số trên/dưới hai lần"
+
+msgctxt "RID_ERR_FONTEXPECTED"
+msgid "'fixed', 'sans', or 'serif' expected"
+msgstr "Cần 'fixed', 'sans' hoặc 'serif'"
+
+msgctxt "RID_ERR_NONE"
+msgid "no error"
+msgstr "không có lỗi"
+
+msgctxt "RID_ERR_NUMBEREXPECTED"
+msgid "Expected number"
+msgstr "Cần một số"
+
+msgctxt "RID_ERR_PARENTMISMATCH"
+msgid "Left and right symbols mismatched"
+msgstr "Ký hiệu trái và phải không khớp"
+
+msgctxt "RID_ERR_SIZEEXPECTED"
+msgid "'size' followed by an unexpected token"
+msgstr "'size' theo sau là ký hiệu không mong đợi"
+
+msgctxt "RID_ERR_UNEXPECTEDTOKEN"
+msgid "Unexpected token"
+msgstr "Ký hiệu không mong đợi"
+
+msgctxt "RID_EVALUATEX_HELP"
+msgid "Evaluate"
+msgstr "Tính giá trị"
+
+msgctxt "RID_EVALUATE_FROMTOX_HELP"
+msgid "Evaluate Sup/Sub script"
+msgstr "Tính giá trị chỉ số trên/dưới"
+
+msgctxt "RID_EVALUATE_FROMX_HELP"
+msgid "Evaluate Subscript Bottom"
+msgstr "Tính giá trị chỉ số dưới đáy"
+
+msgctxt "RID_EVALUATE_TOX_HELP"
+msgid "Evaluate Superscript Top"
+msgstr "Tính giá trị chỉ số trên đỉnh"
+
+msgctxt "RID_EXAMPLE_2NEWTON"
+msgid "Newton's second law"
+msgstr "Định luật II Newton"
+
+msgctxt "RID_EXAMPLE_A_TAYLOR_SERIES_HELP"
+msgid "Taylor series"
+msgstr "Chuỗi Taylor"
+
+msgctxt "RID_EXAMPLE_CHAOS_HELP"
+msgid "Chaos equation"
+msgstr "Phương trình hỗn loạn"
+
+msgctxt "RID_EXAMPLE_CIRCUMFERENCE_HELP"
+msgid "Circumference"
+msgstr "Chu vi"
+
+msgctxt "RID_EXAMPLE_EULER_IDENTITY_HELP"
+msgid "Euler's identity"
+msgstr "Đồng nhất thức Euler"
+
+msgctxt "RID_EXAMPLE_EULER_LAGRANGE_HELP"
+msgid "Euler-Lagrange equation"
+msgstr "Phương trình Euler-Lagrange"
+
+msgctxt "RID_EXAMPLE_FTC_HELP"
+msgid "Fundamental theorem of calculus"
+msgstr "Định lý cơ bản của giải tích"
+
+msgctxt "RID_EXAMPLE_GAUSS_DISTRIBUTION_HELP"
+msgid "Gauss distribution"
+msgstr "Phân phối Gauss"
+
+msgctxt "RID_EXAMPLE_GENERAL_RELATIVITY_HELP"
+msgid "General relativity"
+msgstr "Thuyết tương đối rộng"
+
+msgctxt "RID_EXAMPLE_MASS_ENERGY_EQUIV_HELP"
+msgid "Mass–energy equivalence"
+msgstr "Tương đương khối lượng – năng lượng"
+
+msgctxt "RID_EXAMPLE_PYTHAGOREAN_THEO_HELP"
+msgid "Pythagorean theorem"
+msgstr "Định lý Pythagore"
+
+msgctxt "RID_EXAMPLE_SPECIAL_RELATIVITY_HELP"
+msgid "Special relativity"
+msgstr "Thuyết tương đối hẹp"
+
+msgctxt "RID_FORALL_HELP"
+msgid "For all"
+msgstr "Với mọi"
+
+msgctxt "RID_FOURIER_HELP"
+msgid "Fourier transform"
+msgstr "Biến đổi Fourier"
+
+msgctxt "RID_HADDX_HELP"
+msgid "Limits (Persian)"
+msgstr "Giới hạn (Ba Tư)"
+
+msgctxt "RID_HADD_FROMTOX_HELP"
+msgid "Limits Sup/Sub script (Persian)"
+msgstr "Giới hạn chỉ số trên/dưới (Ba Tư)"
+
+msgctxt "RID_HADD_FROMX_HELP"
+msgid "Limits Subscript Bottom (Persian)"
+msgstr "Giới hạn chỉ số dưới đáy (Ba Tư)"
+
+msgctxt "RID_HADD_TOX_HELP"
+msgid "Limits Superscript Top (Persian)"
+msgstr "Giới hạn chỉ số trên đỉnh (Ba Tư)"
+
+msgctxt "RID_HARPOONX_HELP"
+msgid "Harpoon"
+msgstr "Mũi lao"
+
+msgctxt "RID_IIINT_FROMTOX_HELP"
+msgid "Triple Integral Sup/Sub script"
+msgstr "Tích phân bội ba chỉ số trên/dưới"
+
+msgctxt "RID_IIINT_FROMX_HELP"
+msgid "Triple Integral Subscript Bottom"
+msgstr "Tích phân bội ba chỉ số dưới đáy"
+
+msgctxt "RID_IIINT_TOX_HELP"
+msgid "Triple Integral Superscript Top"
+msgstr "Tích phân bội ba chỉ số trên đỉnh"
+
+msgctxt "RID_IINT_FROMTOX_HELP"
+msgid "Double Integral Sup/Sub script"
+msgstr "Tích phân kép chỉ số trên/dưới"
+
+msgctxt "RID_IINT_FROMX_HELP"
+msgid "Double Integral Subscript Bottom"
+msgstr "Tích phân kép chỉ số dưới đáy"
+
+msgctxt "RID_IINT_TOX_HELP"
+msgid "Double Integral Superscript Top"
+msgstr "Tích phân kép chỉ số trên đỉnh"
+
 msgctxt "RID_INFINITY_HELP"
 msgid "Infinity"
 msgstr "Vô cực"
+
+msgctxt "RID_INT_FROMTOX_HELP"
+msgid "Integral Sup/Sub script"
+msgstr "Tích phân chỉ số trên/dưới"
+
+msgctxt "RID_INT_FROMX_HELP"
+msgid "Integral Subscript Bottom"
+msgstr "Tích phân chỉ số dưới đáy"
+
+msgctxt "RID_INT_TOX_HELP"
+msgid "Integral Superscript Top"
+msgstr "Tích phân chỉ số trên đỉnh"
+
+msgctxt "RID_LAPLACE_HELP"
+msgid "Laplace transform"
+msgstr "Biến đổi Laplace"
+
+msgctxt "RID_LHARPOONX_HELP"
+msgid "Left Harpoon"
+msgstr "Mũi lao trái"
+
+msgctxt "RID_LIMINFX_HELP"
+msgid "Limit Inferior"
+msgstr "Giới hạn dưới"
+
+msgctxt "RID_LIMINF_FROMTOX_HELP"
+msgid "Limit Inferior Sup/Sub script"
+msgstr "Giới hạn dưới chỉ số trên/dưới"
+
+msgctxt "RID_LIMINF_FROMX_HELP"
+msgid "Limit Inferior Subscript Bottom"
+msgstr "Giới hạn dưới chỉ số dưới đáy"
+
+msgctxt "RID_LIMINF_TOX_HELP"
+msgid "Limit Inferior Superscript Top"
+msgstr "Giới hạn dưới chỉ số trên đỉnh"
+
+msgctxt "RID_LIMSUPX_HELP"
+msgid "Limit Superior"
+msgstr "Giới hạn trên"
+
+msgctxt "RID_LIMSUP_FROMTOX_HELP"
+msgid "Limit Superior Sup/Sub script"
+msgstr "Giới hạn trên chỉ số trên/dưới"
+
+msgctxt "RID_LIMSUP_FROMX_HELP"
+msgid "Limit Superior Subscript Bottom"
+msgstr "Giới hạn trên chỉ số dưới đáy"
+
+msgctxt "RID_LIMSUP_TOX_HELP"
+msgid "Limit Superior Superscript Top"
+msgstr "Giới hạn trên chỉ số trên đỉnh"
+
+msgctxt "RID_LIM_FROMTOX_HELP"
+msgid "Limes Sup/Sub script"
+msgstr "Giới hạn chỉ số trên/dưới"
+
+msgctxt "RID_LIM_FROMX_HELP"
+msgid "Limes Subscript Bottom"
+msgstr "Giới hạn chỉ số dưới đáy"
+
+msgctxt "RID_LIM_TOX_HELP"
+msgid "Limes Superscript Top"
+msgstr "Giới hạn chỉ số trên đỉnh"
+
+msgctxt "RID_LINT_FROMTOX_HELP"
+msgid "Curve Integral Sup/Sub script"
+msgstr "Tích phân đường chỉ số trên/dưới"
+
+msgctxt "RID_LINT_FROMX_HELP"
+msgid "Curve Integral Subscript Bottom"
+msgstr "Tích phân đường chỉ số dưới đáy"
+
+msgctxt "RID_LINT_TOX_HELP"
+msgid "Curve Integral Superscript Top"
+msgstr "Tích phân đường chỉ số trên đỉnh"
+
+msgctxt "RID_LLINT_FROMTOX_HELP"
+msgid "Double Curve Integral Sup/Sub script"
+msgstr "Tích phân đường kép chỉ số trên/dưới"
+
+msgctxt "RID_LLINT_FROMX_HELP"
+msgid "Double Curve Integral Subscript Bottom"
+msgstr "Tích phân đường kép chỉ số dưới đáy"
+
+msgctxt "RID_LLINT_TOX_HELP"
+msgid "Double Curve Integral Superscript Top"
+msgstr "Tích phân đường kép chỉ số trên đỉnh"
+
+msgctxt "RID_LLLINT_FROMTOX_HELP"
+msgid "Triple Curve Integral Sup/Sub script"
+msgstr "Tích phân đường bội ba chỉ số trên/dưới"
+
+msgctxt "RID_LLLINT_FROMX_HELP"
+msgid "Triple Curve Integral Subscript Bottom"
+msgstr "Tích phân đường bội ba chỉ số dưới đáy"
+
+msgctxt "RID_LLLINT_TOX_HELP"
+msgid "Triple Curve Integral Superscript Top"
+msgstr "Tích phân đường bội ba chỉ số trên đỉnh"
+
+msgctxt "RID_LRCEILX_HELP"
+msgid "Upper Ceil"
+msgstr "Làm tròn lên"
+
+msgctxt "RID_LRFLOORX_HELP"
+msgid "Floor"
+msgstr "Làm tròn xuống"
+
+msgctxt "RID_LVECX_HELP"
+msgid "Left Vector Arrow"
+msgstr "Mũi tên véc-tơ trái"
+
+msgctxt "RID_MAJ_FROMTOX_HELP"
+msgid "Summation Sup/Sub script (Arabic)"
+msgstr "Tổng chỉ số trên/dưới (Ả Rập)"
+
+msgctxt "RID_NOSPACE_HELP"
+msgid "No space"
+msgstr "Không khoảng cách"
+
+msgctxt "RID_NOTEXISTS_HELP"
+msgid "There does not exist"
+msgstr "Không tồn tại"
+
+msgctxt "RID_OPER_FROMTOX_HELP"
+msgid "General operator Sup/Sub script"
+msgstr "Toán tử chung chỉ số trên/dưới"
 
 msgctxt "RID_PRINTUIOPT_SCALING"
 msgid "~Scaling"
 msgstr "~Co giãn"
 
+msgctxt "RID_PROD_FROMTOX_HELP"
+msgid "Product Sup/Sub script"
+msgstr "Tích chỉ số trên/dưới"
+
+msgctxt "RID_SLRCEILX_HELP"
+msgid "Ceiling (Scalable)"
+msgstr "Làm tròn lên (co giãn)"
+
+msgctxt "RID_SLRFLOORX_HELP"
+msgid "Floor (Scalable)"
+msgstr "Làm tròn xuống (co giãn)"
+
+msgctxt "RID_SUM_FROMTOX_HELP"
+msgid "Sum Sup/Sub script"
+msgstr "Tổng chỉ số trên/dưới"
+
+msgctxt "RID_TANHX_HELP"
+msgid "Hyperbolic Cosecant"
+msgstr "Cosec hyperbol"
+
+msgctxt "RID_TANHX_HELP"
+msgid "Hyperbolic Secant"
+msgstr "Sec hyperbol"
+
+msgctxt "RID_TANX_HELP"
+msgid "Cosecant"
+msgstr "Cosec"
+
+msgctxt "RID_TANX_HELP"
+msgid "Secant"
+msgstr "Sec"
+
+msgctxt "RID_WIDEHARPOONX_HELP"
+msgid "Large Harpoon"
+msgstr "Mũi lao lớn"
+
+msgctxt "RID_WIDELHARPOONX_HELP"
+msgid "Large Left Harpoon"
+msgstr "Mũi lao trái lớn"
+
+msgctxt "RID_WIDELVECX_HELP"
+msgid "Large Left Vector Arrow"
+msgstr "Mũi tên véc-tơ trái lớn"
+
+msgctxt "RID_XNOTPRECEDESY_HELP"
+msgid "Does not precede"
+msgstr "Không đứng trước"
+
+msgctxt "RID_XNOTSUCCEEDSY_HELP"
+msgid "Does not succeed"
+msgstr "Không đứng sau"
+
+msgctxt "RID_XWIDEBSLASHY_HELP"
+msgid "Division (counter wideslash)"
+msgstr "Phép chia (gạch chéo ngược rộng)"
+
+msgctxt "RID_XWIDESLASHY_HELP"
+msgid "Division (wideslash)"
+msgstr "Phép chia (gạch chéo rộng)"
+
+msgctxt "STR_ALIGN_CENTER"
+msgid "center"
+msgstr "giữa"
+
+msgctxt "STR_AQUA"
+msgid "aqua"
+msgstr "xanh nước biển"
+
+msgctxt "STR_CORAL"
+msgid "coral"
+msgstr "san hô"
+
+msgctxt "STR_CRIMSON"
+msgid "crimson"
+msgstr "đỏ thẫm"
+
+msgctxt "STR_FONT"
+msgid "font"
+msgstr "phông"
+
+msgctxt "STR_FUCHSIA"
+msgid "fuchsia"
+msgstr "hồng tía"
+
+msgctxt "STR_GRAY"
+msgid "gray"
+msgstr "xám"
+
+msgctxt "STR_HEX"
+msgid "hex"
+msgstr "thập lục phân"
+
+msgctxt "STR_HIDE"
+msgid "hide"
+msgstr "ẩn"
+
+msgctxt "STR_HOTPINK"
+msgid "hotpink"
+msgstr "hồng đậm"
+
+msgctxt "STR_INDIGO"
+msgid "indigo"
+msgstr "chàm"
+
+msgctxt "STR_LAVENDER"
+msgid "lavender"
+msgstr "oải hương"
+
+msgctxt "STR_LIME"
+msgid "lime"
+msgstr "vàng chanh"
+
+msgctxt "STR_MAROON"
+msgid "maroon"
+msgstr "nâu sẫm"
+
+msgctxt "STR_MIDNIGHT"
+msgid "midnight"
+msgstr "lam nửa đêm"
+
+msgctxt "STR_NAVY"
+msgid "navy"
+msgstr "lam hải quân"
+
+msgctxt "STR_OLIVE"
+msgid "olive"
+msgstr "ô liu"
+
+msgctxt "STR_ORANGE"
+msgid "orange"
+msgstr "cam"
+
+msgctxt "STR_ORANGERED"
+msgid "orangered"
+msgstr "đỏ cam"
+
+msgctxt "STR_RED"
+msgid "red"
+msgstr "đỏ"
+
+msgctxt "STR_RGB"
+msgid "rgb"
+msgstr "rgb"
+
+msgctxt "STR_RGBA"
+msgid "rgba"
+msgstr "rgba"
+
+msgctxt "STR_SEAGREEN"
+msgid "seagreen"
+msgstr "lục biển"
+
+msgctxt "STR_SILVER"
+msgid "silver"
+msgstr "bạc"
+
+msgctxt "STR_SIZE"
+msgid "size"
+msgstr "cỡ"
+
+msgctxt "STR_SNOW"
+msgid "snow"
+msgstr "trắng tuyết"
+
+msgctxt "STR_TEAL"
+msgid "teal"
+msgstr "xanh mòng két"
+
+msgctxt "STR_USER_DEFINED_FORMULA"
+msgid "Save formula as:"
+msgstr "Lưu công thức thành:"
+
+msgctxt "STR_USER_DEFINED_FORMULA_EXISTS"
+msgid "The Formula %1 exists.\nDo you want to overwrite?"
+msgstr "Công thức %1 đã tồn tại.\nBạn có muốn ghi đè không?"
+
+msgctxt "catalogdialog|extended_tip|CatalogDialog"
+msgid "Opens the Symbols dialog, in which you can select a symbol to insert in the formula."
+msgstr "Mở hộp thoại Ký hiệu để chọn ký hiệu chèn vào công thức."
+
+msgctxt "catalogdialog|extended_tip|preview"
+msgid "Displays a preview of the current selection."
+msgstr "Hiện bản xem trước của vùng chọn hiện tại."
+
+msgctxt "catalogdialog|label1"
+msgid "_Symbol set:"
+msgstr "_Bộ ký hiệu:"
+
+msgctxt "extended_tip|SmathSettings"
+msgid "Defines formula settings that will be valid for all documents."
+msgstr "Đặt thiết lập công thức áp dụng cho mọi tài liệu."
+
+msgctxt "extended_tip|saveonlyusedsymbols"
+msgid "Saves only those symbols with each formula that are used in that formula."
+msgstr "Chỉ lưu kèm mỗi công thức những ký hiệu được dùng trong công thức đó."
+
+msgctxt "extended_tip|smzoom"
+msgid "Reduces or enlarges the size of the formula code by a specified enlargement factor."
+msgstr "Thu nhỏ hoặc phóng to mã công thức theo hệ số chỉ định."
+
+msgctxt "extended_tip|text"
+msgid "Specifies whether to include the contents of the Commands window at the bottom of the printout."
+msgstr "Có in nội dung cửa sổ Lệnh ở cuối bản in hay không."
+
+msgctxt "extended_tip|zoom"
+msgid "Reduces or enlarges the size of the printed formula by a specified enlargement factor."
+msgstr "Thu nhỏ hoặc phóng to công thức khi in theo hệ số phóng chỉ định."
+
+msgctxt "fontdialog|extended_tip|FontDialog"
+msgid "Use this dialog to select the font for the respective category in the Fonts dialog."
+msgstr "Dùng hộp thoại này để chọn phông cho nhóm tương ứng trong hộp thoại Phông."
+
+msgctxt "fontsizedialog|extended_tip|spinB_baseSize"
+msgid "All elements of a formula are proportionally scaled to the base size. To change the base size, select or type in the desired point (pt) size. You can also use other units of measure or other metrics, which are then automatically converted to points."
+msgstr "Mọi thành phần của công thức được co giãn theo tỷ lệ với cỡ gốc. Để đổi cỡ gốc, chọn hoặc nhập cỡ điểm (pt) mong muốn. Bạn cũng có thể dùng đơn vị đo khác, sẽ được tự chuyển sang điểm."
+
+msgctxt "fontsizedialog|label1"
+msgid "Relative Sizes"
+msgstr "Cỡ tương đối"
+
+msgctxt "fontsizedialog|label2"
+msgid "_Operators:"
+msgstr "_Toán tử:"
+
+msgctxt "fontsizedialog|label3"
+msgid "_Limits:"
+msgstr "_Giới hạn:"
+
+msgctxt "fontsizedialog|label4"
+msgid "Base _size:"
+msgstr "_Cỡ gốc:"
+
+msgctxt "fonttypedialog|extended_tip|fixedCB"
+msgid "You can specify the font to be used for fixed-width font."
+msgstr "Bạn có thể chỉ định phông dùng làm phông độ rộng cố định."
+
+msgctxt "fonttypedialog|extended_tip|functionCB"
+msgid "Select the font for names and properties of functions."
+msgstr "Chọn phông cho tên và thuộc tính của hàm."
+
+msgctxt "fonttypedialog|extended_tip|mathCB"
+msgid "You can select the font for the math symbols in your formula."
+msgstr "Bạn có thể chọn phông cho ký hiệu toán học trong công thức."
+
+msgctxt "fonttypedialog|extended_tip|numberCB"
+msgid "You can select the font for the numbers in your formula."
+msgstr "Bạn có thể chọn phông cho các số trong công thức."
+
+msgctxt "fonttypedialog|extended_tip|sansCB"
+msgid "You can specify the font to be used for sans serif font."
+msgstr "Bạn có thể chỉ định phông dùng làm phông không chân."
+
+msgctxt "fonttypedialog|extended_tip|serifCB"
+msgid "You can specify the font to be used as serif font."
+msgstr "Bạn có thể chỉ định phông dùng làm phông có chân."
+
+msgctxt "fonttypedialog|extended_tip|textCB"
+msgid "Define the font for the text in your formula here."
+msgstr "Đặt phông cho văn bản trong công thức ở đây."
+
+msgctxt "fonttypedialog|extended_tip|variableCB"
+msgid "You can select the font for the variables in your formula."
+msgstr "Bạn có thể chọn phông cho các biến trong công thức."
+
+msgctxt "fonttypedialog|formulaL"
+msgid "Formula Fonts"
+msgstr "Phông công thức"
+
+msgctxt "fonttypedialog|label1"
+msgid "_Math:"
+msgstr "_Toán:"
+
+msgctxt "fonttypedialog|label1"
+msgid "_Variables:"
+msgstr "_Biến:"
+
+msgctxt "fonttypedialog|label3"
+msgid "_Numbers:"
+msgstr "_Số:"
+
+msgctxt "fonttypedialog|label5"
+msgid "_Serif:"
+msgstr "_Có chân:"
+
+msgctxt "fonttypedialog|label6"
+msgid "S_ans-serif:"
+msgstr "Không chân:"
+
+msgctxt "fonttypedialog|label7"
+msgid "F_ixed-width:"
+msgstr "Độ rộng cố định:"
+
 msgctxt "fonttypedialog|menuitem1"
 msgid "_Variables"
 msgstr "_Biến"
 
+msgctxt "fonttypedialog|menuitem5"
+msgid "_Serif"
+msgstr "_Có chân"
+
+msgctxt "fonttypedialog|menuitem6"
+msgid "S_ans-serif"
+msgstr "Không chân"
+
+msgctxt "fonttypedialog|menuitem7"
+msgid "Fixe_d-width"
+msgstr "Độ rộng cố định (_D)"
+
+msgctxt "mathelementspanel|ElementCategories|tooltip_text"
+msgid "Element categories"
+msgstr "Nhóm phần tử"
+
+msgctxt "mathelementspanel|popupmenu|delete"
+msgid "Delete Formula"
+msgstr "Xóa công thức"
+
+msgctxt "matrixeditor|DiagonalMatrix"
+msgid "Diagonal matrix"
+msgstr "Ma trận đường chéo"
+
+msgctxt "matrixeditor|FullMatrix"
+msgid "Full matrix"
+msgstr "Ma trận đầy đủ"
+
+msgctxt "matrixeditor|MatrixEditorDialog"
+msgid "Matrix Editor"
+msgstr "Trình sửa ma trận"
+
 msgctxt "matrixeditor|Rows"
 msgid "Rows:"
 msgstr "Hàng:"
+
+msgctxt "matrixeditor|SymmetrixMatrix"
+msgid "Symmetric matrix"
+msgstr "Ma trận đối xứng"
+
+msgctxt "matrixeditor|UnitMatrix"
+msgid "Unit matrix"
+msgstr "Ma trận đơn vị"
+
+msgctxt "matrixeditor|extended_tip|MatrixEditorDialog"
+msgid "You can edit a vector or a matrix."
+msgstr "Bạn có thể sửa véc-tơ hoặc ma trận."
+
+msgctxt "printeroptions|extended_tip|formulatext"
+msgid "Specifies whether to include the contents of the Commands window at the bottom of the printout."
+msgstr "Có in nội dung cửa sổ Lệnh ở cuối bản in hay không."
+
+msgctxt "printeroptions|extended_tip|scaling"
+msgid "Reduces or enlarges the size of the printed formula by a specified factor."
+msgstr "Thu nhỏ hoặc phóng to công thức khi in theo hệ số chỉ định."
+
+msgctxt "printeroptions|extended_tip|scalingspim"
+msgid "Enter the scale factor for scaling the formula."
+msgstr "Nhập hệ số co giãn công thức."
+
+msgctxt "printeroptions|scaling"
+msgid "Scaling:"
+msgstr "Co giãn:"
+
+msgctxt "savedefaultsdialog|SaveDefaultsDialog"
+msgid "Save defaults?"
+msgstr "Lưu làm mặc định?"
+
+msgctxt "savedefaultsdialog|SaveDefaultsDialog"
+msgid "Should the changes be saved as defaults?"
+msgstr "Có lưu thay đổi làm mặc định không?"
+
+msgctxt "smathsettings|autoclosebrackets"
+msgid "Auto close brackets, parentheses and braces"
+msgstr "Tự đóng ngoặc vuông, ngoặc đơn và ngoặc nhọn"
+
+msgctxt "smathsettings|enableinlineedit"
+msgid "Enable visual editing"
+msgstr "Bật sửa trực quan"
+
+msgctxt "smathsettings|label1"
+msgid "Miscellaneous Options"
+msgstr "Tùy chọn khác"
+
+msgctxt "smathsettings|label4"
+msgid "Print Options"
+msgstr "Tùy chọn in"
+
+msgctxt "smathsettings|label5"
+msgid "Print Format"
+msgstr "Định dạng in"
+
+msgctxt "smathsettings|norightspaces"
+msgid "Ig_nore ~~ and ' at the end of the line"
+msgstr "_Bỏ qua ~~ và ' ở cuối dòng"
+
+msgctxt "smathsettings|saveonlyusedsymbols"
+msgid "Embed only used symbols (smaller file size)"
+msgstr "Chỉ nhúng ký hiệu được dùng (tập tin nhỏ hơn)"
+
+msgctxt "smathsettings|sizezoomed"
+msgid "_Scaling:"
+msgstr "_Co giãn:"
+
+msgctxt "smathsettings|smzoom"
+msgid "Scaling code input window:"
+msgstr "Tỷ lệ cửa sổ nhập mã:"
+
+msgctxt "smathsettings|title"
+msgid "_Title row"
+msgstr "_Hàng tiêu đề"
+
+msgctxt "spacingdialog|1label2"
+msgid "_Line spacing:"
+msgstr "_Giãn dòng:"
+
+msgctxt "spacingdialog|1label3"
+msgid "_Root spacing:"
+msgstr "_Khoảng cách căn:"
+
+msgctxt "spacingdialog|2label1"
+msgid "_Superscript:"
+msgstr "_Chỉ số trên:"
+
+msgctxt "spacingdialog|2label2"
+msgid "S_ubscript:"
+msgstr "Chỉ số dưới:"
+
+msgctxt "spacingdialog|3label1"
+msgid "_Numerator:"
+msgstr "_Tử số:"
+
+msgctxt "spacingdialog|3label2"
+msgid "_Denominator:"
+msgstr "_Mẫu số:"
+
+msgctxt "spacingdialog|4label1"
+msgid "_Excess length:"
+msgstr "Độ dài vượt (_E):"
+
+msgctxt "spacingdialog|4label2"
+msgid "_Weight:"
+msgstr "Độ đậm (_W):"
+
+msgctxt "spacingdialog|4title"
+msgid "Fraction Bar"
+msgstr "Gạch phân số"
+
+msgctxt "spacingdialog|5label1"
+msgid "_Upper limit:"
+msgstr "_Cận trên:"
+
+msgctxt "spacingdialog|5label2"
+msgid "_Lower limit:"
+msgstr "_Cận dưới:"
+
+msgctxt "spacingdialog|5title"
+msgid "Limits"
+msgstr "Giới hạn"
+
+msgctxt "spacingdialog|6label1"
+msgid "_Excess size (left/right):"
+msgstr "_Cỡ vượt (trái/phải):"
+
+msgctxt "spacingdialog|6label4"
+msgid "_Excess size:"
+msgstr "_Cỡ vượt:"
+
+msgctxt "spacingdialog|7label1"
+msgid "_Line spacing:"
+msgstr "_Giãn dòng:"
+
+msgctxt "spacingdialog|7label2"
+msgid "_Column spacing:"
+msgstr "_Giãn cách cột:"
+
+msgctxt "spacingdialog|7title"
+msgid "Matrix"
+msgstr "Ma trận"
+
+msgctxt "spacingdialog|8label1"
+msgid "_Primary height:"
+msgstr "_Chiều cao chính:"
+
+msgctxt "spacingdialog|8label2"
+msgid "_Minimum spacing:"
+msgstr "_Khoảng cách tối thiểu:"
+
+msgctxt "spacingdialog|9label1"
+msgid "_Excess size:"
+msgstr "_Cỡ vượt:"
+
+msgctxt "spacingdialog|checkbutton"
+msgid "Scale all brackets"
+msgstr "Co giãn mọi ngoặc"
+
+msgctxt "spacingdialog|menuitem4"
+msgid "Fraction Bars"
+msgstr "Gạch phân số"
+
+msgctxt "spacingdialog|menuitem5"
+msgid "Limits"
+msgstr "Giới hạn"
+
+msgctxt "spacingdialog|menuitem7"
+msgid "Matrices"
+msgstr "Ma trận"
+
+msgctxt "symdefinedialog|EditSymbols"
+msgid "Edit Symbols"
+msgstr "Sửa ký hiệu"
+
+msgctxt "symdefinedialog|fontsSubsetFT"
+msgid "S_ubset:"
+msgstr "Tập con:"
+
+msgctxt "symdefinedialog|oldSymbolSetText"
+msgid "O_ld symbol set:"
+msgstr "Bộ ký hiệu cũ:"
+
+msgctxt "symdefinedialog|oldSymbolText"
+msgid "_Old symbol:"
+msgstr "_Ký hiệu cũ:"
+
+msgctxt "symdefinedialog|symbolSetText"
+msgid "Symbol s_et:"
+msgstr "_Bộ ký hiệu:"
+
+msgctxt "symdefinedialog|symbolText"
+msgid "_Symbol:"
+msgstr "_Ký hiệu:"
 

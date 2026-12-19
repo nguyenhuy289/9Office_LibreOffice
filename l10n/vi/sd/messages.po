@@ -332,9 +332,37 @@ msgctxt "dlgsnap|SnapObjectDialog"
 msgid "New Snap Guide"
 msgstr "Đường dẫn bắt dính mới"
 
+msgctxt "extended_tip | iconsize"
+msgid "Specifies the display size of navigation bar icons."
+msgstr "Đặt cỡ hiển thị của biểu tượng trên thanh điều hướng."
+
+msgctxt "extended_tip|zoomwithwheel"
+msgid "When enabled in Draw, the mouse wheel zooms instead of scrolling, and Ctrl plus the mouse wheel scrolls instead of zooming."
+msgstr "Khi bật trong Draw, con lăn chuột sẽ thu phóng thay vì cuộn, còn Ctrl + con lăn chuột sẽ cuộn thay vì thu phóng."
+
+msgctxt "layoutpanel|extended_tip|layoutpanel_icons"
+msgid "List of available layout templates."
+msgstr "Danh sách mẫu bố cục có sẵn."
+
+msgctxt "masterpageallpanel|extended_tip|masterpageall_icons"
+msgid "Select master slide from available."
+msgstr "Chọn trang chiếu cái từ danh sách có sẵn."
+
+msgctxt "masterpagecurrentpanel|extended_tip|masterpagecurrent_icons"
+msgid "Currently selected master slide."
+msgstr "Trang chiếu cái đang chọn."
+
+msgctxt "masterpagerecentpanel|extended_tip|masterpagerecent_icons"
+msgid "Select recently used master slide."
+msgstr "Chọn trang chiếu cái dùng gần đây."
+
 msgctxt "navigatorpanel|documents|tooltip_text"
 msgid "Open Documents"
 msgstr "Tài liệu đang mở"
+
+msgctxt "navigatorpanel|extended_tip|documents"
+msgid "Lists currently open presentations or drawings."
+msgstr "Liệt kê các trình chiếu hoặc bản vẽ đang mở."
 
 msgctxt "presentationdialog|alwaysontop"
 msgid "Keep Presentation always _on top"
@@ -371,6 +399,10 @@ msgstr "Bật kết nối WiFi không an toàn"
 msgctxt "presentationdialog|enableremoteinsecure|tooltip_text"
 msgid "In addition to Bluetooth connections, enable insecure and unencrypted connections via IP on all network interfaces. Not recommended in public settings."
 msgstr "Ngoài kết nối Bluetooth, bật cả kết nối không an toàn và không mã hóa qua IP trên mọi giao diện mạng. Không nên dùng ở nơi công cộng."
+
+msgctxt "presentationdialog|extended_tip|enableinteractivemode"
+msgid "The Impress main document window remains active during the presentation. Users can continue editing slide content, which will be reflected in the running slideshow."
+msgstr "Cửa sổ tài liệu chính của Impress vẫn hoạt động trong lúc trình chiếu. Người dùng có thể tiếp tục sửa nội dung trang chiếu và thay đổi sẽ hiện ngay trong trình chiếu đang chạy."
 
 msgctxt "presentationdialog|label3"
 msgid "Remote control"

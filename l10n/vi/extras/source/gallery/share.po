@@ -8,3 +8,11 @@ msgctxt "gallery_names.ulf\ndiagrams_name\nLngText.text"
 msgid "Diagrams"
 msgstr "Sơ đồ"
 
+msgctxt "gallery_names.ulf\nflowchart_name\nLngText.text"
+msgid "Flow chart"
+msgstr "Lưu đồ"
+
+msgctxt "gallery_names.ulf\nnetwork_name\nLngText.text"
+msgid "Network"
+msgstr "Mạng"
+

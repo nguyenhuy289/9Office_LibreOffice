@@ -1,0 +1,62 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "apng_Export.xcu\napng_Export\nUIName\nvalue.text"
+msgid "APNG - Animated Portable Network Graphics"
+msgstr "APNG - ảnh PNG động"
+
+msgctxt "emz_Export.xcu\nemz_Export\nUIName\nvalue.text"
+msgid "EMZ - Compressed Enhanced Metafile"
+msgstr "EMZ - Enhanced Metafile nén"
+
+msgctxt "emz_Import.xcu\nemz_Import\nUIName\nvalue.text"
+msgid "EMZ - Compressed Enhanced Metafile"
+msgstr "EMZ - Enhanced Metafile nén"
+
+msgctxt "mov_Import.xcu\nmov_Import\nUIName\nvalue.text"
+msgid "MOV - QuickTime File Format"
+msgstr "MOV - định dạng tập tin QuickTime"
+
+msgctxt "pdf_Export.xcu\npdf_Export\nUIName\nvalue.text"
+msgid "PDF - Portable Document Format"
+msgstr "PDF - Portable Document Format"
+
+msgctxt "pdf_Import.xcu\npdf_Import\nUIName\nvalue.text"
+msgid "PDF - Portable Document Format"
+msgstr "PDF - Portable Document Format"
+
+msgctxt "png_Export.xcu\npng_Export\nUIName\nvalue.text"
+msgid "PNG - Portable Network Graphics"
+msgstr "PNG - Portable Network Graphics"
+
+msgctxt "png_Import.xcu\npng_Import\nUIName\nvalue.text"
+msgid "PNG - Portable Network Graphics"
+msgstr "PNG - Portable Network Graphics"
+
+msgctxt "svgz_Export.xcu\nsvgz_Export\nUIName\nvalue.text"
+msgid "SVGZ - Compressed Scalable Vector Graphics"
+msgstr "SVGZ - Scalable Vector Graphics nén"
+
+msgctxt "svgz_Import.xcu\nsvgz_Import\nUIName\nvalue.text"
+msgid "SVGZ - Compressed Scalable Vector Graphics"
+msgstr "SVGZ - Scalable Vector Graphics nén"
+
+msgctxt "webp_Export.xcu\nwebp_Export\nUIName\nvalue.text"
+msgid "WEBP - WebP Image"
+msgstr "WEBP - ảnh WebP"
+
+msgctxt "webp_Import.xcu\nwebp_Import\nUIName\nvalue.text"
+msgid "WEBP - WebP Image"
+msgstr "WEBP - ảnh WebP"
+
+msgctxt "wmz_Export.xcu\nwmz_Export\nUIName\nvalue.text"
+msgid "WMZ - Compressed Windows Metafile"
+msgstr "WMZ - Windows Metafile nén"
+
+msgctxt "wmz_Import.xcu\nwmz_Import\nUIName\nvalue.text"
+msgid "WMZ - Compressed Windows Metafile"
+msgstr "WMZ - Windows Metafile nén"
+

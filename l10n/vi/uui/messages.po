@@ -56,6 +56,14 @@ msgctxt "password|PasswordDialog"
 msgid "Password Protection"
 msgstr "Bảo vệ bằng mật khẩu"
 
+msgctxt "password|extended_tip|togglebt1"
+msgid "Show or Hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt2"
+msgid "Show or Hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
 msgctxt "password|label"
 msgid "Reenter password"
 msgstr "Nhập lại mật khẩu"

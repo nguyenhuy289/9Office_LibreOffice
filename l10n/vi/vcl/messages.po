@@ -276,6 +276,78 @@ msgctxt "printdialog|collationpreview"
 msgid "Collation preview"
 msgstr "Xem trước sắp bộ"
 
+msgctxt "printdialog|extended_tip|backward"
+msgid "Shows preview of the previous page."
+msgstr "Xem trước trang trước."
+
+msgctxt "printdialog|extended_tip|brochure"
+msgid "Select to print the document in brochure format."
+msgstr "Chọn để in tài liệu dạng sách gấp."
+
+msgctxt "printdialog|extended_tip|btnFirst"
+msgid "Shows preview of the first page."
+msgstr "Xem trước trang đầu."
+
+msgctxt "printdialog|extended_tip|btnLast"
+msgid "Shows preview of the last page."
+msgstr "Xem trước trang cuối."
+
+msgctxt "printdialog|extended_tip|copycount"
+msgid "Enter the number of copies that you want to print."
+msgstr "Nhập số bản muốn in."
+
+msgctxt "printdialog|extended_tip|evenoddbox"
+msgid "Select the subset of pages to print."
+msgstr "Chọn nhóm trang cần in."
+
+msgctxt "printdialog|extended_tip|forward"
+msgid "Shows preview of the next page."
+msgstr "Xem trước trang kế tiếp."
+
+msgctxt "printdialog|extended_tip|orderpreview"
+msgid "Change the arrangement of pages to be printed on every sheet of paper. The preview shows how every final sheet of paper will look."
+msgstr "Đổi cách sắp xếp các trang in trên mỗi tờ giấy. Bản xem trước cho thấy mỗi tờ giấy sẽ trông như thế nào."
+
+msgctxt "printdialog|extended_tip|pageedit"
+msgid "Enter the number of page to be shown in the preview."
+msgstr "Nhập số trang hiện trong bản xem trước."
+
+msgctxt "printdialog|extended_tip|pagerange"
+msgid "To print a range of pages, use a format like 3-6. To print single pages, use a format like 7;9;11. You can print a combination of page ranges and single pages, by using a format like 3-6;8;10;12."
+msgstr "Để in một dãy trang, dùng dạng 3-6. Để in từng trang, dùng dạng 7;9;11. Có thể kết hợp dãy trang và từng trang, dạng 3-6;8;10;12."
+
+msgctxt "printdialog|extended_tip|papersizebox"
+msgid "Set the paper size you would like to use. The preview will show how the document would look on a paper of the given size."
+msgstr "Đặt khổ giấy muốn dùng. Bản xem trước cho thấy tài liệu trông thế nào trên khổ giấy đó."
+
+msgctxt "printdialog|extended_tip|previewbox"
+msgid "Turn on or off display of the print preview."
+msgstr "Bật hoặc tắt hiện bản xem trước khi in."
+
+msgctxt "printdialog|extended_tip|printersbox"
+msgid "The list box shows the installed printers. Click the printer to use for the current print job. Click the Properties button to change some of the printer properties."
+msgstr "Danh sách hiện các máy in đã cài. Bấm vào máy in muốn dùng cho lệnh in hiện tại. Bấm nút Thuộc tính để đổi một số thuộc tính máy in."
+
+msgctxt "printdialog|extended_tip|rbRangePages"
+msgid "Prints only the pages or slides that you specify in the Pages box."
+msgstr "Chỉ in các trang hoặc trang chiếu chỉ định ở ô Trang."
+
+msgctxt "printdialog|extended_tip|rbRangeSelection"
+msgid "Prints only the selected area(s) or object(s) in the current document."
+msgstr "Chỉ in các vùng hoặc đối tượng đã chọn trong tài liệu hiện tại."
+
+msgctxt "printdialog|extended_tip|setup"
+msgid "Opens the Printer Properties dialog. The printer properties vary according to the printer that you select."
+msgstr "Mở hộp thoại Thuộc tính máy in. Thuộc tính máy in khác nhau tùy máy in đã chọn."
+
+msgctxt "printdialog|extended_tip|sidesbox"
+msgid "If the printer is capable of duplex printing it's possible to choose between using only one side of the paper or both."
+msgstr "Nếu máy in hỗ trợ in hai mặt, có thể chọn in một mặt hay hai mặt giấy."
+
+msgctxt "printdialog|extended_tip|status"
+msgid "Shows the availability of the selected printer."
+msgstr "Hiện tình trạng sẵn sàng của máy in đã chọn."
+
 msgctxt "printdialog|firstpage"
 msgid "First page"
 msgstr "Trang đầu"

@@ -4,7 +4,275 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: vi\n"
 
+msgctxt "resources_en_US.properties\nConvertError1\nproperty.text"
+msgid "Do you really want to terminate conversion at this point?"
+msgstr "Bạn có thật sự muốn dừng chuyển đổi tại đây không?"
+
+msgctxt "resources_en_US.properties\nFileExists\nproperty.text"
+msgid "The '<1>' file already exists.<CR>Do you want to overwrite it?"
+msgstr "Tập tin '<1>' đã tồn tại.<CR>Bạn có muốn ghi đè không?"
+
+msgctxt "resources_en_US.properties\nMSDocumentCheckbox_3_\nproperty.text"
+msgid "PowerPoint/Publisher documents"
+msgstr "Tài liệu PowerPoint/Publisher"
+
+msgctxt "resources_en_US.properties\nNoDirCreation\nproperty.text"
+msgid "The '%1' directory cannot be created:"
+msgstr "Không tạo được thư mục '%1':"
+
+msgctxt "resources_en_US.properties\nProgressPage5\nproperty.text"
+msgid "\"%1 found"
+msgstr "\"%1 tìm thấy"
+
+msgctxt "resources_en_US.properties\nRID_COMMON_21\nproperty.text"
+msgid "The wizard could not be run, because important files were not found.\\nUnder 'Tools - Options - %PRODUCTNAME - Paths' click the 'Default' button to reset the paths to the original default settings.\\nThen run the wizard again."
+msgstr "Không chạy được trình hướng dẫn vì thiếu các tập tin quan trọng.\\nVào 'Công cụ - Tùy chọn - %PRODUCTNAME - Đường dẫn', bấm nút 'Mặc định' để đặt lại đường dẫn về mặc định ban đầu.\\nSau đó chạy lại trình hướng dẫn."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_10\nproperty.text"
+msgid "This title already exists in the database. Please enter another name."
+msgstr "Tiêu đề này đã có trong cơ sở dữ liệu. Hãy nhập tên khác."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_11\nproperty.text"
+msgid "The title must not contain any spaces or special characters."
+msgstr "Tiêu đề không được chứa dấu cách hay ký tự đặc biệt."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_12\nproperty.text"
+msgid "The database service (com.sun.data.DatabaseEngine) could not be instantiated."
+msgstr "Không khởi tạo được dịch vụ cơ sở dữ liệu (com.sun.data.DatabaseEngine)."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_13\nproperty.text"
+msgid "The selected table or query could not be opened."
+msgstr "Không mở được bảng hoặc truy vấn đã chọn."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_8\nproperty.text"
+msgid "No database has been installed. At least one database is required before the wizard for forms can be started."
+msgstr "Chưa cài cơ sở dữ liệu nào. Cần ít nhất một cơ sở dữ liệu trước khi chạy trình hướng dẫn biểu mẫu."
+
+msgctxt "resources_en_US.properties\nRID_DB_COMMON_9\nproperty.text"
+msgid "The database does not contain any tables."
+msgstr "Cơ sở dữ liệu không có bảng nào."
+
+msgctxt "resources_en_US.properties\nRID_FORM_19\nproperty.text"
+msgid "The join '<FIELDNAME1>' and '<FIELDNAME2>' has been selected twice.\\nBut joins may only be used once."
+msgstr "Kết nối '<FIELDNAME1>' và '<FIELDNAME2>' đã được chọn hai lần.\\nMỗi kết nối chỉ được dùng một lần."
+
+msgctxt "resources_en_US.properties\nRID_FORM_2\nproperty.text"
+msgid "Binary fields are always listed and selectable from the left list.\\nIf possible, they are interpreted as images."
+msgstr "Trường nhị phân luôn được liệt kê và chọn được từ danh sách bên trái.\\nNếu có thể, chúng được hiểu là ảnh."
+
+msgctxt "resources_en_US.properties\nRID_FORM_3\nproperty.text"
+msgid "A subform is a form that is inserted in another form.\\nUse subforms to show data from tables or queries with a one-to-many relationship."
+msgstr "Biểu mẫu con là biểu mẫu được chèn trong biểu mẫu khác.\\nDùng biểu mẫu con để hiện dữ liệu từ bảng hoặc truy vấn có quan hệ một-nhiều."
+
+msgctxt "resources_en_US.properties\nRID_FORM_45\nproperty.text"
+msgid "Existing data will not be displayed"
+msgstr "Dữ liệu hiện có sẽ không được hiển thị"
+
+msgctxt "resources_en_US.properties\nRID_FORM_98\nproperty.text"
+msgid "A form with the name '%FORMNAME' already exists.\\nChoose another name."
+msgstr "Đã có biểu mẫu tên '%FORMNAME'.\\nHãy chọn tên khác."
+
 msgctxt "resources_en_US.properties\nRID_QUERY_21\nproperty.text"
 msgid "Table:"
 msgstr "Bảng:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_22\nproperty.text"
+msgid "Query:"
+msgstr "Truy vấn:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_30\nproperty.text"
+msgid "is equal or less than"
+msgstr "nhỏ hơn hoặc bằng"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_44\nproperty.text"
+msgid "get the count of"
+msgstr "lấy số lượng của"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_50\nproperty.text"
+msgid "Fie~lds in the Query:"
+msgstr "~Các trường trong truy vấn:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_51\nproperty.text"
+msgid "Sorting order:"
+msgstr "Thứ tự sắp xếp:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_53\nproperty.text"
+msgid "Search conditions:"
+msgstr "Điều kiện tìm kiếm:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_55\nproperty.text"
+msgid "Aggregate functions:"
+msgstr "Hàm tổng hợp:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_57\nproperty.text"
+msgid "Grouped by:"
+msgstr "Nhóm theo:"
+
+msgctxt "resources_en_US.properties\nRID_QUERY_59\nproperty.text"
+msgid "Grouping conditions:"
+msgstr "Điều kiện nhóm:"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_101\nproperty.text"
+msgid "Outline - Borders"
+msgstr "Dàn ý - viền"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_102\nproperty.text"
+msgid "Outline - Compact"
+msgstr "Dàn ý - gọn"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_103\nproperty.text"
+msgid "Outline - Elegant"
+msgstr "Dàn ý - thanh lịch"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_104\nproperty.text"
+msgid "Outline - Highlighted"
+msgstr "Dàn ý - tô sáng"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_105\nproperty.text"
+msgid "Outline - Modern"
+msgstr "Dàn ý - hiện đại"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_106\nproperty.text"
+msgid "Outline - Red & Blue"
+msgstr "Dàn ý - đỏ & lam"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_107\nproperty.text"
+msgid "Outline, indented - Borders"
+msgstr "Dàn ý thụt lề - viền"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_108\nproperty.text"
+msgid "Outline, indented - Compact"
+msgstr "Dàn ý thụt lề - gọn"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_109\nproperty.text"
+msgid "Outline, indented - Elegant"
+msgstr "Dàn ý thụt lề - thanh lịch"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_110\nproperty.text"
+msgid "Outline, indented - Highlighted"
+msgstr "Dàn ý thụt lề - tô sáng"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_111\nproperty.text"
+msgid "Outline, indented - Modern"
+msgstr "Dàn ý thụt lề - hiện đại"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_112\nproperty.text"
+msgid "Outline, indented - Red & Blue"
+msgstr "Dàn ý thụt lề - đỏ & lam"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_114\nproperty.text"
+msgid "Cinema"
+msgstr "Rạp chiếu phim"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_115\nproperty.text"
+msgid "Controlling"
+msgstr "Kiểm soát"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_120\nproperty.text"
+msgid "Formal with Company Logo"
+msgstr "Trang trọng có logo công ty"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_121\nproperty.text"
+msgid "Generic"
+msgstr "Chung"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_122\nproperty.text"
+msgid "Worldmap"
+msgstr "Bản đồ thế giới"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_74\nproperty.text"
+msgid "The sort criterion '<FIELDNAME>' was chosen twice. Each criterion can only be chosen once."
+msgstr "Tiêu chí sắp xếp '<FIELDNAME>' được chọn hai lần. Mỗi tiêu chí chỉ được chọn một lần."
+
+msgctxt "resources_en_US.properties\nRID_REPORT_94\nproperty.text"
+msgid "Align Left - Border"
+msgstr "Căn trái - viền"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_95\nproperty.text"
+msgid "Align Left - Compact"
+msgstr "Căn trái - gọn"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_96\nproperty.text"
+msgid "Align Left - Elegant"
+msgstr "Căn trái - thanh lịch"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_97\nproperty.text"
+msgid "Align Left - Highlighted"
+msgstr "Căn trái - tô sáng"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_98\nproperty.text"
+msgid "Align Left - Modern"
+msgstr "Căn trái - hiện đại"
+
+msgctxt "resources_en_US.properties\nRID_REPORT_99\nproperty.text"
+msgid "Align Left - Red & Blue"
+msgstr "Căn trái - đỏ & lam"
+
+msgctxt "resources_en_US.properties\nRID_TABLE_30\nproperty.text"
+msgid "Define p~rimary key as a combination of several fields"
+msgstr "Định nghĩa khóa chính là tổ hợp nhiều trường (~R)"
+
+msgctxt "resources_en_US.properties\nRID_TABLE_48\nproperty.text"
+msgid "The name '%TABLENAME' already exists.\\nPlease enter another name."
+msgstr "Tên '%TABLENAME' đã tồn tại.\\nHãy nhập tên khác."
+
+msgctxt "resources_en_US.properties\nRTErrorDesc\nproperty.text"
+msgid "An error has occurred in the wizard."
+msgstr "Có lỗi trong trình hướng dẫn."
+
+msgctxt "resources_en_US.properties\nSTYLENAME_1\nproperty.text"
+msgid "Autumn Leaves"
+msgstr "Lá thu"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_10\nproperty.text"
+msgid "Millennium"
+msgstr "Thiên niên kỷ"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_11\nproperty.text"
+msgid "Nature"
+msgstr "Thiên nhiên"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_12\nproperty.text"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_14\nproperty.text"
+msgid "PC Nostalgia"
+msgstr "Hoài niệm PC"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_16\nproperty.text"
+msgid "Pool Party"
+msgstr "Tiệc hồ bơi"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_17\nproperty.text"
+msgid "Pumpkin"
+msgstr "Bí ngô"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_2\nproperty.text"
+msgid "Be"
+msgstr "Be"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_4\nproperty.text"
+msgid "Blackberry Bush"
+msgstr "Bụi mâm xôi"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_5\nproperty.text"
+msgid "Blue Jeans"
+msgstr "Quần bò"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_6\nproperty.text"
+msgid "Fifties Diner"
+msgstr "Quán ăn thập niên 50"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_7\nproperty.text"
+msgid "Glacier"
+msgstr "Sông băng"
+
+msgctxt "resources_en_US.properties\nSTYLENAME_8\nproperty.text"
+msgid "Green Grapes"
+msgstr "Nho xanh"
+
+msgctxt "resources_en_US.properties\nSumMSDrawDocuments\nproperty.text"
+msgid "All PowerPoint/Publisher documents contained in the following directory will be imported:"
+msgstr "Mọi tài liệu PowerPoint/Publisher trong thư mục sau sẽ được nhập:"
 

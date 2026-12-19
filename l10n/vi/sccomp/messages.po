@@ -1,0 +1,22 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_COINMP_SOLVER_COMPONENT"
+msgid "%PRODUCTNAME CoinMP Linear Solver"
+msgstr "Bộ giải tuyến tính CoinMP %PRODUCTNAME"
+
+msgctxt "RID_PROPERTY_ALGORITHM"
+msgid "Swarm algorithm (0 - Differential Evolution, 1 - Particle Swarm Optimization)"
+msgstr "Thuật toán bầy đàn (0 - tiến hóa vi phân, 1 - tối ưu bầy hạt)"
+
+msgctxt "RID_PROPERTY_SENSITIVITY"
+msgid "Generate sensitivity report"
+msgstr "Tạo báo cáo độ nhạy"
+
+msgctxt "RID_SWARM_SOLVER_COMPONENT"
+msgid "%PRODUCTNAME Swarm Non-Linear Solver (experimental)"
+msgstr "Bộ giải phi tuyến bầy đàn %PRODUCTNAME (thử nghiệm)"
+

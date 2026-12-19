@@ -1,0 +1,14 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "RID_STR_ACTIVESELECTIONTEXTCOLOR"
+msgid "Active selection text color"
+msgstr "Màu chữ vùng chọn đang hoạt động"
+
+msgctxt "selecttypepage|macosx"
+msgid "macOS address book"
+msgstr "Sổ địa chỉ macOS"
+

@@ -536,6 +536,110 @@ msgctxt "RID_CUISTR_SCALING"
 msgid "Scaling"
 msgstr "Co giãn"
 
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "%MOD1+%SHIFT+F9 recalculates all formulas in all spreadsheets."
+msgstr "%MOD1+%SHIFT+F9 tính lại mọi công thức trong mọi bảng tính."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "%SHIFT+%MOD1+Del deletes from cursor to the end of the current sentence."
+msgstr "%SHIFT+%MOD1+Del xóa từ con trỏ tới cuối câu hiện tại."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Can’t find a command in the menus? Try %SHIFT+ESC."
+msgstr "Không tìm thấy lệnh trong menu? Thử %SHIFT+ESC."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Create a backup of your document in Writer by selecting File ▸ Save a Copy while continuing to work on the original."
+msgstr "Tạo bản sao dự phòng của tài liệu trong Writer bằng Tập tin ▸ Lưu một bản sao, trong khi vẫn làm việc trên bản gốc."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Customize footnote appearance with Tools ▸ Footnote/Endnote Settings…"
+msgstr "Tùy chỉnh diện mạo cước chú bằng Công cụ ▸ Thiết lập cước chú/chú thích cuối…"
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Edit ▸ Find and Replace lets you insert special characters directly: right click in input fields or press %SHIFT+%MOD1+S."
+msgstr "Sửa ▸ Tìm và thay thế cho phép chèn ký tự đặc biệt trực tiếp: bấm chuột phải vào ô nhập hoặc nhấn %SHIFT+%MOD1+S."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Enable massive parallel calculations of formula cells via Tools ▸ Options ▸ %PRODUCTNAME Calc ▸ Calculate ▸ CPU Threading Settings."
+msgstr "Bật tính toán song song quy mô lớn cho ô công thức qua Công cụ ▸ Tùy chọn ▸ %PRODUCTNAME Calc ▸ Tính toán ▸ Thiết lập luồng CPU."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Having trouble pasting text from PDF files or webpages into documents? Try to paste as unformatted text (%MOD1+%MOD2+%SHIFT+V)."
+msgstr "Gặp khó khi dán văn bản từ tập tin PDF hoặc trang web vào tài liệu? Thử dán dạng văn bản không định dạng (%MOD1+%MOD2+%SHIFT+V)."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Need to insert the date in a spreadsheet cell? Type %MOD1+; or %SHIFT+%MOD1+; to insert the time."
+msgstr "Cần chèn ngày vào ô bảng tính? Gõ %MOD1+; hoặc %SHIFT+%MOD1+; để chèn giờ."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Press %SHIFT+F1 to see any available extended tooltips in dialog boxes, when \"Extended tips\" is not enabled in Tools ▸ Options ▸ %PRODUCTNAME ▸ General."
+msgstr "Nhấn %SHIFT+F1 để xem chú giải mở rộng có sẵn trong hộp thoại khi chưa bật \"Gợi ý mở rộng\" ở Công cụ ▸ Tùy chọn ▸ %PRODUCTNAME ▸ Chung."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Select a different icon set from Tools ▸ Options ▸ %PRODUCTNAME ▸ Appearance ▸ Icons."
+msgstr "Chọn bộ biểu tượng khác ở Công cụ ▸ Tùy chọn ▸ %PRODUCTNAME ▸ Diện mạo ▸ Biểu tượng."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "The best way to fix bad-looking MS Word table cells is via Table ▸ Size ▸ Optimal Row Height / Column Width."
+msgstr "Cách tốt nhất để sửa ô bảng Word bị xấu là dùng Bảng ▸ Kích thước ▸ Chiều cao hàng / Độ rộng cột tối ưu."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "To display the scrollbar to the left, enable Tools ▸ Options ▸ Languages and Locales ▸ General ▸ Complex text and right click a sheet in Sheet tabs above Status bar ▸ Right-To-Left."
+msgstr "Để hiện thanh cuộn bên trái, bật Công cụ ▸ Tùy chọn ▸ Ngôn ngữ và vùng miền ▸ Chung ▸ Văn bản phức tạp rồi bấm chuột phải vào thẻ trang tính phía trên thanh trạng thái ▸ Phải sang trái."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "To repeat a table header when a table spans over a page, use Table ▸ Table Properties ▸ Text Flow ▸ Repeat header."
+msgstr "Để lặp lại tiêu đề bảng khi bảng kéo qua nhiều trang, dùng Bảng ▸ Thuộc tính bảng ▸ Dòng chảy văn bản ▸ Lặp lại tiêu đề."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "To start temporarily with a fresh user profile, or to restore a non-working %PRODUCTNAME, use Help ▸ Restart in Troubleshoot Mode."
+msgstr "Để tạm khởi động với hồ sơ người dùng mới, hoặc khôi phục %PRODUCTNAME bị lỗi, dùng Trợ giúp ▸ Khởi động lại ở chế độ khắc phục sự cố."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Trace cells used in a formula, precedents (%SHIFT+F9) or dependents (%SHIFT+F5) (or use Tools ▸ Detective). For each hit you go one more step in the chain."
+msgstr "Lần các ô dùng trong công thức, ô tiền lệ (%SHIFT+F9) hoặc ô phụ thuộc (%SHIFT+F5) (hoặc dùng Công cụ ▸ Dò tìm). Mỗi lần nhấn sẽ đi thêm một bước trong chuỗi."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Use %MOD1+%MOD2+%SHIFT+V to paste the contents of the clipboard as unformatted text."
+msgstr "Dùng %MOD1+%MOD2+%SHIFT+V để dán nội dung bảng tạm dạng văn bản không định dạng."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Use %SHIFT+Space to select the current row and %MOD3+Space to select the current column."
+msgstr "Dùng %SHIFT+Space để chọn hàng hiện tại và %MOD3+Space để chọn cột hiện tại."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Want to find words containing 10 or more characters? Edit ▸ Find and Replace ▸ Search ▸ \\w{10,} ▸ Other Options ▸ check Regular expressions."
+msgstr "Muốn tìm các từ có từ 10 ký tự trở lên? Sửa ▸ Tìm và thay thế ▸ Tìm ▸ \\w{10,} ▸ Tùy chọn khác ▸ đánh dấu Biểu thức chính quy."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Want to know if a cell is referred in formulas of other cells? Tools ▸ Detective ▸ Trace Dependents (%SHIFT+F5)."
+msgstr "Muốn biết một ô có được tham chiếu trong công thức của ô khác không? Công cụ ▸ Dò tìm ▸ Lần ô phụ thuộc (%SHIFT+F5)."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Want to sum a cell through several sheets? Refer to the range of sheets e.g. =SUM(Sheet1.A1:Sheet2.A3)."
+msgstr "Muốn cộng một ô qua nhiều trang tính? Tham chiếu tới dải trang tính, ví dụ =SUM(Sheet1.A1:Sheet2.A3)."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Writer lets you number your footnotes per page, chapter, document: Tools ▸ Footnote/Endnote Settings ▸ Footnotes tab ▸ Counting."
+msgstr "Writer cho phép đánh số cước chú theo trang, chương, tài liệu: Công cụ ▸ Thiết lập cước chú/chú thích cuối ▸ thẻ Cước chú ▸ Đếm."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "You can continue writing with the default formatting attributes after manually applying bold, italic or underline by pressing %MOD1+M."
+msgstr "Bạn có thể tiếp tục gõ với định dạng mặc định sau khi đã áp dụng đậm, nghiêng hoặc gạch chân thủ công bằng cách nhấn %MOD1+M."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "You can make text follow the shape of a curve. Draw the curve, double-click it, type the text, and choose Format ▸ Text along Path. Select one of the alignment options: Rotate, Upright, Slant Horizontal or Slant Vertical."
+msgstr "Bạn có thể làm chữ chạy theo hình đường cong. Vẽ đường cong, bấm đúp vào nó, gõ chữ, rồi chọn Định dạng ▸ Chữ theo đường dẫn. Chọn một kiểu căn: Xoay, Thẳng đứng, Nghiêng ngang hoặc Nghiêng dọc."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "You can show formulas instead of results with View ▸ Show Formulas (or Tools ▸ Options ▸ %PRODUCTNAME Calc ▸ View ▸ Display ▸ Formulas)."
+msgstr "Bạn có thể hiện công thức thay cho kết quả bằng Xem ▸ Hiện công thức (hoặc Công cụ ▸ Tùy chọn ▸ %PRODUCTNAME Calc ▸ Xem ▸ Hiển thị ▸ Công thức)."
+
+msgctxt "RID_CUI_TIPOFTHEDAY"
+msgid "Your date acceptance pattern is inappropriate? Use Tools ▸ Options ▸ Languages and Locales ▸ General ▸ Date acceptance patterns to tweak the pattern."
+msgstr "Mẫu nhận dạng ngày không phù hợp? Dùng Công cụ ▸ Tùy chọn ▸ Ngôn ngữ và vùng miền ▸ Chung ▸ Mẫu nhận dạng ngày để chỉnh."
+
 msgctxt "RID_CUI_UIMODES"
 msgid "Standard user interface but with single-line toolbar. Intended for use on small screens."
 msgstr "Giao diện chuẩn nhưng thanh công cụ một dòng. Dành cho màn hình nhỏ."
@@ -816,6 +920,22 @@ msgctxt "aboutconfigdialog|modifiedButton"
 msgid "Show only modified preferences"
 msgstr "Chỉ hiện các thiết lập đã sửa"
 
+msgctxt "accelconfigpage|extended_tip|document"
+msgid "Displays shortcut keys for the chosen document."
+msgstr "Hiện phím tắt cho tài liệu đã chọn."
+
+msgctxt "accelconfigpage|extended_tip|function"
+msgid "Select a function that you want to assign a shortcut key to, click a key combination in the Shortcut keys list, and then click Assign. If the selected function already has a shortcut key, it is displayed in the Keys list."
+msgstr "Chọn chức năng muốn gán phím tắt, bấm một tổ hợp phím trong danh sách Phím tắt, rồi bấm Gán. Nếu chức năng đã chọn đã có phím tắt, nó sẽ hiện trong danh sách Phím."
+
+msgctxt "accelconfigpage|extended_tip|savein"
+msgid "Select the document to make the shortcut be available only in that specific document."
+msgstr "Chọn tài liệu để phím tắt chỉ dùng được trong tài liệu đó."
+
+msgctxt "accelconfigpage|extended_tip|shortcuts"
+msgid "Lists the shortcut keys and the associated commands. To assign or modify the shortcut key for the command selected in the Function list, click a shortcut in this list, and then click Assign.\nTo quickly find a shortcut in this list, simply press the key combination."
+msgstr "Liệt kê phím tắt và lệnh tương ứng. Để gán hoặc sửa phím tắt cho lệnh đã chọn trong danh sách Chức năng, bấm vào một phím tắt trong danh sách này rồi bấm Gán.\nĐể tìm nhanh một phím tắt trong danh sách, chỉ cần nhấn tổ hợp phím đó."
+
 msgctxt "additionsEntry|ratingLabel"
 msgid "Rating:"
 msgstr "Đánh giá:"
@@ -852,6 +972,66 @@ msgctxt "appearance|enableapptheming"
 msgid "Use white document background"
 msgstr "Dùng nền tài liệu màu trắng"
 
+msgctxt "appearance|extended_tip|bitmapdrawtypedropdown"
+msgid "Select application background bitmap draw type from the dropdown."
+msgstr "Chọn cách vẽ ảnh nền ứng dụng trong danh sách thả xuống."
+
+msgctxt "appearance|extended_tip|bitmapdropdown"
+msgid "Select bitmap for application background from the dropdown."
+msgstr "Chọn ảnh làm nền ứng dụng trong danh sách thả xuống."
+
+msgctxt "appearance|extended_tip|colorsdropdownbtn"
+msgid "Select the color for the selected item."
+msgstr "Chọn màu cho mục đã chọn."
+
+msgctxt "appearance|extended_tip|enableapptheming"
+msgid "Check to enable application theming with extension themes."
+msgstr "Đánh dấu để bật chủ đề ứng dụng từ tiện ích mở rộng."
+
+msgctxt "appearance|extended_tip|iconsdropdown"
+msgid "Select an icon theme for the application."
+msgstr "Chọn chủ đề biểu tượng cho ứng dụng."
+
+msgctxt "appearance|extended_tip|iconslbl"
+msgid "Controls to change icon theme and sizes for various user interfaces."
+msgstr "Điều khiển để đổi chủ đề biểu tượng và cỡ biểu tượng cho các giao diện."
+
+msgctxt "appearance|extended_tip|moreicons"
+msgid "Click to select and download more icons from the extensions website."
+msgstr "Bấm để chọn và tải thêm biểu tượng từ trang tiện ích mở rộng."
+
+msgctxt "appearance|extended_tip|morethemesbtn"
+msgid "Click to select and download more themes from the extensions website."
+msgstr "Bấm để chọn và tải thêm chủ đề từ trang tiện ích mở rộng."
+
+msgctxt "appearance|extended_tip|notebookbariconsdropdown"
+msgid "Select the icon theme for the notebookbar."
+msgstr "Chọn chủ đề biểu tượng cho thanh tab."
+
+msgctxt "appearance|extended_tip|registrydropdown"
+msgid "Select the item to color customize."
+msgstr "Chọn mục cần tùy chỉnh màu."
+
+msgctxt "appearance|extended_tip|scheme"
+msgid "Select an available theme scheme in the list."
+msgstr "Chọn một bảng màu chủ đề có sẵn trong danh sách."
+
+msgctxt "appearance|extended_tip|showindocumentchkbtn"
+msgid "Immediately display the color choice in the document."
+msgstr "Hiện ngay lựa chọn màu trong tài liệu."
+
+msgctxt "appearance|extended_tip|sidebariconsdropdown"
+msgid "Select the icon theme for the sidebar."
+msgstr "Chọn chủ đề biểu tượng cho thanh bên."
+
+msgctxt "appearance|extended_tip|toolbariconsdropdown"
+msgid "Select the icon theme for the toolbar."
+msgstr "Chọn chủ đề biểu tượng cho thanh công cụ."
+
+msgctxt "appearance|extended_tip|useonlywhitedocbackground"
+msgid "Check to disable document color customizations and only use white document colors."
+msgstr "Đánh dấu để tắt tùy chỉnh màu tài liệu và chỉ dùng màu tài liệu trắng."
+
 msgctxt "appearance|iconsdropdown"
 msgid "Breeze"
 msgstr "Breeze"
@@ -884,6 +1064,10 @@ msgctxt "borderpage|label16"
 msgid "_Thickness:"
 msgstr "Độ dày (_T):"
 
+msgctxt "certdialog|extended_tip|add"
+msgid "Opens the Select Path dialog to add a new Network Security Services Certificate directory to the list."
+msgstr "Mở hộp thoại Chọn đường dẫn để thêm thư mục chứng nhận Network Security Services mới vào danh sách."
+
 msgctxt "croppage|uncrop"
 msgid "Reset Crop"
 msgstr "Đặt lại cắt xén"
@@ -896,6 +1080,26 @@ msgctxt "dbregisterpage|removeembedded"
 msgid "_Remove Embedded Database"
 msgstr "_Gỡ cơ sở dữ liệu nhúng"
 
+msgctxt "dimensionlinestabpage|extended_tip|CTL_PREVIEW"
+msgid "Preview results. Left-click to enlarge image; right-click to reduce image."
+msgstr "Xem trước kết quả. Bấm chuột trái để phóng to ảnh; bấm chuột phải để thu nhỏ."
+
+msgctxt "dimensionlinestabpage|extended_tip|MTR_FLD_HELPLINE_DIST"
+msgid "Specifies the length of the left and right guides starting at the baseline (line distance = 0). Positive values extend the guides above the baseline and negative values extend the guides below the baseline."
+msgstr "Đặt độ dài đường dẫn trái và phải tính từ đường cơ sở (khoảng cách đường = 0). Giá trị dương kéo dài đường dẫn lên trên đường cơ sở, giá trị âm kéo dài xuống dưới."
+
+msgctxt "dimensionlinestabpage|extended_tip|MTR_FLD_HELPLINE_OVERHANG"
+msgid "Specifies the length of the right and left guides starting at the dimension line. Positive values extend the guides above the dimension line and negative values extend the guides below the dimension line."
+msgstr "Đặt độ dài đường dẫn phải và trái tính từ đường kích thước. Giá trị dương kéo dài đường dẫn lên trên đường kích thước, giá trị âm kéo dài xuống dưới."
+
+msgctxt "dimensionlinestabpage|extended_tip|TSB_AUTO_DECIMAL_PLACES"
+msgid "Automatically adapts the number of displayed decimal places based on the precision of the measured value."
+msgstr "Tự điều chỉnh số chữ số thập phân hiển thị theo độ chính xác của giá trị đo."
+
+msgctxt "eventsconfigpage|extended_tip|macro"
+msgid "Opens the Macro Selector dialog to assign a macro to the selected event."
+msgstr "Mở hộp thoại Chọn vĩ lệnh để gán vĩ lệnh cho sự kiện đã chọn."
+
 msgctxt "extended tip | company"
 msgid "Type the name of your organization in this field."
 msgstr "Nhập tên tổ chức của bạn vào ô này."
@@ -903,6 +1107,78 @@ msgstr "Nhập tên tổ chức của bạn vào ô này."
 msgctxt "extended tip | position"
 msgid "Type your position in the organization in this field."
 msgstr "Nhập chức vụ của bạn trong tổ chức vào ô này."
+
+msgctxt "extended_tip|animatedgraphicenabled"
+msgid "Controls if previewing the animation of animated images (e.g. animated GIFs) is enabled. Select from “System”, “No” and “Yes”.\n“System” previews the animation of animated images according to system settings."
+msgstr "Điều khiển việc xem trước hoạt hình của ảnh động (ví dụ GIF động). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” xem trước hoạt hình của ảnh động theo thiết lập hệ thống."
+
+msgctxt "extended_tip|animatedgraphiclabel"
+msgid "Controls if previewing the animation of animated images (e.g. animated GIFs) is enabled. Select from “System”, “No” and “Yes”.\n“System” previews the animation of animated images according to system settings."
+msgstr "Điều khiển việc xem trước hoạt hình của ảnh động (ví dụ GIF động). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” xem trước hoạt hình của ảnh động theo thiết lập hệ thống."
+
+msgctxt "extended_tip|animatedothersenabled"
+msgid "Controls if certain other animations (e.g. 'marching ants' animation when copying a cell in calc) are enabled. Select from “System”, “No” and “Yes”.\n“System” allows showing these certain other animations according to system settings."
+msgstr "Điều khiển việc bật một số hoạt hình khác (ví dụ hoạt hình 'kiến bò' khi sao chép ô trong Calc). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” hiện các hoạt hình này theo thiết lập hệ thống."
+
+msgctxt "extended_tip|animatedotherslabel"
+msgid "Controls if certain other animations (e.g. 'marching ants' animation when copying a cell in calc) are enabled. Select from “System”, “No” and “Yes”.\n“System” allows showing these certain other animations according to system settings."
+msgstr "Điều khiển việc bật một số hoạt hình khác (ví dụ hoạt hình 'kiến bò' khi sao chép ô trong Calc). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” hiện các hoạt hình này theo thiết lập hệ thống."
+
+msgctxt "extended_tip|animatedtextenabled"
+msgid "Controls if previewing the animation of animated text (such as blinking and scrolling) is enabled. Select from “System”, “No” and “Yes”.\n“System” previews the animation of animated text according to system settings."
+msgstr "Điều khiển việc xem trước hoạt hình của chữ chuyển động (như nhấp nháy và chạy chữ). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” xem trước hoạt hình của chữ theo thiết lập hệ thống."
+
+msgctxt "extended_tip|animatedtextlabel"
+msgid "Controls if previewing the animation of animated text (such as blinking and scrolling) is enabled. Select from “System”, “No” and “Yes”.\n“System” previews the animation of animated text according to system settings."
+msgstr "Điều khiển việc xem trước hoạt hình của chữ chuyển động (như nhấp nháy và chạy chữ). Chọn “Hệ thống”, “Không” hoặc “Có”.\n“Hệ thống” xem trước hoạt hình của chữ theo thiết lập hệ thống."
+
+msgctxt "extended_tip|asianlanguage"
+msgid "Specifies the Asian language used for the spellcheck function."
+msgstr "Đặt ngôn ngữ Á Đông dùng cho chức năng kiểm tra chính tả."
+
+msgctxt "extended_tip|blockuntrusted"
+msgid "Blocks active state of OLE Objects, disables active DDE content links, and OLE Automation interface."
+msgstr "Chặn trạng thái kích hoạt của đối tượng OLE, tắt liên kết nội dung DDE chủ động và giao diện OLE Automation."
+
+msgctxt "extended_tip|decimalseparator"
+msgid "Specifies to use the numeric keypad decimal key that is set in your system when you press the respective key on the number pad."
+msgstr "Dùng phím thập phân của bàn phím số theo thiết lập hệ thống khi nhấn phím tương ứng trên bàn phím số."
+
+msgctxt "extended_tip|default"
+msgid "Click to enable all the Accessibility check options."
+msgstr "Bấm để bật mọi tùy chọn kiểm tra trợ năng."
+
+msgctxt "extended_tip|enableMar"
+msgid "Mark to enable automatic update."
+msgstr "Đánh dấu để bật tự cập nhật."
+
+msgctxt "extended_tip|numbersenglishus"
+msgid "If not checked, numbers will be interpreted according to the setting in Languages and Locales - General - Locale setting in the Options dialog box. If checked, numbers will be interpreted as 'English (USA)' locale."
+msgstr "Nếu không đánh dấu, số được hiểu theo thiết lập ở Ngôn ngữ và vùng miền - Chung - Thiết lập vùng miền trong hộp thoại Tùy chọn. Nếu đánh dấu, số được hiểu theo vùng miền 'Tiếng Anh (Mỹ)'."
+
+msgctxt "extended_tip|parameterfield"
+msgid "Enter the executable of the certificate manager path."
+msgstr "Nhập đường dẫn tới chương trình quản lý chứng nhận."
+
+msgctxt "extended_tip|removeembedded"
+msgid "Removes the database embedded in the current document from that document."
+msgstr "Gỡ cơ sở dữ liệu nhúng khỏi tài liệu hiện tại."
+
+msgctxt "extended_tip|removepersonal"
+msgid "Select to remove user data from file properties, comments and tracked changes when saving."
+msgstr "Chọn để xóa dữ liệu người dùng khỏi thuộc tính tập tin, ghi chú và thay đổi được theo dõi khi lưu."
+
+msgctxt "extended_tip|useinputlanguage"
+msgid "Indicates whether the system input language is applied to newly typed text; when disabled, the document or paragraph language is used instead."
+msgstr "Cho biết có áp dụng ngôn ngữ nhập của hệ thống cho văn bản mới gõ hay không; khi tắt, dùng ngôn ngữ của tài liệu hoặc đoạn văn."
+
+msgctxt "hyperlinkinternetpage|extended_tip|HyperlinkInternetPage"
+msgid "Use the Internet page of the Hyperlink dialog to edit hyperlinks with WWW addresses."
+msgstr "Dùng trang Internet của hộp thoại Siêu liên kết để sửa siêu liên kết có địa chỉ WWW."
+
+msgctxt "hyperlinkinternetpage|extended_tip|removequerystring"
+msgid "Remove query string (everything after ?) from the URL."
+msgstr "Bỏ chuỗi truy vấn (mọi thứ sau dấu ?) khỏi URL."
 
 msgctxt "hyperlinkinternetpage|label2"
 msgid "Hyperlink Settings"
@@ -915,6 +1191,10 @@ msgstr "_Bỏ chuỗi truy vấn"
 msgctxt "hyperlinkinternetpage|target_label"
 msgid "Link:"
 msgstr "Liên kết:"
+
+msgctxt "iconselectordialog|extended_tip|importButton"
+msgid "Adds new icons to the list of icons. You see the Open dialog that imports the selected icon or icons into the internal icon directory of the office suite."
+msgstr "Thêm biểu tượng mới vào danh sách. Hộp thoại Mở sẽ hiện ra để nhập các biểu tượng đã chọn vào thư mục biểu tượng nội bộ của bộ ứng dụng văn phòng."
 
 msgctxt "imagetabpage|scaletsb"
 msgid "As percentage of the parent"
@@ -944,6 +1224,10 @@ msgctxt "listdialog|ListDialog"
 msgid "Edit List"
 msgstr "Sửa danh sách"
 
+msgctxt "macroassignpage|extended_tip|assign"
+msgid "Opens the Macro Selector dialog to assign a macro to the selected event."
+msgstr "Mở hộp thoại Chọn vĩ lệnh để gán vĩ lệnh cho sự kiện đã chọn."
+
 msgctxt "macromanagerdialog|MacroManagerDialog"
 msgid "Macro Manager"
 msgstr "Quản lý vĩ lệnh"
@@ -968,17 +1252,45 @@ msgctxt "macromanagerdialog|scriptslistboxlabel"
 msgid "Existing macros in:"
 msgstr "Vĩ lệnh có trong:"
 
+msgctxt "newtabledialog|extended_tip|columns"
+msgid "Enter the number of columns for the new table."
+msgstr "Nhập số cột cho bảng mới."
+
+msgctxt "newtabledialog|extended_tip|rows"
+msgid "Enter the number of rows for the new table."
+msgstr "Nhập số hàng cho bảng mới."
+
 msgctxt "numberdialog|NumberDialog"
 msgid "Enter Number"
 msgstr "Nhập số"
+
+msgctxt "numberingformatpage|extended_tip|localelb"
+msgid "Specifies the locale setting for the selected field."
+msgstr "Đặt vùng miền cho trường đã chọn."
+
+msgctxt "numberingformatpage|extended_tip|thousands"
+msgid "Inserts a separator between thousands. The type of separator that is used depends on your Languages and Locales settings."
+msgstr "Chèn dấu phân cách hàng nghìn. Loại dấu phân cách tùy thiết lập Ngôn ngữ và vùng miền."
 
 msgctxt "numberingformatpage|localeft"
 msgid "_Locale"
 msgstr "_Vùng miền"
 
+msgctxt "numberingoptionspage|extended_tip|islegal"
+msgid "Use Arabic numerals for all sublevels (\"Legal\" numbering)."
+msgstr "Dùng số Ả Rập cho mọi cấp con (đánh số \"Pháp lý\")."
+
 msgctxt "numberingoptionspage|islegal"
 msgid "All sublevels Arabic"
 msgstr "Mọi cấp con dùng số Ả Rập"
+
+msgctxt "numberingpositionpage|extended_tip|num2alignlb"
+msgid "Set the alignment of the numbering symbols. Select \"Start\" to align the numbering symbol to start directly at the \"Aligned at\" position. Select \"End\" to align the symbol to end directly before the \"Aligned at\" position. Select \"Centered\" to center the symbol around the \"Aligned at\" position."
+msgstr "Đặt cách căn ký hiệu đánh số. Chọn \"Đầu\" để ký hiệu bắt đầu ngay tại vị trí \"Căn tại\". Chọn \"Cuối\" để ký hiệu kết thúc ngay trước vị trí \"Căn tại\". Chọn \"Giữa\" để ký hiệu nằm giữa quanh vị trí \"Căn tại\"."
+
+msgctxt "numberingpositionpage|extended_tip|numalignlb"
+msgid "Set the alignment of the numbering symbols. Select \"Start\" to align the numbering symbol to start directly at the \"Aligned at\" position. Select \"End\" to align the symbol to end directly before the \"Aligned at\" position. Select \"Centered\" to center the symbol around the \"Aligned at\" position."
+msgstr "Đặt cách căn ký hiệu đánh số. Chọn \"Đầu\" để ký hiệu bắt đầu ngay tại vị trí \"Căn tại\". Chọn \"Cuối\" để ký hiệu kết thúc ngay trước vị trí \"Căn tại\". Chọn \"Giữa\" để ký hiệu nằm giữa quanh vị trí \"Căn tại\"."
 
 msgctxt "numberingpositionpage|numfollowedby"
 msgid "Followed by:"
@@ -999,6 +1311,10 @@ msgstr "_Văn bản thay thế:"
 msgctxt "objecttitledescdialog|desc_label|tooltip_text"
 msgid "Give longer explanation of non-text content that is too complex to be described briefly in “Text”"
 msgstr "Giải thích dài hơn cho nội dung không phải văn bản quá phức tạp để mô tả ngắn trong “Văn bản”"
+
+msgctxt "objecttitledescdialog|extended_tip|decorative"
+msgid "The item is purely decorative, not part of the document content, and may be ignored by assistive technologies."
+msgstr "Mục này chỉ để trang trí, không thuộc nội dung tài liệu và công nghệ hỗ trợ có thể bỏ qua."
 
 msgctxt "odfversion"
 msgid "Some companies or organizations may require ODF documents in the ODF 1.0/1.1/1.2 or ODF 1.3 format. You can select these format to save in the listbox. These older formats cannot store all new features, so the new format ODF 1.4 (Extended) is recommended where possible."
@@ -1039,6 +1355,10 @@ msgstr "Dùng hộp thoại màu của %PRODUCTNAME"
 msgctxt "optgeneralpage|filedlg"
 msgid "_Use %PRODUCTNAME open/save dialogs"
 msgstr "_Dùng hộp thoại mở/lưu của %PRODUCTNAME"
+
+msgctxt "optionsdialog|extended_tip|searchEntry"
+msgid "Type here to search in the list of options."
+msgstr "Gõ vào đây để tìm trong danh sách tùy chọn."
 
 msgctxt "optlanguagespage|asian"
 msgid "Asian:"
@@ -1136,6 +1456,14 @@ msgctxt "optuserpage|usefordocprop"
 msgid "_Use data for document properties"
 msgstr "_Dùng dữ liệu cho thuộc tính tài liệu"
 
+msgctxt "optviewage|extended_tips|useskia"
+msgid "Use the high performance Skia graphics engine to render all visual elements of the application, including windows, menus, toolbars and icons."
+msgstr "Dùng bộ máy đồ họa hiệu năng cao Skia để vẽ mọi thành phần hiển thị của ứng dụng, gồm cửa sổ, menu, thanh công cụ và biểu tượng."
+
+msgctxt "optviewpage|extended_tips|forceskiagpu"
+msgid "Enables Skia's use of the computer graphics device. This still uses Skia software but with hardware acceleration enabled."
+msgstr "Cho phép Skia dùng thiết bị đồ họa của máy tính. Vẫn dùng phần mềm Skia nhưng có bật tăng tốc phần cứng."
+
 msgctxt "optviewpage|forceskiagpu"
 msgid "Force Skia hardware acceleration"
 msgstr "Bắt buộc tăng tốc phần cứng Skia"
@@ -1151,6 +1479,54 @@ msgstr "Đổi cỡ mọi trang"
 msgctxt "pageformatpage|drawingareaPageDirection-atkobject"
 msgid "Page Direction"
 msgstr "Hướng trang"
+
+msgctxt "paragalignpage| extended_tip|checkCB_AUTOTEXTDIRECTION"
+msgid "Automatically adjust the writing direction of the paragraph based on its content."
+msgstr "Tự điều chỉnh hướng viết của đoạn văn theo nội dung."
+
+msgctxt "paragalignpage| extended_tip|checkCB_EXPAND"
+msgid "If a justified paragraph ends with a single word, that word stretches to fill the line width."
+msgstr "Nếu đoạn căn đều kết thúc bằng một từ duy nhất, từ đó sẽ giãn ra cho đầy dòng."
+
+msgctxt "paragalignpage| extended_tip|checkCB_SNAP"
+msgid "Aligns the paragraph to a text grid."
+msgstr "Căn đoạn văn theo lưới chữ."
+
+msgctxt "paragalignpage| extended_tip|comboLB_LASTLINE"
+msgid "Specify the alignment for the last line in the paragraph."
+msgstr "Đặt cách căn dòng cuối của đoạn văn."
+
+msgctxt "paragalignpage| extended_tip|comboLB_TEXTDIRECTION"
+msgid "Specify the text direction for a paragraph that uses complex text layout (CTL)."
+msgstr "Đặt hướng văn bản cho đoạn dùng bố trí văn bản phức tạp (CTL)."
+
+msgctxt "paragalignpage| extended_tip|comboLB_VERTALIGN"
+msgid "Select alignment for oversized/undersized characters in the paragraph."
+msgstr "Chọn cách căn cho ký tự quá cỡ/thiếu cỡ trong đoạn văn."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_CENTERALIGN"
+msgid "Centers the contents of the paragraph on the page."
+msgstr "Căn giữa nội dung đoạn văn trên trang."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_ENDALIGN"
+msgid "Aligns the paragraph to the end of the line in the reading direction."
+msgstr "Căn đoạn văn về cuối dòng theo hướng đọc."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_JUSTIFYALIGN"
+msgid "Aligns the paragraph to the left and to the right page margins."
+msgstr "Căn đoạn văn đều hai lề trái và phải."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_LEFTALIGN"
+msgid "Aligns the paragraph to the left page margin."
+msgstr "Căn đoạn văn theo lề trái."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_RIGHTALIGN"
+msgid "Aligns the paragraph to the right page margin."
+msgstr "Căn đoạn văn theo lề phải."
+
+msgctxt "paragalignpage| extended_tip|radioBTN_STARTALIGN"
+msgid "Aligns the paragraph to the beginning of the line in the reading direction."
+msgstr "Căn đoạn văn về đầu dòng theo hướng đọc."
 
 msgctxt "paragalignpage|checkCB_AUTOTEXTDIRECTION"
 msgid "Automatically set direction"
@@ -1212,6 +1588,34 @@ msgctxt "paralignpage|checkParaComposer"
 msgid "Paragraph Composer"
 msgstr "Bộ soạn đoạn văn"
 
+msgctxt "paralignpage|extended_tip|GLYPH-SCALING-MIN"
+msgid "Adjusts the minimum glyph scaling. Enter a number between 50% (ultra-condensed) and 100% (regular)."
+msgstr "Chỉnh mức co giãn nét chữ tối thiểu. Nhập số từ 50% (rất hẹp) tới 100% (thường)."
+
+msgctxt "paralignpage|extended_tip|GLYPH-SCALING-MMAX"
+msgid "Adjusts the maximum glyph scaling. Enter a number between 100% (regular) and 200% (ultra-expanded)."
+msgstr "Chỉnh mức co giãn nét chữ tối đa. Nhập số từ 100% (thường) tới 200% (rất rộng)."
+
+msgctxt "paralignpage|extended_tip|JUSTIFICATION"
+msgid "Adjusts the desired word spacing. Enter a number between 0% (no word spacing) and 250% (two and a half times the width of the space character)."
+msgstr "Chỉnh giãn cách từ mong muốn. Nhập số từ 0% (không giãn cách) tới 250% (gấp hai lần rưỡi độ rộng dấu cách)."
+
+msgctxt "paralignpage|extended_tip|JUSTIFICATION-MAX"
+msgid "Adjusts the maximum word spacing. Enter a number between 0% (no word spacing) and 250% (two and a half times the width of the space character)."
+msgstr "Chỉnh giãn cách từ tối đa. Nhập số từ 0% (không giãn cách) tới 250% (gấp hai lần rưỡi độ rộng dấu cách)."
+
+msgctxt "paralignpage|extended_tip|JUSTIFICATION-MIN"
+msgid "Adjusts the minimum word spacing. Enter a number between 0% (no word spacing) and 250% (two and a half times the width of the space character)."
+msgstr "Chỉnh giãn cách từ tối thiểu. Nhập số từ 0% (không giãn cách) tới 250% (gấp hai lần rưỡi độ rộng dấu cách)."
+
+msgctxt "paralignpage|extended_tip|LETTER-JUSTIFICATION-MAX"
+msgid "Adjusts the maximum letter spacing. Enter a number between 0% (original letter spacing) and 500% (letter spacing is five times the width of the space character)."
+msgstr "Chỉnh giãn cách chữ tối đa. Nhập số từ 0% (giãn cách gốc) tới 500% (gấp năm lần độ rộng dấu cách)."
+
+msgctxt "paralignpage|extended_tip|LETTER-JUSTIFICATION-MIN"
+msgid "Adjusts the minimum letter spacing. Enter a number between -100% and 0% (original letter spacing)."
+msgstr "Chỉnh giãn cách chữ tối thiểu. Nhập số từ -100% tới 0% (giãn cách gốc)."
+
 msgctxt "paratabspage|drawingareaWIN_TABCENTER-atkobject"
 msgid "Center tab preview"
 msgstr "Xem trước tab giữa"
@@ -1227,6 +1631,30 @@ msgstr "Xem trước tab trái"
 msgctxt "paratabspage|drawingareaWIN_TABRIGHT-atkobject"
 msgid "Right tab preview"
 msgstr "Xem trước tab phải"
+
+msgctxt "password|extended_tip|passlevelbar"
+msgid "Shows the strength of password"
+msgstr "Hiện độ mạnh của mật khẩu"
+
+msgctxt "password|extended_tip|ropasslevelbar"
+msgid "Shows the strength of password"
+msgstr "Hiện độ mạnh của mật khẩu"
+
+msgctxt "password|extended_tip|togglebt1"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt2"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt3"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
+
+msgctxt "password|extended_tip|togglebt4"
+msgid "Show or hide password characters"
+msgstr "Hiện hoặc ẩn ký tự mật khẩu"
 
 msgctxt "password|passlevelbar-atkobject"
 msgid "Password Level Bar"
@@ -1271,6 +1699,10 @@ msgstr "Tự động"
 msgctxt "positionpage|opticalsizing"
 msgid "Enable optical font sizing based on font's point size for fonts that support it"
 msgstr "Bật cỡ chữ quang học theo cỡ điểm (với phông hỗ trợ)"
+
+msgctxt "rotationtabpage|extended_tip|CTL_ANGLE"
+msgid "Rotate the wheel to set the rotation angle. Click the wheel to set the rotation angle to the nearest multiple of 15 degrees."
+msgstr "Xoay bánh xe để đặt góc xoay. Bấm vào bánh xe để đặt góc xoay về bội số gần nhất của 15 độ."
 
 msgctxt "rotationtabpage|pivot_location_label"
 msgid "Pivot Location"
@@ -1351,6 +1783,38 @@ msgstr "_Không tách ở cuối đoạn"
 msgctxt "textflowpage|checkWidow"
 msgid "Minimum number of lines in a paragraph in the first page after the break."
 msgstr "Số dòng tối thiểu của đoạn ở trang đầu sau khi ngắt."
+
+msgctxt "textflowpage|extended_tip|checkAcrossColumn"
+msgid "Deselect this check box, if you don't want to hyphenate across column, page and spread."
+msgstr "Bỏ đánh dấu ô này nếu không muốn gạch nối qua cột, trang và trang đôi."
+
+msgctxt "textflowpage|extended_tip|checkAcrossPage"
+msgid "Deselect this check box, if you don't want to hyphenate across page and spread."
+msgstr "Bỏ đánh dấu ô này nếu không muốn gạch nối qua trang và trang đôi."
+
+msgctxt "textflowpage|extended_tip|checkAcrossParagraph"
+msgid "Deselect this check box, if you don't want to hyphenate across the last full line of paragraph, column, page and spread."
+msgstr "Bỏ đánh dấu ô này nếu không muốn gạch nối qua dòng đầy đủ cuối của đoạn, qua cột, trang và trang đôi."
+
+msgctxt "textflowpage|extended_tip|checkAcrossSpread"
+msgid "Deselect this check box, if you don't want to hyphenate across spread."
+msgstr "Bỏ đánh dấu ô này nếu không muốn gạch nối qua trang đôi."
+
+msgctxt "textflowpage|extended_tip|checkMoveLine"
+msgid "Deselect this check box, if you don't want to move the entire hyphenated line to the next text block."
+msgstr "Bỏ đánh dấu ô này nếu không muốn đưa cả dòng có gạch nối sang khối văn bản kế tiếp."
+
+msgctxt "textflowpage|extended_tip|checkParaComposer"
+msgid "Select this check box, if you want to get evenly spaced words in the consecutive lines."
+msgstr "Đánh dấu ô này nếu muốn khoảng cách giữa các từ đều nhau trên các dòng liên tiếp."
+
+msgctxt "textflowpage|extended_tip|spinCompoundLineBegin"
+msgid "Enter the minimum number of characters of a compound word constituent that must appear at the beginning of the line after the hyphen."
+msgstr "Nhập số ký tự tối thiểu của thành phần từ ghép phải có ở đầu dòng sau gạch nối."
+
+msgctxt "textflowpage|extended_tip|spinCompoundLineEnd"
+msgid "Enter the minimum number of characters of a compound word constituent to leave at the end of the line before a hyphen is inserted."
+msgstr "Nhập số ký tự tối thiểu của thành phần từ ghép phải để lại ở cuối dòng trước khi chèn gạch nối."
 
 msgctxt "textflowpage|labelColumnEndZone"
 msgid "Column end _zone:"

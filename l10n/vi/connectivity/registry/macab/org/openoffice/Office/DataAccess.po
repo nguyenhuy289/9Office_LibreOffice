@@ -1,0 +1,10 @@
+# Ban dich tieng Viet bo sung cho 9Office (giay phep MPL-2.0 nhu LibreOffice)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgctxt "Drivers.xcu\n.Drivers.Installed.sdbc:address:macab\nDriverTypeDisplayName\nvalue.text"
+msgid "macOS Address Book"
+msgstr "Sổ địa chỉ macOS"
+
