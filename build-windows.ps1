@@ -274,8 +274,9 @@ function Distro-Version {
     $k = Get-ChildItem "HKCU:\Software\Microsoft\Windows\CurrentVersion\Lxss" -ErrorAction SilentlyContinue |
          Where-Object { (Get-ItemProperty $_.PSPath -ErrorAction SilentlyContinue).DistributionName -eq $Distro } | Select-Object -First 1
     if (-not $k) { return 0 }
-    $v = (Get-ItemProperty $k.PSPath).Version
-    if ($v) { return [int]$v } else { return 1 }
+    # "Version" trong registry la phien ban he file (WSL1 cung = 2); WSL2 = co bit 0x8 (VM mode) trong "Flags"
+    $f = (Get-ItemProperty $k.PSPath).Flags
+    if ($f -band 8) { return 2 } else { return 1 }
 }
 function Can-Start { return (Wsl-Try @("-d", $Distro, "-u", "root", "--", "true")) }
 function Register-Distro {
