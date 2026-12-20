@@ -41,6 +41,12 @@ jobs:
           .\build-windows.ps1 -Work D:\9o -Steps configure -MinFreeGB 10
           exit $LASTEXITCODE
 
+      - name: make 32-bit goi duoc wsl.exe (nhu Makefile cua LibreOffice)
+        shell: powershell
+        run: |
+          .\build-windows.ps1 -Work D:\9o -Steps maketest -MinFreeGB 10
+          exit $LASTEXITCODE
+
       - name: Thu dong goi 9Office_Setup.exe (voi file .msi gia)
         shell: powershell
         run: |

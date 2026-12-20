@@ -42,9 +42,23 @@ IFS=: read -ra _parts <<< "$PATH"
 for p in "${_parts[@]}"; do
     case "$p" in
         /usr/*|/bin|/mingw*|/clang*|/ucrt*|/cmd|/[a-zA-Z]/[Ww][Ii][Nn][Dd][Oo][Ww][Ss]*) newpath="$newpath:$p" ;;
+        *) [ -f "$p/wsl.exe" ] && newpath="$newpath:$p" ;;   # vd C:\Program Files\WSL
     esac
 done
 [ -n "$GIT_EXE" ] && case ":$newpath:" in *":$(dirname "$GIT_EXE"):"*) ;; *) newpath="$newpath:$(dirname "$GIT_EXE")" ;; esac
+# make-4.2.1-msvc la chuong trinh 32-bit: Windows (WOW64) giau C:\Windows\System32\wsl.exe voi no, nen
+# $(shell wsl.exe ...) trong Makefile cua LibreOffice bao "CreateProcess ... failed". Phai co trong PATH mot
+# thu muc chua wsl.exe ma chuong trinh 32-bit nhin thay: C:\Program Files\WSL (WSL ban moi) hoac Sysnative.
+WINDIR_U="$(cygpath -u "${SYSTEMROOT:-C:\Windows}")"
+WSLDIR=""
+for d in "/c/Program Files/WSL" "$(cygpath -u "${ProgramW6432:-C:\Program Files}")/WSL"; do
+    [ -f "$d/wsl.exe" ] && { WSLDIR="$d"; break; }
+done
+if [ -n "$WSLDIR" ]; then
+    case ":$newpath:" in *":$WSLDIR:"*) ;; *) newpath="$newpath:$WSLDIR" ;; esac
+else
+    newpath="$newpath:$WINDIR_U/Sysnative"
+fi
 export PATH="$newpath"
 # git: khong doi xuong dong (CRLF lam hong script), cho phep duong dan dai
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=core.autocrlf GIT_CONFIG_VALUE_0=false \
@@ -109,7 +123,7 @@ if want configure; then
     # --with-branding phai la duong dan dang WSL (/mnt/c/...) vi configure kiem tra no ben trong WSL
     drive="$(echo "${WORK_M:0:1}" | tr 'A-Z' 'a-z')"
     BRAND_WSL="/mnt/$drive${WORK_M:2}/brand"
-    cat > "$CORE/autogen.input" <<EOF
+    cat > "$CORE/autogen.input.new" <<EOF
 # Sinh tu dong boi 9Office/scripts/build.sh -- dung sua tay
 --host=x86_64-pc-cygwin
 --with-visual-studio=2022
@@ -137,18 +151,44 @@ PKG_CONFIG=$WORK_M/tools/bin/pkgconf-2.4.3.exe
 --with-vendor=$VENDOR
 --with-branding=$BRAND_WSL
 EOF
-    if [ -f "$CORE/config_host.mk" ] && cmp -s "$CORE/autogen.input" "$LOGS/autogen.input.last"; then
-        say "autogen.input khong doi, bo qua configure"
+    # chi ghi khi noi dung doi: neu autogen.input moi hon config_host.mk thi Makefile cua LibreOffice tu configure lai
+    if cmp -s "$CORE/autogen.input.new" "$CORE/autogen.input"; then rm -f "$CORE/autogen.input.new"
+    else mv -f "$CORE/autogen.input.new" "$CORE/autogen.input"; fi
+    # PATH luc configure duoc ghi cung vao config_host.mk -> PATH doi thi phai configure lai
+    stamp="$(cat "$CORE/autogen.input"; echo "PATH=$PATH")"
+    if [ -f "$CORE/config_host.mk" ] && [ "$stamp" = "$(cat "$LOGS/autogen.input.last" 2>/dev/null)" ]; then
+        say "autogen.input va PATH khong doi, bo qua configure"
     else
         ( cd "$CORE" && run wsl.exe -d "$DISTRO" ./autogen.sh ) || die "configure that bai -- xem cac dong 'configure: error' o tren"
-        cp "$CORE/autogen.input" "$LOGS/autogen.input.last"
+        printf '%s\n' "$stamp" > "$LOGS/autogen.input.last"
     fi
+fi
+
+# thu nhanh (vai giay) truoc khi build nhieu gio: make 32-bit, voi PATH trong config_host.mk,
+# co goi duoc "wsl.exe -d $DISTRO" bang $(shell ...) nhu Makefile cua LibreOffice khong
+wsl_make_test() {
+    local t="$LOGS/wsltest" wt
+    mkdir -p "$t"
+    { grep '^export PATH=' "$CORE/config_host.mk"; printf 'all:\n\t@$(MAKE) -s -f inner.mk\n'; } > "$t/outer.mk"
+    printf 'X := $(shell wsl.exe -d %s wslpath -u C:/)\nall:\n\t@echo WSLTEST=[$(X)]\n' "$DISTRO" > "$t/inner.mk"
+    wt="$(cd "$t" && make -s -f outer.mk 2>&1)"
+    case "$wt" in
+        *"WSLTEST=[/mnt/c"*) say "make goi duoc wsl.exe: OK" ;;
+        *) echo "$wt" | tail -n 5 | tee -a "$LOG"
+           die "make (32-bit) khong goi duoc wsl.exe. Chay lai ca lenh (khong -Steps) de configure lai voi PATH moi; van loi thi gui nhat ky" ;;
+    esac
+}
+
+if want maketest; then
+    [ -f "$CORE/config_host.mk" ] || die "chua configure"
+    wsl_make_test
 fi
 
 # ------------------------------------------------------------------ 4. make
 if want make; then
     say "4/5 Bien dich (lau: 3-8 gio tuy may; ngat giua chung thi chay lai se lam tiep)"
     [ -f "$CORE/config_host.mk" ] || die "chua configure"
+    wsl_make_test
     ( cd "$CORE" && run make ) || {
         echo
         echo "---- 40 dong cuoi ----"; tail -n 40 "$LOG"
