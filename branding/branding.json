@@ -33,6 +33,7 @@
       "impress": "Impress MS PowerPoint 2007 XML"
     },
     "tabbed_ui": true,
+    "appearance": "light",
     "disabled_commands": ["Donation", "GetInvolved", "SendFeedback", "QuestionAnswers"]
   },
   "colors": {

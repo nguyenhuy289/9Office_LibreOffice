@@ -292,6 +292,22 @@ def ui_defaults():
         set_prop(X + "Office/UI/Infobar.xcs", p, "false")
     set_prop(X + "Setup.xcs", "WhatsNew", "false", what="WhatsNew = false (khong hien hop thoai chao/what's new cua LibreOffice)")
 
+    # Giao dien sang/toi: mac dinh LibreOffice la "Tu dong" (theo che do toi cua Windows).
+    # 9Office ep giao dien sang; nguoi dung van doi duoc trong Cong cu > Tuy chon > Giao dien.
+    mode = D.get("appearance", "light")
+    modes = {"auto": ("0", "COLOR_SCHEME_LIBREOFFICE_AUTOMATIC", "tu dong theo Windows"),
+             "light": ("1", "COLOR_SCHEME_LIBREOFFICE_LIGHT", "sang"),
+             "dark": ("2", "COLOR_SCHEME_LIBREOFFICE_DARK", "toi")}
+    if mode not in modes:
+        fail("branding/branding.json", "appearance = '%s' (chi nhan auto/light/dark)" % mode)
+    else:
+        num, scheme, name = modes[mode]
+        set_prop(X + "Office/Common.xcs", "ApplicationAppearance", num,
+                 what="ApplicationAppearance = %s (giao dien %s)" % (num, name))
+        set_prop(U + "Office/UI.xcu", "CurrentColorScheme", scheme,
+                 anchor='<node oor:name="ColorScheme">', stop='<node oor:name="ColorSchemes">',
+                 what="CurrentColorScheme = %s" % scheme)
+
     # Luu mac dinh .docx / .xlsx / .pptx
     for node, filt in (("com.sun.star.text.TextDocument", D["save_formats"]["writer"]),
                        ("com.sun.star.sheet.SpreadsheetDocument", D["save_formats"]["calc"]),

@@ -1,5 +1,12 @@
 # Nhật ký thay đổi
 
+## 26.8.3.1-9office.2 — 2026-12-20
+
+- Giao diện mặc định là **sáng**, kể cả khi Windows bật chế độ tối (trước đây theo Windows nên ra nền đen). Người dùng vẫn đổi được trong Công cụ › Tùy chọn › 9Office › Giao diện.
+- poppler 26.11 (đọc PDF): dịch bằng `-std:c++latest` và tự sửa cú pháp lambda C++23 để MSVC 2022 dịch được.
+- `build.sh`: make 32-bit gọi được `wsl.exe`; kiểm tra trước bằng bước `maketest`.
+- `build-windows.ps1`: tự loại trừ thư mục build khỏi Windows Defender; WSL1 khi máy tắt ảo hóa.
+
 ## 26.8.3.1-9office.1 — 2026-12-19
 
 - Chuyển 9Office sang build từ mã nguồn LibreOffice 26.8.3.1 (repo ONLYOFFICE cũ giữ nguyên ở `9Office_ONLYOFFICE`).

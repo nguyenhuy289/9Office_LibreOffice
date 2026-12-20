@@ -9,7 +9,7 @@ Bộ ứng dụng văn phòng (văn bản, bảng tính, trình chiếu) của *
 | Hạng mục | Thay đổi |
 |---|---|
 | Tên, logo | 9Office ở mọi nơi: màn hình khởi động, Start Center, hộp thoại Giới thiệu, icon ứng dụng và tài liệu, bộ cài MSI |
-| Giao diện | Dạng Tab (ribbon) cho Writer/Calc/Impress/Draw, icon Colibre |
+| Giao diện | Dạng Tab (ribbon) cho Writer/Calc/Impress/Draw, icon Colibre; luôn sáng, không theo chế độ tối của Windows (đổi ở `branding.json` → `appearance`: `light`/`dark`/`auto`) |
 | Ngôn ngữ | Giao diện tiếng Việt, ngôn ngữ tài liệu tiếng Việt (kiểm tra chính tả vi_VN) |
 | Văn bản | Times New Roman 13pt, khổ giấy A4, đơn vị đo cm (kể cả khi Windows đặt vùng en-US) |
 | Định dạng lưu | Mặc định .docx / .xlsx / .pptx, không hỏi "giữ định dạng" mỗi lần lưu |
