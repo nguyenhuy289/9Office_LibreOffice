@@ -1880,3 +1880,7 @@ msgctxt "welcomedialog|whatsnewtab"
 msgid "Welcome"
 msgstr "Chào mừng"
 
+
+msgctxt "RID_COLOR_SCHEME_LIBREOFFICE_LIGHT"
+msgid "Light"
+msgstr "Sáng"
