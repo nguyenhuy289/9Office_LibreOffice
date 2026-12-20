@@ -432,6 +432,39 @@ $cands += "$env:ProgramFiles\Inno Setup 7", "${env:ProgramFiles(x86)}\Inno Setup
 foreach ($c in $cands) { if ($c -and (Test-Path "$c\ISCC.exe")) { $iscc = "$c\ISCC.exe"; break } }
 if ($iscc) { Ok "ISCC: $iscc" } else { Warn "Khong thay Inno Setup -> chi tao file .msi" }
 
+# ------------------------------------------------------------------ Windows Defender
+# configure cua LibreOffice ghi thu file mau EICAR (chuoi thu nghiem vo hai, khong phai virus) vao thu muc build;
+# neu trinh diet virus xoa no thi configure dung va bat loai tru thu muc build.
+Head "Windows Defender (LibreOffice bat buoc loai tru thu muc build)"
+$mp = $null
+try { $mp = Get-MpComputerStatus -ErrorAction Stop } catch { }
+$mark = "$Work\logs\defender-excluded.txt"
+if (-not $mp -or -not $mp.RealTimeProtectionEnabled) {
+    Ok "Windows Defender khong quet thoi gian thuc -> khong can loai tru"
+    Info "Neu may dung trinh diet virus khac (Kaspersky, BKAV, ESET...) thi phai loai tru $Work trong do."
+}
+elseif ((Test-Path $mark) -and ((Get-Content $mark -Raw).Trim() -eq $Work)) { Ok "Da loai tru $Work" }
+elseif ($CheckOnly) { Miss "Chua loai tru $Work khoi Windows Defender (chay lai khong co -CheckOnly de tu them)" }
+else {
+    Info "Them $Work vao danh sach loai tru cua Windows Defender -- Windows se hoi quyen Admin..."
+    $cmd = "Add-MpPreference -ExclusionPath '$Work'; if (@((Get-MpPreference).ExclusionPath) -contains '$Work') { exit 0 } else { exit 1 }"
+    $okEx = $false
+    try {
+        $p = Start-Process -Wait -PassThru -Verb RunAs -WindowStyle Hidden -FilePath powershell.exe `
+             -ArgumentList "-NoProfile -ExecutionPolicy Bypass -Command `"$cmd`""
+        $okEx = ($p.ExitCode -eq 0)
+    } catch { Warn "Khong chay duoc voi quyen Admin (UAC bi tu choi?)" }
+    if ($okEx) {
+        New-Item -ItemType Directory -Force -Path (Split-Path $mark) | Out-Null
+        Set-Content -Path $mark -Value $Work
+        Ok "Da loai tru $Work (build cung nhanh hon nhieu)"
+    } else {
+        Miss "Chua them duoc loai tru cho $Work (co the do chinh sach cong ty / Tamper Protection)"
+        Info "Them tay: Windows Security > Virus & threat protection > Manage settings > Exclusions >"
+        Info "Add or remove exclusions > Add an exclusion > Folder > chon $Work. Xong chay lai script."
+    }
+}
+
 # ------------------------------------------------------------------ tong ket
 Write-Host ""
 if ($script:bad -gt 0) {
@@ -445,7 +478,6 @@ if ($CheckOnly) { exit 0 }
 # ------------------------------------------------------------------ build (Git Bash)
 Write-Host ""
 Write-Host "Bat dau build. Lan dau mat 3-8 gio (tuy may). Giu may khong ngu; tat/bat lai thi chay lai lenh, build se lam tiep." -ForegroundColor Cyan
-Write-Host "Meo: them $Work vao danh sach loai tru cua Windows Defender de build nhanh hon nhieu."
 if (-not ("W.P" -as [type])) { Add-Type -Namespace W -Name P -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);' }
 [void][W.P]::SetThreadExecutionState([uint32]2147483649)   # ES_CONTINUOUS | ES_SYSTEM_REQUIRED: khong cho may ngu khi dang build
 $env:ISCC = $iscc
