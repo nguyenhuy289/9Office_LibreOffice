@@ -241,6 +241,29 @@ def upstream_fixes():
     else:
         fail("autogen.sh", "tdf#174154 -- tim thay %d cho '%s' (can 3)" % (t.count(old), old))
 
+    # poppler 26.11 (thu vien doc PDF di kem) viet theo C++23, trong khi LibreOffice dich no bang
+    # -std:c++20 -> MSVC 2022 bao loi C2760 o Annot.cc ("lambda khong co ()").
+    # 1) dich rieng poppler bang -std:c++latest (giong cach poppler tu build voi MSVC, CMake C++23)
+    replace_once("external/poppler/StaticLibrary_poppler.mk",
+                 "$(eval $(call gb_StaticLibrary_add_cxxflags,poppler,\\\n\t/Zc:wchar_t- \\\n))",
+                 "$(eval $(call gb_StaticLibrary_add_cxxflags,poppler,\\\n\t/Zc:wchar_t- \\\n\t-std:c++latest \\\n))",
+                 "poppler: dich bang -std:c++latest (poppler 26.x can C++23)")
+    # 2) va sua cu phap "[..] -> T {" thanh "[..]() -> T {" ngay khi giai nen (an toan voi moi MSVC)
+    with open(os.path.join(ROOT, "branding", "upstream", "cxx23-lambda.pl"), encoding="utf-8") as fh:
+        create_file("external/poppler/cxx23-lambda.pl", fh.read(), "script sua lambda C++23 cho MSVC")
+    t = read("external/poppler/UnpackedTarball_poppler.mk")
+    hook = ("\n# 9Office: poppler 26.x dung lambda kieu C++23 \"[..] -> T {\"; them \"()\" cho MSVC\n"
+            "$(eval $(call gb_UnpackedTarball_set_post_action,poppler,\\\n"
+            "\t$(PERL) $(SRCDIR)/external/poppler/cxx23-lambda.pl \\\n))\n")
+    anchor = "# vim: set noet sw=4 ts=4:"
+    if "cxx23-lambda.pl" in t:
+        done("external/poppler/UnpackedTarball_poppler.mk", "poppler: sua lambda C++23 khi giai nen", False)
+    elif t.count(anchor) == 1:
+        write("external/poppler/UnpackedTarball_poppler.mk", t.replace(anchor, hook.lstrip("\n") + "\n" + anchor))
+        done("external/poppler/UnpackedTarball_poppler.mk", "poppler: sua lambda C++23 khi giai nen", True)
+    else:
+        fail("external/poppler/UnpackedTarball_poppler.mk", "khong thay dong cuoi '%s'" % anchor)
+
 
 def overlay():
     print("== Hinh anh (icon, anh bo cai MSI)")
